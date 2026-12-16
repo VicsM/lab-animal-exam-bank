@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:14:33.131Z",
+  "updatedAt": "2026-12-16T17:15:09.689Z",
   "questions": [
     {
       "id": "q001",
@@ -4936,6 +4936,40 @@ const BANK = {
       "explanation": "大鼠对蛋白质、维生素A和E等缺乏敏感，也对某些营养（如维生素C）缺乏不敏感；对脂肪及某些微量元素、维生素B缺乏敏感不准确。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:10:54.013Z"
+    },
+    {
+      "id": "q174",
+      "number": 174,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "诱发性疾病动物模型的物理性致病因素有（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "手术"
+        },
+        {
+          "key": "B",
+          "text": "气压"
+        },
+        {
+          "key": "C",
+          "text": "温度"
+        },
+        {
+          "key": "D",
+          "text": "重金属"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "A. 手术；B. 气压；C. 温度",
+      "explanation": "手术属机械性物理因素，气压和温度属物理性致病因素；重金属属化学性因素。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:15:08.137Z"
     }
   ]
 };
