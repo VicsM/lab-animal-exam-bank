@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:52:28.088Z",
+  "updatedAt": "2026-12-16T17:52:40.127Z",
   "questions": [
     {
       "id": "q001",
@@ -5671,6 +5671,38 @@ const BANK = {
       "explanation": "实验动物常用除毛方法包括拔毛法、剪毛法、剃毛法及脱毛法，因此选D。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:52:27.093Z"
+    },
+    {
+      "id": "q199",
+      "number": 199,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "引起动物烦躁不安、紧张、呼吸和心跳加快、血压升高、肾上腺皮质酮增高的环境因素是 （ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "噪音"
+        },
+        {
+          "key": "B",
+          "text": "温度"
+        },
+        {
+          "key": "C",
+          "text": "湿度"
+        },
+        {
+          "key": "D",
+          "text": "光照"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 噪音",
+      "explanation": "噪音属于强烈环境应激源，可引起动物烦躁紧张、呼吸心跳加快、血压升高及肾上腺皮质酮增高。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:52:40.114Z"
     }
   ]
 };
