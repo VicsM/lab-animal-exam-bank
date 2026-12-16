@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:02:12.538Z",
+  "updatedAt": "2026-12-16T17:02:24.581Z",
   "questions": [
     {
       "id": "q001",
@@ -4477,6 +4477,41 @@ const BANK = {
       "explanation": "豚鼠纵隔完整，两侧胸膜腔互不相通；开胸时对侧肺仍可维持呼吸，因此进行心脏操作无需气管插管。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:02:11.557Z"
+    },
+    {
+      "id": "q160",
+      "number": 160,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "家兔可应用于（ ）试验。",
+      "options": [
+        {
+          "key": "A",
+          "text": "热原"
+        },
+        {
+          "key": "B",
+          "text": "急毒"
+        },
+        {
+          "key": "C",
+          "text": "长毒"
+        },
+        {
+          "key": "D",
+          "text": "亚慢毒"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 热原；B. 急毒；C. 长毒；D. 亚慢毒",
+      "explanation": "家兔体温敏感，可用于热原试验；也可用于急性、长期及亚慢性毒性等毒理学试验。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:02:22.614Z"
     }
   ]
 };
