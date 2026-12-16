@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:18:22.317Z",
+  "updatedAt": "2026-12-16T17:18:38.376Z",
   "questions": [
     {
       "id": "q001",
@@ -5119,6 +5119,30 @@ const BANK = {
       "explanation": "实验动物指遗传背景清楚、微生物受控的标准化动物；实验用动物范围更广，二者不是同一概念。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:18:22.069Z"
+    },
+    {
+      "id": "q180",
+      "number": 180,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "BALB／c小鼠基础群中残留杂合基因的分离，造成BALB/c小鼠遗传上的改变称之为遗传污染。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "残留杂合基因分离属于遗传漂变或品系分化，不是外来基因混入造成的遗传污染，故题干错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:18:36.931Z"
     }
   ]
 };
