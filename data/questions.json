@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:50:23.675Z",
+  "updatedAt": "2026-12-16T17:50:51.771Z",
   "questions": [
     {
       "id": "q001",
@@ -5479,6 +5479,38 @@
       "explanation": "猴体内不能合成维生素C，需从配合饲料和青饲料中补充。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:50:23.167Z"
+    },
+    {
+      "id": "q193",
+      "number": 193,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "对小鼠阴道栓的作用描述不正确的是 ( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "防止精液倒流"
+        },
+        {
+          "key": "B",
+          "text": "提高受孕率"
+        },
+        {
+          "key": "C",
+          "text": "具有防治小鼠阴道感染作用"
+        },
+        {
+          "key": "D",
+          "text": "可以作为判断雌雄小鼠交配的特征"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 具有防治小鼠阴道感染作用",
+      "explanation": "小鼠阴道栓是交配后形成的栓塞，可防止精液倒流、提高受孕率，并作为交配标志；并无防治阴道感染作用。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:50:50.346Z"
     }
   ]
 }
