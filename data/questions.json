@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:06:39.976Z",
+  "updatedAt": "2026-12-16T17:07:06.136Z",
   "questions": [
     {
       "id": "q001",
@@ -4541,6 +4541,38 @@
       "explanation": "地鼠（仓鼠类）妊娠期最短，约为15-17天；小鼠约19-21天，大鼠约21-23天，豚鼠约63天。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:06:39.419Z"
+    },
+    {
+      "id": "q162",
+      "number": 162,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列描述小鼠的习性和行为特点错误的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "胆小怕惊，昼伏夜动"
+        },
+        {
+          "key": "B",
+          "text": "喜群居，喜欢啃咬"
+        },
+        {
+          "key": "C",
+          "text": "适应性强"
+        },
+        {
+          "key": "D",
+          "text": "寿命短"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 适应性强",
+      "explanation": "小鼠对温度、湿度、噪音和强光等环境变化较敏感，适应能力相对较差；“适应性强”描述错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:07:04.298Z"
     }
   ]
 }
