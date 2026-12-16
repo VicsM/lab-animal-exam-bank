@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T18:00:33.701Z",
+  "updatedAt": "2026-12-16T18:00:43.748Z",
   "questions": [
     {
       "id": "q001",
@@ -6103,6 +6103,30 @@ const BANK = {
       "explanation": "大鼠虽无胆囊，但胆总管较粗，可进行胆总管插管收集胆汁，适用于消化系统研究，因此题干说“不宜”是错误的。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T18:00:31.965Z"
+    },
+    {
+      "id": "q213",
+      "number": 213,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "犬不具有发达的血液循环和神经系统，其消化生理、毒理和对疾病的反应也和人类不近似。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "犬具有发达的血液循环和神经系统，其消化生理、毒理及疾病反应与人类较近似，常用于实验研究。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T18:00:42.338Z"
     }
   ]
 };
