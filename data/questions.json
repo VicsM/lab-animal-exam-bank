@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:18:38.376Z",
+  "updatedAt": "2026-12-16T17:18:46.410Z",
   "questions": [
     {
       "id": "q001",
@@ -5143,6 +5143,30 @@
       "explanation": "残留杂合基因分离属于遗传漂变或品系分化，不是外来基因混入造成的遗传污染，故题干错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:18:36.931Z"
+    },
+    {
+      "id": "q181",
+      "number": 181,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "突变是遗传物质发生可遗传的改变。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "突变是遗传物质发生的可遗传改变，属于可遗传变异，表述正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:18:45.520Z"
     }
   ]
 }
