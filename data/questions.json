@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:50:51.771Z",
+  "updatedAt": "2026-12-16T17:51:11.864Z",
   "questions": [
     {
       "id": "q001",
@@ -5511,6 +5511,38 @@
       "explanation": "小鼠阴道栓是交配后形成的栓塞，可防止精液倒流、提高受孕率，并作为交配标志；并无防治阴道感染作用。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:50:50.346Z"
+    },
+    {
+      "id": "q194",
+      "number": 194,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列动物中被抗原致敏后，再次接触这种抗原即可引起强烈的过敏反应，药品生产中用于探测注射液中过敏物质的动物是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "小鼠"
+        },
+        {
+          "key": "B",
+          "text": "大鼠"
+        },
+        {
+          "key": "C",
+          "text": "豚鼠"
+        },
+        {
+          "key": "D",
+          "text": "地鼠"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 豚鼠",
+      "explanation": "豚鼠对致敏原敏感，再次接触可发生强烈过敏反应，药品生产中常用豚鼠检查注射液中的过敏物质。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:51:11.588Z"
     }
   ]
 }
