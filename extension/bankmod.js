@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:53:04.195Z",
+  "updatedAt": "2026-12-16T17:53:46.340Z",
   "questions": [
     {
       "id": "q001",
@@ -5735,6 +5735,40 @@ const BANK = {
       "explanation": "动物尸体及组织应装入专用尸体袋，存放于尸体冷藏柜或冰柜内，再按规定统一无害化处理。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:53:03.173Z"
+    },
+    {
+      "id": "q201",
+      "number": 201,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "实验动物科学的重要性可概括为（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "是现代科学技术的重要组成部分"
+        },
+        {
+          "key": "B",
+          "text": "是生命科学的基础和条件"
+        },
+        {
+          "key": "C",
+          "text": "是衡量科研水平的重要标志"
+        },
+        {
+          "key": "D",
+          "text": "与军事研究无关"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "A. 是现代科学技术的重要组成部分；B. 是生命科学的基础和条件；C. 是衡量科研水平的重要标志",
+      "explanation": "实验动物科学是现代科学技术的重要组成部分，是生命科学的基础和条件，也是衡量科研水平的重要标志；与军事研究也有关系，故D错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:53:46.326Z"
     }
   ]
 };
