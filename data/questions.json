@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:18:54.410Z",
+  "updatedAt": "2026-12-16T17:19:18.519Z",
   "questions": [
     {
       "id": "q001",
@@ -5191,6 +5191,30 @@
       "explanation": "环境温度会影响动物的吸收、代谢和排泄，从而使LD50及急性毒性反应曲线发生改变。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:18:53.225Z"
+    },
+    {
+      "id": "q183",
+      "number": 183,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "肿瘤组织接种于地鼠颊囊中易生长，可利用颊囊观察其对致癌物的反应。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "地鼠颊囊免疫排斥较弱，肿瘤组织移植后易生长，常用于肿瘤移植及致癌物反应观察，故正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:19:16.755Z"
     }
   ]
 }
