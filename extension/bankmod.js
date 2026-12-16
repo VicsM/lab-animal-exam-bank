@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T16:10:32.824Z",
+  "updatedAt": "2026-12-16T17:00:32.209Z",
   "questions": [
     {
       "id": "q001",
@@ -4285,6 +4285,38 @@ const BANK = {
       "answerText": "B. 错误",
       "session": 2,
       "sourceExam": 85
+    },
+    {
+      "id": "q154",
+      "number": 154,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "“普通级大鼠、小鼠”的等级已经被实验动物国家标准2001年修订版所 ( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "保留"
+        },
+        {
+          "key": "B",
+          "text": "取消"
+        },
+        {
+          "key": "C",
+          "text": "限制"
+        },
+        {
+          "key": "D",
+          "text": "肯定"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 取消",
+      "explanation": "2001年实验动物国家标准修订后，取消了大鼠、小鼠的普通级，要求达到清洁级以上。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:00:31.081Z"
     }
   ]
 };
