@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:07:44.289Z",
+  "updatedAt": "2026-12-16T17:08:06.387Z",
   "questions": [
     {
       "id": "q001",
@@ -4669,6 +4669,38 @@
       "explanation": "按产生原因分类，人类疾病动物模型主要包括诱发性、自发性、抗疾病和生物医学动物模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:07:43.415Z"
+    },
+    {
+      "id": "q166",
+      "number": 166,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "引起呼吸器官粘膜异常，发生流泪、咳嗽、粘膜发炎，肺水肿和肺炎且是动物室中臭气物质主要来源的环境因素是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "风速"
+        },
+        {
+          "key": "B",
+          "text": "饲养密度"
+        },
+        {
+          "key": "C",
+          "text": "氨浓度"
+        },
+        {
+          "key": "D",
+          "text": "粉尘"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 氨浓度",
+      "explanation": "氨浓度过高会刺激呼吸道粘膜，引起流泪、咳嗽、粘膜炎症，严重时导致肺水肿和肺炎，也是动物室臭气的主要来源。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:08:05.522Z"
     }
   ]
 }
