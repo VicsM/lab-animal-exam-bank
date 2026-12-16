@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:54:56.589Z",
+  "updatedAt": "2026-12-16T17:55:08.614Z",
   "questions": [
     {
       "id": "q001",
@@ -5905,6 +5905,40 @@ const BANK = {
       "explanation": "大鼠适宜高级神经活动及神经反射异常相关行为研究，也常用于神经官能症、抑郁、脑发育迟缓等行为学研究；且大鼠适合成瘾性药物行为学研究，故D错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:54:55.749Z"
+    },
+    {
+      "id": "q206",
+      "number": 206,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "大鼠常用于（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "神经系统药物的评价"
+        },
+        {
+          "key": "B",
+          "text": "抗呕吐药的筛选和评价"
+        },
+        {
+          "key": "C",
+          "text": "抗炎药物的筛选和评价"
+        },
+        {
+          "key": "D",
+          "text": "心血管系统药物的评价"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 神经系统药物的评价；C. 抗炎药物的筛选和评价；D. 心血管系统药物的评价",
+      "explanation": "大鼠常用于神经系统、抗炎和心血管系统药物的评价；大鼠无呕吐反射，不适合抗呕吐药的筛选与评价。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:55:07.527Z"
     }
   ]
 };
