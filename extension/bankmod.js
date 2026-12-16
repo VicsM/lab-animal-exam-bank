@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:00:44.215Z",
+  "updatedAt": "2026-12-16T17:01:00.263Z",
   "questions": [
     {
       "id": "q001",
@@ -4349,6 +4349,38 @@ const BANK = {
       "explanation": "实验动物生产许可证适用于实验动物保种、繁育、生产、供应、运输、商业性经营及相关产品生产供应等活动。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:00:43.105Z"
+    },
+    {
+      "id": "q156",
+      "number": 156,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "封闭群动物是指以非近亲交配方式进行繁殖，在不从外部引入新个体的条件下，连续繁殖 （ ） 的群体",
+      "options": [
+        {
+          "key": "A",
+          "text": "4代"
+        },
+        {
+          "key": "B",
+          "text": "5代"
+        },
+        {
+          "key": "C",
+          "text": "4代以上"
+        },
+        {
+          "key": "D",
+          "text": "5代以上"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 4代以上",
+      "explanation": "封闭群动物指以非近亲交配繁殖、不从外部引入新个体，并连续繁殖4代以上的群体。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:00:59.106Z"
     }
   ]
 };
