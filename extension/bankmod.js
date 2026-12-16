@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:17:10.120Z",
+  "updatedAt": "2026-12-16T17:18:14.307Z",
   "questions": [
     {
       "id": "q001",
@@ -5071,6 +5071,30 @@ const BANK = {
       "explanation": "条例规定，从事实验动物工作的人员必须爱护实验动物，不得戏弄、虐待。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:17:09.567Z"
+    },
+    {
+      "id": "q178",
+      "number": 178,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "实验动物标准化的内容包括遗传控制、微生物控制、环境控制和营养控制四项基本措施。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "实验动物标准化主要包括遗传控制、微生物控制、环境控制和营养控制四项基本措施。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:18:13.041Z"
     }
   ]
 };
