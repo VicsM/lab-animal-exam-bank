@@ -5,6 +5,9 @@ on:
 permissions:
   contents: write
   issues: write
+concurrency:
+  group: ingest-issue-${{ github.event.issue.number }}
+  cancel-in-progress: false
 jobs:
   ingest:
     if: contains(github.event.issue.labels.*.name, '新题')
@@ -14,6 +17,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: 同步最新 main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
       - name: 解析 Issue 并写入题库
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
@@ -22,7 +29,7 @@ jobs:
         run: node scripts/ingest-issue.mjs
       - name: 提交到仓库
         run: |
-          if [ -n "$(git status --porcelain)" ]; then
+          if [ -n "$(git status --porcelain -- data/questions.json extension/bankmod.js docs/bank.js)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/questions.json extension/bankmod.js docs/bank.js
