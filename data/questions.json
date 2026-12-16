@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:48:11.307Z",
+  "updatedAt": "2026-12-16T17:48:57.433Z",
   "questions": [
     {
       "id": "q001",
@@ -5383,6 +5383,38 @@
       "explanation": "近交系分支分开繁殖超过100代并出现遗传差异，称为亚系。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:48:09.601Z"
+    },
+    {
+      "id": "q190",
+      "number": 190,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物可以根据对微生物控制程度进行分类，下列哪项不属于该分类（ )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "近交系动物"
+        },
+        {
+          "key": "B",
+          "text": "SPF动物"
+        },
+        {
+          "key": "C",
+          "text": "无菌动物"
+        },
+        {
+          "key": "D",
+          "text": "普通级动物"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 近交系动物",
+      "explanation": "按微生物控制程度可分为普通级、清洁级、SPF级和无菌动物等；近交系动物是按遗传学分类，不属于该分类。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:48:57.156Z"
     }
   ]
 }
