@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:51:11.864Z",
+  "updatedAt": "2026-12-16T17:51:25.906Z",
   "questions": [
     {
       "id": "q001",
@@ -5543,6 +5543,38 @@ const BANK = {
       "explanation": "豚鼠对致敏原敏感，再次接触可发生强烈过敏反应，药品生产中常用豚鼠检查注射液中的过敏物质。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:51:11.588Z"
+    },
+    {
+      "id": "q195",
+      "number": 195,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验猴安乐死常用的方法是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "颈椎脱臼处死"
+        },
+        {
+          "key": "B",
+          "text": "戊巴比妥钠深麻后处死"
+        },
+        {
+          "key": "C",
+          "text": "空气栓塞处死"
+        },
+        {
+          "key": "D",
+          "text": "直接放血处死"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 戊巴比妥钠深麻后处死",
+      "explanation": "实验猴常用戊巴比妥钠深麻醉后处死，符合安乐死规范；颈椎脱臼、空气栓塞和直接放血不适用于实验猴常规安乐死。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:51:24.931Z"
     }
   ]
 };
