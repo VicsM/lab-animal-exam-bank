@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T18:01:07.840Z",
+  "updatedAt": "2026-12-16T18:01:23.915Z",
   "questions": [
     {
       "id": "q001",
@@ -6151,6 +6151,30 @@ const BANK = {
       "explanation": "豚鼠肺部淋巴结反应性高，受少量机械或细菌刺激即可较快发生淋巴结炎，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T18:01:07.737Z"
+    },
+    {
+      "id": "q215",
+      "number": 215,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "犬颈部的交惑神经、迷走神经和减压神经是分别存在、独立行走的，观察减压神经对心脏的作用，必须选用犬。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "减压神经在兔颈部独立易辨，观察其对心脏作用常选用家兔；犬的减压神经与迷走神经关系密切，题述错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T18:01:23.202Z"
     }
   ]
 };
