@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:15:21.732Z",
+  "updatedAt": "2026-12-16T17:16:15.908Z",
   "questions": [
     {
       "id": "q001",
@@ -5005,6 +5005,39 @@
       "explanation": "犬抓取保定应确保动物不受损伤、实验者安全、不干扰观察指标，并保证实验顺利完成，四项均符合要求。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:15:20.945Z"
+    },
+    {
+      "id": "q176",
+      "number": 176,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
+      "options": [
+        {
+          "key": "A",
+          "text": "项目"
+        },
+        {
+          "key": "B",
+          "text": "计划"
+        },
+        {
+          "key": "C",
+          "text": "设计"
+        },
+        {
+          "key": "D",
+          "text": "操作"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "answerText": "C. 设计；D. 操作",
+      "explanation": "优化原则强调改进实验设计和操作过程，减少动物痛苦，提高动物福利。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:16:15.429Z"
     }
   ]
 }
