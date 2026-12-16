@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:48:57.433Z",
+  "updatedAt": "2026-12-16T17:49:25.507Z",
   "questions": [
     {
       "id": "q001",
@@ -5415,6 +5415,38 @@ const BANK = {
       "explanation": "按微生物控制程度可分为普通级、清洁级、SPF级和无菌动物等；近交系动物是按遗传学分类，不属于该分类。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:48:57.156Z"
+    },
+    {
+      "id": "q191",
+      "number": 191,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "表现为季节性发情，排卵排出的卵母细胞不成熟的动物是 （ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "兔"
+        },
+        {
+          "key": "B",
+          "text": "犬"
+        },
+        {
+          "key": "C",
+          "text": "豚鼠"
+        },
+        {
+          "key": "D",
+          "text": "猫"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 犬",
+      "explanation": "犬为季节性发情，排卵时排出的是尚未成熟的初级卵母细胞，之后在输卵管内成熟。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:49:23.983Z"
     }
   ]
 };
