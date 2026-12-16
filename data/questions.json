@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:10:06.753Z",
+  "updatedAt": "2026-12-16T17:10:26.840Z",
   "questions": [
     {
       "id": "q001",
@@ -4834,6 +4834,41 @@
       "explanation": "实验动物病原体通常分为细菌、病毒、寄生虫等大类；微生物概念过宽，与前三类交叉，不宜并列。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:10:06.248Z"
+    },
+    {
+      "id": "q171",
+      "number": 171,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
+      "options": [
+        {
+          "key": "A",
+          "text": "A.牙齿形态学"
+        },
+        {
+          "key": "B",
+          "text": "口腔咬合关系"
+        },
+        {
+          "key": "C",
+          "text": "牙齿填补材料的生物安全性"
+        },
+        {
+          "key": "D",
+          "text": "龋齿"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "A. A.牙齿形态学；B. 口腔咬合关系；C. 牙齿填补材料的生物安全性；D. 龋齿",
+      "explanation": "小型猪牙颌结构与人类相似，可用于牙齿形态、咬合关系、龋齿及牙科材料生物安全性等口腔学研究。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:10:25.637Z"
     }
   ]
 }
