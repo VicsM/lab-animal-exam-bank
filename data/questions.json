@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:10:54.951Z",
+  "updatedAt": "2026-12-16T17:14:33.131Z",
   "questions": [
     {
       "id": "q001",
@@ -4907,7 +4907,7 @@
     {
       "id": "q173",
       "number": 173,
-      "type": "single",
+      "type": "multiple",
       "typeLabel": "单选题",
       "stem": "大鼠对某些营养缺乏非常敏感，下列描述不正确的是 （ ） 。",
       "options": [
@@ -4929,10 +4929,11 @@
         }
       ],
       "answer": [
-        "C"
+        "C",
+        "D"
       ],
-      "answerText": "C. 对脂肪、维生素A和E的缺乏敏感",
-      "explanation": "大鼠对蛋白质、维生素A和E等缺乏较敏感，而对脂肪缺乏相对不敏感；C项把脂肪列为敏感营养，故不正确。",
+      "answerText": "C. 对脂肪、维生素A和E的缺乏敏感；D. 对微量元素、维生素A和B的缺乏敏感",
+      "explanation": "大鼠对蛋白质、维生素A和E等缺乏敏感，也对某些营养（如维生素C）缺乏不敏感；对脂肪及某些微量元素、维生素B缺乏敏感不准确。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:10:54.013Z"
     }
