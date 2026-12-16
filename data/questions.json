@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T16:10:32.824Z",
+  "updatedAt": "2026-12-16T16:29:53.921Z",
   "questions": [
     {
       "id": "q001",
@@ -4285,6 +4285,37 @@
       "answerText": "B. 错误",
       "session": 2,
       "sourceExam": 85
+    },
+    {
+      "id": "q154",
+      "number": 154,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "【自动化测试】下列哪一项是用于验证 GitHub Issue 新题入库流程的临时题目？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自动入库测试选项甲"
+        },
+        {
+          "key": "B",
+          "text": "自动入库测试选项乙"
+        },
+        {
+          "key": "C",
+          "text": "自动入库测试选项丙"
+        },
+        {
+          "key": "D",
+          "text": "自动入库测试选项丁"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 自动入库测试选项甲",
+      "explanation": "这是一条临时测试，验证后撤销。",
+      "sourceIssue": "https://github.com/VicsM/lab-animal-exam-bank/issues/1"
     }
   ]
 }
