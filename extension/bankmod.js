@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:46:57.065Z",
+  "updatedAt": "2026-12-16T17:48:11.307Z",
   "questions": [
     {
       "id": "q001",
@@ -5351,6 +5351,38 @@ const BANK = {
       "explanation": "胚胎的核遗传物质来自BALB/c小鼠，冷冻保存和ICR代孕不改变其遗传背景，仍属于原品系。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:46:56.145Z"
+    },
+    {
+      "id": "q189",
+      "number": 189,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "近交系的一个分支与另一个分支分开繁殖超过100代，并发现它与其它分支之间存在遗传差异，这个分支称之为 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "品系"
+        },
+        {
+          "key": "B",
+          "text": "亚系"
+        },
+        {
+          "key": "C",
+          "text": "支系"
+        },
+        {
+          "key": "D",
+          "text": "重组近交系"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 亚系",
+      "explanation": "近交系分支分开繁殖超过100代并出现遗传差异，称为亚系。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:48:09.601Z"
     }
   ]
 };
