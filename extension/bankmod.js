@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:01:48.439Z",
+  "updatedAt": "2026-12-16T17:02:12.538Z",
   "questions": [
     {
       "id": "q001",
@@ -4445,6 +4445,38 @@ const BANK = {
       "explanation": "豚鼠为草食动物，喜昼夜自由采食，两餐之间通常有较长休息期，而非较短，故B错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:01:46.581Z"
+    },
+    {
+      "id": "q159",
+      "number": 159,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "（ ） 胸腔结构比较特殊，开胸进行心脏操作不需要进行气管插管。",
+      "options": [
+        {
+          "key": "A",
+          "text": "家兔"
+        },
+        {
+          "key": "B",
+          "text": "小鼠"
+        },
+        {
+          "key": "C",
+          "text": "大鼠"
+        },
+        {
+          "key": "D",
+          "text": "豚鼠"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 豚鼠",
+      "explanation": "豚鼠纵隔完整，两侧胸膜腔互不相通；开胸时对侧肺仍可维持呼吸，因此进行心脏操作无需气管插管。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:02:11.557Z"
     }
   ]
 };
