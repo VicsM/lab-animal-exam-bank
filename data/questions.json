@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:16:15.908Z",
+  "updatedAt": "2026-12-16T17:17:10.120Z",
   "questions": [
     {
       "id": "q001",
@@ -5038,6 +5038,39 @@
       "explanation": "优化原则强调改进实验设计和操作过程，减少动物痛苦，提高动物福利。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:16:15.429Z"
+    },
+    {
+      "id": "q177",
+      "number": 177,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "国家科学技术委员会颁布的《实验动物管理条例》规定，从事实验动物工作的人员对实验动物必须爱护，不得____。",
+      "options": [
+        {
+          "key": "A",
+          "text": "丢弃"
+        },
+        {
+          "key": "B",
+          "text": "戏弄"
+        },
+        {
+          "key": "C",
+          "text": "虐待"
+        },
+        {
+          "key": "D",
+          "text": "以上都错"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "answerText": "B. 戏弄；C. 虐待",
+      "explanation": "条例规定，从事实验动物工作的人员必须爱护实验动物，不得戏弄、虐待。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:17:09.567Z"
     }
   ]
 }
