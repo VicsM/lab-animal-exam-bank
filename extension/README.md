@@ -72,3 +72,11 @@
 - 扩展内置 `course-chunks.jsonl`（5346 条课程文本块）和 `evidence.js`（BM25 + section 并行条 + 全文中文分词覆盖判定），原题命中时不依赖 DSH 就能显示课程证据。
 - 未命中走本机 DSH 模型；模型回答后，扩展自己用 360 搜索（桌面版异常时自动用 m.so.com）检索可靠域名，列出来源 URL。
 - 没找到 GitHub 仓库前，新题的 `exam_bank_add` 会写本机 DSH 题库；离线扩展的写入仍需按 `exam_bank_add` 之后的 GitHub 接口设计接上。
+
+
+## 本场成绩自动识别与记录（v0.3.5）
+
+- 交卷后进入成绩页（/exam/paper/result/...），content script 会自动从页面文本解析 `考试得分 / 试卷总分 / 考试用时 / 考试结果 / 答题时间`，并调用 host `GET /api/score?payload=...`。
+- 记录写入 `exam-bank/data/scores.json`；页面右下显示「本场成绩已记录：95 / 100 分（编号 score_004，第 4 条）」。同一成绩重复加载会去重。
+- host 无 payload 的 `GET /api/score` 可读全部历史；已迁入前三场种子记录：89、95、90 分。
+- watcher 检测 scores.json 变化后，会用 GitHub Data API 自动提交到仓库 `data/scores.json`。

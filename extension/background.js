@@ -184,6 +184,9 @@ async function handle(message) {
     if (!q) return { ok: false, error: 'not found' };
     return { ok: true, item: q };
   }
+  if (p === '/score') {
+    return await forwardRemote(message, message.timeout || 30000);
+  }
   if (p === '/ask') {
     const question = String(u.searchParams.get('question') || (message.body && message.body.question) || '').trim();
     if (!question) return { ok: false, error: '请贴入题干' };

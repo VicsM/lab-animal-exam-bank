@@ -469,6 +469,15 @@
     if (orig.found) {
       const b = evBlock('① 原题：命中本地题库第 ' + orig.number + ' 题', true);
       b.appendChild(mk('div', 'eb-ev-note', (orig.typeLabel || '') + ' · 答案 ' + (orig.answer || []).join('') + (orig.answerText ? ' · ' + orig.answerText : '')));
+      const iv = ev.independent;
+      if (iv && iv.support) {
+        const ss = Object.keys(iv.support).sort().map((k) => k + ' ' + Math.round(iv.support[k] * 100) + '%').join(' · ');
+        b.appendChild(mk('div', 'eb-ev-note', '独立复核支持度：' + ss + '（≥85% 硬选；60–84% 边界加选；<60% 不选）'));
+        if (iv.borderline && iv.borderline.length) b.appendChild(mk('div', 'eb-ev-note', '边界加选：' + iv.borderline.join('、') + '（默认已选中，可手动取消）'));
+        if (iv.changed) b.appendChild(mk('div', 'eb-ev-note', '独立复核改判为：' + (iv.answer || []).join('')));
+      } else if (iv && iv.used && iv.ok === false) {
+        b.appendChild(mk('div', 'eb-ev-note', '独立复核失败：' + (iv.error || '未知错误')));
+      }
       el.appendChild(b);
     } else {
       const sims = ev.similar || [];
@@ -539,11 +548,11 @@
     if (!opts.length) return '没有找到可点击的选项，请手动选择 ' + want.join('');
     const have = opts.filter((o) => o.input.checked).map((o) => o.key).sort().join('');
     if (have === want.join('')) return '已自动选中 ' + want.join('');
-    for (const o of opts) if (o.input.checked && !want.includes(o.key)) o.input.click();
-    await autoSleep(90);
+    for (const o of opts) if (o.input.checked && !want.includes(o.key)) { o.input.click(); await autoSleep(150); }
+    await autoSleep(200);
     opts = getPageOptions();
-    for (const o of opts) if (want.includes(o.key) && !o.input.checked) o.input.click();
-    await autoSleep(120);
+    for (const o of opts) if (want.includes(o.key) && !o.input.checked) { o.input.click(); await autoSleep(150); }
+    await autoSleep(200);
     const after = getPageOptions().filter((o) => o.input.checked).map((o) => o.key).sort().join('');
     return after === want.join('')
       ? '已自动选中 ' + want.join('')
@@ -564,8 +573,9 @@
     autoAnswer.textContent = '…';
     autoDetail.textContent = '';
     autoEvidence.replaceChildren();
+    const expectedType = q.num <= 44 ? 'single' : (q.num <= 60 ? 'multiple' : 'judgment');
     let res;
-    try { res = await requestApi('/ask?question=' + encodeURIComponent(q.text), { timeout: 90000 }); }
+    try { res = await requestApi('/ask?question=' + encodeURIComponent(q.text) + '&type=' + expectedType, { timeout: 90000 }); }
     catch (e) { res = { ok: false, error: e && e.message ? e.message : String(e) }; }
     const still = extractQuestionFromText(document.body.innerText || '');
     if (seq !== autoSeq || !still || autoKeyOf(still) !== key) return;
@@ -575,7 +585,16 @@
       autoDetail.textContent = (res && res.error) ? res.error : '未知错误';
       return;
     }
-    const letters = Array.isArray(res.answer) ? res.answer.map(String) : (String(res.answer || '').toUpperCase().match(/[A-H]/g) || []);
+    let letters = Array.isArray(res.answer) ? res.answer.map(String) : (String(res.answer || '').toUpperCase().match(/[A-H]/g) || []);
+    if (expectedType === 'single' && letters.length > 1) {
+      autoDetail.textContent = '⚠ 这是单选题，模型返回了 ' + letters.join('') + '；已只采用首选项 ' + letters[0] + '。';
+      letters = [letters[0]];
+    }
+    if (expectedType === 'multiple' && letters.length < 2) {
+      autoState.textContent = '第 ' + q.num + ' 题 · 多选题答案未通过校验';
+      autoDetail.textContent = '模型只返回了 ' + (letters.join('') || '空') + '，已停止自动选择以免漏选；请重试或手动选择。';
+      return;
+    }
     autoState.textContent = '第 ' + q.num + ' 题 · ' + (res.source === 'bank' ? '本地题库' : '当前模型 ' + (res.model || ''));
     autoAnswer.textContent = '答案：' + letters.join('');
     renderAutoQuestion(q, letters);
@@ -593,6 +612,62 @@
     });
   }
 
+  const ebScoreBox = mk('div', 'eb-scorebox');
+  ebScoreBox.style.cssText = 'display:none; position:absolute; right:0; bottom:54px; width:min(360px, calc(100vw - 24px)); padding:10px 12px; border:1px solid #b7d9c2; border-radius:10px; background:#f7fff9; color:#173f78; font-size:12.5px; line-height:1.6; white-space:pre-line; box-shadow:0 10px 24px rgba(24,52,84,.18);';
+  root.appendChild(ebScoreBox);
+
+  let ebScoreKey = '';
+  let ebScoreTimer = null;
+  let ebScoreBusy = false;
+
+  function parseScorePage() {
+    const t = String((document.body && document.body.innerText) || '').replace(/\u00a0/g, ' ');
+    const sm = t.match(/考试得分\s*[:：]\s*(\d+(?:\.\d+)?)\s*分/);
+    if (!sm) return null;
+    const tm = t.match(/试卷总分\s*[:：]\s*(\d+(?:\.\d+)?)\s*分/);
+    const vv = t.match(/考试结果\s*[:：]\s*([^\n]+)/);
+    const dd = t.match(/考试用时\s*[:：]\s*([^\n]+)/);
+    const am = t.match(/(20\d{2}[-\/]\d{1,2}[-\/]\d{1,2}\s+\d{1,2}:\d{2}(?::\d{2})?)/);
+    const durText = dd ? dd[1].trim() : '';
+    const hm = durText.match(/(\d+)\s*小时/);
+    const mm = durText.match(/(\d+)\s*分/);
+    const ss = durText.match(/(\d+)\s*秒/);
+    const durSec = dd ? (Number(hm ? hm[1] : 0) * 3600 + Number(mm ? mm[1] : 0) * 60 + Number(ss ? ss[1] : 0)) : null;
+    const verdict = vv ? vv[1].trim() : '';
+    const passed = verdict ? (verdict.includes('通过') && !verdict.includes('未通过')) : null;
+    const score = Number(sm[1]);
+    const total = tm ? Number(tm[1]) : 100;
+    const takenAt = am ? am[1] : '';
+    return { score: score, total: total, verdict: verdict, passed: passed, durationText: durText, durationSeconds: durSec, takenAt: takenAt, url: location.href, key: location.pathname + '|' + score + '|' + total + '|' + takenAt, title: document.title || '', source: 'exam-result-page' };
+  }
+
+  async function scoreRun() {
+    if (ebScoreBusy) return;
+    const p = parseScorePage();
+    if (!p) return;
+    if (p.key === ebScoreKey) return;
+    ebScoreBusy = true;
+    ebScoreKey = p.key;
+    ebScoreBox.style.display = 'block';
+    ebScoreBox.textContent = '正在记录本场成绩：' + p.score + ' / ' + p.total + ' 分…';
+    let res;
+    try { res = await requestApi('/score?payload=' + encodeURIComponent(JSON.stringify(p)), { timeout: 30000 }); }
+    catch (e) { res = { ok: false, error: String(e && e.message ? e.message : e) }; }
+    ebScoreBusy = false;
+    if (!res || !res.ok) {
+      ebScoreKey = '';
+      ebScoreBox.textContent = '已识别本场成绩：' + p.score + ' / ' + p.total + ' 分，但记录失败：' + ((res && res.error) || '未知错误') + '（将自动重试）';
+      clearTimeout(ebScoreTimer);
+      ebScoreTimer = setTimeout(function () { scoreRun(); }, 3000);
+      return;
+    }
+    const rec = res.record || {};
+    const line1 = (res.duplicate ? '本场成绩已在记录里：' : '本场成绩已记录：') + p.score + ' / ' + p.total + ' 分';
+    const line2 = (rec.id ? '（编号 ' + rec.id + '，第 ' + rec.attempt + ' 条）' : '') + (p.durationText ? ' · 用时 ' + p.durationText : '') + (p.takenAt ? ' · ' + p.takenAt : '');
+    ebScoreBox.textContent = line1 + '\n' + line2 + '\n已保存到本地 data/scores.json';
+  }
+
+
   function scheduleAuto(delay) {
     clearTimeout(autoTimer);
     autoTimer = setTimeout(() => {
@@ -607,6 +682,11 @@
     scheduleAuto(500);
     setInterval(() => scheduleAuto(0), 1500);
   }
+
+  // 成绩页：自动识别「考试得分 / 试卷总分 / 考试用时 / 考试结果」，并记录到 host 的 data/scores.json。
+  try { new MutationObserver(() => { clearTimeout(ebScoreTimer); ebScoreTimer = setTimeout(() => { scoreRun(); }, 300); }).observe(document.body, { childList: true, subtree: true, characterData: true }); } catch (e) {}
+  scoreRun();
+  setInterval(() => { scoreRun(); }, 2000);
 
   window.addEventListener('keydown', (e) => {
     if (e.altKey && !e.ctrlKey && !e.metaKey && (e.key || '').toLowerCase() === 'q') {
