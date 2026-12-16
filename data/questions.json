@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:07:06.136Z",
+  "updatedAt": "2026-12-16T17:07:20.177Z",
   "questions": [
     {
       "id": "q001",
@@ -4573,6 +4573,38 @@
       "explanation": "小鼠对温度、湿度、噪音和强光等环境变化较敏感，适应能力相对较差；“适应性强”描述错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:07:04.298Z"
+    },
+    {
+      "id": "q163",
+      "number": 163,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列动物中具有吞食软粪的行为，以补充体内的蛋白质和维生素的动物是上 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "兔"
+        },
+        {
+          "key": "B",
+          "text": "犬"
+        },
+        {
+          "key": "C",
+          "text": "猫"
+        },
+        {
+          "key": "D",
+          "text": "猴"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 兔",
+      "explanation": "兔会吞食盲肠形成的软粪（盲肠便），以补充蛋白质和维生素。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:07:19.429Z"
     }
   ]
 }
