@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:02:24.581Z",
+  "updatedAt": "2026-12-16T17:04:06.103Z",
   "questions": [
     {
       "id": "q001",
@@ -4481,7 +4481,7 @@
     {
       "id": "q160",
       "number": 160,
-      "type": "multiple",
+      "type": "single",
       "typeLabel": "多选题",
       "stem": "家兔可应用于（ ）试验。",
       "options": [
@@ -4503,13 +4503,10 @@
         }
       ],
       "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "A"
       ],
-      "answerText": "A. 热原；B. 急毒；C. 长毒；D. 亚慢毒",
-      "explanation": "家兔体温敏感，可用于热原试验；也可用于急性、长期及亚慢性毒性等毒理学试验。",
+      "answerText": "A. 热原",
+      "explanation": "家兔对热原反应灵敏，常用于热原检查；单选题按标准答案选 A. 热原。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:02:22.614Z"
     }
