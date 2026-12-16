@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:00:32.209Z",
+  "updatedAt": "2026-12-16T17:00:44.215Z",
   "questions": [
     {
       "id": "q001",
@@ -4317,6 +4317,38 @@ const BANK = {
       "explanation": "2001年实验动物国家标准修订后，取消了大鼠、小鼠的普通级，要求达到清洁级以上。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:00:31.081Z"
+    },
+    {
+      "id": "q155",
+      "number": 155,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "从事实验动物保种、繁育、生产、供应、运输、商业性经营以及实验动物相关产品生产、供应应当按照国家规定取得省科学技术行政部门颁发的 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "《实验动物生产许可证》"
+        },
+        {
+          "key": "B",
+          "text": "《实验动物经营许可证》"
+        },
+        {
+          "key": "C",
+          "text": "《实验动物供应许可证》"
+        },
+        {
+          "key": "D",
+          "text": "《实验动物使用许可证》"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 《实验动物生产许可证》",
+      "explanation": "实验动物生产许可证适用于实验动物保种、繁育、生产、供应、运输、商业性经营及相关产品生产供应等活动。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:00:43.105Z"
     }
   ]
 };
