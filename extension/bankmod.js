@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:04:06.103Z",
+  "updatedAt": "2026-12-16T17:06:39.976Z",
   "questions": [
     {
       "id": "q001",
@@ -4509,6 +4509,38 @@ const BANK = {
       "explanation": "家兔对热原反应灵敏，常用于热原检查；单选题按标准答案选 A. 热原。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:02:22.614Z"
+    },
+    {
+      "id": "q161",
+      "number": 161,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列动物中妊娠期最短，仅15-17天的动物是（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "小鼠"
+        },
+        {
+          "key": "B",
+          "text": "大鼠"
+        },
+        {
+          "key": "C",
+          "text": "豚鼠"
+        },
+        {
+          "key": "D",
+          "text": "地鼠"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 地鼠",
+      "explanation": "地鼠（仓鼠类）妊娠期最短，约为15-17天；小鼠约19-21天，大鼠约21-23天，豚鼠约63天。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:06:39.419Z"
     }
   ]
 };
