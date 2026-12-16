@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T18:00:13.633Z",
+  "updatedAt": "2026-12-16T18:00:33.701Z",
   "questions": [
     {
       "id": "q001",
@@ -6079,6 +6079,30 @@
       "explanation": "杂交群动物具有杂种优势，生活力和抗病力通常强于近交系。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T18:00:12.073Z"
+    },
+    {
+      "id": "q212",
+      "number": 212,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "大鼠胆总管粗大，但没有胆囊，不宜做胆总管的插管以收集胆汁，研究消化系统。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "大鼠虽无胆囊，但胆总管较粗，可进行胆总管插管收集胆汁，适用于消化系统研究，因此题干说“不宜”是错误的。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T18:00:31.965Z"
     }
   ]
 }
