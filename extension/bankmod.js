@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:01:30.388Z",
+  "updatedAt": "2026-12-16T17:01:48.439Z",
   "questions": [
     {
       "id": "q001",
@@ -4413,6 +4413,38 @@ const BANK = {
       "explanation": "家兔属于刺激性排卵的多胎动物，交配动作可刺激其排卵。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:01:29.465Z"
+    },
+    {
+      "id": "q158",
+      "number": 158,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列对豚鼠的叙述错误的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "体形短粗，身圆，无尾，全身被毛"
+        },
+        {
+          "key": "B",
+          "text": "喜欢日夜自由采食，在两餐之间有较短的休息期"
+        },
+        {
+          "key": "C",
+          "text": "耳壳薄而血管明显，上唇分裂"
+        },
+        {
+          "key": "D",
+          "text": "一般拒绝苦、咸、辣和过甜的饲料，对限量喂饲料或饮水也不适应"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 喜欢日夜自由采食，在两餐之间有较短的休息期",
+      "explanation": "豚鼠为草食动物，喜昼夜自由采食，两餐之间通常有较长休息期，而非较短，故B错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:01:46.581Z"
     }
   ]
 };
