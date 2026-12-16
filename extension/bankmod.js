@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:08:56.517Z",
+  "updatedAt": "2026-12-16T17:10:06.753Z",
   "questions": [
     {
       "id": "q001",
@@ -4800,6 +4800,40 @@ const BANK = {
       "explanation": "实验动物的定义包括人工培育、微生物和寄生虫控制、遗传背景明确或来源清楚，并用于科研、教学、生产、检定及其他科学实验。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:08:55.301Z"
+    },
+    {
+      "id": "q170",
+      "number": 170,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "实验动物病原体分为哪几大类 ( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "细菌"
+        },
+        {
+          "key": "B",
+          "text": "病毒"
+        },
+        {
+          "key": "C",
+          "text": "寄生虫"
+        },
+        {
+          "key": "D",
+          "text": "微生物"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "A. 细菌；B. 病毒；C. 寄生虫",
+      "explanation": "实验动物病原体通常分为细菌、病毒、寄生虫等大类；微生物概念过宽，与前三类交叉，不宜并列。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:10:06.248Z"
     }
   ]
 };
