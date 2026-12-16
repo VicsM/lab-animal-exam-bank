@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:08:06.387Z",
+  "updatedAt": "2026-12-16T17:08:20.413Z",
   "questions": [
     {
       "id": "q001",
@@ -4701,6 +4701,38 @@ const BANK = {
       "explanation": "氨浓度过高会刺激呼吸道粘膜，引起流泪、咳嗽、粘膜炎症，严重时导致肺水肿和肺炎，也是动物室臭气的主要来源。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:08:05.522Z"
+    },
+    {
+      "id": "q167",
+      "number": 167,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物实验中的安全防护包括防火、防毒、防触电、防辐射、防外伤等，还包括防动物的咬伤、防动物传染，特别要预防来自动物的（）",
+      "options": [
+        {
+          "key": "A",
+          "text": "抓伤"
+        },
+        {
+          "key": "B",
+          "text": "踢伤"
+        },
+        {
+          "key": "C",
+          "text": "气溶胶吸入感染"
+        },
+        {
+          "key": "D",
+          "text": "惊吓"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 气溶胶吸入感染",
+      "explanation": "动物实验除防咬伤和动物传染外，特别要预防吸入动物产生的气溶胶而感染。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:08:19.898Z"
     }
   ]
 };
