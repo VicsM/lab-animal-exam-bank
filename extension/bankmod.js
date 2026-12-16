@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:18:46.410Z",
+  "updatedAt": "2026-12-16T17:18:54.410Z",
   "questions": [
     {
       "id": "q001",
@@ -5167,6 +5167,30 @@ const BANK = {
       "explanation": "突变是遗传物质发生的可遗传改变，属于可遗传变异，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:18:45.520Z"
+    },
+    {
+      "id": "q182",
+      "number": 182,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "研究化学物质的毒性反应时，环境温度不同，动物对毒性的反应的LD50可能不同，急性毒性反应曲线也会不一样。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "环境温度会影响动物的吸收、代谢和排泄，从而使LD50及急性毒性反应曲线发生改变。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:18:53.225Z"
     }
   ]
 };
