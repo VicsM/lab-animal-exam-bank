@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:07:20.177Z",
+  "updatedAt": "2026-12-16T17:07:36.237Z",
   "questions": [
     {
       "id": "q001",
@@ -4605,6 +4605,38 @@
       "explanation": "兔会吞食盲肠形成的软粪（盲肠便），以补充蛋白质和维生素。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:07:19.429Z"
+    },
+    {
+      "id": "q164",
+      "number": 164,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列动物中怀孕期最长，达二个多月，出生后即已长毛、能行走、能吃草的动物是 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "小鼠"
+        },
+        {
+          "key": "B",
+          "text": "大鼠"
+        },
+        {
+          "key": "C",
+          "text": "地鼠"
+        },
+        {
+          "key": "D",
+          "text": "豚鼠"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 豚鼠",
+      "explanation": "豚鼠妊娠期约两个月，新生仔鼠已长毛、能行走并开始吃草，属于早成性动物。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:07:35.506Z"
     }
   ]
 }
