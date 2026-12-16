@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:10:44.913Z",
+  "updatedAt": "2026-12-16T17:10:54.951Z",
   "questions": [
     {
       "id": "q001",
@@ -4903,6 +4903,38 @@
       "explanation": "小鼠常用于急性、亚急性毒性及致畸、致癌、致突变等安全性评价；也可用于最大耐受量测定，故D错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:10:43.653Z"
+    },
+    {
+      "id": "q173",
+      "number": 173,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "大鼠对某些营养缺乏非常敏感，下列描述不正确的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "对蛋白质、维生素A和E的缺乏敏感"
+        },
+        {
+          "key": "B",
+          "text": "对某些营养的缺乏不敏感"
+        },
+        {
+          "key": "C",
+          "text": "对脂肪、维生素A和E的缺乏敏感"
+        },
+        {
+          "key": "D",
+          "text": "对微量元素、维生素A和B的缺乏敏感"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 对脂肪、维生素A和E的缺乏敏感",
+      "explanation": "大鼠对蛋白质、维生素A和E等缺乏较敏感，而对脂肪缺乏相对不敏感；C项把脂肪列为敏感营养，故不正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:10:54.013Z"
     }
   ]
 }
