@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:08:20.413Z",
+  "updatedAt": "2026-12-16T17:08:34.470Z",
   "questions": [
     {
       "id": "q001",
@@ -4733,6 +4733,38 @@
       "explanation": "动物实验除防咬伤和动物传染外，特别要预防吸入动物产生的气溶胶而感染。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:08:19.898Z"
+    },
+    {
+      "id": "q168",
+      "number": 168,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "善待动物不仅仅是考虑动物的福利，也是因为受虐待的动物____。",
+      "options": [
+        {
+          "key": "A",
+          "text": "会反抗而伤害人"
+        },
+        {
+          "key": "B",
+          "text": "会反抗而伤害动物自己"
+        },
+        {
+          "key": "C",
+          "text": "会反抗而伤害人和动物"
+        },
+        {
+          "key": "D",
+          "text": "精神的变化，会对实验结果产生影响"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 精神的变化，会对实验结果产生影响",
+      "explanation": "受虐待的动物会产生精神变化，进而影响实验结果，因此善待动物也有实验层面的原因。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:08:33.071Z"
     }
   ]
 }
