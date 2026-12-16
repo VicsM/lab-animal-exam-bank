@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:46:26.952Z",
+  "updatedAt": "2026-12-16T17:46:57.065Z",
   "questions": [
     {
       "id": "q001",
@@ -5319,6 +5319,38 @@ const BANK = {
       "explanation": "实验动物是指经人工培育、遗传背景明确或来源清楚，并用于科学实验的动物。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:46:25.852Z"
+    },
+    {
+      "id": "q188",
+      "number": 188,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "品系"
+        },
+        {
+          "key": "B",
+          "text": "亚系"
+        },
+        {
+          "key": "C",
+          "text": "支系"
+        },
+        {
+          "key": "D",
+          "text": "重组近交系"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 品系",
+      "explanation": "胚胎的核遗传物质来自BALB/c小鼠，冷冻保存和ICR代孕不改变其遗传背景，仍属于原品系。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:46:56.145Z"
     }
   ]
 };
