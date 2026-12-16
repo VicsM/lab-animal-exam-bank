@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:55:26.669Z",
+  "updatedAt": "2026-12-16T17:55:40.723Z",
   "questions": [
     {
       "id": "q001",
@@ -5973,6 +5973,40 @@
       "explanation": "大鼠无胆囊，胆管直接通十二指肠；左肺单叶、右肺四叶；心脏为四腔。胰腺与脂肪组织有区别。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:55:26.282Z"
+    },
+    {
+      "id": "q208",
+      "number": 208,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "豚鼠对 （ ） 等抗生素特别敏感，常在用药48 h后引起急性肠炎，甚至导致死亡。",
+      "options": [
+        {
+          "key": "A",
+          "text": "青霉素"
+        },
+        {
+          "key": "B",
+          "text": "链霉素"
+        },
+        {
+          "key": "C",
+          "text": "红霉素"
+        },
+        {
+          "key": "D",
+          "text": "庆大霉素"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "A. 青霉素；B. 链霉素；C. 红霉素",
+      "explanation": "豚鼠对青霉素、链霉素、红霉素等敏感，易致肠道菌群失调和急性肠炎；庆大霉素不在常列敏感范围内。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:55:40.470Z"
     }
   ]
 }
