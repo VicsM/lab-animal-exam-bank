@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T18:01:23.915Z",
+  "updatedAt": "2026-12-16T18:01:39.986Z",
   "questions": [
     {
       "id": "q001",
@@ -6175,6 +6175,30 @@ const BANK = {
       "explanation": "减压神经在兔颈部独立易辨，观察其对心脏作用常选用家兔；犬的减压神经与迷走神经关系密切，题述错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T18:01:23.202Z"
+    },
+    {
+      "id": "q216",
+      "number": 216,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "犬是动脉粥样硬化较为理想的动物模型，给予高胆固醇、高脂肪的饲料后，在较短时间内即可产生大动脉、冠状动脉及脑血管的粥样硬化。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "犬对动脉粥样硬化较不易感，即使高脂高胆固醇饲喂也不易在短时间内形成大动脉、冠状动脉及脑血管粥样硬化，并非理想模型。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T18:01:39.500Z"
     }
   ]
 };
