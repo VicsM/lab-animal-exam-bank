@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T18:02:02.070Z",
+  "updatedAt": "2026-12-16T18:02:36.220Z",
   "questions": [
     {
       "id": "q001",
@@ -6223,6 +6223,30 @@ const BANK = {
       "explanation": "裸小鼠先天性无胸腺，导致T淋巴细胞分化成熟障碍，属于T淋巴细胞功能缺陷动物模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T18:02:00.700Z"
+    },
+    {
+      "id": "q218",
+      "number": 218,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "人类对于动物的利用和动物福利是相互对立的两个方面。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "动物利用与动物福利并非必然对立，可在合理利用同时保障动物福利，二者可以协调统一。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T18:02:35.499Z"
     }
   ]
 };
