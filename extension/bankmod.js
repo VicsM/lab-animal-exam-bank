@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:59:07.389Z",
+  "updatedAt": "2026-12-16T17:59:37.499Z",
   "questions": [
     {
       "id": "q001",
@@ -6031,6 +6031,30 @@ const BANK = {
       "explanation": "该表述概括了实验动物医学的主要研究内容，包括微生物检测与干扰、疾病防治及风险性动物实验与人畜共患病防治，判断正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:59:06.211Z"
+    },
+    {
+      "id": "q210",
+      "number": 210,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "近交系动物发生遗传变化的主要原因是环境发生了变化。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "错误。近交系动物发生遗传变化的主要原因通常是遗传污染、基因突变等，而非环境变化。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:59:36.962Z"
     }
   ]
 };
