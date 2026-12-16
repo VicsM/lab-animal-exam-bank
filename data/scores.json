@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T17:31:14.490Z",
+  "records": [
+    {
+      "id": "score_001",
+      "key": "history-s1-89",
+      "attempt": 1,
+      "score": 89,
+      "total": 100,
+      "verdict": "",
+      "passed": null,
+      "durationText": "",
+      "durationSeconds": 0,
+      "takenAt": "2026-12-15 14:20:52",
+      "url": "",
+      "title": "实验动物学试卷 · 第一场",
+      "notes": "来源：用户告知；第一场原始记录",
+      "source": "manual-seed",
+      "recordedAt": "2026-12-16T17:31:14.477Z"
+    },
+    {
+      "id": "score_002",
+      "key": "history-s2-95",
+      "attempt": 2,
+      "score": 95,
+      "total": 100,
+      "verdict": "通过",
+      "passed": true,
+      "durationText": "10分11秒",
+      "durationSeconds": 611,
+      "takenAt": "2026-12-15 15:21:34",
+      "url": "https://lac1.jnu.edu.cn/exam/paper/result/14235?sourcePaperId=9203",
+      "title": "实验动物学试卷 · 第二场",
+      "notes": "来源：成绩截图；84题",
+      "source": "screenshot-seed",
+      "recordedAt": "2026-12-16T17:31:14.481Z"
+    },
+    {
+      "id": "score_003",
+      "key": "history-s3-90",
+      "attempt": 3,
+      "score": 90,
+      "total": 100,
+      "verdict": "",
+      "passed": null,
+      "durationText": "",
+      "durationSeconds": 0,
+      "takenAt": "2026-12-17 01:20",
+      "url": "",
+      "title": "实验动物学试卷 · 第三场",
+      "notes": "来源：用户告知；本场新增33题",
+      "source": "manual-seed",
+      "recordedAt": "2026-12-16T17:31:14.489Z"
+    }
+  ]
+}
