@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T18:00:43.748Z",
+  "updatedAt": "2026-12-16T18:01:07.840Z",
   "questions": [
     {
       "id": "q001",
@@ -6127,6 +6127,30 @@ const BANK = {
       "explanation": "犬具有发达的血液循环和神经系统，其消化生理、毒理及疾病反应与人类较近似，常用于实验研究。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T18:00:42.338Z"
+    },
+    {
+      "id": "q214",
+      "number": 214,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "豚鼠肺部淋巴结对刺激具有高度的反应性，在少量机械或细菌刺激时，很快发生淋巴结炎。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "豚鼠肺部淋巴结反应性高，受少量机械或细菌刺激即可较快发生淋巴结炎，表述正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T18:01:07.737Z"
     }
   ]
 };
