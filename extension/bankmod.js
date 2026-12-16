@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:15:09.689Z",
+  "updatedAt": "2026-12-16T17:15:21.732Z",
   "questions": [
     {
       "id": "q001",
@@ -4970,6 +4970,41 @@ const BANK = {
       "explanation": "手术属机械性物理因素，气压和温度属物理性致病因素；重金属属化学性因素。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:15:08.137Z"
+    },
+    {
+      "id": "q175",
+      "number": 175,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "犬抓取保定的要求是（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "不损伤实验动物"
+        },
+        {
+          "key": "B",
+          "text": "不影响观察指标"
+        },
+        {
+          "key": "C",
+          "text": "实验者不被动物咬伤"
+        },
+        {
+          "key": "D",
+          "text": "保证实验顺利进行"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 不损伤实验动物；B. 不影响观察指标；C. 实验者不被动物咬伤；D. 保证实验顺利进行",
+      "explanation": "犬抓取保定应确保动物不受损伤、实验者安全、不干扰观察指标，并保证实验顺利完成，四项均符合要求。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:15:20.945Z"
     }
   ]
 };
