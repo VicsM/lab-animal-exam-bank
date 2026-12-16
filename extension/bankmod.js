@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:51:39.954Z",
+  "updatedAt": "2026-12-16T17:51:53.992Z",
   "questions": [
     {
       "id": "q001",
@@ -5607,6 +5607,38 @@ const BANK = {
       "explanation": "小鼠是人类之后第二个完成基因组测序的哺乳动物，因此选A。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:51:39.103Z"
+    },
+    {
+      "id": "q197",
+      "number": 197,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列动物中胸腔纵隔将胸腔分为左右两室，且互不相通，暴露心脏时动物不需做人工呼吸，这种动物是 （ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "兔"
+        },
+        {
+          "key": "B",
+          "text": "犬"
+        },
+        {
+          "key": "C",
+          "text": "猫"
+        },
+        {
+          "key": "D",
+          "text": "猴"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 兔",
+      "explanation": "兔的纵隔完整，将胸腔分为互不相通的左右胸膜腔，开胸暴露心脏时对侧肺仍可呼吸，不需人工呼吸。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:51:52.330Z"
     }
   ]
 };
