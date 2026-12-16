@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:31:14.490Z",
+  "updatedAt": "2026-12-16T17:34:39.926Z",
   "records": [
     {
       "id": "score_001",
@@ -52,6 +52,23 @@
       "notes": "来源：用户告知；本场新增33题",
       "source": "manual-seed",
       "recordedAt": "2026-12-16T17:31:14.489Z"
+    },
+    {
+      "id": "score_004",
+      "key": "/exam/paper/result/99999.html|95|100|2026-12-17 01:30:00",
+      "attempt": 4,
+      "score": 95,
+      "total": 100,
+      "verdict": "通过",
+      "passed": true,
+      "durationText": "10分11秒",
+      "durationSeconds": 611,
+      "takenAt": "2026-12-17 01:30:00",
+      "url": "http://127.0.0.1:8766/exam/paper/result/99999.html",
+      "title": "考试成绩 · 测试",
+      "notes": "",
+      "source": "exam-result-page",
+      "recordedAt": "2026-12-16T17:34:39.925Z"
     }
   ]
 }
