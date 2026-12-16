@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:19:40.596Z",
+  "updatedAt": "2026-12-16T17:19:50.656Z",
   "questions": [
     {
       "id": "q001",
@@ -5263,6 +5263,30 @@
       "explanation": "家兔眼球较大，角膜和前房便于手术操作与观察，常用于角膜瘢痕及眼前房组织移植等眼科模型，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:19:39.614Z"
+    },
+    {
+      "id": "q186",
+      "number": 186,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "保定实验动物时，应遵循“温和保定，善良抚慰，减少痛苦和应激反应”原则。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "保定实验动物应遵循温和、抚慰、减少痛苦和应激的原则，表述正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:19:49.580Z"
     }
   ]
 }
