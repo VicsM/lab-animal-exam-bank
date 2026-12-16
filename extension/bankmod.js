@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T18:01:39.986Z",
+  "updatedAt": "2026-12-16T18:02:02.070Z",
   "questions": [
     {
       "id": "q001",
@@ -6199,6 +6199,30 @@ const BANK = {
       "explanation": "犬对动脉粥样硬化较不易感，即使高脂高胆固醇饲喂也不易在短时间内形成大动脉、冠状动脉及脑血管粥样硬化，并非理想模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T18:01:39.500Z"
+    },
+    {
+      "id": "q217",
+      "number": 217,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "裸小鼠属于T淋巴细胞功能缺陷的动物模型。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "裸小鼠先天性无胸腺，导致T淋巴细胞分化成熟障碍，属于T淋巴细胞功能缺陷动物模型。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T18:02:00.700Z"
     }
   ]
 };
