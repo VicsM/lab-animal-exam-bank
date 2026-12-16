@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:19:28.553Z",
+  "updatedAt": "2026-12-16T17:19:40.596Z",
   "questions": [
     {
       "id": "q001",
@@ -5239,6 +5239,30 @@
       "explanation": "豚鼠对维生素C缺乏敏感，且常用于过敏、血管通透性、出血性炎症及缺氧耐受等实验，也可用于迷走神经切断致肺水肿研究。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:19:28.154Z"
+    },
+    {
+      "id": "q185",
+      "number": 185,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "家兔眼球大，便于手术和观察，可以制作角膜瘢痕模型、眼球前房内组织移植模型。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "家兔眼球较大，角膜和前房便于手术操作与观察，常用于角膜瘢痕及眼前房组织移植等眼科模型，表述正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:19:39.614Z"
     }
   ]
 }
