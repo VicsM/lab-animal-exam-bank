@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:01:00.263Z",
+  "updatedAt": "2026-12-16T17:01:30.388Z",
   "questions": [
     {
       "id": "q001",
@@ -4381,6 +4381,38 @@ const BANK = {
       "explanation": "封闭群动物指以非近亲交配繁殖、不从外部引入新个体，并连续繁殖4代以上的群体。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:00:59.106Z"
+    },
+    {
+      "id": "q157",
+      "number": 157,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
+      "options": [
+        {
+          "key": "A",
+          "text": "刺激"
+        },
+        {
+          "key": "B",
+          "text": "定期"
+        },
+        {
+          "key": "C",
+          "text": "周期"
+        },
+        {
+          "key": "D",
+          "text": "超量"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 刺激",
+      "explanation": "家兔属于刺激性排卵的多胎动物，交配动作可刺激其排卵。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:01:29.465Z"
     }
   ]
 };
