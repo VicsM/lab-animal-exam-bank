@@ -1,0 +1,12 @@
+import fs from "node:fs";
+import path from "node:path";
+import { pathToFileURL } from "node:url";
+const root=path.resolve("exam-bank-extension");
+globalThis.chrome={runtime:{getURL:(p)=>pathToFileURL(path.join(root,p)).href,onMessage:{addListener(){}}}};
+const bg=await import(pathToFileURL(path.join(root,"background.js")).href+"?t="+Date.now());
+const raw=fs.readFileSync("exam-demo-site/unseen.js","utf8");
+const us=JSON.parse(raw.slice(raw.indexOf("["),raw.lastIndexOf("]")+1));
+const u=us[2];
+const qtext=u.stem+"\n"+u.options.map(o=>o.key+". "+o.text).join("\n");
+const res=await bg.handle({type:"examBankApi",path:"/ask?question="+encodeURIComponent(qtext)});
+console.log(JSON.stringify({ok:res.ok,source:res.source,answer:res.answer,level:res.evidence&&res.evidence.level,label:res.evidence&&res.evidence.levelLabel,supported:res.evidence&&res.evidence.course&&res.evidence.course.supported,web:res.evidence&&res.evidence.web&&res.evidence.web.sources&&res.evidence.web.sources.slice(0,3)}).slice(0,2000));

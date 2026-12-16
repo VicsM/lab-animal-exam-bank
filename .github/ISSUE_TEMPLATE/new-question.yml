@@ -1,0 +1,46 @@
+name: 提交新题
+description: 提交一道题库里没有的新题（会进入 GitHub Actions 自动入库流程）
+title: "[新题] "
+labels: ["新题"]
+body:
+  - type: markdown
+    attributes:
+      value: "请尽量填写完整。提交后 Actions 会自动去重并写回题库。"
+  - type: textarea
+    id: stem
+    attributes:
+      label: 题干
+      description: 不要带题号；把完整题干贴在这里
+    validations:
+      required: true
+  - type: dropdown
+    id: qtype
+    attributes:
+      label: 题型
+      options:
+        - 单选题
+        - 多选题
+        - 判断题
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: 选项
+      description: 每行一个，如 "A. ..."；判断题可留空（默认 A正确 B错误）
+    validations:
+      required: false
+  - type: input
+    id: answer
+    attributes:
+      label: 答案
+      description: 填字母，如 C 或 ABD（判断题填 A 或 B）
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: 解析
+      description: 可选
+    validations:
+      required: false

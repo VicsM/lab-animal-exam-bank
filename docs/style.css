@@ -1,0 +1,77 @@
+*{box-sizing:border-box}
+html{min-height:100%;background:#f4f7fb}
+body{margin:0;font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;color:#1f2937;background:#f4f7fb}
+a{color:inherit}
+.landing-top{display:flex;align-items:center;justify-content:space-between;padding:18px 42px;background:#fff;border-bottom:1px solid #e2e8f0}
+.brand{display:flex;align-items:center;gap:11px;font-size:18px;font-weight:700}
+.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,#2563eb,#0ea5e9);color:#fff}
+.demo-tag{font-size:12px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:5px 12px}
+.landing-main{max-width:1080px;margin:0 auto;padding:70px 30px 80px}
+.eyebrow{font-size:12px;letter-spacing:.2em;color:#2563eb;font-weight:700;margin:0 0 10px}
+.landing-main h1{font-size:38px;line-height:1.35;margin:0 0 14px}
+.lead{font-size:16px;line-height:1.8;color:#5b6b80;max-width:760px;margin:0 0 36px}
+.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.mode-card{display:block;text-decoration:none;background:#fff;border:1px solid #dbe5f2;border-radius:16px;padding:28px 30px 26px;box-shadow:0 8px 24px rgba(15,23,42,.05);transition:transform .15s,border-color .15s}
+.mode-card:hover{transform:translateY(-3px);border-color:#70a2ef}
+.mode-card.alt{background:#fffdf8;border-color:#ecdcb9}
+.mode-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.mode-kicker{font-size:13px;color:#2563eb;font-weight:700}
+.mode-card.alt .mode-kicker{color:#9a6700}
+.mode-badge{font-size:12px;background:#2563eb;color:#fff;border-radius:999px;padding:4px 10px}
+.mode-card h2{font-size:28px;margin:0 0 8px}
+.mode-card p{font-size:15px;line-height:1.75;color:#667085;margin:0 0 22px}
+.go{display:inline-block;font-weight:700;color:#1d4ed8}
+.mode-card.alt .go{color:#946200}
+.note{margin-top:34px;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 24px;font-size:14px;line-height:1.9;color:#475467}
+.note ul{margin:4px 0 0;padding-left:20px}
+.exam-body{padding-bottom:36px}
+.exam-header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 26px;background:#fff;border-bottom:1px solid #dfe6ef}
+.timer{font-size:19px;font-weight:700}
+#countdown{color:#d64545}
+.btn-submit{background:#2f7cf6;color:#fff;border:0;border-radius:6px;padding:10px 26px;font-size:15px;font-weight:600;cursor:pointer}
+.btn-submit:hover{background:#1d65da}
+.savebar{display:flex;justify-content:space-between;max-width:1280px;margin:0 auto;padding:10px 26px;font-size:13px;color:#667085}
+.demo-strip{max-width:1228px;margin:0 auto 16px;padding:8px 14px;border:1px solid #cfe0f7;border-radius:8px;background:#eff6ff;color:#375e8d;font-size:13px}
+.demo-strip a{margin-left:6px;color:#1d4ed8}
+.exam-shell{display:flex;align-items:flex-start;gap:22px;max-width:1280px;margin:0 auto;padding:0 26px}
+.answer-sheet{width:345px;flex:0 0 345px;background:#fff;border:1px solid #e0e8f2;border-radius:12px;padding:18px 16px 22px}
+.answer-sheet h2{font-size:17px;margin:0 0 14px}
+.sheet-section + .sheet-section{margin-top:15px}
+.sheet-section h3{font-size:14px;font-weight:500;margin:0 0 8px;color:#344054}
+.sheet-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+.sheet-grid button{appearance:none;border:1px solid transparent;border-radius:5px;background:#f4f6f8;color:#344054;height:27px;padding:0;font-size:12px;cursor:pointer}
+.sheet-grid button:hover{background:#e8eef8}
+.sheet-grid button.answered{background:#d9f5e5;color:#087a45;border-color:#9ddeb9}
+.sheet-grid button.current{border-color:#2f7cf6;box-shadow:0 0 0 2px rgba(47,124,246,.13);font-weight:700;color:#1d4ed8}
+.question-wrap{flex:1;min-width:0}
+.question-card{min-height:410px;background:#fff;border:1px solid #e0e8f2;border-radius:12px;padding:24px 30px 30px}
+.q-type{display:inline-block;font-size:12px;color:#1d4ed8;background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.q-type.q-multiple{color:#8e5800;background:#fff7e6;border-color:#f6d698}
+.q-type.q-judgment{color:#087443;background:#effbf3;border-color:#b4e6c8}
+.q-number{font-size:16px;color:#475467;margin-bottom:3px}
+.q-stem{font-size:19px;line-height:1.8;font-weight:600}
+.options{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.opt{display:flex;align-items:flex-start;gap:10px;padding:9px 12px;border:1px solid #edf1f6;border-radius:8px;cursor:pointer;font-size:16px;line-height:1.6}
+.opt:hover{background:#f8fbff;border-color:#c7dcf7}
+.opt:has(input:checked){background:#eaf4ff;border-color:#8cbcf7}
+.opt input{margin-top:5px;width:17px;height:17px;accent-color:#2f7cf6}
+.opt-text{flex:1}
+.nav-buttons{display:flex;gap:12px;margin-top:14px}
+.nav-btn{border:1px solid #d1d9e4;background:#fff;border-radius:6px;padding:9px 20px;font-size:15px;cursor:pointer}
+.nav-btn:hover:not(:disabled){border-color:#2f7cf6;color:#1d4ed8}
+.nav-btn:disabled{opacity:.45;cursor:default}
+.overlay{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;background:rgba(15,23,42,.45)}
+.overlay[hidden]{display:none}
+.modal{width:min(470px,90vw);border-radius:12px;background:#fff;padding:24px 26px 22px;box-shadow:0 24px 70px rgba(0,0,0,.22)}
+.modal h2{font-size:18px;margin:0 0 12px}
+.modal p{font-size:15px;line-height:1.8;color:#475467;margin:0 0 22px}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px}
+.modal-btn{border:1px solid #ccd6e1;background:#fff;border-radius:6px;padding:8px 18px;font-size:14px;cursor:pointer}
+.modal-btn.primary{background:#2f7cf6;border-color:#2f7cf6;color:#fff}
+@media (max-width:860px){.exam-shell{flex-direction:column}.answer-sheet{width:100%;flex-basis:auto}.mode-grid{grid-template-columns:1fr}.landing-main{padding-top:34px}.site-header{padding:14px 20px}.sheet-grid{grid-template-columns:repeat(10,1fr)}}
+
+.mode-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mode-card.unseen{background:#f3fcf6;border-color:#b9e4c8}
+.mode-card.unseen .mode-kicker{color:#087443}
+.mode-card.unseen .go{color:#087443}
+@media (max-width:1020px){.mode-grid{grid-template-columns:1fr}}

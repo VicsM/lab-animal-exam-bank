@@ -1,0 +1,42 @@
+name: 新题入库
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  ingest:
+    if: contains(github.event.issue.labels.*.name, '新题')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 解析 Issue 并写入题库
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+        run: node scripts/ingest-issue.mjs
+      - name: 提交到仓库
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/questions.json extension/bankmod.js docs/bank.js
+            git commit -m "ingest: add question from #${{ github.event.issue.number }}"
+            git push
+          fi
+      - name: 回复 Issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            let message = '已处理。';
+            try { message = fs.readFileSync('ingest-result.txt','utf8'); } catch (e) {}
+            await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number, body: message});
+            if (message.startsWith('已入库') || message.startsWith('已存在')) {
+              await github.rest.issues.update({owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number, state: 'closed'});
+            }

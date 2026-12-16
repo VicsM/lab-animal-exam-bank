@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Exam Question Bank",
+    "description": "Search the local lab-animal exam question bank under the composer, and ask the selected model about a question it does not contain.",
+    "detail": "docs/DETAIL.md"
+  }
+}

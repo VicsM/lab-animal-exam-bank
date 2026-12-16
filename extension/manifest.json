@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "实验动物学题库（考试页浮窗）",
+  "short_name": "实验动物学题库",
+  "version": "0.3.4",
+  "description": "实验动物学题库（真离线版 v0.3.4）：内置 153 题和 5346 条课程文本；自动读题、三级依据、自动勾选并写回题库。",
+  "host_permissions": [
+    "https://lac1.jnu.edu.cn/*",
+    "http://127.0.0.1:3080/*",
+    "http://localhost:3080/*",
+    "http://127.0.0.1:8766/*",
+    "http://localhost:8766/*",
+    "https://www.so.com/*",
+    "https://vicsm.github.io/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://lac1.jnu.edu.cn/*",
+        "http://127.0.0.1:8766/*",
+        "http://localhost:8766/*",
+        "https://vicsm.github.io/lab-animal-exam-bank/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

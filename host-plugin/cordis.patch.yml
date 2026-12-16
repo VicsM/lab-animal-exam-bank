@@ -1,0 +1,3 @@
+- insert:
+    - id: exam-bank
+      name: '@local/dsh-exam-bank'
