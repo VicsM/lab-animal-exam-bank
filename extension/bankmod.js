@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:49:25.507Z",
+  "updatedAt": "2026-12-16T17:50:23.675Z",
   "questions": [
     {
       "id": "q001",
@@ -5447,6 +5447,38 @@ const BANK = {
       "explanation": "犬为季节性发情，排卵时排出的是尚未成熟的初级卵母细胞，之后在输卵管内成熟。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:49:23.983Z"
+    },
+    {
+      "id": "q192",
+      "number": 192,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "猴体内不能合成 （ ） ，需要通过配合饲料和青饲料来补充。",
+      "options": [
+        {
+          "key": "A",
+          "text": "维生素B"
+        },
+        {
+          "key": "B",
+          "text": "维生素C"
+        },
+        {
+          "key": "C",
+          "text": "维生素E"
+        },
+        {
+          "key": "D",
+          "text": "维生素K"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 维生素C",
+      "explanation": "猴体内不能合成维生素C，需从配合饲料和青饲料中补充。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:50:23.167Z"
     }
   ]
 };
