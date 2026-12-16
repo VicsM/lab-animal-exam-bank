@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:19:18.519Z",
+  "updatedAt": "2026-12-16T17:19:28.553Z",
   "questions": [
     {
       "id": "q001",
@@ -5215,6 +5215,30 @@
       "explanation": "地鼠颊囊免疫排斥较弱，肿瘤组织移植后易生长，常用于肿瘤移植及致癌物反应观察，故正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:19:16.755Z"
+    },
+    {
+      "id": "q184",
+      "number": 184,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "豚鼠可用于切断迷走神经引起肺水肿实验、观察出血性炎症和血管通透性实验、维生素C生理功能实验、缺氧耐受性实验等研究。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "豚鼠对维生素C缺乏敏感，且常用于过敏、血管通透性、出血性炎症及缺氧耐受等实验，也可用于迷走神经切断致肺水肿研究。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:19:28.154Z"
     }
   ]
 }
