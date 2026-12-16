@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:51:25.906Z",
+  "updatedAt": "2026-12-16T17:51:39.954Z",
   "questions": [
     {
       "id": "q001",
@@ -5575,6 +5575,38 @@
       "explanation": "实验猴常用戊巴比妥钠深麻醉后处死，符合安乐死规范；颈椎脱臼、空气栓塞和直接放血不适用于实验猴常规安乐死。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:51:24.931Z"
+    },
+    {
+      "id": "q196",
+      "number": 196,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "继人类之后第二个完成基因组测序工程的哺乳类动物是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "小鼠"
+        },
+        {
+          "key": "B",
+          "text": "大鼠"
+        },
+        {
+          "key": "C",
+          "text": "兔"
+        },
+        {
+          "key": "D",
+          "text": "猴"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 小鼠",
+      "explanation": "小鼠是人类之后第二个完成基因组测序的哺乳动物，因此选A。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:51:39.103Z"
     }
   ]
 }
