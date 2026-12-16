@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:19:50.656Z",
+  "updatedAt": "2026-12-16T17:46:26.952Z",
   "questions": [
     {
       "id": "q001",
@@ -5287,6 +5287,38 @@
       "explanation": "保定实验动物应遵循温和、抚慰、减少痛苦和应激的原则，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:19:49.580Z"
+    },
+    {
+      "id": "q187",
+      "number": 187,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物是指经（ ) 的动物。",
+      "options": [
+        {
+          "key": "A",
+          "text": "剖腹取胎"
+        },
+        {
+          "key": "B",
+          "text": "饲养"
+        },
+        {
+          "key": "C",
+          "text": "健康"
+        },
+        {
+          "key": "D",
+          "text": "人工培育"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 人工培育",
+      "explanation": "实验动物是指经人工培育、遗传背景明确或来源清楚，并用于科学实验的动物。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:46:25.852Z"
     }
   ]
 }
