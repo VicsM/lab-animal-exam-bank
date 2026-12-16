@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:18:14.307Z",
+  "updatedAt": "2026-12-16T17:18:22.317Z",
   "questions": [
     {
       "id": "q001",
@@ -5095,6 +5095,30 @@
       "explanation": "实验动物标准化主要包括遗传控制、微生物控制、环境控制和营养控制四项基本措施。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:18:13.041Z"
+    },
+    {
+      "id": "q179",
+      "number": 179,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "实验用动物与实验动物是同一概念的不同说法。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "实验动物指遗传背景清楚、微生物受控的标准化动物；实验用动物范围更广，二者不是同一概念。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:18:22.069Z"
     }
   ]
 }
