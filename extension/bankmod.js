@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T17:51:53.992Z",
+  "updatedAt": "2026-12-16T17:52:28.088Z",
   "questions": [
     {
       "id": "q001",
@@ -5639,6 +5639,38 @@ const BANK = {
       "explanation": "兔的纵隔完整，将胸腔分为互不相通的左右胸膜腔，开胸暴露心脏时对侧肺仍可呼吸，不需人工呼吸。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:51:52.330Z"
+    },
+    {
+      "id": "q198",
+      "number": 198,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "常用的实验动物被毛去除方法有（ ） 和脱毛法。",
+      "options": [
+        {
+          "key": "A",
+          "text": "拔毛法"
+        },
+        {
+          "key": "B",
+          "text": "剪毛法"
+        },
+        {
+          "key": "C",
+          "text": "剃毛法"
+        },
+        {
+          "key": "D",
+          "text": "以上都是"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 以上都是",
+      "explanation": "实验动物常用除毛方法包括拔毛法、剪毛法、剃毛法及脱毛法，因此选D。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-16T17:52:27.093Z"
     }
   ]
 };
