@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:31:14.490Z",
+  "updatedAt": "2026-12-16T18:23:53.463Z",
   "records": [
     {
       "id": "score_001",
@@ -52,6 +52,23 @@
       "notes": "来源：用户告知；本场新增33题",
       "source": "manual-seed",
       "recordedAt": "2026-12-16T17:31:14.489Z"
+    },
+    {
+      "id": "score_004",
+      "key": "/exam/paper/result/14262|89|100|2026-12-17 02:23:51",
+      "attempt": 4,
+      "score": 89,
+      "total": 100,
+      "verdict": "通过",
+      "passed": true,
+      "durationText": "39分9秒",
+      "durationSeconds": 2349,
+      "takenAt": "2026-12-17 02:23:51",
+      "url": "https://lac1.jnu.edu.cn/exam/paper/result/14262?sourcePaperId=9233",
+      "title": "暨南大学实验动物管理系统",
+      "notes": "",
+      "source": "exam-result-page",
+      "recordedAt": "2026-12-16T18:23:53.460Z"
     }
   ]
 }
