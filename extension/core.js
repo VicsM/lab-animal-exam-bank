@@ -108,6 +108,37 @@ export function searchQuestions(bank, query, type = 'all', limit = 5) {
   };
 }
 
+/** 从文本里提取选项行（与 evidence.parseQuestionInput 的宽松规则一致）。 */
+function optionLinesFromText(text) {
+  const lines = String(text ?? '').replace(/\r/g, '').split('\n').map((s) => s.trim()).filter(Boolean);
+  const out = [];
+  for (const line of lines) {
+    if (/^[\uFFFC\uFFFD]+$/.test(line)) continue;
+    const m = line.match(/^([A-H])\s*[.．、:：)）]\s*(.*)$/);
+    if (m) { out.push({ key: m[1].toUpperCase(), text: (m[2] || '').trim() }); continue; }
+    if (out.length) out[out.length - 1].text += ' ' + line;
+  }
+  return out;
+}
+
+/**
+ * 同题干可能在题库里存的是另一套选项/顺序。字母答案不能直接照搬：
+ * 按旧答案对应的选项文字在当前选项里重新找 key；找不到就返回 null（交给模型重答）。
+ */
+function remapKnownByOptions(q, raw) {
+  const cur = optionLinesFromText(raw);
+  const old = (q.options || []);
+  if (!cur.length || !old.length) return q;
+  const byText = new Map(cur.map((o) => [normalizeText(o.text), o.key]));
+  const mapped = (q.answer || []).map((k) => {
+    const oldOpt = old.find((o) => o.key === k);
+    return oldOpt ? (byText.get(normalizeText(oldOpt.text)) || null) : null;
+  });
+  if (mapped.some((x) => !x)) return null;
+  const ans = [...new Set(mapped)].sort();
+  return { ...q, answer: ans, answerText: ans.map((k) => k + '. ' + (cur.find((o) => o.key === k)?.text || '')).join('；') };
+}
+
 /** 从包含题号前缀或完整选项的粘贴文本里找出已知题。 */
 export function findKnownQuestion(bank, text) {
   const raw = String(text ?? '').trim();
@@ -121,7 +152,7 @@ export function findKnownQuestion(bank, text) {
     const q = (bank.questions || []).find((x) => x.number === Number(prefix[1]));
     if (q) {
       const ns = normalizeText(q.stem);
-      if (ns.length >= 8 && n.includes(ns.slice(0, Math.min(ns.length, 24)))) return q;
+      if (ns.length >= 8 && n.includes(ns.slice(0, Math.min(ns.length, 24)))) return remapKnownByOptions(q, raw);
     }
   }
 
@@ -132,7 +163,7 @@ export function findKnownQuestion(bank, text) {
     if (ns.length < 8) continue;
     if (n.includes(ns) && ns.length > bestLen) { best = q; bestLen = ns.length; }
   }
-  return best;
+  return best ? remapKnownByOptions(best, raw) : null;
 }
 
 export function answerLetters(value) {
