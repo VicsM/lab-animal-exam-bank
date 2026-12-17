@@ -81,6 +81,12 @@
     .eb-ev-src { margin: 4px 0 0; padding-left: 12px; font-size: 11.5px; color: #344054; white-space: pre-wrap; }
     .eb-ev-src a { color: #165f9c; text-decoration: underline; word-break: break-all; }
     .eb-ev-tag { display: inline-block; margin-left: 4px; padding: 0 4px; border-radius: 4px; background: #eef5ff; color: #2f5f9e; font-size: 10.5px; }
+    .eb-controls { display: flex; align-items: center; gap: 5px; padding: 5px; border: 1px solid #b7cde9; border-radius: 999px; background: #fff; box-shadow: 0 5px 18px rgba(20, 55, 95, .20); }
+    .eb-autotoggle { border: 0; border-radius: 999px; height: 32px; padding: 0 12px; background: #eef3f9; color: #3b4b60; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+    .eb-autotoggle.eb-on { background: #1f5fa8; color: #fff; }
+    .eb-nowbtn { border: 0; border-radius: 999px; height: 32px; padding: 0 13px; background: #eaf6ef; color: #08733a; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+    .eb-nowbtn:hover { background: #d4f0df; }
+    .eb-autotoggle:hover { filter: brightness(.97); }
   `;
 
   const host = document.createElement('div');
@@ -189,9 +195,18 @@
   autoBox.appendChild(autoDetail);
   autoBox.appendChild(autoEvidence);
 
-  root.appendChild(panel);
+  // 旧的右下角「题库」浮窗不再显示；只保留「自动答题开关 + 识别并作答」控制条。
+  const controls = mk('div', 'eb-controls');
+  const autoToggle = button('eb-autotoggle', '自动答题：开');
+  autoToggle.setAttribute('role', 'switch');
+  autoToggle.setAttribute('aria-label', '自动答题开关');
+  const manualRunBtn = button('eb-nowbtn', '识别并作答');
+  manualRunBtn.setAttribute('aria-label', '识别当前题目并作答');
+  controls.appendChild(autoToggle);
+  controls.appendChild(manualRunBtn);
+
   root.appendChild(autoBox);
-  root.appendChild(fab);
+  root.appendChild(controls);
   shadow.appendChild(root);
 
   let isOpen = false;
@@ -202,6 +217,39 @@
   let lastItems = [];
   const expanded = new Set();
   let asking = false;
+  let autoEnabled = true;
+  try { autoEnabled = localStorage.getItem('examBankAutoEnabled') !== '0'; } catch (e) {}
+
+  function syncAutoControl() {
+    autoToggle.setAttribute('aria-checked', String(autoEnabled));
+    autoToggle.textContent = autoEnabled ? '自动答题：开' : '自动答题：关';
+    autoToggle.classList.toggle('eb-on', autoEnabled);
+  }
+  syncAutoControl();
+
+  autoToggle.addEventListener('click', () => {
+    autoEnabled = !autoEnabled;
+    try { localStorage.setItem('examBankAutoEnabled', autoEnabled ? '1' : '0'); } catch (e) {}
+    syncAutoControl();
+    if (autoEnabled) {
+      autoKey = '';
+      scheduleAuto(0);
+    } else {
+      autoSeq++;
+      if (autoTimer) clearTimeout(autoTimer);
+      autoTimer = null;
+    }
+  });
+
+  manualRunBtn.addEventListener('click', () => {
+    if (autoTimer) clearTimeout(autoTimer);
+    autoTimer = null;
+    autoKey = '';
+    autoRun(true).catch((e) => {
+      autoBox.classList.add('eb-on');
+      autoState.textContent = '识别并作答失败：' + (e && e.message ? e.message : e);
+    });
+  });
 
   function setOpen(next) {
     isOpen = next;
@@ -559,7 +607,8 @@
       : '自动选择未确认（应为 ' + want.join('') + '，当前 ' + (after || '未选') + '），请手动确认';
   }
 
-  async function autoRun() {
+  async function autoRun(force) {
+    if (!autoEnabled && !force) return;
     if (!location.pathname.startsWith('/examStart')) { autoKey = ''; autoBox.classList.remove('eb-on'); return; }
     const q = extractQuestionFromText(document.body.innerText || '');
     if (!q) { autoKey = ''; autoBox.classList.remove('eb-on'); return; }
@@ -591,9 +640,33 @@
       letters = [letters[0]];
     }
     if (expectedType === 'multiple' && letters.length < 2) {
-      autoState.textContent = '第 ' + q.num + ' 题 · 多选题答案未通过校验';
-      autoDetail.textContent = '模型只返回了 ' + (letters.join('') || '空') + '，已停止自动选择以免漏选；请重试或手动选择。';
-      return;
+      // 多选题至少要有两个选项：不要只弹一条校验错误就停住。
+      // 先照样展示解析/依据，再自动让模型重想一次；仍不足才交给人工补选。
+      autoState.textContent = '第 ' + q.num + ' 题 · 多选题答案不足，正在重新核对…';
+      autoAnswer.textContent = '答案（待复核）：' + letters.join('');
+      renderAutoQuestion(q, letters);
+      autoDetail.textContent = (res.explanation ? res.explanation + '\n' : '') +
+        '第一次只返回 ' + letters.join('') + '，这是多选题；已自动重新核对。';
+      renderEvidence(autoEvidence, res.evidence);
+      let res2;
+      try {
+        res2 = await requestApi('/ask?question=' + encodeURIComponent(q.text) + '&type=' + expectedType, { timeout: 90000 });
+      } catch (e) { res2 = null; }
+      const stillR = extractQuestionFromText(document.body.innerText || '');
+      if (seq !== autoSeq || !stillR || autoKeyOf(stillR) !== key) return;
+      if (res2 && res2.ok) {
+        const l2 = Array.isArray(res2.answer) ? res2.answer.map(String) : (String(res2.answer || '').toUpperCase().match(/[A-H]/g) || []);
+        if (l2.length >= 2) { res = res2; letters = l2; }
+      }
+      if (letters.length < 2) {
+        autoState.textContent = '第 ' + q.num + ' 题 · 多选题答案不足（已给出解析）';
+        autoAnswer.textContent = '答案：' + letters.join('');
+        renderAutoQuestion(q, letters);
+        autoDetail.textContent = (res.explanation ? res.explanation + '\n' : '') +
+          '重新核对后仍只返回 ' + letters.join('') + '；未自动勾选，请按解析手动补选。';
+        renderEvidence(autoEvidence, res.evidence);
+        return;
+      }
     }
     autoState.textContent = '第 ' + q.num + ' 题 · ' + (res.source === 'bank' ? '本地题库' : '当前模型 ' + (res.model || ''));
     autoAnswer.textContent = '答案：' + letters.join('');
@@ -669,6 +742,7 @@
 
 
   function scheduleAuto(delay) {
+    if (!autoEnabled) return;
     clearTimeout(autoTimer);
     autoTimer = setTimeout(() => {
       autoRun().catch((e) => { autoState.textContent = '自动答题异常：' + (e && e.message ? e.message : e); });
@@ -689,7 +763,7 @@
   setInterval(() => { scoreRun(); }, 2000);
 
   window.addEventListener('keydown', (e) => {
-    if (e.altKey && !e.ctrlKey && !e.metaKey && (e.key || '').toLowerCase() === 'q') {
+    if (panel.isConnected && e.altKey && !e.ctrlKey && !e.metaKey && (e.key || '').toLowerCase() === 'q') {
       e.preventDefault();
       setOpen(!isOpen);
     }
