@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实验动物学题库 · 全部题目</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--line:#e2e8f0;--ink:#0f172a;--muted:#64748b;--brand:#1d4ed8;--brand-soft:#eff6ff;--ok:#15803d;--ok-bg:#f0fdf4;--amber:#92400e;--amber-bg:#fffbeb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.brand{font-weight:800;font-size:20px;display:flex;align-items:center;gap:10px}.logo{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;align-items:center;justify-content:center;font-size:17px}.topbar nav a{text-decoration:none;font-weight:600}
+.wrap{max-width:1000px;margin:0 auto;padding:24px 18px 80px}.hero{margin-bottom:22px}.eyebrow{font-size:12px;letter-spacing:.15em;color:var(--brand);font-weight:800;margin:0 0 4px}.hero h1{margin:0 0 8px;font-size:36px;letter-spacing:-.02em}.lead{margin:0 0 16px;color:var(--muted)}
+.searchrow{display:flex;gap:8px;flex-wrap:wrap}.searchrow input{flex:1 1 300px;font-size:18px;padding:12px 16px;border:2px solid var(--line);border-radius:12px;outline:none;background:#fff}.searchrow input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}.searchrow button,.chip{cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;font-weight:600}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 6px}.countline{color:var(--muted);font-size:14px;margin:8px 0 18px}
+.qlist{display:flex;flex-direction:column;gap:14px}.qcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,23,42,.04)}.qhead{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:13px;margin-bottom:6px;flex-wrap:wrap}.qnumber{font-weight:800;color:var(--brand);font-size:15px}.badge{border-radius:999px;background:var(--brand-soft);color:var(--brand);padding:2px 10px;font-weight:700}.badge.judge{background:var(--amber-bg);color:var(--amber)}.badge.multiple{background:var(--ok-bg);color:var(--ok)}.qid{margin-left:auto;font-size:12px}
+.stem{font-size:19px;line-height:1.55;font-weight:650;margin:3px 0 14px}
+.optlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:16px}.opt .k{font-weight:800;min-width:22px;color:var(--muted)}.opt.correct{background:var(--ok-bg);border-color:#86efac}.opt.correct .k{color:var(--ok)}.tick{margin-left:auto;color:var(--ok);font-weight:800;white-space:nowrap;font-size:13px}
+.answerline{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:17px}.answerline b{color:var(--ok);font-size:20px}.explain{margin-top:8px;color:#334155;font-size:15px}.explain .lbl{font-weight:800;color:var(--muted);font-size:12px;display:block;margin-bottom:1px}
+.empty{padding:40px 20px;text-align:center;color:var(--muted);background:#fff;border-radius:16px;border:1px solid var(--line)}.backtotop{position:fixed;right:18px;bottom:22px;border-radius:999px;padding:9px 15px;text-decoration:none;background:var(--brand);color:#fff;font-weight:700;box-shadow:0 5px 20px rgba(29,78,216,.3)}
+@media(max-width:640px){.wrap{padding:16px 12px 60px}.hero h1{font-size:28px}.qcard{padding:16px 14px}.stem{font-size:17px}.opt{font-size:15px}.qid{display:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="logo">题</span> 实验动物学题库</div><nav><a href="./">← 返回模拟考试</a></nav></header>
+<main class="wrap">
+<section class="hero">
+<p class="eyebrow">QUESTION BANK · 全部题目</p>
+<h1>全部题库</h1>
+<p class="lead">共 <b id="totalCount">…</b> 道已记录题。这里不再只显示前几条：可以搜题干/选项/答案/解析，或按题型筛选，所有命中题都会直接列出选项、答案和解析。</p>
+<div class="searchrow"><input id="q" type="search" placeholder="搜索：血压、小鼠、麻醉、第55题…（空格分词）" autofocus><button id="clearBtn" type="button">清空</button></div>
+<div class="filters" id="filters">
+<button class="chip active" type="button" data-type="all">全部</button>
+<button class="chip" type="button" data-type="single">单选题</button>
+<button class="chip" type="button" data-type="multiple">多选题</button>
+<button class="chip" type="button" data-type="judgment">判断题</button>
+</div>
+<div class="countline" id="countline"></div>
+</section>
+<div class="qlist" id="qlist"></div>
+</main>
+<a class="backtotop" href="#">↑ 顶部</a>
+<script src="bank.js"></script>
+<script>
+(function(){
+  const all=(window.EXAM_BANK&&window.EXAM_BANK.questions||[]).slice().sort(function(a,b){return a.number-b.number;});
+  const list=document.getElementById('qlist'), countline=document.getElementById('countline'), qinput=document.getElementById('q'), totalCount=document.getElementById('totalCount');
+  let type='all';
+  totalCount.textContent=all.length;
+  function esc(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function needle(item){return [item.number,item.id,item.typeLabel,item.stem,item.answerText,item.answer&&item.answer.join(''),item.explanation,item.note,(item.options||[]).map(function(o){return o.key+' '+o.text;}).join(' ')].join(' ').toLowerCase();}
+  function match(item,tokens){if(!tokens.length)return true;const n=needle(item);return tokens.every(function(t){return n.indexOf(t)>=0;});}
+  function options(item){
+    const ans=new Set(item.answer||[]);
+    return (item.options||[]).map(function(o){const ok=ans.has(o.key);return '<li class="opt'+(ok?' correct':'')+'"><span class="k">'+esc(o.key)+'.</span><span>'+esc(o.text)+'</span>'+(ok?'<span class="tick">✓ 正确答案</span>':'')+'</li>';}).join('');
+  }
+  function card(item){
+    const cls=item.type==='multiple'?' multiple':item.type==='judgment'?' judge':'';
+    const ans=item.answerText||((item.answer||[]).join('、'));
+    return '<article class="qcard" id="q'+item.number+'"><div class="qhead"><span class="qnumber">第 '+item.number+' 题</span><span class="badge'+cls+'">'+esc(item.typeLabel||item.type)+'</span><span class="qid">'+esc(item.id||'')+'</span></div><h2 class="stem">'+esc(item.stem)+'</h2><ul class="optlist">'+options(item)+'</ul><div class="answerline">答案：<b>'+esc(ans)+'</b></div>'+(item.explanation?'<div class="explain"><span class="lbl">解析</span>'+esc(item.explanation)+'</div>':'')+'</article>';
+  }
+  function render(){
+    const raw=qinput.value.trim().toLowerCase();
+    let tokens=raw.split(/s+/).filter(Boolean);
+    if(tokens.length===1){const m=tokens[0].match(/^(?:第)?(d{1,3})(?:题)?$/);if(m)tokens=[' '+parseInt(m[1],10)+' '];}
+    let items=all.filter(function(it){return (type==='all'||it.type===type);});
+    if(raw){
+      const m=raw.match(/^(?:第)?(d{1,3})(?:题)?$/);
+      if(m){const num=parseInt(m[1],10);items=items.filter(function(it){return it.number===num;});}
+      else items=items.filter(function(it){return match(it,tokens);});
+    }
+    countline.textContent='显示 '+items.length+' / '+all.length+' 题'+(raw?' · 搜索“'+qinput.value.trim()+'”':'')+' · 完整题库直接列出，无条数上限';
+    if(!items.length){list.innerHTML='<div class="empty">没有匹配的题目。试试换关键词，或点「全部」。</div>';return;}
+    list.innerHTML=items.map(card).join('');
+  }
+  qinput.addEventListener('input',render);
+  document.getElementById('clearBtn').addEventListener('click',function(){qinput.value='';qinput.focus();render();});
+  document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('active');});b.classList.add('active');type=b.getAttribute('data-type');render();});});
+  render();
+  if(location.hash&&/^#qd+$/.test(location.hash)){setTimeout(function(){const el=document.querySelector(location.hash);if(el)el.scrollIntoView({block:'start'});},200);}
+})();
+</script>
+</body>
+</html>
