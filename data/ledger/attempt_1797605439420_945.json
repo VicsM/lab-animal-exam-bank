@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:51.042Z",
+  "exportedAt": "2026-12-18T14:51:55.429Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:49.396Z",
-    "lastSeenAt": "2026-12-18T14:51:49.402Z",
+    "lastActiveAt": "2026-12-18T14:51:53.780Z",
+    "lastSeenAt": "2026-12-18T14:51:53.787Z",
     "questions": [
       {
         "answer": [
@@ -510,9 +510,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 108,
+        "confidence": 0.96,
         "num": 14,
-        "type": "single",
-        "stem": "由于大鼠( )，导致大鼠不会呕吐。",
         "options": [
           {
             "key": "A",
@@ -531,6 +534,41 @@
             "text": "食管细长"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T14:51:53.047Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "由于大鼠( )，导致大鼠不会呕吐。",
+        "support": {
+          "A": 0.96,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 15,
+        "type": "single",
+        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
+        "options": [
+          {
+            "key": "A",
+            "text": "回抽胃管时有食糜抽出"
+          },
+          {
+            "key": "B",
+            "text": "回抽胃管时感觉有阻力，注射器活塞被吸回"
+          },
+          {
+            "key": "C",
+            "text": "胃管置于水中无气泡出现"
+          },
+          {
+            "key": "D",
+            "text": "胃管插入后，出现咳嗽情况"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -538,7 +576,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:49.402Z"
+        "seenAt": "2026-12-18T14:51:53.787Z"
       }
     ],
     "startQuestion": 1,
