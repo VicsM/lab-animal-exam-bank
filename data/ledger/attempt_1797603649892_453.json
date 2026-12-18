@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:21:31.774Z",
+  "exportedAt": "2026-12-18T14:21:37.026Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:21:30.167Z",
-    "lastSeenAt": "2026-12-18T14:21:30.170Z",
+    "lastActiveAt": "2026-12-18T14:21:35.406Z",
+    "lastSeenAt": "2026-12-18T14:21:35.409Z",
     "questions": [
       {
         "answer": [
@@ -244,9 +244,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 7,
+        "confidence": 0.95,
         "num": 7,
-        "type": "single",
-        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
         "options": [
           {
             "key": "A",
@@ -265,6 +268,41 @@
             "text": "间接接触生物性媒介传播"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:21:34.680Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
+        "support": {
+          "A": 0.1,
+          "B": 0.05,
+          "C": 0.2,
+          "D": 0.95
+        },
+        "type": "single"
+      },
+      {
+        "num": 8,
+        "type": "single",
+        "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
+        "options": [
+          {
+            "key": "A",
+            "text": "封闭群"
+          },
+          {
+            "key": "B",
+            "text": "杂交一代"
+          },
+          {
+            "key": "C",
+            "text": "近交系"
+          },
+          {
+            "key": "D",
+            "text": "转基因"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -272,7 +310,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:21:30.170Z"
+        "seenAt": "2026-12-18T14:21:35.409Z"
       }
     ],
     "startQuestion": 1,
