@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:38:11.625Z",
+  "exportedAt": "2026-12-18T14:38:17.110Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:38:05.644Z",
-    "lastSeenAt": "2026-12-18T14:38:07.989Z",
+    "lastActiveAt": "2026-12-18T14:38:15.279Z",
+    "lastSeenAt": "2026-12-18T14:38:15.285Z",
     "questions": [
       {
         "answer": [
@@ -2810,9 +2810,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 292,
+        "confidence": null,
         "num": 81,
-        "type": "judgment",
-        "stem": "动物麻醉的目的是消除手术疼痛，便于操作，保证安全，为手术创造良好条件。（ ）",
         "options": [
           {
             "key": "A",
@@ -2823,16 +2826,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:38:07.988Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "动物麻醉的目的是消除手术疼痛，便于操作，保证安全，为手术创造良好条件。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 82,
+        "type": "judgment",
+        "stem": "大鼠对外畀刺激反应敏感，在高分贝噪声刺激下，常常出现母鼠吃仔现象。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:38:07.988Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:38:15.285Z"
       }
     ],
     "startQuestion": 1,
