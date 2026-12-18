@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:16:21.399Z",
+  "updatedAt": "2026-12-18T12:16:43.987Z",
   "questions": [
     {
       "id": "q001",
@@ -7667,6 +7667,30 @@
       "explanation": "局部麻醉包括表面麻醉、局部浸润麻醉、神经阻滞麻醉、椎管内麻醉等，题干表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:16:21.399Z"
+    },
+    {
+      "id": "q266",
+      "number": 266,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "猿类灵长类动物原则上不予处死，实验结束后单独饲养，直至自然死亡。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "符合实验动物伦理规定：猿类等灵长类实验动物原则上不予处死，实验结束后单独饲养直至自然死亡。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T12:16:43.987Z"
     }
   ]
 }
