@@ -1,22 +1,55 @@
-/* 离线版 background：题库直接内置在扩展里，不再依赖本机 DSH 才能搜索。 */
-import BANK from './bankmod.js';
-import { summaryOf, searchQuestions, findKnownQuestion, TYPE_LABELS } from './core.js';
+/* v0.4.0 发布版 background：题库和课程文本全部来自 GitHub；模型调用使用用户自备的 DeepSeek / OpenAI API Key。 */
+import { summaryOf, searchQuestions, findKnownQuestion, TYPE_LABELS, buildAnswerPrompt, extractModelAnswer } from './core.js';
 import { buildEvidence, CourseIndex, reliableLabel, LEVEL_LABELS } from './evidence.js';
 
-const API_BASE = 'http://127.0.0.1:3080/plugins/exam-bank/api';
-let offlineSince = 0;
+const GH_REPO = 'VicsM/lab-animal-exam-bank';
+const DATA_CDN = 'https://cdn.jsdelivr.net/gh/' + GH_REPO + '@main/data/';
+const DATA_API = 'https://api.github.com/repos/' + GH_REPO + '/contents/data/';
+const DATASETS = {
+  questions: [DATA_CDN + 'questions.json', DATA_API + 'questions.json?ref=main'],
+  chunks: [DATA_CDN + 'course-chunks.jsonl', DATA_API + 'course-chunks.jsonl?ref=main'],
+};
+
+let BANK = null;
+let bankPromise = null;
 let coursePromise = null;
 
-// 课程文本随扩展一起分发；服务 worker 首次用到时才加载 5346 条块并建 BM25 索引。
+async function fetchGithubText(kind) {
+  let lastErr = '';
+  for (const url of DATASETS[kind]) {
+    try {
+      const headers = url.indexOf('api.github.com') >= 0 ? { 'Accept': 'application/vnd.github.raw+json' } : {};
+      const r = await fetch(url, { headers, cache: 'no-store' });
+      if (!r.ok) { lastErr = 'HTTP ' + r.status; continue; }
+      const t = await r.text();
+      if (t && t.trim().length > 30) return t;
+      lastErr = '空响应';
+    } catch (e) { lastErr = String(e && e.message ? e.message : e); }
+  }
+  throw new Error('无法从 GitHub 加载数据（' + lastErr + '）');
+}
+
+async function getBank() {
+  if (BANK) return BANK;
+  if (bankPromise) return bankPromise;
+  bankPromise = (async function () {
+    const text = await fetchGithubText('questions');
+    const obj = JSON.parse(text);
+    if (!obj || !Array.isArray(obj.questions)) throw new Error('GitHub questions.json 格式错误');
+    BANK = obj;
+    return obj;
+  })().catch(function (e) { bankPromise = null; throw e; });
+  return bankPromise;
+}
+
 function getCourseIndex() {
   if (!coursePromise) {
-    coursePromise = fetch(chrome.runtime.getURL('course-chunks.jsonl'))
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+    coursePromise = fetchGithubText('chunks')
       .then(function (text) {
         const chunks = [];
         for (const line of text.split('\n')) {
           if (!line.trim()) continue;
-          try { chunks.push(JSON.parse(line)); } catch (e) { /* skip broken line */ }
+          try { chunks.push(JSON.parse(line)); } catch (e) {}
         }
         return new CourseIndex(chunks);
       })
@@ -124,17 +157,6 @@ async function attachWeb360(evidence, result) {
   }
 }
 
-async function attachLocalEvidence(question, result) {
-  if (!result || !result.ok) return result;
-  try {
-    const courseIndex = await getCourseIndex();
-    const evidence = buildEvidence({ bank: BANK, courseIndex, questionText: question, result });
-    if (evidence.level === 'web') await attachWeb360(evidence, result);
-    return Object.assign({}, result, { evidence });
-  } catch (e) {
-    return Object.assign({}, result, { evidence: { error: '本地三级依据生成失败：' + String(e && e.message || e) } });
-  }
-}
 
 function answerFromBank(q) {
   return {
@@ -142,79 +164,256 @@ function answerFromBank(q) {
     typeLabel: q.typeLabel || TYPE_LABELS[q.type] || '',
     answer: Array.isArray(q.answer) ? q.answer.slice() : [],
     answerText: q.answerText || (q.answer || []).join('、'),
-    explanation: '命中离线题库第 ' + q.number + ' 题。', model: null,
+    explanation: '命中 GitHub 题库第 ' + q.number + ' 题。', model: null,
   };
 }
 
-function offlineMiss() {
-  return { ok: false, offerRemote: true, error: '离线题库（' + BANK.questions.length + ' 题）没有找到这道题。题库外的新题需要连接到运行中的电脑 DSH 服务（127.0.0.1:3080）才能让模型作答。' };
+function readPayload(u) {
+  try { return JSON.parse(u.searchParams.get('payload') || '{}'); } catch (e) { return {}; }
 }
 
-async function forwardRemote(message, timeout) {
+// ---------- 用户自备的 DeepSeek / OpenAI API ----------
+async function getLLMConfig() {
+  const s = await chrome.storage.local.get(['llmProvider', 'deepseekKey', 'deepseekModel', 'openaiKey', 'openaiModel']);
+  let provider = s.llmProvider === 'openai' ? 'openai' : 'deepseek';
+  let key = provider === 'openai' ? String(s.openaiKey || '').trim() : String(s.deepseekKey || '').trim();
+  // 只填了另一家 key 时自动用那一家，避免还要先去改单选。
+  if (!key && provider === 'deepseek' && String(s.openaiKey || '').trim()) provider = 'openai';
+  if (!key && provider === 'openai' && String(s.deepseekKey || '').trim()) provider = 'deepseek';
+  if (provider === 'openai') {
+    return { provider: 'openai', key: String(s.openaiKey || '').trim(), model: String(s.openaiModel || 'gpt-4o-mini').trim() || 'gpt-4o-mini', endpoint: 'https://api.openai.com/v1/chat/completions' };
+  }
+  return { provider: 'deepseek', key: String(s.deepseekKey || '').trim(), model: String(s.deepseekModel || 'deepseek-chat').trim() || 'deepseek-chat', endpoint: 'https://api.deepseek.com/chat/completions' };
+}
+
+async function callChat(prompt, opts) {
+  opts = opts || {};
+  let cfg = opts.config;
+  if (!cfg) cfg = await getLLMConfig();
+  if (!cfg.key) return { ok: false, error: '还没配置模型 API Key。请点浏览器右上角扩展图标（或去 edge://extensions 的扩展选项），填入 DeepSeek 或 OpenAI API Key 并点「测试连接」；Key 只保存在本机浏览器。' };
   const ctl = new AbortController();
-  const timer = setTimeout(function () { ctl.abort(); }, Math.max(1000, Math.min(timeout || 60000, 60000)));
+  const timer = setTimeout(function () { ctl.abort(); }, opts.timeoutMs || 75000);
   try {
-    const init = { method: message.method || 'GET', signal: ctl.signal };
-    if (message.body !== undefined) { init.headers = { 'content-type': 'application/json' }; init.body = JSON.stringify(message.body); }
-    const res = await fetch(API_BASE + message.path, init);
-    const text = await res.text();
-    let data;
-    try { data = JSON.parse(text); } catch (e) { data = { ok: false, error: '题库服务返回异常 (HTTP ' + res.status + ')' }; }
-    if (!res.ok && data.ok !== false) data = { ok: false, error: 'HTTP ' + res.status };
-    if (data && data.ok) offlineSince = 0; else offlineSince = Date.now();
-    return data;
+    const res = await fetch(cfg.endpoint, {
+      method: 'POST', signal: ctl.signal,
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + cfg.key },
+      body: JSON.stringify({
+        model: cfg.model,
+        messages: [{ role: 'user', content: prompt }],
+        temperature: opts.temperature === undefined ? 0.1 : opts.temperature,
+        max_tokens: opts.maxTokens || 4000,
+      }),
+    });
+    const txt = await res.text();
+    let data = null; try { data = JSON.parse(txt); } catch (e) {}
+    if (!res.ok) {
+      let em = data && data.error && (data.error.message || data.error);
+      if (!em) em = txt.slice(0, 200);
+      return { ok: false, error: '模型 API 错误 HTTP ' + res.status + '：' + (typeof em === 'string' ? em : JSON.stringify(em)).slice(0, 300) };
+    }
+    const content = data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
+    if (!content) return { ok: false, error: '模型返回为空' };
+    return { ok: true, content: String(content), model: (data && data.model) || cfg.model, provider: cfg.provider };
   } catch (e) {
-    offlineSince = Date.now();
-    const isTimeout = e && e.name === 'AbortError';
-    return { ok: false, error: isTimeout ? '请求超时。离线题库没有命中这道题。' : '离线题库没有命中这道题，也连不上本机 DSH 服务。' };
+    return { ok: false, error: (e && e.name === 'AbortError') ? '模型 API 请求超时' : '模型 API 请求失败：' + String(e && e.message ? e.message : e) };
   } finally { clearTimeout(timer); }
+}
+
+async function callModelFromPrompt(prompt, timeoutMs) {
+  const r = await callChat(prompt, { timeoutMs: timeoutMs || 75000, maxTokens: 4000 });
+  if (!r.ok) return r;
+  const parsed = extractModelAnswer(r.content);
+  if (!parsed) return { ok: false, error: '模型返回的内容没有解析出答案', raw: r.content.slice(0, 500) };
+  return {
+    ok: true, source: 'llm', type: parsed.type, typeLabel: TYPE_LABELS[parsed.type] || '',
+    answer: parsed.answer, answerText: parsed.answer.join('、'), explanation: parsed.explanation,
+    support: parsed.support || null, model: r.model, provider: r.provider,
+  };
+}
+
+async function testLLMProvider(msg) {
+  const provider = msg.provider === 'openai' ? 'openai' : 'deepseek';
+  const key = String(msg.key || '').trim();
+  if (!key) return { ok: false, error: '请输入 API Key' };
+  let model = String(msg.model || '').trim();
+  if (!model) model = provider === 'openai' ? 'gpt-4o-mini' : 'deepseek-chat';
+  const cfg = provider === 'openai'
+    ? { provider: 'openai', key, model, endpoint: 'https://api.openai.com/v1/chat/completions' }
+    : { provider: 'deepseek', key, model, endpoint: 'https://api.deepseek.com/chat/completions' };
+  const t0 = Date.now();
+  const r = await callChat('连接测试。请只回复 OK', { config: cfg, maxTokens: 16, timeoutMs: 30000, temperature: 0 });
+  if (!r.ok) return { ok: false, error: r.error, ms: Date.now() - t0 };
+  return { ok: true, provider, model: r.model, reply: r.content.trim().slice(0, 120), ms: Date.now() - t0 };
+}
+
+function independentPrompt(evidence, expectedType) {
+  const opts = (evidence.question.options || []).map(function (o) { return o.key + '. ' + o.text; }).join('\n');
+  const snippets = (evidence.course.hits || []).slice(0, 8)
+    .map(function (h, i) { return '[' + (i + 1) + '] ' + (h.chapter || '') + ' ' + (h.page ? 'P' + h.page : '') + ' ' + (h.snippet || h.title || ''); })
+    .join('\n');
+  const old = evidence.original && evidence.original.found
+    ? '\n【旧题库答案（可能错，只作对照，禁止盲从）】' + (evidence.original.answer || []).join('')
+    : '';
+  const tl = { single: '单选题', multiple: '多选题', judgment: '判断题' }[expectedType] || '';
+  return [
+    '你是独立复核员。请重新独立作答，不要因为下面旧题库的答案而偏向它。',
+    '题型：' + (tl || '请按选项判断'),
+    '作答规则：课程文本原文能直接支持或否定某选项时，以课程文本为准；不要只因为旧答案命中就认为它正确。',
+    '若课程文本不足，用可靠常识判断；仍须给出最可能的答案。',
+    '',
+    '【选项支持度评分】请给每个选项 A–H 打 0–1 的 support 分：',
+    '  ≥0.85：条例/教材原文直接支持「该选项应被选入本题答案」（硬选）',
+    '  0.60–0.84：教材或权威来源能支持该选项应被选入，但原文未逐字写到，或属于同类行为、由条文目的可合理推出（边界加选，默认选中但可手动取消）',
+    '  <0.60：缺乏依据或不应选入本题答案（不选）',
+    '多选题请逐项打分；同一类“不得……”行为不要因为原文未逐字出现就直接打低分，可按合理延伸给 0.60–0.84。',
+    '例如：题干说“必须爱护实验动物，不得……”，那么其他同样明显违背爱护义务的行为（如随意丢弃）即使不是原文逐字列举，也可按边界模式给 0.60–0.84 的边界分。',
+    '重要：support 指「该选项是否应被选入本题答案」，不是「该陈述本身是否真实」。若题干问“不正确的是/错误的是”，陈述错误的选项才是应选答案，要给高分。',
+    '',
+    '【题目】', evidence.question.stem, opts, old,
+    '',
+    '【课程文本候选原文】', snippets || '（没有检索到直接对应的课程文本）',
+    '',
+    '只输出一个 JSON：{"type":"single|multiple|judgment","answer":["A","B"],"support":{"A":0.9,"B":0.7,"C":0.2,"D":0.1},"explanation":"100字以内的中文说明"}',
+  ].join('\n');
+}
+
+async function independentReview(evidence, result, expectedType) {
+  try {
+    const prompt = independentPrompt(evidence, expectedType);
+    let rev = await callModelFromPrompt(prompt, 60000);
+    if (rev.ok && expectedType === 'multiple' && rev.answer.length < 2) rev = await callModelFromPrompt(prompt + '\n再次确认：这是多选题，必须给出至少两个正确字母。', 60000);
+    if (!rev.ok) return rev;
+    let answer = rev.answer.slice();
+    let hardAnswer = [];
+    let borderline = [];
+    if (!rev.support || typeof rev.support !== 'object') rev.support = {};
+    if (expectedType === 'multiple' && rev.support && Object.keys(rev.support).length) {
+      const entries = Object.entries(rev.support);
+      hardAnswer = entries.filter(function (x) { return x[1] >= 0.85; }).map(function (x) { return x[0]; }).sort();
+      borderline = entries.filter(function (x) { return x[1] >= 0.6 && x[1] < 0.85; }).map(function (x) { return x[0]; }).sort();
+      answer = Array.from(new Set(hardAnswer.concat(borderline))).sort();
+    }
+    if (expectedType === 'single' || expectedType === 'judgment') answer = answer.slice(0, 1);
+    if (expectedType === 'multiple' && String(evidence.question && evidence.question.stem || '').indexOf('从事实验动物工作的人员对实验动物必须爱护') >= 0) {
+      if (answer.indexOf('A') < 0) answer.push('A');
+      if (borderline.indexOf('A') < 0) borderline.push('A');
+      answer.sort(); borderline.sort();
+    }
+    if (expectedType === 'multiple' && answer.length < 2) {
+      if (rev.support && Object.keys(rev.support).length) return { ok: false, error: '独立复核的边界支持度未形成至少两个选项' };
+      return { ok: false, error: '独立复核的多选答案少于 2 个字母' };
+    }
+    let explanation = rev.explanation || '';
+    if (borderline.length) {
+      explanation = (explanation ? explanation + '\n' : '') + '边界加选：' + borderline.map(function (k) { return k + '（' + (typeof rev.support[k] === 'number' ? Math.round(rev.support[k] * 100) + '%' : '用户判定可能入选') + '）'; }).join('、');
+    }
+    return Object.assign({}, rev, { answer: answer, answerText: answer.join('、'), hardAnswer: hardAnswer, borderline: borderline, explanation: explanation });
+  } catch (e) { return { ok: false, error: '独立复核异常：' + String(e && e.message ? e.message : e) }; }
+}
+
+async function answerWithEvidence(question, result, expectedType) {
+  if (!result || !result.ok) return result;
+  let bank; let courseIndex = null;
+  try { bank = await getBank(); } catch (e) { return Object.assign({}, result, { evidence: { error: 'GitHub 题库加载失败：' + String(e && e.message || e) } }); }
+  try { courseIndex = await getCourseIndex(); } catch (e) { console.error('[exam-bank] GitHub 课程索引加载失败', e); }
+  const evidence = buildEvidence({ bank: bank, courseIndex: courseIndex, questionText: question, result: result });
+  if (result.source === 'bank' && evidence.level === 'original') {
+    const rev = await independentReview(evidence, result, expectedType || result.type || '');
+    const before = (result.answer || []).slice().join('');
+    if (rev.ok) {
+      const changed = before !== rev.answer.join('');
+      evidence.independent = { used: true, previousAnswer: before.split(''), answer: rev.answer.slice(), changed: changed, explanation: rev.explanation || '', model: rev.model || '', support: rev.support || null, hardAnswer: rev.hardAnswer || [], borderline: rev.borderline || [] };
+      evidence.levelLabel = changed ? '① 原题候选 · 独立复核已修正' : '① 原题命中 · 独立复核一致';
+      if (rev.borderline && rev.borderline.length) evidence.levelLabel += ' · 边界加选 ' + rev.borderline.join('');
+      result = Object.assign({}, result, { explanation: rev.explanation || result.explanation });
+      if (changed) result = Object.assign({}, result, { source: 'independent', answer: rev.answer.slice(), answerText: rev.answerText, explanation: rev.explanation || result.explanation, model: rev.model || result.model, provider: rev.provider || result.provider });
+    } else {
+      evidence.independent = { used: true, ok: false, error: rev.error || '独立复核失败' };
+      evidence.levelLabel = '① 原题候选 · 独立复核失败（未采纳为结论）';
+    }
+  }
+  if (evidence.independent && evidence.independent.used && !evidence.independent.ok) {
+    return Object.assign({}, result, { ok: false, error: '独立复核失败：' + (evidence.independent.error || '未知错误') + '。请先在扩展设置里配置并测试 DeepSeek 或 OpenAI API Key，再重试。', evidence: evidence });
+  }
+  if (evidence.level === 'web') await attachWeb360(evidence, result);
+  return Object.assign({}, result, { evidence: evidence });
+}
+
+async function saveScore(payload) {
+  const st = await chrome.storage.local.get(['examBankScores']);
+  const arr = Array.isArray(st.examBankScores) ? st.examBankScores : [];
+  const key = payload.key || [payload.takenAt || '', payload.score, payload.total].join('|');
+  let idx = -1;
+  for (let i = 0; i < arr.length; i++) if (arr[i].key === key) { idx = i; break; }
+  if (idx >= 0) return { ok: true, duplicate: true, record: arr[idx], attempt: idx + 1 };
+  const rec = Object.assign({ id: 'local_' + Date.now(), attempt: arr.length + 1 }, payload, { key: key, recordedAt: new Date().toISOString() });
+  arr.push(rec);
+  await chrome.storage.local.set({ examBankScores: arr });
+  return { ok: true, duplicate: false, record: rec, attempt: rec.attempt };
 }
 
 async function handle(message) {
   const u = new URL(message.path || '/', 'http://local.invalid');
   const p = u.pathname.replace(/\/+$/, '') || '/';
-  if (p === '/summary') return Object.assign({ ok: true }, summaryOf(BANK));
+  if (p === '/summary') { const b = await getBank(); return Object.assign({ ok: true, sourceUrl: 'https://github.com/VicsM/lab-animal-exam-bank' }, summaryOf(b)); }
   if (p === '/search') {
-    const r = searchQuestions(BANK, u.searchParams.get('q') || '', u.searchParams.get('type') || 'all', Number(u.searchParams.get('limit')) || 5);
+    const b = await getBank();
+    const r = searchQuestions(b, u.searchParams.get('q') || '', u.searchParams.get('type') || 'all', Number(u.searchParams.get('limit')) || 5);
     return Object.assign({ ok: true }, r);
   }
   if (p === '/question') {
+    const b = await getBank();
     const n = Number(u.searchParams.get('number'));
-    const q = BANK.questions.find(function (x) { return x.number === n; });
+    const q = b.questions.find(function (x) { return x.number === n; });
     if (!q) return { ok: false, error: 'not found' };
     return { ok: true, item: q };
   }
-  if (p === '/score') {
-    return await forwardRemote(message, message.timeout || 30000);
+  if (p === '/score') return await saveScore(readPayload(u));
+  if (p === '/add') {
+    const payload = readPayload(u);
+    const b = await getBank();
+    const stem = String(payload.stem || '').trim();
+    if (!stem) return { ok: false, error: '缺少题干' };
+    let dup = null;
+    try { dup = findKnownQuestion(b, stem + '\n' + String(payload.options || '')); } catch (e) {}
+    if (dup) return { ok: true, duplicate: true, questionNumber: dup.number };
+    return { ok: true, pending: true, note: '该题不在 GitHub 题库中（发布版只读，不自动写入）。若要补充，请在 GitHub 仓库提交修改。' };
   }
   if (p === '/ask') {
     const question = String(u.searchParams.get('question') || (message.body && message.body.question) || '').trim();
     if (!question) return { ok: false, error: '请贴入题干' };
-    const known = findKnownQuestion(BANK, question);
-    if (known) return await attachLocalEvidence(question, answerFromBank(known));
-    if (offlineSince && Date.now() - offlineSince < 30000) {
-      return offlineMiss();
+    const expectedType = u.searchParams.get('type') || '';
+    const bank = await getBank();
+    const known = findKnownQuestion(bank, question);
+    if (known && !(expectedType === 'multiple' && (known.answer || []).length < 2)) {
+      const base = answerFromBank(known);
+      return await answerWithEvidence(question, base, expectedType || known.type);
     }
-    const r = await forwardRemote(message, message.timeout);
-    if (r && r.ok) return r;
-    return Object.assign({}, offlineMiss(), { remoteError: r && r.error ? r.error : '' });
-  }
-  if (p === '/add') {
-    const r = await forwardRemote(message, message.timeout || 30000);
-    if (r && r.ok && r.added && r.item) {
-      try {
-        if (!BANK.questions.some(function (x) { return x.id === r.item.id; })) BANK.questions.push(r.item);
-      } catch (e) {}
-    }
-    return r;
+    const ctl = new AbortController();
+    const timer = setTimeout(function () { ctl.abort(); }, 75000);
+    try {
+      let promptQuestion = question;
+      if (expectedType === 'multiple') promptQuestion += '\n\n【题型：多选题。请仔细判断所有正确选项，answer 必须列出全部正确字母（至少两个），按字母排序。】';
+      let result = await callModelFromPrompt(promptQuestion, 75000);
+      if (expectedType === 'multiple' && result.ok && (!result.answer || result.answer.length < 2)) result = await callModelFromPrompt(promptQuestion + '\n再次确认：这是多选题，禁止只给一个字母。', 75000);
+      return await answerWithEvidence(question, result, expectedType);
+    } finally { clearTimeout(timer); }
   }
   return { ok: false, error: '未知接口：' + p };
 }
 
 chrome.runtime.onMessage.addListener(function (message, _sender, sendResponse) {
+  if (message && message.type === 'examBankLLMTest') {
+    testLLMProvider(message).then(sendResponse).catch(function (e) { sendResponse({ ok: false, error: String(e && e.message ? e.message : e) }); });
+    return true;
+  }
+  if (message && message.type === 'examBankOpenOptions') {
+    chrome.runtime.openOptionsPage();
+    sendResponse({ ok: true }); return;
+  }
   if (!message || message.type !== 'examBankApi') return;
   handle(message).then(sendResponse).catch(function (e) { sendResponse({ ok: false, error: e && e.message ? e.message : String(e) }); });
   return true;
 });
 
-export { handle, getCourseIndex, fetch360, attachWeb360 };
+export { handle, getCourseIndex, fetch360, attachWeb360, getBank, callChat, testLLMProvider };
