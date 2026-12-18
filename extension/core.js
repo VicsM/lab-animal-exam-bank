@@ -242,12 +242,21 @@ export function extractModelAnswer(text) {
     const m = raw.match(/(?:答案|正确答案|answer|Answer)\s*[：:]?\s*([A-Ha-h](?:[\s,，、/和]+[A-Ha-h])*)/);
     if (m) letters = answerLetters(m[1]);
   }
-  if (!letters) return null;
+  if (!letters.length) return null;
   if (!type) type = letters.length > 1 ? 'multiple' : 'single';
+  let support = null;
+  if (obj && obj.support && typeof obj.support === 'object') {
+    support = {};
+    for (const [k, v] of Object.entries(obj.support)) {
+      const n = Number(v);
+      if (/^[A-Ha-h]$/.test(k) && Number.isFinite(n)) support[k.toUpperCase()] = Math.max(0, Math.min(1, n));
+    }
+  }
   return {
     type,
     answer: letters,
     explanation: explanation.slice(0, 300),
+    support,
   };
 }
 
