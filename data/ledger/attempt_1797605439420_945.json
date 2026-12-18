@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:08:35.503Z",
+  "exportedAt": "2026-12-18T15:08:41.215Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:07:18.975Z",
-    "lastSeenAt": "2026-12-18T15:08:32.660Z",
+    "lastActiveAt": "2026-12-18T15:08:39.151Z",
+    "lastSeenAt": "2026-12-18T15:08:39.161Z",
     "questions": [
       {
         "answer": [
@@ -2545,9 +2545,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 305,
+        "confidence": null,
         "num": 70,
-        "type": "judgment",
-        "stem": "小型猪可以用于皮肤激光损伤的研究。（ ）",
         "options": [
           {
             "key": "A",
@@ -2558,16 +2561,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T15:08:32.660Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "小型猪可以用于皮肤激光损伤的研究。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 71,
+        "type": "judgment",
+        "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T15:08:32.660Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:08:39.161Z"
       }
     ],
     "startQuestion": 1,
