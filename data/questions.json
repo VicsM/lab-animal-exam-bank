@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T11:48:56.285Z",
+  "updatedAt": "2026-12-18T11:50:56.792Z",
   "questions": [
     {
       "id": "q001",
@@ -7312,6 +7312,38 @@
       "explanation": "大鼠肝再生能力极强，肝切除60%～70%后仍可再生，这是常用部分肝切除模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T11:48:56.285Z"
+    },
+    {
+      "id": "q254",
+      "number": 254,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物实验室产生的污物要分类收集，实验动物废垫料与实验废弃品要 （ ）存放。",
+      "options": [
+        {
+          "key": "A",
+          "text": "混合"
+        },
+        {
+          "key": "B",
+          "text": "分开"
+        },
+        {
+          "key": "C",
+          "text": "杂乱"
+        },
+        {
+          "key": "D",
+          "text": "以上都不是"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 分开",
+      "explanation": "动物实验室污物应分类收集，实验动物废垫料与实验废弃品应分开存放，避免交叉污染。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T11:50:56.792Z"
     }
   ]
 }
