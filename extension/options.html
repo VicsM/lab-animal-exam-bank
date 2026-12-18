@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实验动物学题库 · API 设置</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#1c2b45;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 20px 36px}
+h1{font-size:22px;margin:6px 0 4px}h2{font-size:16px;margin:0 0 10px}
+.sub{margin:0 0 16px;color:#64748b}
+.card{background:#fff;border:1px solid #dce5f2;border-radius:14px;padding:16px 18px;margin:14px 0;box-shadow:0 4px 16px rgba(30,64,130,.05)}
+.tip{background:#eef5ff;border:1px solid #cfe1ff;border-radius:10px;padding:10px 12px;margin:12px 0;color:#23518b}
+.warn{color:#9a5b00;background:#fff7e6;border-color:#ffe1a6}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+label{display:block;font-weight:600;margin:10px 0 4px}
+input[type=text],input[type=password],select{width:100%;padding:8px 10px;border:1px solid #b8c7db;border-radius:8px;font-size:14px;background:#fff;color:#1c2b45}
+input[type=radio]{accent-color:#1667d9}
+button{padding:7px 14px;border:1px solid #a9c2e2;border-radius:8px;background:#fff;color:#134b9a;font-size:14px;cursor:pointer}
+button.primary{background:#1667d9;color:#fff;border-color:#1667d9}
+button:disabled{opacity:.55;cursor:default}
+.status{font-size:13px;margin-top:8px;min-height:20px;color:#475569;white-space:pre-wrap;word-break:break-word}
+.status.ok{color:#16794c}.status.err{color:#bd2b2b}
+a{color:#1667d9}small{color:#64748b}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;background:#e8f1ff;color:#1c56aa;font-size:12px;margin-left:6px}
+</style>
+</head>
+<body>
+<main>
+<h1>实验动物学题库 · API 设置 <span class="pill">v0.4.0 发布版</span></h1>
+<p class="sub">题库与课程文本来源：GitHub <code>VicsM/lab-animal-exam-bank</code>（不再依赖本机 DSH）。</p>
+<div class="tip">模型调用使用你自己的 API Key。<b>Key 只保存在本机浏览器（chrome.storage.local），不会发到任何其他服务器</b>。答题时只把当前题目文本发给所选模型厂商。<br>请先填写 Key，再点对应厂商的「测试连接」；测试成功后再点底部「保存设置」。</div>
+
+<div class="card">
+<h2>当前使用的模型厂商</h2>
+<div class="row">
+<label class="row" style="margin:0"><input type="radio" name="provider" id="pDeepseek" value="deepseek"> DeepSeek（api.deepseek.com）</label>
+<label class="row" style="margin:0"><input type="radio" name="provider" id="pOpenai" value="openai"> OpenAI / GPT（api.openai.com）</label>
+</div>
+<small>只填了其中一家 Key 时，会自动使用有 Key 的那一家；两家都有则按上面的选择。</small>
+</div>
+
+<div class="card">
+<h2>DeepSeek</h2>
+<label for="deepseekKey">DeepSeek API Key</label>
+<input type="password" id="deepseekKey" placeholder="sk-...（DeepSeek 控制台创建）" autocomplete="off">
+<label for="deepseekModel">模型</label>
+<input type="text" id="deepseekModel" value="deepseek-chat" placeholder="deepseek-chat">
+<div class="row" style="margin-top:10px"><button id="testDeepseek">测试 DeepSeek 连接</button><a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noreferrer">获取 DeepSeek API Key</a></div>
+<div class="status" id="stDeepseek"></div>
+</div>
+
+<div class="card">
+<h2>OpenAI（GPT）</h2>
+<label for="openaiKey">OpenAI API Key</label>
+<input type="password" id="openaiKey" placeholder="sk-...（OpenAI 控制台创建）" autocomplete="off">
+<label for="openaiModel">模型</label>
+<input type="text" id="openaiModel" value="gpt-4o-mini" placeholder="gpt-4o-mini">
+<div class="row" style="margin-top:10px"><button id="testOpenai">测试 OpenAI/GPT 连接</button><a href="https://platform.openai.com/api-keys" target="_blank" rel="noreferrer">获取 OpenAI API Key</a></div>
+<div class="status" id="stOpenai"></div>
+</div>
+
+<div class="card">
+<button id="saveBtn" class="primary">保存设置</button>
+<div class="status" id="stSave"></div>
+<div class="tip warn" style="margin-bottom:0">如果网络访问不了 api.openai.com，连接测试会报“模型 API 请求失败”或 HTTP 错误；此时可改用 DeepSeek，或检查网络/代理。测试失败时也会保留已填 Key（仅本机）。</div>
+</div>
+</main>
+<script src="options.js"></script>
+</body>
+</html>
