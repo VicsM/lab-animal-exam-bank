@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:55:20.473Z",
+  "exportedAt": "2026-12-18T14:55:31.326Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:55:18.769Z",
-    "lastSeenAt": "2026-12-18T14:55:18.775Z",
+    "lastActiveAt": "2026-12-18T14:55:29.644Z",
+    "lastSeenAt": "2026-12-18T14:55:29.651Z",
     "questions": [
       {
         "answer": [
@@ -890,9 +890,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 96,
+        "confidence": 0.95,
         "num": 24,
-        "type": "single",
-        "stem": "家兔颈部有（ ） 神经的独立分支。",
         "options": [
           {
             "key": "A",
@@ -911,6 +914,41 @@
             "text": "中枢"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:55:28.914Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔颈部有（ ） 神经的独立分支。",
+        "support": {
+          "A": 0.95,
+          "B": 0.35,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 25,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "腭或咽部无扁桃体"
+          },
+          {
+            "key": "B",
+            "text": "骨髓为红骨髓和黄骨髓，终生造血"
+          },
+          {
+            "key": "C",
+            "text": "皮肤无汗腺"
+          },
+          {
+            "key": "D",
+            "text": "巨核细胞的核较大"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -918,7 +956,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:55:18.775Z"
+        "seenAt": "2026-12-18T14:55:29.651Z"
       }
     ],
     "startQuestion": 1,
