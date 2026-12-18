@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:00:58.438Z",
+  "exportedAt": "2026-12-18T15:01:02.918Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:00:56.801Z",
-    "lastSeenAt": "2026-12-18T15:00:56.808Z",
+    "lastActiveAt": "2026-12-18T15:01:01.070Z",
+    "lastSeenAt": "2026-12-18T15:01:01.078Z",
     "questions": [
       {
         "answer": [
@@ -1516,9 +1516,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 235,
+        "confidence": 0.96,
         "num": 41,
-        "type": "single",
-        "stem": "下列病原体中对人和动物均有较强致病性、人畜共患的病原体是（）",
         "options": [
           {
             "key": "A",
@@ -1537,6 +1540,41 @@
             "text": "松鼠狼疮疹病毒"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T15:01:00.332Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列病原体中对人和动物均有较强致病性、人畜共患的病原体是（）",
+        "support": {
+          "A": 0.96,
+          "B": 0.18,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 42,
+        "type": "single",
+        "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "鼠脱脚病病毒"
+          },
+          {
+            "key": "B",
+            "text": "兔出血症病毒"
+          },
+          {
+            "key": "C",
+            "text": "小鼠肝炎病毒"
+          },
+          {
+            "key": "D",
+            "text": "流行性出血热病毒"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1544,7 +1582,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:00:56.808Z"
+        "seenAt": "2026-12-18T15:01:01.078Z"
       }
     ],
     "startQuestion": 1,
