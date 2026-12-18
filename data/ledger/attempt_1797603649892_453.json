@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:24:01.470Z",
+  "exportedAt": "2026-12-18T14:24:08.876Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:23:59.831Z",
-    "lastSeenAt": "2026-12-18T14:23:59.835Z",
+    "lastActiveAt": "2026-12-18T14:24:07.271Z",
+    "lastSeenAt": "2026-12-18T14:24:07.274Z",
     "questions": [
       {
         "answer": [
@@ -955,9 +955,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 191,
+        "confidence": 0.96,
         "num": 26,
-        "type": "single",
-        "stem": "表现为季节性发情，排卵排出的卵母细胞不成熟的动物是 （ ）。",
         "options": [
           {
             "key": "A",
@@ -976,6 +979,41 @@
             "text": "猫"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T14:24:06.544Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "表现为季节性发情，排卵排出的卵母细胞不成熟的动物是 （ ）。",
+        "support": {
+          "A": 0.1,
+          "B": 0.96,
+          "C": 0.05,
+          "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "num": 27,
+        "type": "single",
+        "stem": "下列啮齿类动物属于食草类的有 ( ) ，所以它的饲料必须有10％以上的粗纤维。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -983,7 +1021,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:23:59.835Z"
+        "seenAt": "2026-12-18T14:24:07.274Z"
       }
     ],
     "startQuestion": 1,
