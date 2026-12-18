@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:21:41.456Z",
+  "exportedAt": "2026-12-18T14:21:46.066Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:21:39.834Z",
-    "lastSeenAt": "2026-12-18T14:21:39.837Z",
+    "lastActiveAt": "2026-12-18T14:21:44.395Z",
+    "lastSeenAt": "2026-12-18T14:21:44.398Z",
     "questions": [
       {
         "answer": [
@@ -320,9 +320,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 248,
+        "confidence": 0.95,
         "num": 9,
-        "type": "single",
-        "stem": "动物进入屏障环境设施须经( ) 途径传入。",
         "options": [
           {
             "key": "A",
@@ -341,6 +344,41 @@
             "text": "双门高压灭菌器"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:21:43.676Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物进入屏障环境设施须经( ) 途径传入。",
+        "support": {
+          "A": 0.05,
+          "B": 0.95,
+          "C": 0.15,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 10,
+        "type": "single",
+        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "突变系"
+          },
+          {
+            "key": "B",
+            "text": "亚系"
+          },
+          {
+            "key": "C",
+            "text": "直系"
+          },
+          {
+            "key": "D",
+            "text": "重组"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -348,7 +386,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:21:39.837Z"
+        "seenAt": "2026-12-18T14:21:44.398Z"
       }
     ],
     "startQuestion": 1,
