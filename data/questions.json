@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:20:23.862Z",
+  "updatedAt": "2026-12-18T14:22:16.111Z",
   "questions": [
     {
       "id": "q001",
@@ -7755,6 +7755,38 @@
       "explanation": "C57BL/6J引入上海并繁殖10年，因长期隔离繁殖可发生遗传漂变，形成遗传上有差异的亚系。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:20:23.862Z"
+    },
+    {
+      "id": "q269",
+      "number": 269,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "雌鼠为双子宫型"
+        },
+        {
+          "key": "B",
+          "text": "无宫外孕"
+        },
+        {
+          "key": "C",
+          "text": "共有6对乳头"
+        },
+        {
+          "key": "D",
+          "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 共有6对乳头",
+      "explanation": "小鼠通常有5对乳头，大鼠才有6对乳头；其余选项描述均正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:22:16.111Z"
     }
   ]
 }
