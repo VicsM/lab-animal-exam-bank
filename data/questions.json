@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:34:42.054Z",
+  "updatedAt": "2026-12-18T14:37:59.571Z",
   "questions": [
     {
       "id": "q001",
@@ -8402,6 +8402,30 @@
       "explanation": "大鼠垂体与漏斗下部连接较疏松，便于手术完整摘除，常用于制作去垂体动物模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:34:42.054Z"
+    },
+    {
+      "id": "q291",
+      "number": 291,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "NCG/NSG/NOG小鼠属于只有T淋巴细胞和B淋巴细胞免疫缺陷的动物模型。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "错误。NCG/NSG/NOG不仅T、B淋巴细胞缺陷，还存在NK细胞功能缺陷，属重度免疫缺陷模型。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:37:59.571Z"
     }
   ]
 }
