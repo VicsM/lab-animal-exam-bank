@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:44.894Z",
+  "exportedAt": "2026-12-18T15:03:48.876Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:42.551Z",
-    "lastSeenAt": "2026-12-18T15:03:42.560Z",
+    "lastActiveAt": "2026-12-18T15:03:47.193Z",
+    "lastSeenAt": "2026-12-18T15:03:47.202Z",
     "questions": [
       {
         "answer": [
@@ -2299,9 +2299,37 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 64,
+        "confidence": 0.96,
         "num": 61,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T15:03:46.465Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "为开发新品种而捕捉的野生动物，必须在当地进行隔离检疫，并取得动物部门出具的证明。野生动物运抵实验动物处所，需经再次检疫，方可进入实验动物饲育室。",
+        "support": {
+          "A": 0.96,
+          "B": 0.08
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 62,
+        "type": "judgment",
+        "stem": "1995年，广东省科学技术委员会率先在制度上对科研立项、成果鉴定、评奖实行实验动物一票否决。",
         "options": [
           {
             "key": "A",
@@ -2319,7 +2347,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:42.560Z"
+        "seenAt": "2026-12-18T15:03:47.202Z"
       }
     ],
     "startQuestion": 1,
