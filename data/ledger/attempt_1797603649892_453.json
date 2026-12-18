@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:23:48.881Z",
+  "exportedAt": "2026-12-18T14:23:55.457Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:23:47.249Z",
-    "lastSeenAt": "2026-12-18T14:23:47.252Z",
+    "lastActiveAt": "2026-12-18T14:23:53.593Z",
+    "lastSeenAt": "2026-12-18T14:23:53.596Z",
     "questions": [
       {
         "answer": [
@@ -879,9 +879,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 19,
+        "confidence": 0.95,
         "num": 24,
-        "type": "single",
-        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
         "options": [
           {
             "key": "A",
@@ -900,6 +903,41 @@
             "text": "寿命短，只有2.5 -3年"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:23:52.874Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 25,
+        "type": "single",
+        "stem": "对小鼠阴道栓的作用描述不正确的是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "防止精液倒流"
+          },
+          {
+            "key": "B",
+            "text": "提高受孕率"
+          },
+          {
+            "key": "C",
+            "text": "具有防治小鼠阴道感染作用"
+          },
+          {
+            "key": "D",
+            "text": "可以作为判断雌雄小鼠交配的特征"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -907,7 +945,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:23:47.252Z"
+        "seenAt": "2026-12-18T14:23:53.596Z"
       }
     ],
     "startQuestion": 1,
