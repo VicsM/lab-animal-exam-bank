@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:40:42.978Z",
+  "updatedAt": "2026-12-18T01:41:11.077Z",
   "questions": [
     {
       "id": "q001",
@@ -7021,6 +7021,30 @@ const BANK = {
       "explanation": "符合哺乳类实验动物遗传质量控制标准中杂交群命名规则，雌性亲代在前，雄性亲代在后，以大写X相连。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:40:41.918Z"
+    },
+    {
+      "id": "q243",
+      "number": 243,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "小型猪在动物福利和伦理上的关注度比犬要高。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "犬作为伴侣动物和实验动物，社会及伦理关注度通常高于小型猪，题干说法错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:41:10.518Z"
     }
   ]
 };
