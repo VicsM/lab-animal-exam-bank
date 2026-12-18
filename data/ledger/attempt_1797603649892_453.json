@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:21:12.901Z",
+  "exportedAt": "2026-12-18T14:21:18.916Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:21:11.244Z",
-    "lastSeenAt": "2026-12-18T14:21:11.246Z",
+    "lastActiveAt": "2026-12-18T14:21:17.308Z",
+    "lastSeenAt": "2026-12-18T14:21:17.310Z",
     "questions": [
       {
         "answer": [
@@ -168,9 +168,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 156,
+        "confidence": 0.98,
         "num": 5,
-        "type": "single",
-        "stem": "封闭群动物是指以非近亲交配方式进行繁殖，在不从外部引入新个体的条件下，连续繁殖 （ ） 的群体",
         "options": [
           {
             "key": "A",
@@ -189,6 +192,41 @@
             "text": "5代以上"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:21:16.587Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "封闭群动物是指以非近亲交配方式进行繁殖，在不从外部引入新个体的条件下，连续繁殖 （ ） 的群体",
+        "support": {
+          "A": 0.3,
+          "B": 0.1,
+          "C": 0.98,
+          "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "num": 6,
+        "type": "single",
+        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "亚系"
+          },
+          {
+            "key": "B",
+            "text": "支系"
+          },
+          {
+            "key": "C",
+            "text": "杂交系"
+          },
+          {
+            "key": "D",
+            "text": "重组近交系"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -196,7 +234,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:21:11.246Z"
+        "seenAt": "2026-12-18T14:21:17.310Z"
       }
     ],
     "startQuestion": 1,
