@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:36:05.981Z",
+  "updatedAt": "2026-12-18T01:36:26.066Z",
   "questions": [
     {
       "id": "q001",
@@ -6796,6 +6796,38 @@
       "explanation": "沙门氏菌是人畜共患病原体，可感染人和多种动物并引起疾病；其余选项主要与实验动物或特定宿主相关。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:36:04.311Z"
+    },
+    {
+      "id": "q236",
+      "number": 236,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "广义的实验动物的微生物检测的内容是（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "细菌、病毒、寄生虫"
+        },
+        {
+          "key": "B",
+          "text": "微生物、病毒、寄生虫"
+        },
+        {
+          "key": "C",
+          "text": "细菌、真菌、病毒、寄生虫"
+        },
+        {
+          "key": "D",
+          "text": "病原菌、病毒、寄生虫"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 细菌、真菌、病毒、寄生虫",
+      "explanation": "广义微生物检测通常包括细菌、真菌、病毒及寄生虫等，选项C最全面。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:36:25.477Z"
     }
   ]
 }
