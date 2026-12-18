@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:21:52.222Z",
+  "exportedAt": "2026-12-18T14:21:56.747Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:21:50.565Z",
-    "lastSeenAt": "2026-12-18T14:21:50.569Z",
+    "lastActiveAt": "2026-12-18T14:21:55.070Z",
+    "lastSeenAt": "2026-12-18T14:21:55.073Z",
     "questions": [
       {
         "answer": [
@@ -396,9 +396,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 8,
+        "confidence": 0.98,
         "num": 11,
-        "type": "single",
-        "stem": "与体热的发散有关的环境因素是",
         "options": [
           {
             "key": "A",
@@ -417,6 +420,41 @@
             "text": "氨浓度"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:21:54.354Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "与体热的发散有关的环境因素是",
+        "support": {
+          "A": 0.98,
+          "B": 0.25,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 12,
+        "type": "single",
+        "stem": "杂交一代动物的遗传组成（ ） .",
+        "options": [
+          {
+            "key": "A",
+            "text": "来自父系和母系"
+          },
+          {
+            "key": "B",
+            "text": "均等地来自两个亲本品系"
+          },
+          {
+            "key": "C",
+            "text": "来自父系"
+          },
+          {
+            "key": "D",
+            "text": "来自母系"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -424,7 +462,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:21:50.569Z"
+        "seenAt": "2026-12-18T14:21:55.073Z"
       }
     ],
     "startQuestion": 1,
