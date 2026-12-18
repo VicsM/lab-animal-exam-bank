@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:36:26.066Z",
+  "updatedAt": "2026-12-18T01:36:46.118Z",
   "questions": [
     {
       "id": "q001",
@@ -6828,6 +6828,38 @@
       "explanation": "广义微生物检测通常包括细菌、真菌、病毒及寄生虫等，选项C最全面。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:36:25.477Z"
+    },
+    {
+      "id": "q237",
+      "number": 237,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验设计和操作，以减轻动物的（） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "负担"
+        },
+        {
+          "key": "B",
+          "text": "痛苦"
+        },
+        {
+          "key": "C",
+          "text": "成本"
+        },
+        {
+          "key": "D",
+          "text": "数量"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 痛苦",
+      "explanation": "“3R”中的优化原则（Refinement）指优化实验设计和操作，减少实验动物的痛苦和不适。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:36:45.713Z"
     }
   ]
 }
