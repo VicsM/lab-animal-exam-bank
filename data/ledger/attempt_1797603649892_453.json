@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:34:03.000Z",
+  "exportedAt": "2026-12-18T14:34:07.251Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:34:00.811Z",
-    "lastSeenAt": "2026-12-18T14:34:00.815Z",
+    "lastActiveAt": "2026-12-18T14:34:05.592Z",
+    "lastSeenAt": "2026-12-18T14:34:05.596Z",
     "questions": [
       {
         "answer": [
@@ -2595,9 +2595,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 71,
+        "confidence": 0.82,
         "num": 73,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-18T14:34:04.868Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "豚鼠是进行过敏性休克和变态反应研究的理想动物模型。（ ）",
+        "support": {
+          "A": 0.82,
+          "B": 0.18
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 74,
+        "type": "judgment",
+        "stem": "雌地鼠妊娠期为14 -17 d，是妊娠期最短的哺乳类实验动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2615,7 +2643,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:34:00.815Z"
+        "seenAt": "2026-12-18T14:34:05.596Z"
       }
     ],
     "startQuestion": 1,
