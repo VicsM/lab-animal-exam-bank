@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:10:59.812Z",
+  "updatedAt": "2026-12-18T12:11:43.318Z",
   "questions": [
     {
       "id": "q001",
@@ -7440,6 +7440,41 @@
       "explanation": "BSL-3适用于可能经呼吸道传播、可引起严重甚至潜在致死性疾病的病原微生物研究；D属BSL-4，A、B分别偏低。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:10:59.812Z"
+    },
+    {
+      "id": "q258",
+      "number": 258,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "形成不同支系的技术处理包括 ( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "代乳"
+        },
+        {
+          "key": "B",
+          "text": "胚胎移植"
+        },
+        {
+          "key": "C",
+          "text": "冷冻保存"
+        },
+        {
+          "key": "D",
+          "text": "人工喂养"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 代乳；B. 胚胎移植；C. 冷冻保存；D. 人工喂养",
+      "explanation": "近交系在繁育保种中，因代乳、胚胎移植、冷冻保存及人工喂养等不同技术处理，可形成不同支系。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T12:11:43.318Z"
     }
   ]
 }
