@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:02:17.080Z",
+  "exportedAt": "2026-12-18T15:02:21.556Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:02:15.443Z",
-    "lastSeenAt": "2026-12-18T15:02:15.451Z",
+    "lastActiveAt": "2026-12-18T15:02:18.951Z",
+    "lastSeenAt": "2026-12-18T15:02:18.960Z",
     "questions": [
       {
         "answer": [
@@ -1943,9 +1943,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 129,
+        "confidence": 0.95,
         "num": 52,
-        "type": "multiple",
-        "stem": "家兔对射线敏感，照射后常发生 （ ） 等特有表现。",
         "options": [
           {
             "key": "A",
@@ -1964,6 +1968,41 @@
             "text": "死亡"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T15:02:18.213Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对射线敏感，照射后常发生 （ ） 等特有表现。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.98,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 53,
+        "type": "multiple",
+        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胃属单室胃"
+          },
+          {
+            "key": "B",
+            "text": "小鼠有胆囊"
+          },
+          {
+            "key": "C",
+            "text": "胰腺像脂肪组织"
+          },
+          {
+            "key": "D",
+            "text": "腭或咽部无扁桃体"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1971,7 +2010,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:02:15.451Z"
+        "seenAt": "2026-12-18T15:02:18.960Z"
       }
     ],
     "startQuestion": 1,
