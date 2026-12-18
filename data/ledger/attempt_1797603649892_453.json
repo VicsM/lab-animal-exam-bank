@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:27:33.479Z",
+  "exportedAt": "2026-12-18T14:27:42.425Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:27:31.836Z",
-    "lastSeenAt": "2026-12-18T14:27:31.840Z",
+    "lastActiveAt": "2026-12-18T14:27:40.617Z",
+    "lastSeenAt": "2026-12-18T14:27:40.620Z",
     "questions": [
       {
         "answer": [
@@ -1538,9 +1538,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 38,
+        "confidence": 0.97,
         "num": 42,
-        "type": "single",
-        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
         "options": [
           {
             "key": "A",
@@ -1559,6 +1562,41 @@
             "text": "不得同时进行大型和小型动物实验 \""
           }
         ],
+        "rawConfidence": 0.97,
+        "recordedAt": "2026-12-18T14:27:39.894Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
+        "support": {
+          "A": 0.02,
+          "B": 0.25,
+          "C": 0.97,
+          "D": 0.28
+        },
+        "type": "single"
+      },
+      {
+        "num": 43,
+        "type": "single",
+        "stem": "世界动物保护协会要求，实验动物室兽医应负责为实验动物提供全部____。",
+        "options": [
+          {
+            "key": "A",
+            "text": "防疫"
+          },
+          {
+            "key": "B",
+            "text": "治疗"
+          },
+          {
+            "key": "C",
+            "text": "福利"
+          },
+          {
+            "key": "D",
+            "text": "诊断"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1566,7 +1604,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:27:31.840Z"
+        "seenAt": "2026-12-18T14:27:40.620Z"
       }
     ],
     "startQuestion": 1,
