@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:55:51.030Z",
+  "exportedAt": "2026-12-18T14:56:04.193Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:55:49.359Z",
-    "lastSeenAt": "2026-12-18T14:55:49.366Z",
+    "lastActiveAt": "2026-12-18T14:56:02.333Z",
+    "lastSeenAt": "2026-12-18T14:56:02.339Z",
     "questions": [
       {
         "answer": [
@@ -1080,9 +1080,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 294,
+        "confidence": null,
         "num": 29,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1101,6 +1104,36 @@
             "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
           }
         ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:55:55.438Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 30,
+        "type": "single",
+        "stem": "具有极敏感的神经系统，头盖骨和脑的形状固定，用于脑室灌流研究药物作用的部位，它是神经生理研究的绝好实验动物，这个动物是 （ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1108,7 +1141,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:55:49.366Z"
+        "seenAt": "2026-12-18T14:56:02.339Z"
       }
     ],
     "startQuestion": 1,
