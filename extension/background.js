@@ -459,7 +459,7 @@ async function handle(message) {
 
 async function githubTokenValue() {
   const got = await chrome.storage.local.get(['githubToken']);
-  return String(got.githubToken || '').trim();
+  return String(got.githubToken || '' || '').trim();
 }
 function utf8B64(s) {
   const enc = new TextEncoder().encode(s); let bin = '';
