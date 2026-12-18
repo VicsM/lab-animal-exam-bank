@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:55:56.365Z",
+  "updatedAt": "2026-12-18T14:56:09.371Z",
   "questions": [
     {
       "id": "q001",
@@ -8514,6 +8514,38 @@
       "explanation": "小鼠通常有5对乳头，大鼠有6对乳头；其余关于双子宫、无宫外孕及睾丸下降的描述均符合小鼠特点。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:55:56.365Z"
+    },
+    {
+      "id": "q295",
+      "number": 295,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
+      "options": [
+        {
+          "key": "A",
+          "text": "休克样"
+        },
+        {
+          "key": "B",
+          "text": "发热"
+        },
+        {
+          "key": "C",
+          "text": "抽搐"
+        },
+        {
+          "key": "D",
+          "text": "惊厥"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 休克样",
+      "explanation": "家兔对射线较敏感，受照射后常出现特有的休克样反应，严重时可导致死亡。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:56:09.371Z"
     }
   ]
 }
