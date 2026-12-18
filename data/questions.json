@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:35:45.910Z",
+  "updatedAt": "2026-12-18T01:36:05.981Z",
   "questions": [
     {
       "id": "q001",
@@ -6764,6 +6764,38 @@
       "explanation": "实验动物剖检需检查脏器的位置、大小、色泽、附加物、质地及切面等，故以上都是。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:35:45.119Z"
+    },
+    {
+      "id": "q235",
+      "number": 235,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列病原体中对人和动物均有较强致病性、人畜共患的病原体是（）",
+      "options": [
+        {
+          "key": "A",
+          "text": "沙门氏菌"
+        },
+        {
+          "key": "B",
+          "text": "泰泽氏菌"
+        },
+        {
+          "key": "C",
+          "text": "鼠支原体"
+        },
+        {
+          "key": "D",
+          "text": "松鼠狼疮疹病毒"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 沙门氏菌",
+      "explanation": "沙门氏菌是人畜共患病原体，可感染人和多种动物并引起疾病；其余选项主要与实验动物或特定宿主相关。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:36:04.311Z"
     }
   ]
 }
