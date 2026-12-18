@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:10:39.599Z",
+  "exportedAt": "2026-12-18T15:10:44.204Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797605439420_945",
     "lastActiveAt": "2026-12-18T15:10:37.808Z",
-    "lastSeenAt": "2026-12-18T15:10:37.817Z",
+    "lastSeenAt": "2026-12-18T15:10:40.693Z",
     "questions": [
       {
         "answer": [
@@ -2928,9 +2928,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 218,
+        "confidence": 0.9,
         "num": 84,
-        "type": "judgment",
-        "stem": "人类对于动物的利用和动物福利是相互对立的两个方面。",
         "options": [
           {
             "key": "A",
@@ -2941,14 +2944,16 @@
             "text": "错误"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T15:10:37.817Z"
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T15:10:40.693Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "人类对于动物的利用和动物福利是相互对立的两个方面。",
+        "support": {
+          "A": 0.15,
+          "B": 0.9
+        },
+        "type": "judgment"
       }
     ],
     "startQuestion": 1,
