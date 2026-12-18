@@ -25,6 +25,7 @@
       deepseekModel: $('deepseekModel').value.trim() || DEF_DEEPSEEK_MODEL,
       openaiKey: $('openaiKey').value.trim(),
       openaiModel: $('openaiModel').value.trim() || DEF_OPENAI_MODEL,
+      githubToken: $('githubToken').value.trim(),
     };
   }
   function save(silent) {
@@ -53,15 +54,25 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    chrome.storage.local.get(['llmProvider','deepseekKey','deepseekModel','openaiKey','openaiModel']).then(function (s) {
+    chrome.storage.local.get(['llmProvider','deepseekKey','deepseekModel','openaiKey','openaiModel','githubToken']).then(function (s) {
       $('pOpenai').checked = s.llmProvider === 'openai'; $('pDeepseek').checked = s.llmProvider !== 'openai';
       $('deepseekKey').value = s.deepseekKey || ''; $('deepseekModel').value = (!s.deepseekModel || s.deepseekModel === 'deepseek-chat') ? DEF_DEEPSEEK_MODEL : s.deepseekModel;
       $('openaiKey').value = s.openaiKey || ''; $('openaiModel').value = (!s.openaiModel || s.openaiModel === 'gpt-4o-mini') ? DEF_OPENAI_MODEL : s.openaiModel;
+      $('githubToken').value = s.githubToken || '';
       syncProviderUI();
     });
     document.querySelectorAll('input[name=provider]').forEach(function (e) { e.addEventListener('change', function () { syncProviderUI(); save(true); }); });
     $('saveBtn').addEventListener('click', function () { save(false); });
     $('testDeepseek').addEventListener('click', function () { test('deepseek'); });
     $('testOpenai').addEventListener('click', function () { test('openai'); });
+    $('testGithub').addEventListener('click', function () {
+      const token = $('githubToken').value.trim();
+      if (!token) { setStatus('stGithub', '请先填写 GitHub 写入令牌', 'err'); return; }
+      setStatus('stGithub', '测试中…', '');
+      chrome.runtime.sendMessage({ type: 'examBankGithubTest', token: token }).then(function (r) {
+        if (r && r.ok) setStatus('stGithub', '连接成功 ✓ 用户：' + r.login + ' · 仓库可写：' + r.repo, 'ok');
+        else setStatus('stGithub', '测试失败：' + ((r && r.error) || '未知错误'), 'err');
+      }).catch(function (e) { setStatus('stGithub', '测试失败：' + String(e && e.message || e), 'err'); });
+    });
   });
 })();
