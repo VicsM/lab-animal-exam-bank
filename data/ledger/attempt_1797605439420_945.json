@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:18.849Z",
+  "exportedAt": "2026-12-18T14:51:23.371Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:17.153Z",
-    "lastSeenAt": "2026-12-18T14:51:17.159Z",
+    "lastActiveAt": "2026-12-18T14:51:21.719Z",
+    "lastSeenAt": "2026-12-18T14:51:21.724Z",
     "questions": [
       {
         "answer": [
@@ -244,9 +244,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 267,
+        "confidence": 0.98,
         "num": 7,
-        "type": "single",
-        "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
         "options": [
           {
             "key": "A",
@@ -265,6 +268,41 @@
             "text": "转基因"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:51:20.990Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.15,
+          "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "num": 8,
+        "type": "single",
+        "stem": "封闭群动物是指以非近亲交配方式进行繁殖，在不从外部引入新个体的条件下，连续繁殖 （ ） 的群体",
+        "options": [
+          {
+            "key": "A",
+            "text": "4代"
+          },
+          {
+            "key": "B",
+            "text": "5代"
+          },
+          {
+            "key": "C",
+            "text": "4代以上"
+          },
+          {
+            "key": "D",
+            "text": "5代以上"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -272,7 +310,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:17.159Z"
+        "seenAt": "2026-12-18T14:51:21.724Z"
       }
     ],
     "startQuestion": 1,
