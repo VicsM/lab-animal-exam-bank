@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:28:46.614Z",
+  "exportedAt": "2026-12-18T14:28:52.966Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:28:44.460Z",
-    "lastSeenAt": "2026-12-18T14:28:44.464Z",
+    "lastActiveAt": "2026-12-18T14:28:50.962Z",
+    "lastSeenAt": "2026-12-18T14:28:50.969Z",
     "questions": [
       {
         "answer": [
@@ -1687,9 +1687,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 45,
+        "confidence": 0.76,
         "num": 46,
-        "type": "multiple",
-        "stem": "1995年，广东省率先在制度上对 （ ）实行实验动物一票否决。",
         "options": [
           {
             "key": "A",
@@ -1708,6 +1713,41 @@
             "text": "成果评奖"
           }
         ],
+        "rawConfidence": 0.76,
+        "recordedAt": "2026-12-18T14:28:50.243Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "1995年，广东省率先在制度上对 （ ）实行实验动物一票否决。",
+        "support": {
+          "A": 0.78,
+          "B": 0.76,
+          "C": 0.12,
+          "D": 0.9
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 47,
+        "type": "multiple",
+        "stem": "遗传修饰动物包括( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "转基因动物"
+          },
+          {
+            "key": "B",
+            "text": "基因定位突变动物"
+          },
+          {
+            "key": "C",
+            "text": "诱变突变动物"
+          },
+          {
+            "key": "D",
+            "text": "克隆动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1715,7 +1755,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:28:44.464Z"
+        "seenAt": "2026-12-18T14:28:50.969Z"
       }
     ],
     "startQuestion": 1,
