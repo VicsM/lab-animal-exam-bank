@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:01.243Z",
+  "exportedAt": "2026-12-18T14:51:04.804Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:50:59.595Z",
-    "lastSeenAt": "2026-12-18T14:50:59.601Z",
+    "lastActiveAt": "2026-12-18T14:51:03.142Z",
+    "lastSeenAt": "2026-12-18T14:51:03.148Z",
     "questions": [
       {
         "answer": [
@@ -92,9 +92,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 247,
+        "confidence": 0.98,
         "num": 3,
-        "type": "single",
-        "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
         "options": [
           {
             "key": "A",
@@ -113,6 +116,41 @@
             "text": "实验动物许可证管理办法"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:51:02.422Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
+        "support": {
+          "A": 0.98,
+          "B": 0.15,
+          "C": 0.1,
+          "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "num": 4,
+        "type": "single",
+        "stem": "“普通级大鼠、小鼠”的等级已经被实验动物国家标准2001年修订版所 ( )",
+        "options": [
+          {
+            "key": "A",
+            "text": "保留"
+          },
+          {
+            "key": "B",
+            "text": "取消"
+          },
+          {
+            "key": "C",
+            "text": "限制"
+          },
+          {
+            "key": "D",
+            "text": "肯定"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -120,7 +158,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:50:59.601Z"
+        "seenAt": "2026-12-18T14:51:03.148Z"
       }
     ],
     "startQuestion": 1,
