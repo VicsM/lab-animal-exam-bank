@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:14.714Z",
+  "exportedAt": "2026-12-18T15:03:19.792Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:13.003Z",
-    "lastSeenAt": "2026-12-18T15:03:13.013Z",
+    "lastActiveAt": "2026-12-18T15:03:18.128Z",
+    "lastSeenAt": "2026-12-18T15:03:18.136Z",
     "questions": [
       {
         "answer": [
@@ -2097,9 +2097,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 130,
+        "confidence": 0.95,
         "num": 56,
-        "type": "multiple",
-        "stem": "诱发性疾病动物模型的致病因素有（ ） 性致病因素。",
         "options": [
           {
             "key": "A",
@@ -2118,6 +2123,41 @@
             "text": "遗传"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T15:03:17.399Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "诱发性疾病动物模型的致病因素有（ ） 性致病因素。",
+        "support": {
+          "A": 0.95,
+          "B": 0.95,
+          "C": 0.95,
+          "D": 0.15
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 57,
+        "type": "multiple",
+        "stem": "实验猴安乐死时应该尽量 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "减少痛苦"
+          },
+          {
+            "key": "B",
+            "text": "避免惊恐"
+          },
+          {
+            "key": "C",
+            "text": "避免挣扎"
+          },
+          {
+            "key": "D",
+            "text": "缩短致死时间"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2125,7 +2165,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:13.013Z"
+        "seenAt": "2026-12-18T15:03:18.136Z"
       }
     ],
     "startQuestion": 1,
