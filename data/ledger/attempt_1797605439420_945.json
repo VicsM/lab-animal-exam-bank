@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:02:54.443Z",
+  "exportedAt": "2026-12-18T15:03:00.500Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:02:18.951Z",
-    "lastSeenAt": "2026-12-18T15:02:51.660Z",
+    "lastActiveAt": "2026-12-18T15:02:59.130Z",
+    "lastSeenAt": "2026-12-18T15:02:59.142Z",
     "questions": [
       {
         "answer": [
@@ -1982,9 +1982,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 301,
+        "confidence": null,
         "num": 53,
-        "type": "multiple",
-        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2003,18 +2008,44 @@
             "text": "腭或咽部无扁桃体"
           }
         ],
-        "answer": [
-          "A",
-          "C",
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T15:02:51.660Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
+        "num": 54,
+        "type": "multiple",
+        "stem": "使用大鼠可以进行（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "衰老的生理变化的研究"
+          },
+          {
+            "key": "B",
+            "text": "成活率与年龄相关曲线的关系研究"
+          },
+          {
+            "key": "C",
+            "text": "胶原老化、器官老化、饮食方式与寿命的关系等方面的研究"
+          },
+          {
+            "key": "D",
+            "text": "冬眠、呕吐等机理的研究"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T15:02:51.660Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:02:59.142Z"
       }
     ],
     "startQuestion": 1,
