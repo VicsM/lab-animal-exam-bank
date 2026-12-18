@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:38:08.986Z",
+  "updatedAt": "2026-12-18T14:52:35.071Z",
   "questions": [
     {
       "id": "q001",
@@ -8450,6 +8450,38 @@
       "explanation": "动物麻醉可消除手术疼痛、便于操作、保证动物及手术安全，并为手术创造良好条件，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:38:08.986Z"
+    },
+    {
+      "id": "q293",
+      "number": 293,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "家兔对 （ ） 敏感，照射后常发生特有的休克样反应或死亡。",
+      "options": [
+        {
+          "key": "A",
+          "text": "光照"
+        },
+        {
+          "key": "B",
+          "text": "紫外线"
+        },
+        {
+          "key": "C",
+          "text": "射线"
+        },
+        {
+          "key": "D",
+          "text": "以上都不是"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 射线",
+      "explanation": "家兔对射线较敏感，照射后可出现特有的休克样反应，甚至死亡。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:52:35.071Z"
     }
   ]
 }
