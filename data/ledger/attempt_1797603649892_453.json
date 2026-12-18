@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:38:02.247Z",
+  "exportedAt": "2026-12-18T14:38:07.306Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:37:56.133Z",
-    "lastSeenAt": "2026-12-18T14:37:59.008Z",
+    "lastActiveAt": "2026-12-18T14:38:05.644Z",
+    "lastSeenAt": "2026-12-18T14:38:05.649Z",
     "questions": [
       {
         "answer": [
@@ -2785,9 +2785,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 291,
+        "confidence": null,
         "num": 80,
-        "type": "judgment",
-        "stem": "NCG/NSG/NOG小鼠属于只有T淋巴细胞和B淋巴细胞免疫缺陷的动物模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2798,16 +2801,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "B"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:37:59.008Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "NCG/NSG/NOG小鼠属于只有T淋巴细胞和B淋巴细胞免疫缺陷的动物模型。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 81,
+        "type": "judgment",
+        "stem": "动物麻醉的目的是消除手术疼痛，便于操作，保证安全，为手术创造良好条件。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:37:59.008Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:38:05.649Z"
       }
     ],
     "startQuestion": 1,
