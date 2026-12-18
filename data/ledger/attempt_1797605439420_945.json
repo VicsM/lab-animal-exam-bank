@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:40.356Z",
+  "exportedAt": "2026-12-18T15:03:44.894Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:38.576Z",
-    "lastSeenAt": "2026-12-18T15:03:38.585Z",
+    "lastActiveAt": "2026-12-18T15:03:42.551Z",
+    "lastSeenAt": "2026-12-18T15:03:42.560Z",
     "questions": [
       {
         "answer": [
@@ -2258,9 +2258,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 60,
+        "confidence": 0.75,
         "num": 60,
-        "type": "multiple",
-        "stem": "麻醉犬完成手术后应采取的措施包括____。",
         "options": [
           {
             "key": "A",
@@ -2279,6 +2285,33 @@
             "text": "犬苏醒后若无法进食，可经口饲或静注生理盐水或葡萄糖溶液"
           }
         ],
+        "rawConfidence": 0.75,
+        "recordedAt": "2026-12-18T15:03:41.817Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "麻醉犬完成手术后应采取的措施包括____。",
+        "support": {
+          "A": 0.9,
+          "B": 0.9,
+          "C": 0.95,
+          "D": 0.75
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 61,
+        "type": "judgment",
+        "stem": "为开发新品种而捕捉的野生动物，必须在当地进行隔离检疫，并取得动物部门出具的证明。野生动物运抵实验动物处所，需经再次检疫，方可进入实验动物饲育室。",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2286,7 +2319,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:38.585Z"
+        "seenAt": "2026-12-18T15:03:42.560Z"
       }
     ],
     "startQuestion": 1,
