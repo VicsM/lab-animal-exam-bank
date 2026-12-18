@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:37.511Z",
+  "exportedAt": "2026-12-18T15:01:41.858Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:35.194Z",
-    "lastSeenAt": "2026-12-18T15:01:35.201Z",
+    "lastActiveAt": "2026-12-18T15:01:39.917Z",
+    "lastSeenAt": "2026-12-18T15:01:39.924Z",
     "questions": [
       {
         "answer": [
@@ -1743,9 +1743,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "D"
+        ],
+        "bankNumber": 238,
+        "confidence": 0.95,
         "num": 47,
-        "type": "multiple",
-        "stem": "根据命名原则，下列小鼠中属于近交系的是 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -1764,6 +1768,41 @@
             "text": "DBA/Ha"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T15:01:39.182Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "根据命名原则，下列小鼠中属于近交系的是 ( ) 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.03,
+          "C": 0.05,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 48,
+        "type": "multiple",
+        "stem": "近交系动物的特点是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "至少连续20代的全同胞兄妹交配或亲子交配培育"
+          },
+          {
+            "key": "B",
+            "text": "品系内所有个体都可追溯到起源于第20代或以后代数的l对共同祖先"
+          },
+          {
+            "key": "C",
+            "text": "兄妹交配情况下，从第4代以后，每代近交系数上升15%"
+          },
+          {
+            "key": "D",
+            "text": "群体内每个位点只有1种基因型，而不会存在其他等位基因"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1771,7 +1810,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:35.201Z"
+        "seenAt": "2026-12-18T15:01:39.924Z"
       }
     ],
     "startQuestion": 1,
