@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:29:49.424Z",
+  "exportedAt": "2026-12-18T14:29:53.805Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:29:47.628Z",
-    "lastSeenAt": "2026-12-18T14:29:47.632Z",
+    "lastActiveAt": "2026-12-18T14:29:52.160Z",
+    "lastSeenAt": "2026-12-18T14:29:52.165Z",
     "questions": [
       {
         "answer": [
@@ -1840,9 +1840,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 171,
+        "confidence": 0.72,
         "num": 50,
-        "type": "multiple",
-        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
         "options": [
           {
             "key": "A",
@@ -1861,6 +1867,41 @@
             "text": "龋齿"
           }
         ],
+        "rawConfidence": 0.72,
+        "recordedAt": "2026-12-18T14:29:51.436Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
+        "support": {
+          "A": 0.82,
+          "B": 0.74,
+          "C": 0.72,
+          "D": 0.86
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 51,
+        "type": "multiple",
+        "stem": "下列对大鼠描述正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "大鼠无胆囊，胆管直接与十二指肠相通"
+          },
+          {
+            "key": "B",
+            "text": "胰腺与脂肪组织没区别"
+          },
+          {
+            "key": "C",
+            "text": "大鼠有左肺和右肺，左肺单叶，右肺分为4叶"
+          },
+          {
+            "key": "D",
+            "text": "心脏有4个腔，即左心房、左心室、右心房和右心室"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1868,7 +1909,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:29:47.632Z"
+        "seenAt": "2026-12-18T14:29:52.165Z"
       }
     ],
     "startQuestion": 1,
