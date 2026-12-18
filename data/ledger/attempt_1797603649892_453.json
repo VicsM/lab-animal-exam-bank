@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:30:36.835Z",
+  "exportedAt": "2026-12-18T14:30:41.153Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:30:34.785Z",
-    "lastSeenAt": "2026-12-18T14:30:34.789Z",
+    "lastActiveAt": "2026-12-18T14:30:39.543Z",
+    "lastSeenAt": "2026-12-18T14:30:39.547Z",
     "questions": [
       {
         "answer": [
@@ -2076,9 +2076,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 56,
+        "confidence": 0.78,
         "num": 56,
-        "type": "multiple",
-        "stem": "发性疾病动物模型的化学性致病因素有（ ） 。",
         "options": [
           {
             "key": "A",
@@ -2097,6 +2102,41 @@
             "text": "重金属"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T14:30:38.824Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "发性疾病动物模型的化学性致病因素有（ ） 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.95,
+          "C": 0.78,
+          "D": 0.78
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 57,
+        "type": "multiple",
+        "stem": "实验动物常用的给药方法有 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "灌胃"
+          },
+          {
+            "key": "B",
+            "text": "静脉注射"
+          },
+          {
+            "key": "C",
+            "text": "腹腔注射"
+          },
+          {
+            "key": "D",
+            "text": "滴鼻"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2104,7 +2144,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:30:34.789Z"
+        "seenAt": "2026-12-18T14:30:39.547Z"
       }
     ],
     "startQuestion": 1,
