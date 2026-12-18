@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:20:52.220Z",
+  "exportedAt": "2026-12-18T14:20:56.864Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,15 +12,15 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:20:49.894Z",
-    "lastSeenAt": "2026-12-18T14:20:50.973Z",
+    "lastActiveAt": "2026-12-18T14:20:55.189Z",
+    "lastSeenAt": "2026-12-18T14:20:55.191Z",
     "questions": [
       {
         "answer": [
           "A"
         ],
         "bankNumber": 2,
-        "confidence": 0.92,
+        "confidence": 0.95,
         "num": 1,
         "options": [
           {
@@ -40,18 +40,49 @@
             "text": "供应"
           }
         ],
-        "rawConfidence": 0.92,
-        "recordedAt": "2026-12-18T14:20:50.973Z",
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:20:54.470Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "实验动物饲养管理是研究实验动物的( ) 和生产管理，并使管理标准化和规范化。",
         "support": {
-          "A": 0.92,
+          "A": 0.95,
           "B": 0.05,
           "C": 0.1,
-          "D": 0.15
+          "D": 0.2
         },
         "type": "single"
+      },
+      {
+        "num": 2,
+        "type": "single",
+        "stem": "实验动物质量控制是指 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "控制实验动物携带的微生物"
+          },
+          {
+            "key": "B",
+            "text": "控制其遗传组成"
+          },
+          {
+            "key": "C",
+            "text": "控制其营养和环境"
+          },
+          {
+            "key": "D",
+            "text": "包括ABC"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:20:55.191Z"
       }
     ],
     "startQuestion": 1,
