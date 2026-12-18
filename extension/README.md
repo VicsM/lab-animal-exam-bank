@@ -1,4 +1,4 @@
-# 实验动物学题库 · 考试页浮窗（发布版 v0.4.1）
+# 实验动物学题库 · 考试页浮窗（发布版 v0.4.2）
 
 Edge / Chrome 扩展：在 `lac1.jnu.edu.cn` 考试页（及 GitHub Pages 演示页）悬浮显示题目、自动作答、展示三级判断依据。
 
@@ -13,8 +13,10 @@ Edge / Chrome 扩展：在 `lac1.jnu.edu.cn` 考试页（及 GitHub Pages 演示
 
 本版不再依赖本机 DSH / 127.0.0.1 的 host 服务。模型调用使用**你自己的 API Key**：
 
-- DeepSeek：`https://api.deepseek.com/chat/completions`，默认模型 `deepseek-chat`
-- OpenAI / GPT：`https://api.openai.com/v1/chat/completions`，默认模型 `gpt-4o-mini`
+- DeepSeek：`https://api.deepseek.com/chat/completions`，默认模型 `deepseek-flash`（DeepSeek-V4.1-Flash）
+- OpenAI / GPT：`https://api.openai.com/v1/chat/completions`，默认模型 `gpt-6.3-astra`（GPT-6.3 Astra）
+
+设置页的模型厂商单选会决定下方显示哪一家：选 DeepSeek 只显示 DeepSeek 配置，选 OpenAI / GPT 只显示 OpenAI 配置，提示文字也会随之变化。
 
 在设置页填入 Key → 点对应厂商的「测试连接」→ 成功后再点「保存设置」。
 Key 只保存在本机 `chrome.storage.local`，不会上传到其他服务器；答题时只把当前题目文本发给所选模型厂商。
@@ -40,7 +42,7 @@ Key 只保存在本机 `chrome.storage.local`，不会上传到其他服务器�
 
 ## 文件
 
-- `manifest.json` — v0.4.1（含 API 设置页、存储权限、GitHub/CDN/模型域名权限）
+- `manifest.json` — v0.4.2（含 API 设置页、存储权限、GitHub/CDN/模型域名权限）
 - `options.html` / `options.js` — DeepSeek & OpenAI Key 设置、测试连接、保存
 - `background.js` — GitHub 数据加载、模型直调、独立复核、三级依据、本机成绩存储
 - `core.js` / `evidence.js` — 题干/选项匹配、相似题、证据、支持度逻辑
