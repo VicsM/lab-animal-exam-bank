@@ -2,14 +2,14 @@
   "manifest_version": 3,
   "name": "实验动物学题库（考试页浮窗）",
   "short_name": "实验动物学题库",
-  "version": "0.3.7",
-  "description": "实验动物学题库（离线版 v0.3.7）：内置 224 题和课程文本；自动答题开关、重新识别并出答案、重做、手动选择题型；自动读题、三级依据、写回题库。",
+  "version": "0.4.0",
+  "description": "实验动物学题库发布版：题库与课程文本从 GitHub 源头加载；支持自备 DeepSeek / OpenAI API Key，自动答题、三级依据与独立复核。",
   "host_permissions": [
     "https://lac1.jnu.edu.cn/*",
-    "http://127.0.0.1:3080/*",
-    "http://localhost:3080/*",
-    "http://127.0.0.1:8766/*",
-    "http://localhost:8766/*",
+    "https://cdn.jsdelivr.net/*",
+    "https://api.github.com/*",
+    "https://api.deepseek.com/*",
+    "https://api.openai.com/*",
     "https://www.so.com/*",
     "https://vicsm.github.io/*"
   ],
@@ -30,5 +30,16 @@
       ],
       "run_at": "document_idle"
     }
-  ]
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "实验动物学题库 — API 设置",
+    "default_popup": "options.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
 }
