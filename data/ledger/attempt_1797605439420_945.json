@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:27.142Z",
+  "exportedAt": "2026-12-18T14:51:31.237Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:25.485Z",
-    "lastSeenAt": "2026-12-18T14:51:25.492Z",
+    "lastActiveAt": "2026-12-18T14:51:29.098Z",
+    "lastSeenAt": "2026-12-18T14:51:29.104Z",
     "questions": [
       {
         "answer": [
@@ -320,9 +320,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 189,
+        "confidence": 0.98,
         "num": 9,
-        "type": "single",
-        "stem": "近交系的一个分支与另一个分支分开繁殖超过100代，并发现它与其它分支之间存在遗传差异，这个分支称之为 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -341,6 +344,41 @@
             "text": "重组近交系"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:51:28.375Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "近交系的一个分支与另一个分支分开繁殖超过100代，并发现它与其它分支之间存在遗传差异，这个分支称之为 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.98,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 10,
+        "type": "single",
+        "stem": "一种会引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是",
+        "options": [
+          {
+            "key": "A",
+            "text": "噪音"
+          },
+          {
+            "key": "B",
+            "text": "温度"
+          },
+          {
+            "key": "C",
+            "text": "湿度"
+          },
+          {
+            "key": "D",
+            "text": "光照"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -348,7 +386,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:25.492Z"
+        "seenAt": "2026-12-18T14:51:29.104Z"
       }
     ],
     "startQuestion": 1,
