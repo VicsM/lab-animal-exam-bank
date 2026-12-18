@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:39:26.699Z",
+  "updatedAt": "2026-12-18T01:40:42.978Z",
   "questions": [
     {
       "id": "q001",
@@ -6997,6 +6997,30 @@ const BANK = {
       "explanation": "异种移植可传播跨物种病原体，并引发宿主抗移植物反应及急性免疫排斥；移植物抗宿主反应主要见于造血细胞等移植，不是异种实体器官移植的典型风险。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:39:25.331Z"
+    },
+    {
+      "id": "q242",
+      "number": 242,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "按照国家哺乳类实验动物的遗传质量控制标准，杂交群动物的命名以雌性亲代名称在前，雄性亲代名称居后，两者之间以大写英文字母“X”相连表示杂交。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "符合哺乳类实验动物遗传质量控制标准中杂交群命名规则，雌性亲代在前，雄性亲代在后，以大写X相连。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:40:41.918Z"
     }
   ]
 };
