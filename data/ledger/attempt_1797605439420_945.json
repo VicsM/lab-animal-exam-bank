@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:10:17.280Z",
+  "exportedAt": "2026-12-18T15:10:21.318Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:10:14.455Z",
-    "lastSeenAt": "2026-12-18T15:10:14.465Z",
+    "lastActiveAt": "2026-12-18T15:10:17.833Z",
+    "lastSeenAt": "2026-12-18T15:10:20.763Z",
     "questions": [
       {
         "answer": [
@@ -2788,9 +2788,11 @@
         "type": "judgment"
       },
       {
-        "answer": [],
-        "bankNumber": null,
-        "confidence": null,
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 185,
+        "confidence": 0.78,
         "num": 79,
         "options": [
           {
@@ -2802,12 +2804,43 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": null,
-        "seenAt": "2026-12-18T15:10:14.465Z",
-        "selectedOk": false,
-        "source": "",
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T15:10:17.100Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "家兔眼球大，便于手术和观察，可以制作角膜瘢痕模型、眼球前房内组织移植模型。（ ）",
-        "support": null,
+        "support": {
+          "A": 0.78,
+          "B": 0.12
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 217,
+        "confidence": 0.96,
+        "num": 80,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T15:10:20.763Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "裸小鼠属于T淋巴细胞功能缺陷的动物模型。（ ）",
+        "support": {
+          "A": 0.96,
+          "B": 0.04
+        },
         "type": "judgment"
       }
     ],
