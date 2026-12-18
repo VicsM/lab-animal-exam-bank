@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:37:34.293Z",
+  "updatedAt": "2026-12-18T01:38:00.366Z",
   "questions": [
     {
       "id": "q001",
@@ -6893,6 +6893,41 @@
       "explanation": "C3H和DBA/Ha均为近交系；B6D2F1为杂交一代，N:NIH为NIH随机交配群。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:37:32.717Z"
+    },
+    {
+      "id": "q239",
+      "number": 239,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "家兔可用于（ ） 等实验。",
+      "options": [
+        {
+          "key": "A",
+          "text": "发热试验"
+        },
+        {
+          "key": "B",
+          "text": "热原实验"
+        },
+        {
+          "key": "C",
+          "text": "皮肤刺激试验"
+        },
+        {
+          "key": "D",
+          "text": "急性实验"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 发热试验；B. 热原实验；C. 皮肤刺激试验；D. 急性实验",
+      "explanation": "家兔体温稳定、皮肤敏感且易操作，常用于发热试验、热原检查、皮肤刺激试验及急性动物实验。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:37:59.578Z"
     }
   ]
 }
