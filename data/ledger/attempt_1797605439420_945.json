@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:31.237Z",
+  "exportedAt": "2026-12-18T14:51:34.806Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:29.098Z",
-    "lastSeenAt": "2026-12-18T14:51:29.104Z",
+    "lastActiveAt": "2026-12-18T14:51:32.848Z",
+    "lastSeenAt": "2026-12-18T14:51:32.854Z",
     "questions": [
       {
         "answer": [
@@ -358,9 +358,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 88,
+        "confidence": 1,
         "num": 10,
-        "type": "single",
-        "stem": "一种会引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是",
         "options": [
           {
             "key": "A",
@@ -379,6 +382,41 @@
             "text": "光照"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-18T14:51:32.114Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种会引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是",
+        "support": {
+          "A": 0.05,
+          "B": 1,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 11,
+        "type": "single",
+        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "突变系"
+          },
+          {
+            "key": "B",
+            "text": "亚系"
+          },
+          {
+            "key": "C",
+            "text": "直系"
+          },
+          {
+            "key": "D",
+            "text": "重组"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -386,7 +424,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:29.104Z"
+        "seenAt": "2026-12-18T14:51:32.854Z"
       }
     ],
     "startQuestion": 1,
