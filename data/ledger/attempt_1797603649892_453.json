@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:34:11.718Z",
+  "exportedAt": "2026-12-18T14:34:17.319Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:34:05.592Z",
-    "lastSeenAt": "2026-12-18T14:34:09.136Z",
+    "lastActiveAt": "2026-12-18T14:34:15.673Z",
+    "lastSeenAt": "2026-12-18T14:34:15.677Z",
     "questions": [
       {
         "answer": [
@@ -2623,9 +2623,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 288,
+        "confidence": null,
         "num": 74,
-        "type": "judgment",
-        "stem": "雌地鼠妊娠期为14 -17 d，是妊娠期最短的哺乳类实验动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2636,16 +2639,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:34:09.136Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "雌地鼠妊娠期为14 -17 d，是妊娠期最短的哺乳类实验动物。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 75,
+        "type": "judgment",
+        "stem": "雌性豚鼠具有无孔的阴道闭合膜，发情时张开，非发情期闭合。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:34:09.136Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:34:15.677Z"
       }
     ],
     "startQuestion": 1,
