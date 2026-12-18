@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:20:56.864Z",
+  "exportedAt": "2026-12-18T14:21:01.040Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:20:55.189Z",
-    "lastSeenAt": "2026-12-18T14:20:55.191Z",
+    "lastActiveAt": "2026-12-18T14:20:59.385Z",
+    "lastSeenAt": "2026-12-18T14:20:59.387Z",
     "questions": [
       {
         "answer": [
@@ -54,9 +54,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 4,
+        "confidence": 0.98,
         "num": 2,
-        "type": "single",
-        "stem": "实验动物质量控制是指 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -75,6 +78,41 @@
             "text": "包括ABC"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:20:58.669Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物质量控制是指 （ ） 。",
+        "support": {
+          "A": 0.45,
+          "B": 0.45,
+          "C": 0.45,
+          "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "num": 3,
+        "type": "single",
+        "stem": "鉴别性成熟前小鼠性别的办法是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "观察肛门与生殖孔间的距离，雄性的大"
+          },
+          {
+            "key": "B",
+            "text": "观察肛门与生殖孔间的距离，雌性的大"
+          },
+          {
+            "key": "C",
+            "text": "观察乳头，雌性乳头明显"
+          },
+          {
+            "key": "D",
+            "text": "观察睾丸，雄性有睾丸"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -82,7 +120,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:20:55.191Z"
+        "seenAt": "2026-12-18T14:20:59.387Z"
       }
     ],
     "startQuestion": 1,
