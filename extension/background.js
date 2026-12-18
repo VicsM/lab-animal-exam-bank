@@ -181,9 +181,9 @@ async function getLLMConfig() {
   if (!key && provider === 'deepseek' && String(s.openaiKey || '').trim()) provider = 'openai';
   if (!key && provider === 'openai' && String(s.deepseekKey || '').trim()) provider = 'deepseek';
   if (provider === 'openai') {
-    return { provider: 'openai', key: String(s.openaiKey || '').trim(), model: String(s.openaiModel || 'gpt-4o-mini').trim() || 'gpt-4o-mini', endpoint: 'https://api.openai.com/v1/chat/completions' };
+    return { provider: 'openai', key: String(s.openaiKey || '').trim(), model: (!s.openaiModel || s.openaiModel === 'gpt-4o-mini') ? 'gpt-6.3-astra' : String(s.openaiModel).trim(), endpoint: 'https://api.openai.com/v1/chat/completions' };
   }
-  return { provider: 'deepseek', key: String(s.deepseekKey || '').trim(), model: String(s.deepseekModel || 'deepseek-chat').trim() || 'deepseek-chat', endpoint: 'https://api.deepseek.com/chat/completions' };
+  return { provider: 'deepseek', key: String(s.deepseekKey || '').trim(), model: (!s.deepseekModel || s.deepseekModel === 'deepseek-chat') ? 'deepseek-flash' : String(s.deepseekModel).trim(), endpoint: 'https://api.deepseek.com/chat/completions' };
 }
 
 async function callChat(prompt, opts) {
@@ -236,7 +236,7 @@ async function testLLMProvider(msg) {
   const key = String(msg.key || '').trim();
   if (!key) return { ok: false, error: '请输入 API Key' };
   let model = String(msg.model || '').trim();
-  if (!model) model = provider === 'openai' ? 'gpt-4o-mini' : 'deepseek-chat';
+  if (!model) model = provider === 'openai' ? 'gpt-6.3-astra' : 'deepseek-flash';
   const cfg = provider === 'openai'
     ? { provider: 'openai', key, model, endpoint: 'https://api.openai.com/v1/chat/completions' }
     : { provider: 'deepseek', key, model, endpoint: 'https://api.deepseek.com/chat/completions' };
