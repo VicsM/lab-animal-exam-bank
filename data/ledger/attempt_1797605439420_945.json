@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:56:08.058Z",
+  "exportedAt": "2026-12-18T14:56:11.762Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797605439420_945",
     "lastActiveAt": "2026-12-18T14:56:05.862Z",
-    "lastSeenAt": "2026-12-18T14:56:05.869Z",
+    "lastSeenAt": "2026-12-18T14:56:08.923Z",
     "questions": [
       {
         "answer": [
@@ -1172,14 +1172,16 @@
             "text": "惊厥"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "A"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T14:56:05.869Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-18T14:56:08.923Z"
       }
     ],
     "startQuestion": 1,
