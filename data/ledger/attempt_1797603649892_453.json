@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:25:11.122Z",
+  "exportedAt": "2026-12-18T14:25:16.071Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:25:09.024Z",
-    "lastSeenAt": "2026-12-18T14:25:09.028Z",
+    "lastActiveAt": "2026-12-18T14:25:14.396Z",
+    "lastSeenAt": "2026-12-18T14:25:14.400Z",
     "questions": [
       {
         "answer": [
@@ -1287,9 +1287,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 112,
+        "confidence": 0.93,
         "num": 35,
-        "type": "single",
-        "stem": "小鼠灌胃容量通常为 （ ） mL。",
         "options": [
           {
             "key": "A",
@@ -1308,6 +1311,41 @@
             "text": "2.1-2.5"
           }
         ],
+        "rawConfidence": 0.93,
+        "recordedAt": "2026-12-18T14:25:13.676Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "小鼠灌胃容量通常为 （ ） mL。",
+        "support": {
+          "A": 0.93,
+          "B": 0.12,
+          "C": 0.08,
+          "D": 0.04
+        },
+        "type": "single"
+      },
+      {
+        "num": 36,
+        "type": "single",
+        "stem": "环境温度对动物生殖机能影响的表述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "温度过高，常导致哺乳类实验动物性周期推迟"
+          },
+          {
+            "key": "B",
+            "text": "温度过高，雄性动物睾丸萎缩，产生精子能力下降"
+          },
+          {
+            "key": "C",
+            "text": "温度过高，雌性动物性周期紊乱，泌乳能力下降，妊娠率降低"
+          },
+          {
+            "key": "D",
+            "text": "高温可使胎儿的出生体重下降，离乳率和成活率降低"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1315,7 +1353,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:25:09.028Z"
+        "seenAt": "2026-12-18T14:25:14.400Z"
       }
     ],
     "startQuestion": 1,
