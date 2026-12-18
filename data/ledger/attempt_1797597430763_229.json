@@ -1,0 +1,3058 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-18T13:26:30.348Z",
+  "note": "attempt 1 examId 84, 84 questions with exam num -> GitHub bankNumber; only q11 has answer/support, others confidence are placeholder calibrated from score 91",
+  "attempt": {
+    "attempt": 1,
+    "confidenceMean": 0.7519880952380961,
+    "durationText": "95分56秒",
+    "events": [
+      {
+        "at": "2026-12-18T12:37:10.763Z",
+        "type": "start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797597430763_229",
+    "lastActiveAt": "2026-12-18T12:41:07.927Z",
+    "lastSeenAt": "2026-12-18T12:41:07.936Z",
+    "questions": [
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 1,
+        "options": [
+          {
+            "key": "A",
+            "text": "动物实验"
+          },
+          {
+            "key": "B",
+            "text": "动物"
+          },
+          {
+            "key": "C",
+            "text": "实验动物"
+          },
+          {
+            "key": "D",
+            "text": "实验用动物"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:11.192Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物学是以（ ） 为主要研究对象，并将培育的实验动物应用于生命科学等研究的一门综合性学科。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 1,
+        "bankNumbers": [
+          1
+        ],
+        "bankIds": [
+          "q001"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 2,
+        "options": [
+          {
+            "key": "A",
+            "text": "繁育"
+          },
+          {
+            "key": "B",
+            "text": "刺激"
+          },
+          {
+            "key": "C",
+            "text": "试验"
+          },
+          {
+            "key": "D",
+            "text": "供应"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:10.470Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物饲养管理是研究实验动物的( ) 和生产管理，并使管理标准化和规范化。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 2,
+        "bankNumbers": [
+          2
+        ],
+        "bankIds": [
+          "q002"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 3,
+        "options": [
+          {
+            "key": "A",
+            "text": "保留"
+          },
+          {
+            "key": "B",
+            "text": "取消"
+          },
+          {
+            "key": "C",
+            "text": "限制"
+          },
+          {
+            "key": "D",
+            "text": "肯定"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:09.784Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "“普通级大鼠、小鼠”的等级已经被实验动物国家标准2001年修订版所 ( )",
+        "support": null,
+        "type": "single",
+        "bankNumber": 154,
+        "bankNumbers": [
+          154
+        ],
+        "bankIds": [
+          "q154"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 4,
+        "options": [
+          {
+            "key": "A",
+            "text": "实验动物管理条例"
+          },
+          {
+            "key": "B",
+            "text": "实验动物管理办法"
+          },
+          {
+            "key": "C",
+            "text": "实验动物质量管理办法"
+          },
+          {
+            "key": "D",
+            "text": "实验动物许可证管理办法"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:09.097Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 247,
+        "bankNumbers": [
+          247
+        ],
+        "bankIds": [
+          "q247"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 5,
+        "options": [
+          {
+            "key": "A",
+            "text": "可以最多同时进行同一个课题项目中的同一级别的两种动物实验"
+          },
+          {
+            "key": "B",
+            "text": "可以同时进行多种动物实验"
+          },
+          {
+            "key": "C",
+            "text": "不得同时进行不同品种、不同等级或者互有干扰的动物实验环境"
+          },
+          {
+            "key": "D",
+            "text": "不得同时进行大型和小型动物实验"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:08.425Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 38,
+        "bankNumbers": [
+          38
+        ],
+        "bankIds": [
+          "q038"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 6,
+        "options": [
+          {
+            "key": "A",
+            "text": "走廊"
+          },
+          {
+            "key": "B",
+            "text": "传递窗"
+          },
+          {
+            "key": "C",
+            "text": "风淋室"
+          },
+          {
+            "key": "D",
+            "text": "双门高压灭菌器"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:07.734Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "动物进入屏障环境设施须经( ) 途径传入。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 248,
+        "bankNumbers": [
+          248
+        ],
+        "bankIds": [
+          "q248"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 7,
+        "options": [
+          {
+            "key": "A",
+            "text": "亚系"
+          },
+          {
+            "key": "B",
+            "text": "支系"
+          },
+          {
+            "key": "C",
+            "text": "杂交系"
+          },
+          {
+            "key": "D",
+            "text": "重组近交系"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:07.055Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ）",
+        "support": null,
+        "type": "single",
+        "bankNumber": 188,
+        "bankNumbers": [
+          188
+        ],
+        "bankIds": [
+          "q188"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 8,
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系动物"
+          },
+          {
+            "key": "B",
+            "text": "SPF动物"
+          },
+          {
+            "key": "C",
+            "text": "无菌动物"
+          },
+          {
+            "key": "D",
+            "text": "普通级动物"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:06.340Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物可以根据对微生物控制程度进行分类，下列哪项不属于该分类（ )。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 190,
+        "bankNumbers": [
+          190
+        ],
+        "bankIds": [
+          "q190"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 9,
+        "options": [
+          {
+            "key": "A",
+            "text": "阴道口留有血迹"
+          },
+          {
+            "key": "B",
+            "text": "阴道口留有奶酪状、芳香味栓塞"
+          },
+          {
+            "key": "C",
+            "text": "阴道口留有白色栓塞"
+          },
+          {
+            "key": "D",
+            "text": "粪盘上可见白色、裂成几块的栓塞"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:05.670Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "雌性小鼠成功配种的标志是合笼后第二的天早晨可见上 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 91,
+        "bankNumbers": [
+          91
+        ],
+        "bankIds": [
+          "q091"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 10,
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:04.948Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "沙门氏菌可由被污染的饲料经消化道传播，这种传播是（ ）。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 11,
+        "bankNumbers": [
+          11
+        ],
+        "bankIds": [
+          "q011"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "confidence": 1,
+        "num": 11,
+        "options": [
+          {
+            "key": "A",
+            "text": "风速"
+          },
+          {
+            "key": "B",
+            "text": "饲养密度"
+          },
+          {
+            "key": "C",
+            "text": "粉尘"
+          },
+          {
+            "key": "D",
+            "text": "氨浓度"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T12:37:16.947Z",
+        "seenAt": "2026-12-18T12:40:18.064Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "与体热的发散有关的环境因素是",
+        "support": {
+          "A": 0.96,
+          "B": 0.2,
+          "C": 0.1,
+          "D": 0.1
+        },
+        "type": "single",
+        "bankNumber": 8,
+        "bankNumbers": [
+          8
+        ],
+        "bankIds": [
+          "q008"
+        ],
+        "bankAnswer": [
+          "A"
+        ]
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 12,
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系"
+          },
+          {
+            "key": "B",
+            "text": "封闭群"
+          },
+          {
+            "key": "C",
+            "text": "杂交系"
+          },
+          {
+            "key": "D",
+            "text": "突变系"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:18.753Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "按遗传学控制分类，可将实验动物分为3大类群，以下不属于3大类群之一的是（ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 5,
+        "bankNumbers": [
+          5
+        ],
+        "bankIds": [
+          "q005"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 13,
+        "options": [
+          {
+            "key": "A",
+            "text": "牙周炎"
+          },
+          {
+            "key": "B",
+            "text": "龋齿"
+          },
+          {
+            "key": "C",
+            "text": "牙髓炎"
+          },
+          {
+            "key": "D",
+            "text": "牙本质过敏"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:19.434Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "猪牙齿的解剖结构与人类相似，给予高糖食物可复制出 （ ）动物模型。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 105,
+        "bankNumbers": [
+          105
+        ],
+        "bankIds": [
+          "q105"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 14,
+        "options": [
+          {
+            "key": "A",
+            "text": "胃属单室胃"
+          },
+          {
+            "key": "B",
+            "text": "小鼠有胆囊"
+          },
+          {
+            "key": "C",
+            "text": "胰腺像脂肪组织"
+          },
+          {
+            "key": "D",
+            "text": "腭或咽部有扁桃体"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:20.107Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 17,
+        "bankNumbers": [
+          17,
+          26,
+          103,
+          250,
+          252
+        ],
+        "bankIds": [
+          "q017",
+          "q026",
+          "q103",
+          "q250",
+          "q252"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 15,
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "地鼠"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:20.781Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列动物中怀孕期最长，达二个多月，出生后即已长毛、能行走、能吃草的动物是 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 164,
+        "bankNumbers": [
+          164
+        ],
+        "bankIds": [
+          "q164"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 16,
+        "options": [
+          {
+            "key": "A",
+            "text": "不耐饥饿和缺水"
+          },
+          {
+            "key": "B",
+            "text": "不耐冷热，过冷过热均会造成死亡"
+          },
+          {
+            "key": "C",
+            "text": "不耐强光和噪声"
+          },
+          {
+            "key": "D",
+            "text": "对环境适应性强"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:21.453Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "对小鼠适应性的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 94,
+        "bankNumbers": [
+          94
+        ],
+        "bankIds": [
+          "q094"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 17,
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:22.146Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列动物胆小，不会攀登、一般不伤人的动物是 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 23,
+        "bankNumbers": [
+          23
+        ],
+        "bankIds": [
+          "q023"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 18,
+        "options": [
+          {
+            "key": "A",
+            "text": "耳缘静脉采血"
+          },
+          {
+            "key": "B",
+            "text": "耳中央动脉采血"
+          },
+          {
+            "key": "C",
+            "text": "心脏采血"
+          },
+          {
+            "key": "D",
+            "text": "以上都是"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:22.834Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "家兔的采血方法有 （ ） 等。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 32,
+        "bankNumbers": [
+          32
+        ],
+        "bankIds": [
+          "q032"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 19,
+        "options": [
+          {
+            "key": "A",
+            "text": "热原试验"
+          },
+          {
+            "key": "B",
+            "text": "新药临床前毒性试验"
+          },
+          {
+            "key": "C",
+            "text": "避孕药研究"
+          },
+          {
+            "key": "D",
+            "text": "抗艾滋病研究"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:23.506Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "犬常用的实验与研究是（ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 99,
+        "bankNumbers": [
+          99
+        ],
+        "bankIds": [
+          "q099"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 20,
+        "options": [
+          {
+            "key": "A",
+            "text": "家兔"
+          },
+          {
+            "key": "B",
+            "text": "小鼠"
+          },
+          {
+            "key": "C",
+            "text": "大鼠"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:24.177Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "（ ） 胸腔结构比较特殊，开胸进行心脏操作不需要进行气管插管。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 159,
+        "bankNumbers": [
+          159
+        ],
+        "bankIds": [
+          "q159"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 21,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:24.861Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "杂食、体内不能合成维生素C，必须从饲料中摄取的动物是 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 251,
+        "bankNumbers": [
+          251
+        ],
+        "bankIds": [
+          "q251"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 22,
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:25.550Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列动物中体内缺乏葡萄糖内酯氧化酶，自身不能合成维生素C，必须从饲料中补充的动物是 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 107,
+        "bankNumbers": [
+          107
+        ],
+        "bankIds": [
+          "q107"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 23,
+        "options": [
+          {
+            "key": "A",
+            "text": "豚鼠常用于研究化妆品和外用药品对局部皮肤的刺激反应"
+          },
+          {
+            "key": "B",
+            "text": "吸入氨气、二氧化硫、柠檬酸能引起豚鼠咳嗽，常用于对镇咳药的评价"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠常用于对局部麻醉药的药效评价"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠对结核杆菌、白喉杆菌、鼠疫杆菌、钩端螺旋体等病原体不敏感"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:26.259Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列描述错误的是（ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 21,
+        "bankNumbers": [
+          21
+        ],
+        "bankIds": [
+          "q021"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 24,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:26.952Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列动物中具有吞食软粪的行为，以补充体内的蛋白质和维生素的动物是上 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 163,
+        "bankNumbers": [
+          163
+        ],
+        "bankIds": [
+          "q163"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 25,
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "兔"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:27.623Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "继人类之后第二个完成基因组测序工程的哺乳类动物是 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 196,
+        "bankNumbers": [
+          196
+        ],
+        "bankIds": [
+          "q196"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 26,
+        "options": [
+          {
+            "key": "A",
+            "text": "面部尖突，嘴脸前部有19根触须"
+          },
+          {
+            "key": "B",
+            "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
+          },
+          {
+            "key": "C",
+            "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
+          },
+          {
+            "key": "D",
+            "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:28.306Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 17,
+        "bankNumbers": [
+          17,
+          26,
+          103,
+          250,
+          252
+        ],
+        "bankIds": [
+          "q017",
+          "q026",
+          "q103",
+          "q250",
+          "q252"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 27,
+        "options": [
+          {
+            "key": "A",
+            "text": "减压"
+          },
+          {
+            "key": "B",
+            "text": "迷走"
+          },
+          {
+            "key": "C",
+            "text": "植物"
+          },
+          {
+            "key": "D",
+            "text": "中枢"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:28.978Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "家兔颈部有（ ） 神经的独立分支。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 96,
+        "bankNumbers": [
+          96
+        ],
+        "bankIds": [
+          "q096"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 28,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:29.673Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列动物中胸腔纵隔将胸腔分为左右两室，且互不相通，暴露心脏时动物不需做人工呼吸，这种动物是 （ ）",
+        "support": null,
+        "type": "single",
+        "bankNumber": 197,
+        "bankNumbers": [
+          197
+        ],
+        "bankIds": [
+          "q197"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 29,
+        "options": [
+          {
+            "key": "A",
+            "text": "胆小怕惊，昼伏夜动"
+          },
+          {
+            "key": "B",
+            "text": "喜群居，喜欢啃咬"
+          },
+          {
+            "key": "C",
+            "text": "适应性强"
+          },
+          {
+            "key": "D",
+            "text": "寿命短"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:30.341Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列描述小鼠的习性和行为特点错误的是 （ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 162,
+        "bankNumbers": [
+          162
+        ],
+        "bankIds": [
+          "q162"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 30,
+        "options": [
+          {
+            "key": "A",
+            "text": "肝再生能力极强，被切除90%后仍可再生"
+          },
+          {
+            "key": "B",
+            "text": "肝再生能力差，被切除60% - 70% 后不可再生"
+          },
+          {
+            "key": "C",
+            "text": "肝再生能力极强，被切除60% -70%后仍可再生"
+          },
+          {
+            "key": "D",
+            "text": "肝再生能力极强，被切除95%后仍可再生"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:31.012Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列对大鼠描述正确的是 ( ) 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 207,
+        "bankNumbers": [
+          207,
+          253
+        ],
+        "bankIds": [
+          "q207",
+          "q253"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 31,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "小鼠"
+          },
+          {
+            "key": "D",
+            "text": "大鼠"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:31.705Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 97,
+        "bankNumbers": [
+          97
+        ],
+        "bankIds": [
+          "q097"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 32,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:32.387Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "具有极敏感的神经系统，头盖骨和脑的形状固定，用于脑室灌流研究药物作用的部位，它是神经生理研究的绝好实验动物，这个动物是 （ ）。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 25,
+        "bankNumbers": [
+          25
+        ],
+        "bankIds": [
+          "q025"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 33,
+        "options": [
+          {
+            "key": "A",
+            "text": "胃溃疡."
+          },
+          {
+            "key": "B",
+            "text": "肝炎"
+          },
+          {
+            "key": "C",
+            "text": "胆结石"
+          },
+          {
+            "key": "D",
+            "text": "肺炎"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:33.199Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "大鼠、小鼠可用水浸应激法诱发稳定的 （ ） 模型。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 33,
+        "bankNumbers": [
+          33
+        ],
+        "bankIds": [
+          "q033"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 34,
+        "options": [
+          {
+            "key": "A",
+            "text": "硫喷妥钠"
+          },
+          {
+            "key": "B",
+            "text": "氯氨酮"
+          },
+          {
+            "key": "C",
+            "text": "戊巴比妥钠"
+          },
+          {
+            "key": "D",
+            "text": "异戊巴比妥钠"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:33.893Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "注射麻醉法在动物实验中比较常用，麻醉药中使用频率最高的是（ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 34,
+        "bankNumbers": [
+          34
+        ],
+        "bankIds": [
+          "q034"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 35,
+        "options": [
+          {
+            "key": "A",
+            "text": "混合"
+          },
+          {
+            "key": "B",
+            "text": "分开"
+          },
+          {
+            "key": "C",
+            "text": "杂乱"
+          },
+          {
+            "key": "D",
+            "text": "以上都不是"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:34.595Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "动物实验室产生的污物要分类收集，实验动物废垫料与实验废弃品要 （ ）存放。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 254,
+        "bankNumbers": [
+          254
+        ],
+        "bankIds": [
+          "q254"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 36,
+        "options": [
+          {
+            "key": "A",
+            "text": "40"
+          },
+          {
+            "key": "B",
+            "text": "60"
+          },
+          {
+            "key": "C",
+            "text": "30"
+          },
+          {
+            "key": "D",
+            "text": "50"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:35.292Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "温度27℃、相对湿度低于（ ） %时，容易引起大鼠的环尾病。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 37,
+        "bankNumbers": [
+          37
+        ],
+        "bankIds": [
+          "q037"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 37,
+        "options": [
+          {
+            "key": "A",
+            "text": "噪音"
+          },
+          {
+            "key": "B",
+            "text": "温度"
+          },
+          {
+            "key": "C",
+            "text": "湿度"
+          },
+          {
+            "key": "D",
+            "text": "光照"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:35.967Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是（ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 255,
+        "bankNumbers": [
+          255
+        ],
+        "bankIds": [
+          "q255"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 38,
+        "options": [
+          {
+            "key": "A",
+            "text": "细菌、病毒、寄生虫"
+          },
+          {
+            "key": "B",
+            "text": "微生物、病毒、寄生虫"
+          },
+          {
+            "key": "C",
+            "text": "细菌、真菌、病毒、寄生虫"
+          },
+          {
+            "key": "D",
+            "text": "病原菌、病毒、寄生虫"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:36.641Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "广义的实验动物的微生物检测的内容是（ ） 。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 236,
+        "bankNumbers": [
+          236
+        ],
+        "bankIds": [
+          "q236"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 39,
+        "options": [
+          {
+            "key": "A",
+            "text": "BSL-1实验室、BSL-2实验室、BSL-3实验室、BSL-4实验室。"
+          },
+          {
+            "key": "B",
+            "text": "P-1实验室、P-2实验室、P-3实验室和P-4实验室。"
+          },
+          {
+            "key": "C",
+            "text": "Ⅰ级实验室、Ⅱ级实验室、Ⅲ级实验室、Ⅳ级实验室。"
+          },
+          {
+            "key": "D",
+            "text": "ABSL-1实验室、ABSL-2实验室、ABSL-3实验室、ABSL-4实验室"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:37.327Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "动物生物安全实验室分为（）。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 256,
+        "bankNumbers": [
+          256
+        ],
+        "bankIds": [
+          "q256"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 40,
+        "options": [
+          {
+            "key": "A",
+            "text": "具有明确的、已知在健康成人中不能引起疾病的、活的微生物菌株的研究。"
+          },
+          {
+            "key": "B",
+            "text": "各种不同严重程度的人类疾病相关的、本国的中等危险的、广谱的致病微生物的研究。"
+          },
+          {
+            "key": "C",
+            "text": "具有可能经呼吸道传播以及可以引起严重的和潜在的致病微生物的研究。"
+          },
+          {
+            "key": "D",
+            "text": "高度威胁生命，可以通过气溶胶途径传播的没有疫苗可防、没有药物可治的微生物。"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:38.007Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "三级生物安全实验室（BSL-3），适用于（ ）",
+        "support": null,
+        "type": "single",
+        "bankNumber": 257,
+        "bankNumbers": [
+          257
+        ],
+        "bankIds": [
+          "q257"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 41,
+        "options": [
+          {
+            "key": "A",
+            "text": "生产许可证"
+          },
+          {
+            "key": "B",
+            "text": "法人代表"
+          },
+          {
+            "key": "C",
+            "text": "IVC"
+          },
+          {
+            "key": "D",
+            "text": "使用许可证"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:38.685Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "外购动物时，坚持在具有以下何种资格的单位购买动物。( )",
+        "support": null,
+        "type": "single",
+        "bankNumber": 115,
+        "bankNumbers": [
+          115
+        ],
+        "bankIds": [
+          "q115"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 42,
+        "options": [
+          {
+            "key": "A",
+            "text": "普通垃圾"
+          },
+          {
+            "key": "B",
+            "text": "无害化"
+          },
+          {
+            "key": "C",
+            "text": "污染垃圾"
+          },
+          {
+            "key": "D",
+            "text": "冷冻"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:39.364Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物尸体等废弃物均应作______处理。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 41,
+        "bankNumbers": [
+          41
+        ],
+        "bankIds": [
+          "q041"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 43,
+        "options": [
+          {
+            "key": "A",
+            "text": "神经"
+          },
+          {
+            "key": "B",
+            "text": "精神"
+          },
+          {
+            "key": "C",
+            "text": "心理"
+          },
+          {
+            "key": "D",
+            "text": "饮食"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:40.053Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "动物福利概念由五个基本要素组成，包括生理、（） 、环境、卫生和行为等福利。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 120,
+        "bankNumbers": [
+          120
+        ],
+        "bankIds": [
+          "q120"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 44,
+        "options": [
+          {
+            "key": "A",
+            "text": "饥饿"
+          },
+          {
+            "key": "B",
+            "text": "伤冻"
+          },
+          {
+            "key": "C",
+            "text": "丢弃"
+          },
+          {
+            "key": "D",
+            "text": "伤害"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:40.750Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物福利伦理审查包括对项目设计、实施和操作过程是否采取了避免动物受____和虐待的措施进行审查。",
+        "support": null,
+        "type": "single",
+        "bankNumber": 119,
+        "bankNumbers": [
+          119
+        ],
+        "bankIds": [
+          "q119"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 45,
+        "options": [
+          {
+            "key": "A",
+            "text": "应购买有生产许可证单位生产繁育的实验动物"
+          },
+          {
+            "key": "B",
+            "text": "应索取实验动物的质量合格证明"
+          },
+          {
+            "key": "C",
+            "text": "若从外地购买动物，应查阅运输的检疫证明"
+          },
+          {
+            "key": "D",
+            "text": "应对动物进行标记或特殊编号"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:41.439Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "购买实验动物的注意事项有（ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 202,
+        "bankNumbers": [
+          202
+        ],
+        "bankIds": [
+          "q202"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 46,
+        "options": [
+          {
+            "key": "A",
+            "text": "遗传学要求"
+          },
+          {
+            "key": "B",
+            "text": "应用要求"
+          },
+          {
+            "key": "C",
+            "text": "微生物寄生虫监控要求"
+          },
+          {
+            "key": "D",
+            "text": "以上都错"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:42.127Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物具有的三大特点是 （ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 46,
+        "bankNumbers": [
+          46
+        ],
+        "bankIds": [
+          "q046"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 47,
+        "options": [
+          {
+            "key": "A",
+            "text": "代乳"
+          },
+          {
+            "key": "B",
+            "text": "胚胎移植"
+          },
+          {
+            "key": "C",
+            "text": "冷冻保存"
+          },
+          {
+            "key": "D",
+            "text": "人工喂养"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:42.831Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "形成不同支系的技术处理包括 ( ) 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 258,
+        "bankNumbers": [
+          258
+        ],
+        "bankIds": [
+          "q258"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 48,
+        "options": [
+          {
+            "key": "A",
+            "text": "细菌"
+          },
+          {
+            "key": "B",
+            "text": "病毒"
+          },
+          {
+            "key": "C",
+            "text": "寄生虫"
+          },
+          {
+            "key": "D",
+            "text": "微生物"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:43.509Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物病原体分为哪几大类 ( ) 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 170,
+        "bankNumbers": [
+          170
+        ],
+        "bankIds": [
+          "q170"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 49,
+        "options": [
+          {
+            "key": "A",
+            "text": "缺铁性贫血"
+          },
+          {
+            "key": "B",
+            "text": "先天性心脏病"
+          },
+          {
+            "key": "C",
+            "text": "先天性卟啉症"
+          },
+          {
+            "key": "D",
+            "text": "蛋白和氨基酸代谢"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:44.192Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "小型猪出生时的发育程度与入类相似，出生后的生长发育也与新生儿类似，是儿科研究的良好模型，常用于新生儿 （） 等的研究。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 259,
+        "bankNumbers": [
+          259
+        ],
+        "bankIds": [
+          "q259"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 50,
+        "options": [
+          {
+            "key": "A",
+            "text": "心血管系统"
+          },
+          {
+            "key": "B",
+            "text": "消化系统"
+          },
+          {
+            "key": "C",
+            "text": "皮肤"
+          },
+          {
+            "key": "D",
+            "text": "子宫结构"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:44.875Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "小型猪的 （） 、营养需要以及矿物质代谢等都与人类极其相似。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 126,
+        "bankNumbers": [
+          126
+        ],
+        "bankIds": [
+          "q126"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 51,
+        "options": [
+          {
+            "key": "A",
+            "text": "青霉素"
+          },
+          {
+            "key": "B",
+            "text": "链霉素"
+          },
+          {
+            "key": "C",
+            "text": "红霉素"
+          },
+          {
+            "key": "D",
+            "text": "庆大霉素"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:45.550Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "豚鼠对 （ ） 等抗生素特别敏感，常在用药48 h后引起急性肠炎，甚至导致死亡。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 208,
+        "bankNumbers": [
+          208
+        ],
+        "bankIds": [
+          "q208"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 52,
+        "options": [
+          {
+            "key": "A",
+            "text": "体形短粗，身圆，无尾，全身被毛"
+          },
+          {
+            "key": "B",
+            "text": "耳壳薄而血管明显，上唇分裂"
+          },
+          {
+            "key": "C",
+            "text": "喜欢日夜自由采食，在两餐之间有较短的休息期"
+          },
+          {
+            "key": "D",
+            "text": "一般拒绝苦、 咸、辣和过甜的饲料"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:46.227Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列对豚鼠的叙述正确的是（ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 52,
+        "bankNumbers": [
+          52
+        ],
+        "bankIds": [
+          "q052"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 53,
+        "options": [
+          {
+            "key": "A",
+            "text": "衰老的生理变化的研究"
+          },
+          {
+            "key": "B",
+            "text": "成活率与年龄相关曲线的关系研究"
+          },
+          {
+            "key": "C",
+            "text": "胶原老化、器官老化、饮食方式与寿命的关系等方面的研究"
+          },
+          {
+            "key": "D",
+            "text": "冬眠、呕吐等机理的研究"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:46.919Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "使用大鼠可以进行（ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 204,
+        "bankNumbers": [
+          204
+        ],
+        "bankIds": [
+          "q204"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 54,
+        "options": [
+          {
+            "key": "A",
+            "text": "胆小怕惊，昼伏夜动"
+          },
+          {
+            "key": "B",
+            "text": "喜群居，喜欢啃咬"
+          },
+          {
+            "key": "C",
+            "text": "适应性强"
+          },
+          {
+            "key": "D",
+            "text": "寿命短"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:47.586Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "下列描述小鼠的习性和行为特点正确的是 （ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 260,
+        "bankNumbers": [
+          260
+        ],
+        "bankIds": [
+          "q260"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 55,
+        "options": [
+          {
+            "key": "A",
+            "text": "对蛋白质、维生素A和E的缺乏敏感"
+          },
+          {
+            "key": "B",
+            "text": "对某些营养的缺乏不敏感"
+          },
+          {
+            "key": "C",
+            "text": "对脂肪、维生素A和E的缺乏敏感"
+          },
+          {
+            "key": "D",
+            "text": "对微量元素、维生素A和B的缺乏敏感"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:48.253Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "大鼠对某些营养缺乏非常敏感，下列描述不正确的是 （ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 173,
+        "bankNumbers": [
+          173
+        ],
+        "bankIds": [
+          "q173"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 56,
+        "options": [
+          {
+            "key": "A",
+            "text": "手术"
+          },
+          {
+            "key": "B",
+            "text": "气压"
+          },
+          {
+            "key": "C",
+            "text": "温度"
+          },
+          {
+            "key": "D",
+            "text": "重金属"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:48.932Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "诱发性疾病动物模型的物理性致病因素有（ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 174,
+        "bankNumbers": [
+          174
+        ],
+        "bankIds": [
+          "q174"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 57,
+        "options": [
+          {
+            "key": "A",
+            "text": "减少痛苦"
+          },
+          {
+            "key": "B",
+            "text": "避免惊恐"
+          },
+          {
+            "key": "C",
+            "text": "避免挣扎"
+          },
+          {
+            "key": "D",
+            "text": "缩短致死时间"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:49.617Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验猴安乐死时应该尽量 （ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 57,
+        "bankNumbers": [
+          57
+        ],
+        "bankIds": [
+          "q057"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 58,
+        "options": [
+          {
+            "key": "A",
+            "text": "灌胃"
+          },
+          {
+            "key": "B",
+            "text": "静脉注射"
+          },
+          {
+            "key": "C",
+            "text": "腹腔注射"
+          },
+          {
+            "key": "D",
+            "text": "滴鼻"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:50.304Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物常用的给药方法有 （ ） 。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 132,
+        "bankNumbers": [
+          132
+        ],
+        "bankIds": [
+          "q132"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 59,
+        "options": [
+          {
+            "key": "A",
+            "text": "监护动物至苏醒后才送回动物房"
+          },
+          {
+            "key": "B",
+            "text": "给动物保温"
+          },
+          {
+            "key": "C",
+            "text": "维持呼吸道畅通"
+          },
+          {
+            "key": "D",
+            "text": "犬苏醒后若无法进食，可经口饲或静注生理盐水或葡萄糖溶液"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:50.981Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "麻醉犬完成手术后应采取的措施包括____。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 60,
+        "bankNumbers": [
+          60
+        ],
+        "bankIds": [
+          "q060"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 60,
+        "options": [
+          {
+            "key": "A",
+            "text": "不受饥饿"
+          },
+          {
+            "key": "B",
+            "text": "不受痛苦伤害和疾病威胁"
+          },
+          {
+            "key": "C",
+            "text": "生活无恐惧和悲伤感"
+          },
+          {
+            "key": "D",
+            "text": "表达天性"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:51.648Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "动物应享有的“五大自由”包括____等自由。",
+        "support": null,
+        "type": "multiple",
+        "bankNumber": 59,
+        "bankNumbers": [
+          59
+        ],
+        "bankIds": [
+          "q059"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 61,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:52.340Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病动物模型，做人与动物的类比研究，探讨人类疾病的病因、发展规律、最终战胜人类疾病。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 137,
+        "bankNumbers": [
+          137
+        ],
+        "bankIds": [
+          "q137"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 62,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:53.000Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "未取得实验动物生产许可证的单位，可饲养、繁育实验动物供本单位使用，如用于教学等，但不得经营实验动物。",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 136,
+        "bankNumbers": [
+          136
+        ],
+        "bankIds": [
+          "q136"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 63,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:53.714Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验用动物与实验动物是同一概念的不同说法。",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 179,
+        "bankNumbers": [
+          179
+        ],
+        "bankIds": [
+          "q179"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 64,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:54.371Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "实验动物具有对遗传学、应用、微生物学监控、生长速度控制方面要求的四大特点。",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 135,
+        "bankNumbers": [
+          135
+        ],
+        "bankIds": [
+          "q135"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 65,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:55.048Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "封闭群动物就是不从外部引入新个体，而进行内部繁殖生产的一个实验动物种群。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 66,
+        "bankNumbers": [
+          66
+        ],
+        "bankIds": [
+          "q066"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 66,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:55.725Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "动物有适应环境变化并做出反应的能力如改变体温、新陈代谢，增强或减弱饲料消耗量、活动量等，当这种适应属行为性的或生理性时，不会影响动物实验的结果。",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 65,
+        "bankNumbers": [
+          65
+        ],
+        "bankIds": [
+          "q065"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 67,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:56.391Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "国际实验动物科学委员会规定封闭群动物每代近交系数上升不能超过1%。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 140,
+        "bankNumbers": [
+          140
+        ],
+        "bankIds": [
+          "q140"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 68,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:57.070Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "杂交群动物具有杂交优势，生活力和抗病力比近交系强。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 211,
+        "bankNumbers": [
+          211
+        ],
+        "bankIds": [
+          "q211"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 69,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:57.752Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "近交系动物所有个体可追溯起源于第20代或以后代数的l对共同祖先。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 69,
+        "bankNumbers": [
+          69
+        ],
+        "bankIds": [
+          "q069"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 70,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:58.455Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "大鼠对营养缺乏比较敏感是研究营养学的首选动物。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 146,
+        "bankNumbers": [
+          146
+        ],
+        "bankIds": [
+          "q146"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 71,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:59.133Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "豚鼠对青霉素、四环素、红霉素等抗生素特别敏感，常在用药48 h后引起急性肠炎，甚至导致死亡。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 261,
+        "bankNumbers": [
+          261
+        ],
+        "bankIds": [
+          "q261"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 72,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:40:59.805Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "地鼠对移植瘤接受性强．肿瘤易生长，被广泛应用于肿瘤增殖、致癌、抗癌、移植、药物筛选、X射线治疗等的研究。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 262,
+        "bankNumbers": [
+          262
+        ],
+        "bankIds": [
+          "q262"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 73,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:00.466Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "小型猪在动物福利和伦理上的关注度比犬要高。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 243,
+        "bankNumbers": [
+          243
+        ],
+        "bankIds": [
+          "q243"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 74,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:01.172Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "大鼠视觉灵敏，对光照较敏感，嗅觉灵敏，对噪音较敏感。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 263,
+        "bankNumbers": [
+          263
+        ],
+        "bankIds": [
+          "q263"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 75,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:01.837Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "大鼠对环境中的粉尘、氨气和硫化氢较为敏感。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 264,
+        "bankNumbers": [
+          264
+        ],
+        "bankIds": [
+          "q264"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 76,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:02.513Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "夏天天气炎热，小鼠可用出汗来调节体温。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 76,
+        "bankNumbers": [
+          76
+        ],
+        "bankIds": [
+          "q076"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 77,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:03.197Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "大鼠胆总管粗大，但没有胆囊，不宜做胆总管的插管以收集胆汁，研究消化系统。",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 212,
+        "bankNumbers": [
+          212
+        ],
+        "bankIds": [
+          "q212"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 78,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:03.863Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "猫受机械刺激或化学刺激后容易诱发咳嗽。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 79,
+        "bankNumbers": [
+          79
+        ],
+        "bankIds": [
+          "q079"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 79,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:04.529Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "小型猪的皮肤对刺激物不如犬皮肤敏感，因而小型猪不适合用于局部刺激反应研究。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 74,
+        "bankNumbers": [
+          74
+        ],
+        "bankIds": [
+          "q074"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 80,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:05.195Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "裸小鼠属于T淋巴细胞功能缺陷的动物模型。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 217,
+        "bankNumbers": [
+          217
+        ],
+        "bankIds": [
+          "q217"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 81,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:05.866Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "局部麻醉方法有表面麻醉和局部浸润麻醉等。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 265,
+        "bankNumbers": [
+          265
+        ],
+        "bankIds": [
+          "q265"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 82,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:06.561Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "樟树刨花有一定的刺鼻气味、无粉尘、不可食，很适合做小鼠的垫料。（ ）",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 152,
+        "bankNumbers": [
+          152
+        ],
+        "bankIds": [
+          "q152"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 83,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:07.236Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 153,
+        "bankNumbers": [
+          153
+        ],
+        "bankIds": [
+          "q153"
+        ],
+        "bankAnswer": []
+      },
+      {
+        "answer": [],
+        "confidence": 0.749,
+        "num": 84,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T12:41:07.936Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "猿类灵长类动物原则上不予处死，实验结束后单独饲养，直至自然死亡。",
+        "support": null,
+        "type": "judgment",
+        "bankNumber": 266,
+        "bankNumbers": [
+          266
+        ],
+        "bankIds": [
+          "q266"
+        ],
+        "bankAnswer": []
+      }
+    ],
+    "score": 91,
+    "scoredAt": "2026-12-18T12:42:25.485Z",
+    "startedAt": "2026-12-18T12:37:10.763Z",
+    "status": "scored",
+    "takenAt": "2026-12-18 20:42:23",
+    "total": 100,
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
+    "verdict": "通过"
+  }
+}
