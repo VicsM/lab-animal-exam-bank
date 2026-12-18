@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:31:00.211Z",
+  "exportedAt": "2026-12-18T14:31:06.668Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:30:58.568Z",
-    "lastSeenAt": "2026-12-18T14:30:58.572Z",
+    "lastActiveAt": "2026-12-18T14:31:04.527Z",
+    "lastSeenAt": "2026-12-18T14:31:04.531Z",
     "questions": [
       {
         "answer": [
@@ -2231,9 +2231,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 177,
+        "confidence": 0.68,
         "num": 60,
-        "type": "multiple",
-        "stem": "国家科学技术委员会颁布的《实验动物管理条例》规定，从事实验动物工作的人员对实验动物必须爱护，不得____。",
         "options": [
           {
             "key": "A",
@@ -2252,6 +2257,33 @@
             "text": "以上都错"
           }
         ],
+        "rawConfidence": 0.68,
+        "recordedAt": "2026-12-18T14:31:03.797Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "国家科学技术委员会颁布的《实验动物管理条例》规定，从事实验动物工作的人员对实验动物必须爱护，不得____。",
+        "support": {
+          "A": 0.68,
+          "B": 0.98,
+          "C": 0.98,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 61,
+        "type": "judgment",
+        "stem": "实验用动物是指用于科学实验的所有动物，包括实验动物，也包括野生动物、经济动物和伴侣动物。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2259,7 +2291,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:30:58.572Z"
+        "seenAt": "2026-12-18T14:31:04.531Z"
       }
     ],
     "startQuestion": 1,
