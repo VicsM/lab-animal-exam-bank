@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T11:19:15.387Z",
+  "updatedAt": "2026-12-18T11:29:03.118Z",
   "questions": [
     {
       "id": "q001",
@@ -7152,6 +7152,38 @@
       "explanation": "1988年10月31日国务院批准、1988年11月14日国家科学技术委员会令第2号发布《实验动物管理条例》。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T11:19:15.387Z"
+    },
+    {
+      "id": "q248",
+      "number": 248,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物进入屏障环境设施须经( ) 途径传入。",
+      "options": [
+        {
+          "key": "A",
+          "text": "走廊"
+        },
+        {
+          "key": "B",
+          "text": "传递窗"
+        },
+        {
+          "key": "C",
+          "text": "风淋室"
+        },
+        {
+          "key": "D",
+          "text": "双门高压灭菌器"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 传递窗",
+      "explanation": "动物进入屏障环境设施应经传递窗传入，避免经走廊或风淋室直接进入；双门高压灭菌器主要用于物品灭菌。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T11:29:03.118Z"
     }
   ]
 }
