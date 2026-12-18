@@ -533,6 +533,7 @@
       r = { ok: false, error: String(e && e.message ? e.message : e) };
     }
     if (r && r.ok) {
+      if (r.note) return r.note;
       if (r.duplicate) return '题库已有该题（第 ' + r.questionNumber + ' 题）';
       return '已记录到题库（第 ' + r.questionNumber + ' 题，共 ' + r.total + ' 题）';
     }
@@ -565,7 +566,7 @@
 
     const orig = ev.original || { found: false };
     if (orig.found) {
-      const b = evBlock('① 原题：命中本地题库第 ' + orig.number + ' 题', true);
+      const b = evBlock('① 原题：命中 GitHub 题库第 ' + orig.number + ' 题', true);
       b.appendChild(mk('div', 'eb-ev-note', (orig.typeLabel || '') + ' · 答案 ' + (orig.answer || []).join('') + (orig.answerText ? ' · ' + orig.answerText : '')));
       const iv = ev.independent;
       if (iv && iv.support) {
@@ -723,7 +724,7 @@
         return;
       }
     }
-    autoState.textContent = '第 ' + q.num + ' 题 · ' + (res.source === 'bank' ? '本地题库' : '当前模型 ' + (res.model || ''));
+    autoState.textContent = '第 ' + q.num + ' 题 · ' + (res.source === 'bank' ? 'GitHub 题库' : '当前模型 ' + (res.model || ''));
     autoAnswer.textContent = '答案：' + letters.join('');
     renderAutoQuestion(q, letters);
     autoDetail.textContent = (res.answerText || '') + (res.explanation ? (res.answerText ? '\n' : '') + res.explanation : '');
@@ -792,7 +793,7 @@
     const rec = res.record || {};
     const line1 = (res.duplicate ? '本场成绩已在记录里：' : '本场成绩已记录：') + p.score + ' / ' + p.total + ' 分';
     const line2 = (rec.id ? '（编号 ' + rec.id + '，第 ' + rec.attempt + ' 条）' : '') + (p.durationText ? ' · 用时 ' + p.durationText : '') + (p.takenAt ? ' · ' + p.takenAt : '');
-    ebScoreBox.textContent = line1 + '\n' + line2 + '\n已保存到本地 data/scores.json';
+    ebScoreBox.textContent = line1 + '\n' + line2 + '\n已保存在本机浏览器';
   }
 
 
@@ -812,7 +813,7 @@
     setInterval(() => scheduleAuto(0), 1500);
   }
 
-  // 成绩页：自动识别「考试得分 / 试卷总分 / 考试用时 / 考试结果」，并记录到 host 的 data/scores.json。
+  // 成绩页：自动识别「考试得分 / 试卷总分 / 考试用时 / 考试结果」，并保存到本机扩展存储。
   try { new MutationObserver(() => { clearTimeout(ebScoreTimer); ebScoreTimer = setTimeout(() => { scoreRun(); }, 300); }).observe(document.body, { childList: true, subtree: true, characterData: true }); } catch (e) {}
   scoreRun();
   setInterval(() => { scoreRun(); }, 2000);
