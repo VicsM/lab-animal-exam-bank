@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:50:51.384Z",
+  "exportedAt": "2026-12-18T14:51:01.243Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:50:49.702Z",
-    "lastSeenAt": "2026-12-18T14:50:49.708Z",
+    "lastActiveAt": "2026-12-18T14:50:59.595Z",
+    "lastSeenAt": "2026-12-18T14:50:59.601Z",
     "questions": [
       {
         "answer": [
@@ -54,9 +54,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 188,
+        "confidence": 0.92,
         "num": 2,
-        "type": "single",
-        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ） 。",
         "options": [
           {
             "key": "A",
@@ -75,6 +78,41 @@
             "text": "重组近交系"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-18T14:50:58.865Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ） 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.2,
+          "C": 0.92,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 3,
+        "type": "single",
+        "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
+        "options": [
+          {
+            "key": "A",
+            "text": "实验动物管理条例"
+          },
+          {
+            "key": "B",
+            "text": "实验动物管理办法"
+          },
+          {
+            "key": "C",
+            "text": "实验动物质量管理办法"
+          },
+          {
+            "key": "D",
+            "text": "实验动物许可证管理办法"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -82,7 +120,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:50:49.708Z"
+        "seenAt": "2026-12-18T14:50:59.601Z"
       }
     ],
     "startQuestion": 1,
