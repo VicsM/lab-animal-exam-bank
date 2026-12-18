@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:34:09.944Z",
+  "updatedAt": "2026-12-18T14:34:19.279Z",
   "questions": [
     {
       "id": "q001",
@@ -8354,6 +8354,30 @@
       "explanation": "地鼠妊娠期约14～17天，是哺乳类实验动物中妊娠期最短者之一，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:34:09.944Z"
+    },
+    {
+      "id": "q289",
+      "number": 289,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "雌性豚鼠具有无孔的阴道闭合膜，发情时张开，非发情期闭合。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "雌性豚鼠阴道具有闭合膜，发情期开放，非发情期闭合，属于正常生殖生理特征。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:34:19.279Z"
     }
   ]
 }
