@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T15:00:19.842Z",
+  "updatedAt": "2026-12-18T15:00:30.556Z",
   "questions": [
     {
       "id": "q001",
@@ -8578,6 +8578,38 @@
       "explanation": "眼眶静脉丛采血操作较简便、采血量适度，可间隔一定时间反复采血，是大鼠常用的多次采血方法。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:00:19.842Z"
+    },
+    {
+      "id": "q297",
+      "number": 297,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "光照对动物的生殖影响很大，其关键在于每日光照的 （ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "光通量"
+        },
+        {
+          "key": "B",
+          "text": "波长"
+        },
+        {
+          "key": "C",
+          "text": "强度"
+        },
+        {
+          "key": "D",
+          "text": "明暗周期"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 明暗周期",
+      "explanation": "动物生殖主要受光周期调节，即每日光照与黑暗交替的明暗周期，而非单纯的光照强度、波长或光通量。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T15:00:30.556Z"
     }
   ]
 }
