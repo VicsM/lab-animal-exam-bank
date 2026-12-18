@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:04:23.464Z",
+  "exportedAt": "2026-12-18T15:04:27.574Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797605439420_945",
     "lastActiveAt": "2026-12-18T15:04:21.384Z",
-    "lastSeenAt": "2026-12-18T15:04:21.397Z",
+    "lastSeenAt": "2026-12-18T15:04:25.241Z",
     "questions": [
       {
         "answer": [
@@ -2505,14 +2505,16 @@
             "text": "错误"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "B"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T15:04:21.397Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-18T15:04:25.241Z"
       }
     ],
     "startQuestion": 1,
