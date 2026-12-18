@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:23:38.402Z",
+  "exportedAt": "2026-12-18T14:23:42.400Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:23:36.750Z",
-    "lastSeenAt": "2026-12-18T14:23:36.753Z",
+    "lastActiveAt": "2026-12-18T14:23:40.794Z",
+    "lastSeenAt": "2026-12-18T14:23:40.798Z",
     "questions": [
       {
         "answer": [
@@ -803,9 +803,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 157,
+        "confidence": 1,
         "num": 22,
-        "type": "single",
-        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
         "options": [
           {
             "key": "A",
@@ -824,6 +827,41 @@
             "text": "超量"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-18T14:23:40.069Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
+        "support": {
+          "A": 1,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.02
+        },
+        "type": "single"
+      },
+      {
+        "num": 23,
+        "type": "single",
+        "stem": "兔后肢（ ） 有卵圆形淋巴结，适于作淋巴结内注射。",
+        "options": [
+          {
+            "key": "A",
+            "text": "膝关节腘窝部"
+          },
+          {
+            "key": "B",
+            "text": "踝关节外侧"
+          },
+          {
+            "key": "C",
+            "text": "腹股沟部"
+          },
+          {
+            "key": "D",
+            "text": "膝关节外侧"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -831,7 +869,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:23:36.753Z"
+        "seenAt": "2026-12-18T14:23:40.798Z"
       }
     ],
     "startQuestion": 1,
