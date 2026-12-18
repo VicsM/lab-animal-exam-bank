@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:10:35.235Z",
+  "exportedAt": "2026-12-18T15:10:39.599Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:10:33.019Z",
-    "lastSeenAt": "2026-12-18T15:10:33.028Z",
+    "lastActiveAt": "2026-12-18T15:10:37.808Z",
+    "lastSeenAt": "2026-12-18T15:10:37.817Z",
     "questions": [
       {
         "answer": [
@@ -2900,9 +2900,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 153,
+        "confidence": 0.95,
         "num": 83,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T15:10:37.066Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 84,
+        "type": "judgment",
+        "stem": "人类对于动物的利用和动物福利是相互对立的两个方面。",
         "options": [
           {
             "key": "A",
@@ -2920,7 +2948,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:10:33.028Z"
+        "seenAt": "2026-12-18T15:10:37.817Z"
       }
     ],
     "startQuestion": 1,
