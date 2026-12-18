@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:55:31.326Z",
+  "exportedAt": "2026-12-18T14:55:37.671Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:55:29.644Z",
-    "lastSeenAt": "2026-12-18T14:55:29.651Z",
+    "lastActiveAt": "2026-12-18T14:55:36.025Z",
+    "lastSeenAt": "2026-12-18T14:55:36.032Z",
     "questions": [
       {
         "answer": [
@@ -928,9 +928,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 17,
+        "confidence": 0.98,
         "num": 25,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -949,6 +952,41 @@
             "text": "巨核细胞的核较大"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:55:35.297Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于小鼠的描述错误的是（ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.98,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 26,
+        "type": "single",
+        "stem": "猴体内不能合成 （ ） ，需要通过配合饲料和青饲料来补充。",
+        "options": [
+          {
+            "key": "A",
+            "text": "维生素B"
+          },
+          {
+            "key": "B",
+            "text": "维生素C"
+          },
+          {
+            "key": "C",
+            "text": "维生素E"
+          },
+          {
+            "key": "D",
+            "text": "维生素K"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -956,7 +994,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:55:29.651Z"
+        "seenAt": "2026-12-18T14:55:36.032Z"
       }
     ],
     "startQuestion": 1,
