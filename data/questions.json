@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T15:02:22.785Z",
+  "updatedAt": "2026-12-18T15:02:52.962Z",
   "questions": [
     {
       "id": "q001",
@@ -8709,6 +8709,40 @@
       "explanation": "小鼠为单室胃；无胆囊；胰腺弥散色淡似脂肪组织；腭及咽部无扁桃体。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:02:22.785Z"
+    },
+    {
+      "id": "q301",
+      "number": 301,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列关于小鼠的描述正确的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "胃属单室胃"
+        },
+        {
+          "key": "B",
+          "text": "小鼠有胆囊"
+        },
+        {
+          "key": "C",
+          "text": "胰腺像脂肪组织"
+        },
+        {
+          "key": "D",
+          "text": "腭或咽部无扁桃体"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 胃属单室胃；C. 胰腺像脂肪组织；D. 腭或咽部无扁桃体",
+      "explanation": "小鼠为单室胃；无胆囊，胆总管直接开口于十二指肠；胰腺分叶状、色淡似脂肪组织；腭部及咽部无扁桃体。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T15:02:52.962Z"
     }
   ]
 }
