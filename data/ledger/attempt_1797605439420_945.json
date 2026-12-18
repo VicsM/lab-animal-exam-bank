@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:52:26.329Z",
+  "exportedAt": "2026-12-18T14:52:30.224Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:52:24.079Z",
-    "lastSeenAt": "2026-12-18T14:52:24.086Z",
+    "lastActiveAt": "2026-12-18T14:52:27.031Z",
+    "lastSeenAt": "2026-12-18T14:52:27.038Z",
     "questions": [
       {
         "answer": [
@@ -738,9 +738,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 105,
+        "confidence": 0.96,
         "num": 20,
-        "type": "single",
-        "stem": "猪牙齿的解剖结构与人类相似，给予高糖食物可复制出 （ ）动物模型。",
         "options": [
           {
             "key": "A",
@@ -759,6 +762,41 @@
             "text": "牙本质过敏"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T14:52:26.310Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "猪牙齿的解剖结构与人类相似，给予高糖食物可复制出 （ ）动物模型。",
+        "support": {
+          "A": 0.1,
+          "B": 0.96,
+          "C": 0.12,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 21,
+        "type": "single",
+        "stem": "兔后肢（ ） 有卵圆形淋巴结，适于作淋巴结内注射。",
+        "options": [
+          {
+            "key": "A",
+            "text": "膝关节腘窝部"
+          },
+          {
+            "key": "B",
+            "text": "踝关节外侧"
+          },
+          {
+            "key": "C",
+            "text": "腹股沟部"
+          },
+          {
+            "key": "D",
+            "text": "膝关节外侧"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -766,7 +804,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:52:24.086Z"
+        "seenAt": "2026-12-18T14:52:27.038Z"
       }
     ],
     "startQuestion": 1,
