@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T00:58:01.344Z",
+  "updatedAt": "2026-12-18T00:58:17.395Z",
   "questions": [
     {
       "id": "q001",
@@ -6314,6 +6314,38 @@ const BANK = {
       "explanation": "SPF级屏障设施要求垫料、饲料和饮水进入洁净区前进行灭菌，通常采用高压蒸汽灭菌。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T00:57:59.336Z"
+    },
+    {
+      "id": "q221",
+      "number": 221,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验家兔少量采血时最常选用的血管是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "耳缘静脉"
+        },
+        {
+          "key": "B",
+          "text": "尾尖静脉"
+        },
+        {
+          "key": "C",
+          "text": "股动脉"
+        },
+        {
+          "key": "D",
+          "text": "颈总静脉"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 耳缘静脉",
+      "explanation": "家兔耳缘静脉表浅易固定，少量采血常选耳缘静脉。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T00:58:16.747Z"
     }
   ]
 };
