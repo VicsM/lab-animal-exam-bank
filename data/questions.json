@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-16T18:02:36.220Z",
+  "updatedAt": "2026-12-18T00:57:49.311Z",
   "questions": [
     {
       "id": "q001",
@@ -1711,9 +1711,12 @@
         }
       ],
       "answer": [
-        "B"
+        "A",
+        "B",
+        "D"
       ],
-      "answerText": "B. 臀部"
+      "answerText": "A. 股部；B. 臀部；D. 大腿外侧",
+      "explanation": "犬肌肉注射常选肌肉丰富、避开大血管和神经的股部、臀部或大腿外侧；腰椎旁主要是家兔的注射部位。"
     },
     {
       "id": "q059",
@@ -5064,11 +5067,12 @@
         }
       ],
       "answer": [
+        "A",
         "B",
         "C"
       ],
-      "answerText": "B. 戏弄；C. 虐待",
-      "explanation": "条例规定，从事实验动物工作的人员必须爱护实验动物，不得戏弄、虐待。",
+      "answerText": "A. 丢弃；B. 戏弄；C. 虐待",
+      "explanation": "条例规定必须爱护，不得戏弄或虐待；“丢弃”作为用户确认的边界项与前两项同选。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:17:09.567Z"
     },
@@ -5345,10 +5349,10 @@
         }
       ],
       "answer": [
-        "A"
+        "C"
       ],
-      "answerText": "A. 品系",
-      "explanation": "胚胎的核遗传物质来自BALB/c小鼠，冷冻保存和ICR代孕不改变其遗传背景，仍属于原品系。",
+      "answerText": "C. 支系",
+      "explanation": "课程原文 CH02-P087：受精卵或胚胎移植、冷冻保存等处理后，这些经过处理的动物可视为这些近交系或亚系的支系（subline）。正确答案 C. 支系。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:46:56.145Z"
     },
@@ -6000,11 +6004,10 @@
       ],
       "answer": [
         "A",
-        "B",
         "C"
       ],
-      "answerText": "A. 青霉素；B. 链霉素；C. 红霉素",
-      "explanation": "豚鼠对青霉素、链霉素、红霉素等敏感，易致肠道菌群失调和急性肠炎；庆大霉素不在常列敏感范围内。",
+      "answerText": "A. 青霉素；C. 红霉素",
+      "explanation": "豚鼠对青霉素、四环素、红霉素等抗生素敏感，可引起急性肠炎甚至死亡；链霉素、庆大霉素不属于该教材列出的敏感药物（原题库单/多项错误已按课程文本更正）。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:55:40.470Z"
     },
@@ -6247,6 +6250,38 @@
       "explanation": "动物利用与动物福利并非必然对立，可在合理利用同时保障动物福利，二者可以协调统一。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T18:02:35.499Z"
+    },
+    {
+      "id": "q219",
+      "number": 219,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在动物实验伦理中，尽量用非动物方法或低等生物替代活体哺乳动物实验，这一原则称为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "替代（Replacement）"
+        },
+        {
+          "key": "B",
+          "text": "优化（Refinement）"
+        },
+        {
+          "key": "C",
+          "text": "减少（Reduction）"
+        },
+        {
+          "key": "D",
+          "text": "重复（Replication）"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 替代（Replacement）",
+      "explanation": "尽量用非动物方法或低等生物替代活体哺乳动物实验，符合动物实验伦理中的“替代”原则。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T00:57:48.446Z"
     }
   ]
 }
