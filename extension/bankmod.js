@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:36:46.118Z",
+  "updatedAt": "2026-12-18T01:37:34.293Z",
   "questions": [
     {
       "id": "q001",
@@ -6860,6 +6860,39 @@ const BANK = {
       "explanation": "“3R”中的优化原则（Refinement）指优化实验设计和操作，减少实验动物的痛苦和不适。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:36:45.713Z"
+    },
+    {
+      "id": "q238",
+      "number": 238,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "根据命名原则，下列小鼠中属于近交系的是 ( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "C3H (F130)"
+        },
+        {
+          "key": "B",
+          "text": "B6D2F1"
+        },
+        {
+          "key": "C",
+          "text": "N: NIH"
+        },
+        {
+          "key": "D",
+          "text": "DBA/Ha"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "answerText": "A. C3H (F130)；D. DBA/Ha",
+      "explanation": "C3H和DBA/Ha均为近交系；B6D2F1为杂交一代，N:NIH为NIH随机交配群。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:37:32.717Z"
     }
   ]
 };
