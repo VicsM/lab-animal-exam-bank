@@ -87,6 +87,9 @@
     .eb-nowbtn { border: 0; border-radius: 999px; height: 32px; padding: 0 13px; background: #eaf6ef; color: #08733a; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
     .eb-nowbtn:hover { background: #d4f0df; }
     .eb-autotoggle:hover { filter: brightness(.97); }
+    .eb-typepick { height: 32px; border: 1px solid #c9d7e8; border-radius: 999px; padding: 0 6px; background: #fff; color: #27445f; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+    .eb-redobtn { border: 0; border-radius: 999px; height: 32px; padding: 0 13px; background: #fff3e6; color: #a25a00; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+    .eb-redobtn:hover { background: #ffe6c7; }
   `;
 
   const host = document.createElement('div');
@@ -200,10 +203,23 @@
   const autoToggle = button('eb-autotoggle', '自动答题：开');
   autoToggle.setAttribute('role', 'switch');
   autoToggle.setAttribute('aria-label', '自动答题开关');
-  const manualRunBtn = button('eb-nowbtn', '识别并作答');
-  manualRunBtn.setAttribute('aria-label', '识别当前题目并作答');
+  const typeSelect = document.createElement('select');
+  typeSelect.className = 'eb-typepick';
+  typeSelect.setAttribute('aria-label', '手动选择题型');
+  for (const [val, label] of [['auto', '题型：自动'], ['single', '单选题'], ['multiple', '多选题'], ['judgment', '判断题']]) {
+    const op = document.createElement('option');
+    op.value = val;
+    op.textContent = label;
+    typeSelect.appendChild(op);
+  }
+  const manualRunBtn = button('eb-nowbtn', '重新识别并出答案');
+  manualRunBtn.setAttribute('aria-label', '重新识别当前题目并出答案');
+  const redoBtn = button('eb-redobtn', '重做');
+  redoBtn.setAttribute('aria-label', '清空当前选择并重做');
   controls.appendChild(autoToggle);
+  controls.appendChild(typeSelect);
   controls.appendChild(manualRunBtn);
+  controls.appendChild(redoBtn);
 
   root.appendChild(autoBox);
   root.appendChild(controls);
@@ -219,6 +235,8 @@
   let asking = false;
   let autoEnabled = true;
   try { autoEnabled = localStorage.getItem('examBankAutoEnabled') !== '0'; } catch (e) {}
+  let manualType = 'auto';
+  let manualTypeKey = '';
 
   function syncAutoControl() {
     autoToggle.setAttribute('aria-checked', String(autoEnabled));
@@ -241,14 +259,30 @@
     }
   });
 
-  manualRunBtn.addEventListener('click', () => {
+  function runManualAgain(clearFirst) {
+    if (clearFirst) {
+      for (const o of getPageOptions()) if (o.input.checked) o.input.click();
+    }
     if (autoTimer) clearTimeout(autoTimer);
     autoTimer = null;
     autoKey = '';
+    const qNow = extractQuestionFromText(document.body.innerText || '');
+    if (qNow) {
+      if (typeSelect.value !== 'auto') { manualType = typeSelect.value; manualTypeKey = autoKeyOf(qNow); }
+      else { manualType = 'auto'; manualTypeKey = ''; }
+    }
     autoRun(true).catch((e) => {
       autoBox.classList.add('eb-on');
       autoState.textContent = '识别并作答失败：' + (e && e.message ? e.message : e);
     });
+  }
+  manualRunBtn.addEventListener('click', () => runManualAgain(false));
+  redoBtn.addEventListener('click', () => runManualAgain(true));
+  typeSelect.addEventListener('change', () => {
+    manualType = typeSelect.value;
+    const qNow = extractQuestionFromText(document.body.innerText || '');
+    manualTypeKey = (manualType !== 'auto' && qNow) ? autoKeyOf(qNow) : '';
+    runManualAgain(false);
   });
 
   function setOpen(next) {
@@ -467,6 +501,22 @@
     return letters.length > 1 ? 'multiple' : 'single';
   }
 
+  function detectQuestionType(q) {
+    const txt = String((document.body && document.body.innerText) || '').replace(/\r/g, '');
+    const lines = txt.split('\n').map((s) => s.trim()).filter(Boolean);
+    const labelMap = { '单选题': 'single', '单项选择题': 'single', '多选题': 'multiple', '多项选择题': 'multiple', '判断题': 'judgment', '是非题': 'judgment' };
+    const numRe = new RegExp('^' + q.num + '\\s*[.．、]\\s*$');
+    for (let i = lines.length - 1; i >= 0; i--) {
+      if (!numRe.test(lines[i])) continue;
+      for (let j = i - 1, k = 0; j >= 0 && k < 4; j--, k++) {
+        if (labelMap[lines[j]]) return labelMap[lines[j]];
+        if (/^\d+$/.test(lines[j]) || numRe.test(lines[j])) break;
+      }
+      break;
+    }
+    return q.num <= 44 ? 'single' : (q.num <= 60 ? 'multiple' : 'judgment');
+  }
+
   async function recordCaptured(q, res, letters) {
     const payload = {
       stem: q.stem,
@@ -615,6 +665,11 @@
     const key = autoKeyOf(q);
     if (key === autoKey) return;
     autoKey = key;
+    if (manualType !== 'auto' && manualTypeKey !== key) {
+      manualType = 'auto';
+      manualTypeKey = '';
+      typeSelect.value = 'auto';
+    }
     const seq = ++autoSeq;
     autoBox.classList.add('eb-on');
     autoState.textContent = '自动答题 · 第 ' + q.num + ' 题 · 正在查题库/问模型…';
@@ -622,7 +677,7 @@
     autoAnswer.textContent = '…';
     autoDetail.textContent = '';
     autoEvidence.replaceChildren();
-    const expectedType = q.num <= 44 ? 'single' : (q.num <= 60 ? 'multiple' : 'judgment');
+    const expectedType = (manualType !== 'auto' && manualTypeKey === key) ? manualType : detectQuestionType(q);
     let res;
     try { res = await requestApi('/ask?question=' + encodeURIComponent(q.text) + '&type=' + expectedType, { timeout: 90000 }); }
     catch (e) { res = { ok: false, error: e && e.message ? e.message : String(e) }; }
