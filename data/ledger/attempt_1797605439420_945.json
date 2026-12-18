@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:04.804Z",
+  "exportedAt": "2026-12-18T14:51:08.663Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:03.142Z",
-    "lastSeenAt": "2026-12-18T14:51:03.148Z",
+    "lastActiveAt": "2026-12-18T14:51:06.554Z",
+    "lastSeenAt": "2026-12-18T14:51:06.560Z",
     "questions": [
       {
         "answer": [
@@ -130,9 +130,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 154,
+        "confidence": 0.98,
         "num": 4,
-        "type": "single",
-        "stem": "“普通级大鼠、小鼠”的等级已经被实验动物国家标准2001年修订版所 ( )",
         "options": [
           {
             "key": "A",
@@ -151,6 +154,41 @@
             "text": "肯定"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:51:05.824Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "“普通级大鼠、小鼠”的等级已经被实验动物国家标准2001年修订版所 ( )",
+        "support": {
+          "A": 0.05,
+          "B": 0.98,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 5,
+        "type": "single",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "可以最多同时进行同一个课题项目中的同一级别的两种动物实验"
+          },
+          {
+            "key": "B",
+            "text": "可以同时进行多种动物实验"
+          },
+          {
+            "key": "C",
+            "text": "不得同时进行不同品种、不同等级或者互有干扰的动物实验环境"
+          },
+          {
+            "key": "D",
+            "text": "不得同时进行大型和小型动物实验"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -158,7 +196,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:03.148Z"
+        "seenAt": "2026-12-18T14:51:06.560Z"
       }
     ],
     "startQuestion": 1,
