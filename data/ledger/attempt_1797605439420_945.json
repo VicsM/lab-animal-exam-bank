@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:00:53.843Z",
+  "exportedAt": "2026-12-18T15:00:58.438Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:00:52.173Z",
-    "lastSeenAt": "2026-12-18T15:00:52.183Z",
+    "lastActiveAt": "2026-12-18T15:00:56.801Z",
+    "lastSeenAt": "2026-12-18T15:00:56.808Z",
     "questions": [
       {
         "answer": [
@@ -1478,9 +1478,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 38,
+        "confidence": 0.96,
         "num": 40,
-        "type": "single",
-        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
         "options": [
           {
             "key": "A",
@@ -1499,6 +1502,41 @@
             "text": "不得同时进行大型和小型动物实验 \""
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T15:00:56.064Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.1,
+          "C": 0.96,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 41,
+        "type": "single",
+        "stem": "下列病原体中对人和动物均有较强致病性、人畜共患的病原体是（）",
+        "options": [
+          {
+            "key": "A",
+            "text": "沙门氏菌"
+          },
+          {
+            "key": "B",
+            "text": "泰泽氏菌"
+          },
+          {
+            "key": "C",
+            "text": "鼠支原体"
+          },
+          {
+            "key": "D",
+            "text": "松鼠狼疮疹病毒"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1506,7 +1544,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:00:52.183Z"
+        "seenAt": "2026-12-18T15:00:56.808Z"
       }
     ],
     "startQuestion": 1,
