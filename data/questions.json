@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T15:00:42.443Z",
+  "updatedAt": "2026-12-18T15:01:05.563Z",
   "questions": [
     {
       "id": "q001",
@@ -8642,6 +8642,38 @@
       "explanation": "隔离主要用于新引入的动物以及患病、可疑感染的动物，防止疫病传入和扩散。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:00:42.443Z"
+    },
+    {
+      "id": "q299",
+      "number": 299,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "鼠脱脚病病毒"
+        },
+        {
+          "key": "B",
+          "text": "兔出血症病毒"
+        },
+        {
+          "key": "C",
+          "text": "小鼠肝炎病毒"
+        },
+        {
+          "key": "D",
+          "text": "流行性出血热病毒"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 流行性出血热病毒",
+      "explanation": "流行性出血热病毒（汉坦病毒）在啮齿类自然宿主中致病弱，可经排泄物传播给人，引起严重出血热甚至死亡。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T15:01:05.563Z"
     }
   ]
 }
