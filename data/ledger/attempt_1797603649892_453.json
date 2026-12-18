@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:27:28.386Z",
+  "exportedAt": "2026-12-18T14:27:33.479Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:27:21.627Z",
-    "lastSeenAt": "2026-12-18T14:27:25.827Z",
+    "lastActiveAt": "2026-12-18T14:27:31.836Z",
+    "lastSeenAt": "2026-12-18T14:27:31.840Z",
     "questions": [
       {
         "answer": [
@@ -1505,9 +1505,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 277,
+        "confidence": null,
         "num": 41,
-        "type": "single",
-        "stem": "动物和人感染弓形虫的方式是 ：（）",
         "options": [
           {
             "key": "A",
@@ -1526,16 +1529,44 @@
             "text": "吸入空气中的子孢子"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:27:25.827Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "动物和人感染弓形虫的方式是 ：（）",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 42,
+        "type": "single",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "可以最多同时进行同一个课题项目中的同一级别的两种动物实验"
+          },
+          {
+            "key": "B",
+            "text": "可以同时进行多种动物实验"
+          },
+          {
+            "key": "C",
+            "text": "不得同时进行不同品种、不同等级或者互有干扰的动物实验环境"
+          },
+          {
+            "key": "D",
+            "text": "不得同时进行大型和小型动物实验 \""
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:27:25.827Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:27:31.840Z"
       }
     ],
     "startQuestion": 1,
