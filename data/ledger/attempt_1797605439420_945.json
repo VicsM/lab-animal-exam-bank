@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:40.082Z",
+  "exportedAt": "2026-12-18T14:51:44.793Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:38.287Z",
-    "lastSeenAt": "2026-12-18T14:51:38.293Z",
+    "lastActiveAt": "2026-12-18T14:51:42.087Z",
+    "lastSeenAt": "2026-12-18T14:51:42.093Z",
     "questions": [
       {
         "answer": [
@@ -434,9 +434,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 190,
+        "confidence": 0.98,
         "num": 12,
-        "type": "single",
-        "stem": "实验动物可以根据对微生物控制程度进行分类，下列哪项不属于该分类（ )。",
         "options": [
           {
             "key": "A",
@@ -455,6 +458,41 @@
             "text": "普通级动物"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:51:41.360Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物可以根据对微生物控制程度进行分类，下列哪项不属于该分类（ )。",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 13,
+        "type": "single",
+        "stem": "下列描述小鼠的习性和行为特点错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胆小怕惊，昼伏夜动"
+          },
+          {
+            "key": "B",
+            "text": "喜群居，喜欢啃咬"
+          },
+          {
+            "key": "C",
+            "text": "适应性强"
+          },
+          {
+            "key": "D",
+            "text": "寿命短"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -462,7 +500,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:38.293Z"
+        "seenAt": "2026-12-18T14:51:42.093Z"
       }
     ],
     "startQuestion": 1,
