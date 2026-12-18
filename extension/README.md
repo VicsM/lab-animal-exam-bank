@@ -16,8 +16,8 @@
   - data/questions.json
   - data/course-chunks.jsonl（2026-12-18 更新：9796 块）
 - API 设置页：自备 DeepSeek / OpenAI API Key（chrome.storage.local）。默认模型 deepseek-flash（DeepSeek-V4.1-Flash）与 gpt-6.3-astra（GPT-6.3 Astra）；按选择的厂商显示对应配置
-- GitHub 写入：按用户要求，background 内置 GitHub 写入 token 作为默认回退；设置页可覆盖（只保存在 chrome.storage.local）
-  注意：内置 token 会随插件 / zip 被任何人读取，请勿公开发布该压缩包
+- GitHub 写入：GitHub secret scanning 会拒绝提交含真实 token 的源码；仓库 extension/ 需在设置页填 GitHub 写入令牌（只保存在 chrome.storage.local）。本地发行 zip 可按需保留内置 token 回退。
+  注意：带写入 token 的插件包不要公开上传；任何拿到包的人都能读写仓库
 
 ## 文件
 
