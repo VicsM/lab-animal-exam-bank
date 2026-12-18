@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:29:59.318Z",
+  "exportedAt": "2026-12-18T14:30:06.513Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:29:57.459Z",
-    "lastSeenAt": "2026-12-18T14:29:57.463Z",
+    "lastActiveAt": "2026-12-18T14:30:04.674Z",
+    "lastSeenAt": "2026-12-18T14:30:04.678Z",
     "questions": [
       {
         "answer": [
@@ -1921,9 +1921,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 51,
+        "confidence": 0.8,
         "num": 52,
-        "type": "multiple",
-        "stem": "小型猪的（） 脏器系数与人接近。",
         "options": [
           {
             "key": "A",
@@ -1942,6 +1947,41 @@
             "text": "肺"
           }
         ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-18T14:30:03.953Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "小型猪的（） 脏器系数与人接近。",
+        "support": {
+          "A": 0.82,
+          "B": 0.82,
+          "C": 0.8,
+          "D": 0.35
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 53,
+        "type": "multiple",
+        "stem": "小型猪的胃细胞类型、绒毛及分泌物与人类似，多用于 （ ） 等的研究。",
+        "options": [
+          {
+            "key": "A",
+            "text": "全肠外营养"
+          },
+          {
+            "key": "B",
+            "text": "胃溃疡"
+          },
+          {
+            "key": "C",
+            "text": "肠移植"
+          },
+          {
+            "key": "D",
+            "text": "肠道对初乳的反应"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1949,7 +1989,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:29:57.463Z"
+        "seenAt": "2026-12-18T14:30:04.678Z"
       }
     ],
     "startQuestion": 1,
