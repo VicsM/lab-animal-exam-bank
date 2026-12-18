@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:07:17.104Z",
+  "exportedAt": "2026-12-18T15:07:21.787Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:07:15.307Z",
-    "lastSeenAt": "2026-12-18T15:07:15.315Z",
+    "lastActiveAt": "2026-12-18T15:07:18.975Z",
+    "lastSeenAt": "2026-12-18T15:07:18.984Z",
     "questions": [
       {
         "answer": [
@@ -2517,9 +2517,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 69,
+        "confidence": 0.95,
         "num": 69,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T15:07:18.243Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "近交系动物所有个体可追溯起源于第20代或以后代数的l对共同祖先。（ ）",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 70,
+        "type": "judgment",
+        "stem": "小型猪可以用于皮肤激光损伤的研究。（ ）",
         "options": [
           {
             "key": "A",
@@ -2537,7 +2565,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:07:15.315Z"
+        "seenAt": "2026-12-18T15:07:18.984Z"
       }
     ],
     "startQuestion": 1,
