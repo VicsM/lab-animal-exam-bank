@@ -674,14 +674,49 @@
       return '已写入本场台账：第 ' + q.num + ' 题（' + cur.questions.length + ' 题）';
     } catch (e) { return ''; }
   }
+  async function ledgerEnrichAll(cur, p) {
+    try {
+      const qs = cur.questions || [];
+      if (!qs.length) return;
+      let done = 0, okN = 0; const totalQ = qs.length;
+      async function one(q) {
+        try {
+          const txt = (q.stem || '') + '\n' + (q.options || []).map(function (o) { return (o.key || '') + '. ' + (o.text || ''); }).join('\n');
+          const r = await requestApi('/ask?question=' + encodeURIComponent(txt) + '&type=' + encodeURIComponent(q.type || 'single'), { timeout: 90000 });
+          if (r && r.ok) {
+            const ans = (r.answer || []).map(String);
+            if (ans.length) q.answer = ans;
+            q.source = r.source || q.source || '';
+            if (r.questionNumber) q.bankNumber = r.questionNumber;
+            if (r.evidence && r.evidence.original && r.evidence.original.number) q.bankNumber = r.evidence.original.number;
+            if (r.explanation) q.explanation = r.explanation;
+            const sp = r.evidence && r.evidence.independent && r.evidence.independent.support ? r.evidence.independent.support : null;
+            q.support = sp;
+            if (sp) { const vv = (q.answer || []).map(function (l) { return Number(sp[l]); }).filter(function (v) { return isFinite(v); }); q.rawConfidence = vv.length ? Math.min.apply(null, vv) : null; }
+            else q.rawConfidence = null;
+            q.reviewedAt = new Date().toISOString(); okN++;
+          } else { q.reviewedAt = new Date().toISOString(); }
+        } catch (e) {}
+        done++;
+        try { ebScoreBox.textContent = '成绩已识别 ' + p.score + ' / ' + p.total + ' 分，正在自动复核逐题答案/支持度：' + done + ' / ' + totalQ + ' 题…'; } catch (e) {}
+      }
+      let next = 0;
+      async function worker() { while (next < totalQ) { const q = qs[next++]; await one(q); } }
+      await Promise.all([0, 1, 2, 3].map(worker));
+      cur.reviewedAt = new Date().toISOString();
+      cur.enrichment = { total: totalQ, answered: qs.filter(function (q) { return q.answer && q.answer.length; }).length, withSupport: qs.filter(function (q) { return !!q.support; }).length, reviewer: 'auto-after-score' };
+    } catch (e) {}
+  }
   async function ledgerFinishScore(p) {
     try {
       const led = await ledgerLoad(); let cur = null;
       for (let i = led.attempts.length - 1; i >= 0; i--) if (led.attempts[i].status === 'in_progress') { cur = led.attempts[i]; break; }
       if (!cur) return '';
       cur.score = p.score; cur.total = p.total; cur.verdict = p.verdict || ''; cur.durationText = p.durationText || ''; cur.takenAt = p.takenAt || ''; cur.status = 'scored'; cur.scoredAt = new Date().toISOString();
+      await ledgerEnrichAll(cur, p);
+      await chrome.storage.local.set({ examBankLedger: { schemaVersion: 1, updatedAt: new Date().toISOString(), attempts: led.attempts } }); ledgerQueueSync({ schemaVersion: 1, updatedAt: new Date().toISOString(), attempts: led.attempts });
       const qs = cur.questions || []; let totalW = 0;
-      const c0 = qs.map(q => { const w = q.type === 'multiple' ? 2 : 1; totalW += w; let cc = Number(q.rawConfidence); if (!isFinite(cc)) cc = 0.75; return Math.min(0.999, Math.max(0.001, cc)); });
+      const c0 = qs.map(q => { const w = q.type === 'multiple' ? 2 : 1; totalW += w; let cc = (q.rawConfidence === null || q.rawConfidence === undefined) ? 0.75 : Number(q.rawConfidence); if (!isFinite(cc)) cc = 0.75; return Math.min(0.999, Math.max(0.001, cc)); });
       const actual = Math.min(1, Math.max(0, Number(p.score) / (Number(p.total) || 100)));
       let lo = -8, hi = 8;
       for (let it = 0; it < 60; it++) { const mid = (lo + hi) / 2; let sum = 0; for (let i = 0; i < qs.length; i++) sum += (qs[i].type === 'multiple' ? 2 : 1) * ledgerSig(ledgerLogit(c0[i]) + mid); if (sum / (totalW || 1) > actual) hi = mid; else lo = mid; }
