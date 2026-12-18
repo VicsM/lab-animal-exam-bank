@@ -1,0 +1,1 @@
+chrome.storage.local.get('examBankLedger').then(function(s){var L=s.examBankLedger||{attempts:[]}; document.getElementById('o').textContent=JSON.stringify(L);}).catch(function(e){document.getElementById('o').textContent='ERR '+e;});
