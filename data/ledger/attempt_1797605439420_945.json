@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:08.045Z",
+  "exportedAt": "2026-12-18T15:03:14.714Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:06.174Z",
-    "lastSeenAt": "2026-12-18T15:03:06.182Z",
+    "lastActiveAt": "2026-12-18T15:03:13.003Z",
+    "lastSeenAt": "2026-12-18T15:03:13.013Z",
     "questions": [
       {
         "answer": [
@@ -2057,9 +2057,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 172,
+        "confidence": 0.78,
         "num": 55,
-        "type": "multiple",
-        "stem": "对小鼠在药物安全性评价试验中的应用描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2078,6 +2083,41 @@
             "text": "不能用于药物最大耐药量的测定"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T15:03:12.273Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对小鼠在药物安全性评价试验中的应用描述正确的是 （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.92,
+          "C": 0.78,
+          "D": 0.1
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 56,
+        "type": "multiple",
+        "stem": "诱发性疾病动物模型的致病因素有（ ） 性致病因素。",
+        "options": [
+          {
+            "key": "A",
+            "text": "物理"
+          },
+          {
+            "key": "B",
+            "text": "化学"
+          },
+          {
+            "key": "C",
+            "text": "生物"
+          },
+          {
+            "key": "D",
+            "text": "遗传"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2085,7 +2125,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:06.182Z"
+        "seenAt": "2026-12-18T15:03:13.013Z"
       }
     ],
     "startQuestion": 1,
