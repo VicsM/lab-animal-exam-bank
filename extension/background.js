@@ -322,7 +322,7 @@ async function answerWithEvidence(question, result, expectedType) {
     const before = (result.answer || []).slice().join('');
     if (rev.ok) {
       const changed = before !== rev.answer.join('');
-      evidence.independent = { used: true, previousAnswer: before.split(''), answer: rev.answer.slice(), changed: changed, explanation: rev.explanation || '', model: rev.model || '', support: rev.support || null, hardAnswer: rev.hardAnswer || [], borderline: rev.borderline || [] };
+      evidence.independent = { ok: true, used: true, previousAnswer: before.split(''), answer: rev.answer.slice(), changed: changed, explanation: rev.explanation || '', model: rev.model || '', support: rev.support || null, hardAnswer: rev.hardAnswer || [], borderline: rev.borderline || [] };
       evidence.levelLabel = changed ? '① 原题候选 · 独立复核已修正' : '① 原题命中 · 独立复核一致';
       if (rev.borderline && rev.borderline.length) evidence.levelLabel += ' · 边界加选 ' + rev.borderline.join('');
       result = Object.assign({}, result, { explanation: rev.explanation || result.explanation });
