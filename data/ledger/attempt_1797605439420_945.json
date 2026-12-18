@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:24.649Z",
+  "exportedAt": "2026-12-18T15:03:36.086Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:22.986Z",
-    "lastSeenAt": "2026-12-18T15:03:22.994Z",
+    "lastActiveAt": "2026-12-18T15:03:34.400Z",
+    "lastSeenAt": "2026-12-18T15:03:34.410Z",
     "questions": [
       {
         "answer": [
@@ -2178,9 +2178,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 131,
+        "confidence": 0.78,
         "num": 58,
-        "type": "multiple",
-        "stem": "犬最常用的采血法是 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -2199,6 +2203,41 @@
             "text": "后肢外侧小隐静脉采血"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T15:03:33.667Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬最常用的采血法是 ( ) 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.35,
+          "C": 0.78,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 59,
+        "type": "multiple",
+        "stem": "动物应享有的“五大自由”包括____等自由。",
+        "options": [
+          {
+            "key": "A",
+            "text": "不受饥饿"
+          },
+          {
+            "key": "B",
+            "text": "不受痛苦伤害和疾病威胁"
+          },
+          {
+            "key": "C",
+            "text": "生活无恐惧和悲伤感"
+          },
+          {
+            "key": "D",
+            "text": "表达天性"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2206,7 +2245,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:22.994Z"
+        "seenAt": "2026-12-18T15:03:34.410Z"
       }
     ],
     "startQuestion": 1,
