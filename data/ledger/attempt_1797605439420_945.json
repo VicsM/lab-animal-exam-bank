@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:00:04.652Z",
+  "exportedAt": "2026-12-18T15:00:14.888Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:00:02.509Z",
-    "lastSeenAt": "2026-12-18T15:00:02.516Z",
+    "lastActiveAt": "2026-12-18T15:00:13.128Z",
+    "lastSeenAt": "2026-12-18T15:00:13.135Z",
     "questions": [
       {
         "answer": [
@@ -1265,9 +1265,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 198,
+        "confidence": 0.9,
         "num": 34,
-        "type": "single",
-        "stem": "常用的实验动物被毛去除方法有（ ） 和脱毛法。",
         "options": [
           {
             "key": "A",
@@ -1286,6 +1289,41 @@
             "text": "以上都是"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T15:00:12.392Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "常用的实验动物被毛去除方法有（ ） 和脱毛法。",
+        "support": {
+          "A": 0.35,
+          "B": 0.4,
+          "C": 0.35,
+          "D": 0.9
+        },
+        "type": "single"
+      },
+      {
+        "num": 35,
+        "type": "single",
+        "stem": "大鼠最常用的反复多次采血方法是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "眼眶静脉丛采血"
+          },
+          {
+            "key": "B",
+            "text": "尾静脉采血"
+          },
+          {
+            "key": "C",
+            "text": "断头取血"
+          },
+          {
+            "key": "D",
+            "text": "心脏采血"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1293,7 +1331,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:00:02.516Z"
+        "seenAt": "2026-12-18T15:00:13.135Z"
       }
     ],
     "startQuestion": 1,
