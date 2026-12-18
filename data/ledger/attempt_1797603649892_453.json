@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:34:31.769Z",
+  "exportedAt": "2026-12-18T14:34:35.886Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:34:30.100Z",
-    "lastSeenAt": "2026-12-18T14:34:30.105Z",
+    "lastActiveAt": "2026-12-18T14:34:33.792Z",
+    "lastSeenAt": "2026-12-18T14:34:33.797Z",
     "questions": [
       {
         "answer": [
@@ -2701,9 +2701,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 213,
+        "confidence": 0.98,
         "num": 77,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:34:33.071Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "犬不具有发达的血液循环和神经系统，其消化生理、毒理和对疾病的反应也和人类不近似。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.98
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 78,
+        "type": "judgment",
+        "stem": "大鼠脑垂体较松弛地附于漏斗下部，易制作去垂体模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2721,7 +2749,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:34:30.105Z"
+        "seenAt": "2026-12-18T14:34:33.797Z"
       }
     ],
     "startQuestion": 1,
