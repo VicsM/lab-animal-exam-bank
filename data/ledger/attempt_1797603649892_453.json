@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:21:46.066Z",
+  "exportedAt": "2026-12-18T14:21:52.222Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:21:44.395Z",
-    "lastSeenAt": "2026-12-18T14:21:44.398Z",
+    "lastActiveAt": "2026-12-18T14:21:50.565Z",
+    "lastSeenAt": "2026-12-18T14:21:50.569Z",
     "questions": [
       {
         "answer": [
@@ -358,9 +358,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 268,
+        "confidence": 0.95,
         "num": 10,
-        "type": "single",
-        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
         "options": [
           {
             "key": "A",
@@ -379,6 +382,41 @@
             "text": "重组"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:21:49.842Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
+        "support": {
+          "A": 0.1,
+          "B": 0.95,
+          "C": 0.15,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 11,
+        "type": "single",
+        "stem": "与体热的发散有关的环境因素是",
+        "options": [
+          {
+            "key": "A",
+            "text": "风速"
+          },
+          {
+            "key": "B",
+            "text": "饲养密度"
+          },
+          {
+            "key": "C",
+            "text": "粉尘"
+          },
+          {
+            "key": "D",
+            "text": "氨浓度"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -386,7 +424,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:21:44.398Z"
+        "seenAt": "2026-12-18T14:21:50.569Z"
       }
     ],
     "startQuestion": 1,
