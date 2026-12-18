@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:21:08.139Z",
+  "exportedAt": "2026-12-18T14:21:12.901Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:21:06.487Z",
-    "lastSeenAt": "2026-12-18T14:21:06.491Z",
+    "lastActiveAt": "2026-12-18T14:21:11.244Z",
+    "lastSeenAt": "2026-12-18T14:21:11.246Z",
     "questions": [
       {
         "answer": [
@@ -130,9 +130,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 1,
+        "confidence": 1,
         "num": 4,
-        "type": "single",
-        "stem": "实验动物学是以（ ） 为主要研究对象，并将培育的实验动物应用于生命科学等研究的一门综合性学科。",
         "options": [
           {
             "key": "A",
@@ -151,6 +154,41 @@
             "text": "实验用动物"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-18T14:21:10.523Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物学是以（ ） 为主要研究对象，并将培育的实验动物应用于生命科学等研究的一门综合性学科。",
+        "support": {
+          "A": 0.1,
+          "B": 0.15,
+          "C": 1,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 5,
+        "type": "single",
+        "stem": "封闭群动物是指以非近亲交配方式进行繁殖，在不从外部引入新个体的条件下，连续繁殖 （ ） 的群体",
+        "options": [
+          {
+            "key": "A",
+            "text": "4代"
+          },
+          {
+            "key": "B",
+            "text": "5代"
+          },
+          {
+            "key": "C",
+            "text": "4代以上"
+          },
+          {
+            "key": "D",
+            "text": "5代以上"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -158,7 +196,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:21:06.491Z"
+        "seenAt": "2026-12-18T14:21:11.246Z"
       }
     ],
     "startQuestion": 1,
