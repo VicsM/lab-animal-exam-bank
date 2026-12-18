@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:31:10.777Z",
+  "exportedAt": "2026-12-18T14:32:55.353Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:31:04.527Z",
-    "lastSeenAt": "2026-12-18T14:31:07.026Z",
+    "lastActiveAt": "2026-12-18T14:32:53.488Z",
+    "lastSeenAt": "2026-12-18T14:32:53.494Z",
     "questions": [
       {
         "answer": [
@@ -2271,9 +2271,12 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 283,
+        "confidence": 0.92,
         "num": 61,
-        "type": "judgment",
-        "stem": "实验用动物是指用于科学实验的所有动物，包括实验动物，也包括野生动物、经济动物和伴侣动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2284,16 +2287,39 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-18T14:32:52.767Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验用动物是指用于科学实验的所有动物，包括实验动物，也包括野生动物、经济动物和伴侣动物。（ ）",
+        "support": {
+          "A": 0.92,
+          "B": 0.08
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 62,
+        "type": "judgment",
+        "stem": "未取得实验动物生产许可证的单位，可饲养、繁育实验动物供本单位使用，如用于教学等，但不得经营实验动物。",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
         ],
-        "source": "llm",
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:31:07.026Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:32:53.494Z"
       }
     ],
     "startQuestion": 1,
