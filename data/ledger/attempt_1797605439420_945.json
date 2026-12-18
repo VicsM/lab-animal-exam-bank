@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:00:32.665Z",
+  "exportedAt": "2026-12-18T15:00:38.363Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:00:26.914Z",
-    "lastSeenAt": "2026-12-18T15:00:30.137Z",
+    "lastActiveAt": "2026-12-18T15:00:35.935Z",
+    "lastSeenAt": "2026-12-18T15:00:35.942Z",
     "questions": [
       {
         "answer": [
@@ -1336,9 +1336,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 297,
+        "confidence": null,
         "num": 36,
-        "type": "single",
-        "stem": "光照对动物的生殖影响很大，其关键在于每日光照的 （ ）。",
         "options": [
           {
             "key": "A",
@@ -1357,16 +1360,44 @@
             "text": "明暗周期"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T15:00:30.137Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "光照对动物的生殖影响很大，其关键在于每日光照的 （ ）。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 37,
+        "type": "single",
+        "stem": "引起呼吸器官粘膜异常，发生流泪、咳嗽、粘膜发炎，肺水肿和肺炎且是动物室中臭气物质主要来源的环境因素是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "风速"
+          },
+          {
+            "key": "B",
+            "text": "饲养密度"
+          },
+          {
+            "key": "C",
+            "text": "氨浓度"
+          },
+          {
+            "key": "D",
+            "text": "粉尘"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T15:00:30.137Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:00:35.942Z"
       }
     ],
     "startQuestion": 1,
