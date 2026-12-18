@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:52:09.845Z",
+  "exportedAt": "2026-12-18T14:52:13.562Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:52:08.198Z",
-    "lastSeenAt": "2026-12-18T14:52:08.204Z",
+    "lastActiveAt": "2026-12-18T14:52:11.896Z",
+    "lastSeenAt": "2026-12-18T14:52:11.903Z",
     "questions": [
       {
         "answer": [
@@ -586,9 +586,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 106,
+        "confidence": 0.99,
         "num": 16,
-        "type": "single",
-        "stem": "一种动物牙齿的解剖结构与人类相似，给予致龋齿菌丛和致龋食物，可产生与人一样的龋损。它是复制人类龋齿的动物模型，这种动物是 （ ）",
         "options": [
           {
             "key": "A",
@@ -607,6 +610,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-18T14:52:11.165Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种动物牙齿的解剖结构与人类相似，给予致龋齿菌丛和致龋食物，可产生与人一样的龋损。它是复制人类龋齿的动物模型，这种动物是 （ ）",
+        "support": {
+          "A": 0.99,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "num": 17,
+        "type": "single",
+        "stem": "下列啮齿类动物属于食草类的有 ( ) ，所以它的饲料必须有10％以上的粗纤维。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -614,7 +652,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:52:08.204Z"
+        "seenAt": "2026-12-18T14:52:11.903Z"
       }
     ],
     "startQuestion": 1,
