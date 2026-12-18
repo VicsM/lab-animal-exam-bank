@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:00.102Z",
+  "exportedAt": "2026-12-18T14:33:03.962Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:32:57.680Z",
-    "lastSeenAt": "2026-12-18T14:32:57.684Z",
+    "lastActiveAt": "2026-12-18T14:33:01.177Z",
+    "lastSeenAt": "2026-12-18T14:33:01.183Z",
     "questions": [
       {
         "answer": [
@@ -2327,9 +2327,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 137,
+        "confidence": 0.94,
         "num": 63,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.94,
+        "recordedAt": "2026-12-18T14:33:00.451Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病动物模型，做人与动物的类比研究，探讨人类疾病的病因、发展规律、最终战胜人类疾病。（ ）",
+        "support": {
+          "A": 0.94,
+          "B": 0.06
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 64,
+        "type": "judgment",
+        "stem": "猪、金毛犬、警犬、猫均可作为实验用动物。",
         "options": [
           {
             "key": "A",
@@ -2347,7 +2375,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:32:57.684Z"
+        "seenAt": "2026-12-18T14:33:01.183Z"
       }
     ],
     "startQuestion": 1,
