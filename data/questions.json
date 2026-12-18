@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:01:04.029Z",
+  "updatedAt": "2026-12-18T01:01:16.069Z",
   "questions": [
     {
       "id": "q001",
@@ -6454,6 +6454,30 @@
       "explanation": "新购入动物应隔离检疫或适应观察，废水废弃物按规定处理，并记录来源使用死亡情况；未经培训不得独立实验，且应保障动物福利。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:01:03.996Z"
+    },
+    {
+      "id": "q225",
+      "number": 225,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "实验动物从业人员进入动物房前，应按设施要求更换洁净服、佩戴口罩和手套，并做好个人防护。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "进入动物房前应按设施要求更换洁净服、佩戴口罩和手套并做好个人防护，符合实验动物从业人员规范。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:01:16.028Z"
     }
   ]
 }
