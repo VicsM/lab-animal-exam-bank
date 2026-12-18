@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:30:46.185Z",
+  "exportedAt": "2026-12-18T14:30:54.383Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:30:44.536Z",
-    "lastSeenAt": "2026-12-18T14:30:44.540Z",
+    "lastActiveAt": "2026-12-18T14:30:52.241Z",
+    "lastSeenAt": "2026-12-18T14:30:52.246Z",
     "questions": [
       {
         "answer": [
@@ -2157,9 +2157,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 282,
+        "confidence": null,
         "num": 58,
-        "type": "multiple",
-        "stem": "实验动物患病死亡的，应当及时 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2178,6 +2183,36 @@
             "text": "记录在案"
           }
         ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:30:47.417Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "实验动物患病死亡的，应当及时 （ ） 。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
+        "num": 59,
+        "type": "multiple",
+        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
+        "options": [
+          {
+            "key": "A",
+            "text": "项目"
+          },
+          {
+            "key": "B",
+            "text": "计划"
+          },
+          {
+            "key": "C",
+            "text": "设计"
+          },
+          {
+            "key": "D",
+            "text": "操作"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2185,7 +2220,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:30:44.540Z"
+        "seenAt": "2026-12-18T14:30:52.246Z"
       }
     ],
     "startQuestion": 1,
