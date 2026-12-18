@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:30:30.941Z",
+  "exportedAt": "2026-12-18T14:30:36.835Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:30:24.655Z",
-    "lastSeenAt": "2026-12-18T14:30:28.386Z",
+    "lastActiveAt": "2026-12-18T14:30:34.785Z",
+    "lastSeenAt": "2026-12-18T14:30:34.789Z",
     "questions": [
       {
         "answer": [
@@ -2042,9 +2042,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "B",
+          "C"
+        ],
+        "bankNumber": 281,
+        "confidence": null,
         "num": 55,
-        "type": "multiple",
-        "stem": "豚鼠有（ ） 超敏反应，是研究超敏反应的良好模型。",
         "options": [
           {
             "key": "A",
@@ -2063,17 +2067,44 @@
             "text": "超速发型"
           }
         ],
-        "answer": [
-          "B",
-          "C"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:30:28.386Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "豚鼠有（ ） 超敏反应，是研究超敏反应的良好模型。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
+        "num": 56,
+        "type": "multiple",
+        "stem": "发性疾病动物模型的化学性致病因素有（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "湿度"
+          },
+          {
+            "key": "B",
+            "text": "强酸强碱"
+          },
+          {
+            "key": "C",
+            "text": "农药"
+          },
+          {
+            "key": "D",
+            "text": "重金属"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:30:28.386Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:30:34.789Z"
       }
     ],
     "startQuestion": 1,
