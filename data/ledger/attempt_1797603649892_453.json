@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:34:26.237Z",
+  "exportedAt": "2026-12-18T14:34:31.769Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:34:24.602Z",
-    "lastSeenAt": "2026-12-18T14:34:24.607Z",
+    "lastActiveAt": "2026-12-18T14:34:30.100Z",
+    "lastSeenAt": "2026-12-18T14:34:30.105Z",
     "questions": [
       {
         "answer": [
@@ -2673,9 +2673,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 263,
+        "confidence": 0.9,
         "num": 76,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T14:34:29.378Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "大鼠视觉灵敏，对光照较敏感，嗅觉灵敏，对噪音较敏感。（ ）",
+        "support": {
+          "A": 0.2,
+          "B": 0.9
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 77,
+        "type": "judgment",
+        "stem": "犬不具有发达的血液循环和神经系统，其消化生理、毒理和对疾病的反应也和人类不近似。（ ）",
         "options": [
           {
             "key": "A",
@@ -2693,7 +2721,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:34:24.607Z"
+        "seenAt": "2026-12-18T14:34:30.105Z"
       }
     ],
     "startQuestion": 1,
