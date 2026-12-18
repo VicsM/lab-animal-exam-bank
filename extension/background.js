@@ -1,4 +1,4 @@
-/* v0.4.0 发布版 background：题库和课程文本全部来自 GitHub；模型调用使用用户自备的 DeepSeek / OpenAI API Key。 */
+/* v0.4.17 发布版 background：题库和课程文本全部来自 GitHub；模型调用使用用户自备的 DeepSeek / OpenAI API Key。 */
 import { summaryOf, searchQuestions, findKnownQuestion, TYPE_LABELS, buildAnswerPrompt, extractModelAnswer } from './core.js';
 import { buildEvidence, CourseIndex, reliableLabel, LEVEL_LABELS } from './evidence.js';
 
@@ -6,8 +6,8 @@ const GH_REPO = 'VicsM/lab-animal-exam-bank';
 const DATA_CDN = 'https://cdn.jsdelivr.net/gh/' + GH_REPO + '@main/data/';
 const DATA_API = 'https://api.github.com/repos/' + GH_REPO + '/contents/data/';
 const DATASETS = {
-  questions: [DATA_CDN + 'questions.json', DATA_API + 'questions.json?ref=main'],
-  chunks: [DATA_CDN + 'course-chunks.jsonl', DATA_API + 'course-chunks.jsonl?ref=main'],
+  questions: [DATA_API + 'questions.json?ref=main', DATA_CDN + 'questions.json'],
+  chunks: [DATA_API + 'course-chunks.jsonl?ref=main', DATA_CDN + 'course-chunks.jsonl'],
 };
 
 let BANK = null;
@@ -106,6 +106,34 @@ function parse360Mobile(html) {
   return out.slice(0, 8);
 }
 
+function parseBaiduMobile(html) {
+  const out = []; const seen = new Set();
+  const re = /data-log='([^']+)'/g; let m;
+  while ((m = re.exec(html))) {
+    let d; try { d = JSON.parse(m[1]); } catch (e) { continue; }
+    const url = String(d.mu || '').trim(); if (!url || seen.has(url)) continue;
+    const rel = reliableLabel(url); if (!rel) continue;
+    seen.add(url);
+    const ar = html.indexOf('<article', m.index + m[0].length);
+    let rest = html.slice(ar >= 0 ? ar : m.index + m[0].length, (ar >= 0 ? ar : m.index + m[0].length) + 5000);
+    const hm = rest.match(/data-module="title"[^>]*>[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>/);
+    const sm = rest.match(/data-module="pure-summary"[\s\S]{0,2000}/);
+    const title = (hm ? htmlText(hm[1]) : htmlText(rest)).slice(0, 120) || url;
+    const nodes = [...rest.matchAll(/>([^<>]{2,})</g)].map(function(mm){ return htmlText(mm[1]); }).filter(function(s){ return s && /[\u4e00-\u9fff]/.test(s); });
+    const txt = nodes.join(' ').slice(0, 500) || title;
+    out.push({ title: title, url: url, site: (function(){ try { return new URL(url).hostname; } catch(e){ return ''; } })(), reliability: rel, snippet: txt });
+  }
+  return out.slice(0, 8);
+}
+async function fetchBaidu(query, ms) {
+  const ctl = new AbortController(); const timer = setTimeout(function(){ ctl.abort(); }, ms || 9000);
+  try {
+    const hd = { 'accept-language': 'zh-CN,zh;q=0.9', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36' };
+    const r = await fetch('https://m.baidu.com/s?word=' + encodeURIComponent(query), { signal: ctl.signal, headers: hd });
+    if (!r.ok) return [];
+    return parseBaiduMobile(await r.text());
+  } finally { clearTimeout(timer); }
+}
 async function fetch360(query, ms) {
   const ctl = new AbortController(); const timer = setTimeout(function () { ctl.abort(); }, ms || 9000);
   try {
@@ -115,8 +143,10 @@ async function fetch360(query, ms) {
     let out = parse360(await r.text());
     if (!out.length) {
       // 桌面版偶发“访问异常页”，移动版同样结果结构不同但通常仍可抓。
-      r = await fetch('https://m.so.com/s?q=' + encodeURIComponent(query), { signal: ctl.signal, headers: hdg });
-      out = parse360Mobile(await r.text());
+      try {
+        r = await fetch('https://m.so.com/s?q=' + encodeURIComponent(query), { signal: ctl.signal, headers: hdg });
+        out = parse360Mobile(await r.text());
+      } catch (e) { out = []; }
     }
     return out;
   } finally { clearTimeout(timer); }
@@ -140,8 +170,15 @@ async function attachWeb360(evidence, result) {
     let rel = [];
     for (const qq of queries) {
       if (!qq.trim()) continue;
-      rel = await fetch360(qq, 9000);
+      try { rel = await fetch360(qq, 9000); } catch (e) { rel = []; errors.push(String(e && e.message || e)); }
       if (rel.length) break;
+    }
+    if (!rel.length) {
+      for (const qq of queries) {
+        if (!qq.trim()) continue;
+        try { rel = await fetchBaidu(qq, 9000); } catch (e) { rel = []; }
+        if (rel.length) break;
+      }
     }
     all = rel;
     const sources = rel.slice(0, 4);
@@ -273,6 +310,8 @@ function independentPrompt(evidence, expectedType) {
     '',
     '【课程文本候选原文】', snippets || '（没有检索到直接对应的课程文本）',
     '',
+    '【③ 可靠网络来源（课程文本不足时检索）】', (evidence.web && evidence.web.sources && evidence.web.sources.length ? evidence.web.sources.slice(0,6).map(function(s,i){ return '['+(i+1)+'] '+ (s.title||'') +' | '+(s.url||'')+' | '+(s.snippet||''); }).join('\n') : '（没有检索到可靠网络来源）'),
+    '',
     '只输出一个 JSON：{"type":"single|multiple|judgment","answer":["A","B"],"support":{"A":0.9,"B":0.7,"C":0.2,"D":0.1},"explanation":"100字以内的中文说明"}',
   ].join('\n');
 }
@@ -282,7 +321,9 @@ async function independentReview(evidence, result, expectedType) {
     const prompt = independentPrompt(evidence, expectedType);
     let rev = await callModelFromPrompt(prompt, 60000);
     if (rev.ok && expectedType === 'multiple' && rev.answer.length < 2) rev = await callModelFromPrompt(prompt + '\n再次确认：这是多选题，必须给出至少两个正确字母。', 60000);
+    if (!rev.ok) rev = await callModelFromPrompt(prompt + '\n\n上一次输出无法解析为合法答案。请务必只输出一个 JSON 对象：{\"type\":\"single|multiple|judgment\",\"answer\":[\"A\"],\"support\":{\"A\":0.9},\"explanation\":\"简短中文说明\"}。answer 必须是 A–H 的字母数组。', 60000);
     if (!rev.ok) return rev;
+    if (!Array.isArray(rev.answer) || rev.answer.length === 0) return { ok: false, error: '独立复核未返回有效答案字母' };
     let answer = rev.answer.slice();
     let hardAnswer = [];
     let borderline = [];
@@ -317,7 +358,9 @@ async function answerWithEvidence(question, result, expectedType) {
   try { bank = await getBank(); } catch (e) { return Object.assign({}, result, { evidence: { error: 'GitHub 题库加载失败：' + String(e && e.message || e) } }); }
   try { courseIndex = await getCourseIndex(); } catch (e) { console.error('[exam-bank] GitHub 课程索引加载失败', e); }
   const evidence = buildEvidence({ bank: bank, courseIndex: courseIndex, questionText: question, result: result });
-  if (result.source === 'bank' && evidence.level === 'original') {
+  // ②③ 都触发：课程文本和网络可靠来源都必须独立复核，不再因①命中或②已有匹配而跳过③
+  await attachWeb360(evidence, result);
+  if (result.source === 'bank' && evidence.original && evidence.original.found) {
     const rev = await independentReview(evidence, result, expectedType || result.type || '');
     const before = (result.answer || []).slice().join('');
     if (rev.ok) {
@@ -327,6 +370,10 @@ async function answerWithEvidence(question, result, expectedType) {
       if (rev.borderline && rev.borderline.length) evidence.levelLabel += ' · 边界加选 ' + rev.borderline.join('');
       result = Object.assign({}, result, { explanation: rev.explanation || result.explanation });
       if (changed) result = Object.assign({}, result, { source: 'independent', answer: rev.answer.slice(), answerText: rev.answerText, explanation: rev.explanation || result.explanation, model: rev.model || result.model, provider: rev.provider || result.provider });
+      if (changed) {
+        try { const up = await updateBankAnswerGithub(bank, evidence.original.number, rev.answer, rev.explanation || result.explanation); if (up && up.ok) evidence.originalUpdated = up; evidence.original.answer = rev.answer.slice(); evidence.original.answerText = rev.answerText || evidence.original.answerText; } catch (e) { evidence.originalUpdateError = String(e && e.message ? e.message : e); }
+      }
+      if (evidence.web && evidence.web.used) evidence.levelLabel += ' · 已参考③网络信源';
     } else {
       evidence.independent = { used: true, ok: false, error: rev.error || '独立复核失败' };
       evidence.levelLabel = '① 原题候选 · 独立复核失败（未采纳为结论）';
@@ -335,7 +382,6 @@ async function answerWithEvidence(question, result, expectedType) {
   if (evidence.independent && evidence.independent.used && !evidence.independent.ok) {
     return Object.assign({}, result, { ok: false, error: '独立复核失败：' + (evidence.independent.error || '未知错误') + '。请先在扩展设置里配置并测试 DeepSeek 或 OpenAI API Key，再重试。', evidence: evidence });
   }
-  if (evidence.level === 'web') await attachWeb360(evidence, result);
   return Object.assign({}, result, { evidence: evidence });
 }
 
@@ -377,7 +423,15 @@ async function handle(message) {
     let dup = null;
     try { dup = findKnownQuestion(b, stem + '\n' + String(payload.options || '')); } catch (e) {}
     if (dup) return { ok: true, duplicate: true, questionNumber: dup.number };
-    return { ok: true, pending: true, note: '该题不在 GitHub 题库中（发布版只读，不自动写入）。若要补充，请在 GitHub 仓库提交修改。' };
+    const token = await githubTokenValue();
+    if (!token) return { ok: false, error: '未配置 GitHub 写入令牌：请点右下角「设置」→「GitHub 自动提交」，填 token 并保存' };
+    try {
+      const added = await pushNewQuestionGithub(payload);
+      b.questions.push(added);
+      return { ok: true, questionNumber: added.number, total: b.questions.length, added: true, id: added.id };
+    } catch (e) {
+      return { ok: false, error: 'GitHub 提交失败：' + String(e && e.message ? e.message : e) };
+    }
   }
   if (p === '/ask') {
     const question = String(u.searchParams.get('question') || (message.body && message.body.question) || '').trim();
@@ -392,7 +446,7 @@ async function handle(message) {
     const ctl = new AbortController();
     const timer = setTimeout(function () { ctl.abort(); }, 75000);
     try {
-      let promptQuestion = question;
+      let promptQuestion = question + '\n\n【回答要求】只输出一个 JSON 对象：{\"type\":\"single|multiple|judgment\",\"answer\":[\"A\"],\"explanation\":\"100字以内的中文说明\"}。不要输出 JSON 以外的文字。';
       if (expectedType === 'multiple') promptQuestion += '\n\n【题型：多选题。请仔细判断所有正确选项，answer 必须列出全部正确字母（至少两个），按字母排序。】';
       let result = await callModelFromPrompt(promptQuestion, 75000);
       if (expectedType === 'multiple' && result.ok && (!result.answer || result.answer.length < 2)) result = await callModelFromPrompt(promptQuestion + '\n再次确认：这是多选题，禁止只给一个字母。', 75000);
@@ -402,9 +456,118 @@ async function handle(message) {
   return { ok: false, error: '未知接口：' + p };
 }
 
+
+async function githubTokenValue() {
+  const got = await chrome.storage.local.get(['githubToken']);
+  return String(got.githubToken || '').trim();
+}
+function utf8B64(s) {
+  const enc = new TextEncoder().encode(s); let bin = '';
+  for (let i = 0; i < enc.length; i += 0x8000) bin += String.fromCharCode.apply(null, enc.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+function b64ToUtf8(b64) {
+  const bin = atob(String(b64).replace(/\s+/g, '')); const u = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(u);
+}
+function ghHeaders(token) {
+  return { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json' };
+}
+async function githubTest(tokenIn) {
+  let token = String(tokenIn || '').trim();
+  if (!token) token = await githubTokenValue();
+  if (!token) return { ok: false, error: '未填写 GitHub 写入令牌' };
+  const ur = await fetch('https://api.github.com/user', { headers: ghHeaders(token), cache: 'no-store' });
+  if (!ur.ok) return { ok: false, error: 'GitHub 鉴权失败 HTTP ' + ur.status };
+  const uj = await ur.json();
+  const rr = await fetch('https://api.github.com/repos/' + GH_REPO, { headers: ghHeaders(token), cache: 'no-store' });
+  if (!rr.ok) return { ok: false, error: '读取仓库失败 HTTP ' + rr.status };
+  const rj = await rr.json();
+  if (!(rj.permissions && rj.permissions.push)) return { ok: false, error: '该令牌没有此仓库的写入权限（需 Contents: Read and write）' };
+  return { ok: true, login: uj.login, repo: GH_REPO };
+}
+function parseAddOptions(s) {
+  const out = [];
+  for (const raw of String(s || '').split(/\r?\n/)) {
+    const line = raw.trim(); if (!line) continue;
+    const m = line.match(/^([A-H])\s*[.、．:：)）]\s*(.*)$/);
+    if (m) out.push({ key: m[1], text: m[2].trim() });
+    else if (out.length) out[out.length - 1].text += ' ' + line;
+  }
+  return out;
+}
+async function pushNewQuestionGithub(payload) {
+  const token = await githubTokenValue();
+  if (!token) throw new Error('未配置 GitHub 写入令牌');
+  const stem = String(payload.stem || '').trim();
+  const opts = parseAddOptions(payload.options);
+  if (!opts.length) throw new Error('缺少可解析的选项');
+  const ans = Array.from(new Set(String(payload.answer || '').toUpperCase().match(/[A-H]/g) || [])).sort();
+  if (!ans.length) throw new Error('缺少有效答案字母');
+  const type = ['single', 'multiple', 'judgment'].includes(payload.type) ? payload.type : (ans.length > 1 ? 'multiple' : 'single');
+  const qr = await fetch('https://api.github.com/repos/' + GH_REPO + '/contents/data/questions.json?ref=main', { headers: ghHeaders(token), cache: 'no-store' });
+  if (!qr.ok) throw new Error('读取 questions.json HTTP ' + qr.status);
+  const qfile = await qr.json();
+  const qdata = JSON.parse(b64ToUtf8(qfile.content));
+  if (!Array.isArray(qdata.questions)) throw new Error('questions.json 格式异常');
+  const num = qdata.questions.reduce(function (m, q) { return Math.max(m, Number(q.number) || 0); }, 0) + 1;
+  const id = 'q' + String(num).padStart(3, '0');
+  const now = new Date().toISOString();
+  const added = {
+    id: id, number: num, type: type, typeLabel: TYPE_LABELS[type] || type,
+    stem: stem, options: opts, answer: ans,
+    answerText: ans.map(function (k) { const o = opts.find(function (x) { return x.key === k; }); return o ? k + '. ' + o.text : k; }).join('；'),
+    explanation: String(payload.explanation || '').slice(0, 500),
+    source: String(payload.source || 'exam-capture'), createdAt: now
+  };
+  qdata.questions.push(added); qdata.updatedAt = now;
+  const qput = await fetch('https://api.github.com/repos/' + GH_REPO + '/contents/data/questions.json', { method: 'PUT', headers: ghHeaders(token), body: JSON.stringify({ message: 'auto-add ' + id + ' from exam capture', content: utf8B64(JSON.stringify(qdata, null, 2) + '\n'), sha: qfile.sha, branch: 'main' }) });
+  if (!qput.ok) throw new Error('写入 questions.json HTTP ' + qput.status + ' ' + (await qput.text()).slice(0, 200));
+  const br = await fetch('https://api.github.com/repos/' + GH_REPO + '/contents/docs/bank.js?ref=main', { headers: ghHeaders(token), cache: 'no-store' });
+  if (!br.ok) throw new Error('questions.json 已写入但读取 docs/bank.js HTTP ' + br.status);
+  const bfile = await br.json();
+  const bput = await fetch('https://api.github.com/repos/' + GH_REPO + '/contents/docs/bank.js', { method: 'PUT', headers: ghHeaders(token), body: JSON.stringify({ message: 'sync docs bank.js for ' + id, content: utf8B64('window.EXAM_BANK = ' + JSON.stringify(qdata) + ';\n'), sha: bfile.sha, branch: 'main' }) });
+  if (!bput.ok) throw new Error('questions.json 已写入但 docs/bank.js HTTP ' + bput.status);
+  return added;
+}
+
+async function updateBankAnswerGithub(bank, number, answer, explanation) {
+  const token = await githubTokenValue();
+  if (!token) throw new Error('未配置 GitHub 写入令牌');
+  const qr = await fetch('https://api.github.com/repos/' + GH_REPO + '/contents/data/questions.json?ref=main', { headers: ghHeaders(token), cache: 'no-store' });
+  if (!qr.ok) throw new Error('读取 questions.json HTTP ' + qr.status);
+  const qfile = await qr.json();
+  const qdata = JSON.parse(b64ToUtf8(qfile.content));
+  const q = qdata.questions.find(function (x) { return x.number === number; });
+  if (!q) throw new Error('题库找不到 q' + number);
+  const before = (q.answer || []).slice().sort().join('');
+  const after = Array.from(new Set((answer || []).map(function (x) { return String(x).toUpperCase(); }).filter(function (x) { return /^[A-H]$/.test(x); }))).sort();
+  if (!after.length) throw new Error('新的答案字母为空');
+  if (before === after.join('')) return { ok: true, changed: false, questionNumber: number };
+  q.answer = after;
+  q.answerText = after.map(function (k) { const o = (q.options || []).find(function (x) { return x.key === k; }); return o ? k + '. ' + o.text : k; }).join('；');
+  if (explanation) q.explanation = String(explanation).slice(0, 500);
+  q.verifiedAt = new Date().toISOString(); qdata.updatedAt = new Date().toISOString();
+  const up1 = await fetch('https://api.github.com/repos/' + GH_REPO + '/contents/data/questions.json', { method: 'PUT', headers: ghHeaders(token), body: JSON.stringify({ message: 'fix: update answer for q' + number + ' after evidence review', content: utf8B64(JSON.stringify(qdata, null, 2) + '\n'), sha: qfile.sha, branch: 'main' }) });
+  if (!up1.ok) throw new Error('写入 questions.json HTTP ' + up1.status + ' ' + (await up1.text()).slice(0, 200));
+  const br = await fetch('https://api.github.com/repos/' + GH_REPO + '/contents/docs/bank.js?ref=main', { headers: ghHeaders(token), cache: 'no-store' });
+  if (!br.ok) throw new Error('questions.json 已更新但读取 docs/bank.js HTTP ' + br.status);
+  const bfile = await br.json();
+  const up2 = await fetch('https://api.github.com/repos/' + GH_REPO + '/contents/docs/bank.js', { method: 'PUT', headers: ghHeaders(token), body: JSON.stringify({ message: 'sync docs bank.js for q' + number + ' answer update', content: utf8B64('window.EXAM_BANK = ' + JSON.stringify(qdata) + ';\n'), sha: bfile.sha, branch: 'main' }) });
+  if (!up2.ok) throw new Error('questions.json 已更新但 docs/bank.js HTTP ' + up2.status);
+  const mq = (bank.questions || []).find(function (x) { return x.number === number; });
+  if (mq) { mq.answer = after.slice(); mq.answerText = q.answerText; mq.explanation = q.explanation; }
+  return { ok: true, changed: true, questionNumber: number, from: before, to: after.join('') };
+}
+
 chrome.runtime.onMessage.addListener(function (message, _sender, sendResponse) {
   if (message && message.type === 'examBankLLMTest') {
     testLLMProvider(message).then(sendResponse).catch(function (e) { sendResponse({ ok: false, error: String(e && e.message ? e.message : e) }); });
+    return true;
+  }
+  if (message && message.type === 'examBankGithubTest') {
+    githubTest(message.token).then(sendResponse).catch(function (e) { sendResponse({ ok: false, error: String(e && e.message ? e.message : e) }); });
     return true;
   }
   if (message && message.type === 'examBankOpenOptions') {
@@ -416,4 +579,4 @@ chrome.runtime.onMessage.addListener(function (message, _sender, sendResponse) {
   return true;
 });
 
-export { handle, getCourseIndex, fetch360, attachWeb360, getBank, callChat, testLLMProvider };
+export { handle, getCourseIndex, fetch360, fetchBaidu, attachWeb360, getBank, callChat, testLLMProvider, githubTest };
