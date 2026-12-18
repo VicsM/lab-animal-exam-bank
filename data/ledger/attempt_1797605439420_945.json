@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:09:00.333Z",
+  "exportedAt": "2026-12-18T15:09:04.675Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:08:58.523Z",
-    "lastSeenAt": "2026-12-18T15:08:58.532Z",
+    "lastActiveAt": "2026-12-18T15:09:01.665Z",
+    "lastSeenAt": "2026-12-18T15:09:01.674Z",
     "questions": [
       {
         "answer": [
@@ -2710,9 +2710,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 214,
+        "confidence": 1,
         "num": 76,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-18T15:09:00.939Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "豚鼠肺部淋巴结对刺激具有高度的反应性，在少量机械或细菌刺激时，很快发生淋巴结炎。（ ）",
+        "support": {
+          "A": 1,
+          "B": 0
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 77,
+        "type": "judgment",
+        "stem": "大鼠骨髓无黄骨髓，为红骨髓，终生造血。（ ）",
         "options": [
           {
             "key": "A",
@@ -2730,7 +2758,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:08:58.532Z"
+        "seenAt": "2026-12-18T15:09:01.674Z"
       }
     ],
     "startQuestion": 1,
