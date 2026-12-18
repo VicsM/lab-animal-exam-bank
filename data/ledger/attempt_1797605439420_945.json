@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:21.448Z",
+  "exportedAt": "2026-12-18T15:01:28.702Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:19.818Z",
-    "lastSeenAt": "2026-12-18T15:01:19.826Z",
+    "lastActiveAt": "2026-12-18T15:01:26.988Z",
+    "lastSeenAt": "2026-12-18T15:01:26.995Z",
     "questions": [
       {
         "answer": [
@@ -1625,9 +1625,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 44,
+        "confidence": 0.72,
         "num": 44,
-        "type": "single",
-        "stem": "世界动物保护协会要求，实验动物室兽医应负责为实验动物提供全部____。",
         "options": [
           {
             "key": "A",
@@ -1646,6 +1649,41 @@
             "text": "诊断"
           }
         ],
+        "rawConfidence": 0.72,
+        "recordedAt": "2026-12-18T15:01:26.256Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "世界动物保护协会要求，实验动物室兽医应负责为实验动物提供全部____。",
+        "support": {
+          "A": 0.3,
+          "B": 0.35,
+          "C": 0.72,
+          "D": 0.25
+        },
+        "type": "single"
+      },
+      {
+        "num": 45,
+        "type": "multiple",
+        "stem": "实验动物具有的三大特点是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "遗传学要求"
+          },
+          {
+            "key": "B",
+            "text": "应用要求"
+          },
+          {
+            "key": "C",
+            "text": "微生物寄生虫监控要求"
+          },
+          {
+            "key": "D",
+            "text": "以上都错"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1653,7 +1691,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:19.826Z"
+        "seenAt": "2026-12-18T15:01:26.995Z"
       }
     ],
     "startQuestion": 1,
