@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:20:07.810Z",
+  "updatedAt": "2026-12-18T14:20:23.862Z",
   "questions": [
     {
       "id": "q001",
@@ -7723,6 +7723,38 @@
       "explanation": "名称中的TgN表示转基因小鼠，C57BL/6为背景品系，Jwg表示由Jon W. Gordon实验室完成。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:20:07.810Z"
+    },
+    {
+      "id": "q268",
+      "number": 268,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "突变系"
+        },
+        {
+          "key": "B",
+          "text": "亚系"
+        },
+        {
+          "key": "C",
+          "text": "直系"
+        },
+        {
+          "key": "D",
+          "text": "重组"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 亚系",
+      "explanation": "C57BL/6J引入上海并繁殖10年，因长期隔离繁殖可发生遗传漂变，形成遗传上有差异的亚系。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:20:23.862Z"
     }
   ]
 }
