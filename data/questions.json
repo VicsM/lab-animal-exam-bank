@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T15:04:11.756Z",
+  "updatedAt": "2026-12-18T15:07:09.084Z",
   "questions": [
     {
       "id": "q001",
@@ -8767,6 +8767,30 @@
       "explanation": "NIH小鼠为白化小鼠，但属封闭群（远交群），并非近交系，故错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:04:11.756Z"
+    },
+    {
+      "id": "q303",
+      "number": 303,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "清洁级小鼠是目前国际上通用的动物。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "国际上通用的是SPF级（无特定病原体）动物；清洁级是我国实验动物等级，并非国际通用标准。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T15:07:09.084Z"
     }
   ]
 }
