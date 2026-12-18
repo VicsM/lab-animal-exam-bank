@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:00:28.772Z",
+  "exportedAt": "2026-12-18T15:00:32.665Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797605439420_945",
     "lastActiveAt": "2026-12-18T15:00:26.914Z",
-    "lastSeenAt": "2026-12-18T15:00:26.921Z",
+    "lastSeenAt": "2026-12-18T15:00:30.137Z",
     "questions": [
       {
         "answer": [
@@ -1357,14 +1357,16 @@
             "text": "明暗周期"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "D"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T15:00:26.921Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-18T15:00:30.137Z"
       }
     ],
     "startQuestion": 1,
