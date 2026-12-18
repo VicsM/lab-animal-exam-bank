@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:36.086Z",
+  "exportedAt": "2026-12-18T15:03:40.356Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:34.400Z",
-    "lastSeenAt": "2026-12-18T15:03:34.410Z",
+    "lastActiveAt": "2026-12-18T15:03:38.576Z",
+    "lastSeenAt": "2026-12-18T15:03:38.585Z",
     "questions": [
       {
         "answer": [
@@ -2217,9 +2217,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 59,
+        "confidence": 0.92,
         "num": 59,
-        "type": "multiple",
-        "stem": "动物应享有的“五大自由”包括____等自由。",
         "options": [
           {
             "key": "A",
@@ -2238,6 +2244,41 @@
             "text": "表达天性"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-18T15:03:37.851Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物应享有的“五大自由”包括____等自由。",
+        "support": {
+          "A": 0.92,
+          "B": 0.95,
+          "C": 0.96,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 60,
+        "type": "multiple",
+        "stem": "麻醉犬完成手术后应采取的措施包括____。",
+        "options": [
+          {
+            "key": "A",
+            "text": "监护动物至苏醒后才送回动物房"
+          },
+          {
+            "key": "B",
+            "text": "给动物保温"
+          },
+          {
+            "key": "C",
+            "text": "维持呼吸道畅通"
+          },
+          {
+            "key": "D",
+            "text": "犬苏醒后若无法进食，可经口饲或静注生理盐水或葡萄糖溶液"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2245,7 +2286,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:34.410Z"
+        "seenAt": "2026-12-18T15:03:38.585Z"
       }
     ],
     "startQuestion": 1,
