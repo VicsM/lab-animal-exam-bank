@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:30:29.203Z",
+  "updatedAt": "2026-12-18T14:30:47.954Z",
   "questions": [
     {
       "id": "q001",
@@ -8176,6 +8176,40 @@
       "explanation": "豚鼠对速发型和迟发型超敏反应均敏感，常用于过敏反应及接触性皮炎等研究。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:30:29.203Z"
+    },
+    {
+      "id": "q282",
+      "number": 282,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "实验动物患病死亡的，应当及时 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "查明原因"
+        },
+        {
+          "key": "B",
+          "text": "掩埋"
+        },
+        {
+          "key": "C",
+          "text": "妥善处理"
+        },
+        {
+          "key": "D",
+          "text": "记录在案"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 查明原因；C. 妥善处理；D. 记录在案",
+      "explanation": "《实验动物管理条例》规定，实验动物患病死亡的，应当及时查明原因，妥善处理，并记录在案；并非一律掩埋。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:30:47.954Z"
     }
   ]
 }
