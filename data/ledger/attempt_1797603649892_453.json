@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:09.127Z",
+  "exportedAt": "2026-12-18T14:33:13.743Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:07.435Z",
-    "lastSeenAt": "2026-12-18T14:33:07.439Z",
+    "lastActiveAt": "2026-12-18T14:33:11.260Z",
+    "lastSeenAt": "2026-12-18T14:33:11.264Z",
     "questions": [
       {
         "answer": [
@@ -2383,9 +2383,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 68,
+        "confidence": 0.95,
         "num": 65,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:33:10.539Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "BALB／c小鼠、ICR小鼠的基础群饲养在同一间房间内，由于饲养人员的管理失误导致BALB／c 小鼠的遗传改变，称之为遗传漂变。（ ）",
+        "support": {
+          "A": 0.08,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 66,
+        "type": "judgment",
+        "stem": "研究化学物质的毒性反应时，环境温度不同，动物对毒性的反应的LD50可能不同，急性毒性反应曲线也会不一样。",
         "options": [
           {
             "key": "A",
@@ -2403,7 +2431,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:33:07.439Z"
+        "seenAt": "2026-12-18T14:33:11.263Z"
       }
     ],
     "startQuestion": 1,
