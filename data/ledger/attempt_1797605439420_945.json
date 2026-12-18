@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:00:38.363Z",
+  "exportedAt": "2026-12-18T15:00:49.463Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:00:35.935Z",
-    "lastSeenAt": "2026-12-18T15:00:35.942Z",
+    "lastActiveAt": "2026-12-18T15:00:47.712Z",
+    "lastSeenAt": "2026-12-18T15:00:47.719Z",
     "questions": [
       {
         "answer": [
@@ -1369,9 +1369,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 166,
+        "confidence": 0.96,
         "num": 37,
-        "type": "single",
-        "stem": "引起呼吸器官粘膜异常，发生流泪、咳嗽、粘膜发炎，肺水肿和肺炎且是动物室中臭气物质主要来源的环境因素是（ ）。",
         "options": [
           {
             "key": "A",
@@ -1390,6 +1393,74 @@
             "text": "粉尘"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T15:00:38.743Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "引起呼吸器官粘膜异常，发生流泪、咳嗽、粘膜发炎，肺水肿和肺炎且是动物室中臭气物质主要来源的环境因素是（ ）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.1,
+          "C": 0.96,
+          "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 298,
+        "confidence": null,
+        "num": 38,
+        "options": [
+          {
+            "key": "A",
+            "text": "新出生的动物"
+          },
+          {
+            "key": "B",
+            "text": "将要死亡的动物"
+          },
+          {
+            "key": "C",
+            "text": "新引入的动物"
+          },
+          {
+            "key": "D",
+            "text": "淘汰的动物"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T15:00:41.740Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "实验动物的隔离措施主要用于（ ）、患病和可疑感染的大动物。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 39,
+        "type": "single",
+        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1397,7 +1468,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:00:35.942Z"
+        "seenAt": "2026-12-18T15:00:47.719Z"
       }
     ],
     "startQuestion": 1,
