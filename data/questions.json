@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T15:09:39.944Z",
+  "updatedAt": "2026-12-18T15:10:09.337Z",
   "questions": [
     {
       "id": "q001",
@@ -8911,6 +8911,30 @@
       "explanation": "家兔常用于发热与热原试验、皮肤刺激试验、动脉粥样硬化模型、急性实验及计划生育研究，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:09:39.944Z"
+    },
+    {
+      "id": "q309",
+      "number": 309,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "家兔可应用于发热及热原实验、皮肤刺激试验、制作动脉粥样硬化症模型、急性实验、计划生育研究等。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "家兔是常用实验动物，可用于发热及热原试验、皮肤刺激试验、动脉粥样硬化模型、急性实验和计划生育研究等，表述正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T15:10:09.337Z"
     }
   ]
 }
