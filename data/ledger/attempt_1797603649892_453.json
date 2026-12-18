@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:24:16.967Z",
+  "exportedAt": "2026-12-18T14:24:22.337Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:24:15.092Z",
-    "lastSeenAt": "2026-12-18T14:24:15.096Z",
+    "lastActiveAt": "2026-12-18T14:24:20.377Z",
+    "lastSeenAt": "2026-12-18T14:24:20.381Z",
     "questions": [
       {
         "answer": [
@@ -1031,9 +1031,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 197,
+        "confidence": 0.98,
         "num": 28,
-        "type": "single",
-        "stem": "下列动物中胸腔纵隔将胸腔分为左右两室，且互不相通，暴露心脏时动物不需做人工呼吸，这种动物是 （ ）",
         "options": [
           {
             "key": "A",
@@ -1052,6 +1055,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:24:19.650Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中胸腔纵隔将胸腔分为左右两室，且互不相通，暴露心脏时动物不需做人工呼吸，这种动物是 （ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 29,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "面部尖突，嘴脸前部有19根触须"
+          },
+          {
+            "key": "B",
+            "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
+          },
+          {
+            "key": "C",
+            "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
+          },
+          {
+            "key": "D",
+            "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1059,7 +1097,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:24:15.096Z"
+        "seenAt": "2026-12-18T14:24:20.381Z"
       }
     ],
     "startQuestion": 1,
