@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:03.962Z",
+  "exportedAt": "2026-12-18T14:33:09.127Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:01.177Z",
-    "lastSeenAt": "2026-12-18T14:33:01.183Z",
+    "lastActiveAt": "2026-12-18T14:33:07.435Z",
+    "lastSeenAt": "2026-12-18T14:33:07.439Z",
     "questions": [
       {
         "answer": [
@@ -2355,9 +2355,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 61,
+        "confidence": 0.82,
         "num": 64,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-18T14:33:06.714Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "猪、金毛犬、警犬、猫均可作为实验用动物。",
+        "support": {
+          "A": 0.82,
+          "B": 0.18
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 65,
+        "type": "judgment",
+        "stem": "BALB／c小鼠、ICR小鼠的基础群饲养在同一间房间内，由于饲养人员的管理失误导致BALB／c 小鼠的遗传改变，称之为遗传漂变。（ ）",
         "options": [
           {
             "key": "A",
@@ -2375,7 +2403,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:33:01.183Z"
+        "seenAt": "2026-12-18T14:33:07.439Z"
       }
     ],
     "startQuestion": 1,
