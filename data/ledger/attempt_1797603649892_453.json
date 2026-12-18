@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:18.070Z",
+  "exportedAt": "2026-12-18T14:33:22.266Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:14.722Z",
-    "lastSeenAt": "2026-12-18T14:33:14.727Z",
+    "lastActiveAt": "2026-12-18T14:33:18.873Z",
+    "lastSeenAt": "2026-12-18T14:33:18.877Z",
     "questions": [
       {
         "answer": [
@@ -2439,9 +2439,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 181,
+        "confidence": 0.93,
         "num": 67,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.93,
+        "recordedAt": "2026-12-18T14:33:18.153Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "突变是遗传物质发生可遗传的改变。",
+        "support": {
+          "A": 0.93,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 68,
+        "type": "judgment",
+        "stem": "屏障环境适合于饲养SPF级实验动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2459,7 +2487,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:33:14.727Z"
+        "seenAt": "2026-12-18T14:33:18.877Z"
       }
     ],
     "startQuestion": 1,
