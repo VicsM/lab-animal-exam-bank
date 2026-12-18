@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:13.743Z",
+  "exportedAt": "2026-12-18T14:33:18.070Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:11.260Z",
-    "lastSeenAt": "2026-12-18T14:33:11.264Z",
+    "lastActiveAt": "2026-12-18T14:33:14.722Z",
+    "lastSeenAt": "2026-12-18T14:33:14.727Z",
     "questions": [
       {
         "answer": [
@@ -2411,9 +2411,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 182,
+        "confidence": 0.95,
         "num": 66,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:33:14.001Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "研究化学物质的毒性反应时，环境温度不同，动物对毒性的反应的LD50可能不同，急性毒性反应曲线也会不一样。",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 67,
+        "type": "judgment",
+        "stem": "突变是遗传物质发生可遗传的改变。",
         "options": [
           {
             "key": "A",
@@ -2431,7 +2459,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:33:11.263Z"
+        "seenAt": "2026-12-18T14:33:14.727Z"
       }
     ],
     "startQuestion": 1,
