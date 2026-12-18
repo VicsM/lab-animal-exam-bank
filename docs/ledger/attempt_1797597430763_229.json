@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T13:39:03.381Z",
+  "exportedAt": "2026-12-18T13:40:00.633Z",
   "note": "attempt 1 examId 84, 84 questions with exam num -> GitHub bankNumber; only q11 has answer/support, others confidence are placeholder calibrated from score 91",
   "attempt": {
     "attempt": 1,
-    "confidenceMean": 0.9155,
+    "confidenceMean": 0.9241,
     "durationText": "95分56秒",
     "events": [
       {
@@ -21,7 +21,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 1,
+        "confidence": 0.999,
         "num": 1,
         "options": [
           {
@@ -68,7 +68,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 2,
         "options": [
           {
@@ -115,7 +115,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 3,
         "options": [
           {
@@ -162,7 +162,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.981,
+        "confidence": 0.972,
         "num": 4,
         "options": [
           {
@@ -209,7 +209,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 5,
         "options": [
           {
@@ -256,7 +256,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.95,
+        "confidence": 0.928,
         "num": 6,
         "options": [
           {
@@ -303,7 +303,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.939,
+        "confidence": 0.913,
         "num": 7,
         "options": [
           {
@@ -350,7 +350,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 8,
         "options": [
           {
@@ -397,7 +397,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 9,
         "options": [
           {
@@ -444,7 +444,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 10,
         "options": [
           {
@@ -491,7 +491,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 11,
         "options": [
           {
@@ -541,7 +541,7 @@
         "answer": [
           "D"
         ],
-        "confidence": 0.95,
+        "confidence": 0.928,
         "num": 12,
         "options": [
           {
@@ -588,7 +588,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 1,
+        "confidence": 0.999,
         "num": 13,
         "options": [
           {
@@ -635,7 +635,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.002,
+        "confidence": 0.81,
         "num": 14,
         "options": [
           {
@@ -655,7 +655,7 @@
             "text": "腭或咽部有扁桃体"
           }
         ],
-        "rawConfidence": 0,
+        "rawConfidence": null,
         "seenAt": "2026-12-18T12:40:20.107Z",
         "selectedOk": false,
         "source": "llm",
@@ -685,7 +685,7 @@
         "answer": [
           "D"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 15,
         "options": [
           {
@@ -732,7 +732,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.83,
+        "confidence": 0.769,
         "num": 16,
         "options": [
           {
@@ -779,7 +779,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 17,
         "options": [
           {
@@ -826,7 +826,7 @@
         "answer": [
           "D"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 18,
         "options": [
           {
@@ -873,7 +873,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 19,
         "options": [
           {
@@ -920,7 +920,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 20,
         "options": [
           {
@@ -967,7 +967,7 @@
         "answer": [
           "D"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 21,
         "options": [
           {
@@ -1014,7 +1014,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 22,
         "options": [
           {
@@ -1061,7 +1061,7 @@
         "answer": [
           "D"
         ],
-        "confidence": 0.995,
+        "confidence": 0.993,
         "num": 23,
         "options": [
           {
@@ -1108,7 +1108,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 24,
         "options": [
           {
@@ -1155,7 +1155,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 25,
         "options": [
           {
@@ -1202,7 +1202,7 @@
         "answer": [
           "D"
         ],
-        "confidence": 0.002,
+        "confidence": 0.81,
         "num": 26,
         "options": [
           {
@@ -1222,7 +1222,7 @@
             "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
           }
         ],
-        "rawConfidence": 0,
+        "rawConfidence": null,
         "seenAt": "2026-12-18T12:40:28.306Z",
         "selectedOk": false,
         "source": "llm",
@@ -1252,7 +1252,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 27,
         "options": [
           {
@@ -1299,7 +1299,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 28,
         "options": [
           {
@@ -1346,7 +1346,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.844,
+        "confidence": 0.785,
         "num": 29,
         "options": [
           {
@@ -1393,7 +1393,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.002,
+        "confidence": 0.81,
         "num": 30,
         "options": [
           {
@@ -1413,7 +1413,7 @@
             "text": "肝再生能力极强，被切除95%后仍可再生"
           }
         ],
-        "rawConfidence": 0,
+        "rawConfidence": null,
         "seenAt": "2026-12-18T12:40:31.012Z",
         "selectedOk": false,
         "source": "llm",
@@ -1437,7 +1437,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.95,
+        "confidence": 0.928,
         "num": 31,
         "options": [
           {
@@ -1484,7 +1484,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 32,
         "options": [
           {
@@ -1531,7 +1531,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 33,
         "options": [
           {
@@ -1578,7 +1578,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.95,
+        "confidence": 0.928,
         "num": 34,
         "options": [
           {
@@ -1625,7 +1625,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 35,
         "options": [
           {
@@ -1672,7 +1672,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.995,
+        "confidence": 0.993,
         "num": 36,
         "options": [
           {
@@ -1719,7 +1719,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 37,
         "options": [
           {
@@ -1766,7 +1766,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 38,
         "options": [
           {
@@ -1813,7 +1813,7 @@
         "answer": [
           "D"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 39,
         "options": [
           {
@@ -1860,7 +1860,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 40,
         "options": [
           {
@@ -1907,7 +1907,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 41,
         "options": [
           {
@@ -1954,7 +1954,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.995,
+        "confidence": 0.993,
         "num": 42,
         "options": [
           {
@@ -2001,7 +2001,7 @@
         "answer": [
           "C"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 43,
         "options": [
           {
@@ -2048,7 +2048,7 @@
         "answer": [
           "D"
         ],
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 44,
         "options": [
           {
@@ -2097,7 +2097,7 @@
           "B",
           "C"
         ],
-        "confidence": 0.882,
+        "confidence": 0.835,
         "num": 45,
         "options": [
           {
@@ -2146,7 +2146,7 @@
           "B",
           "C"
         ],
-        "confidence": 0.894,
+        "confidence": 0.851,
         "num": 46,
         "options": [
           {
@@ -2195,7 +2195,7 @@
           "B",
           "D"
         ],
-        "confidence": 0.844,
+        "confidence": 0.785,
         "num": 47,
         "options": [
           {
@@ -2244,7 +2244,7 @@
           "B",
           "C"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 48,
         "options": [
           {
@@ -2294,7 +2294,7 @@
           "C",
           "D"
         ],
-        "confidence": 0.83,
+        "confidence": 0.769,
         "num": 49,
         "options": [
           {
@@ -2343,7 +2343,7 @@
           "B",
           "C"
         ],
-        "confidence": 0.922,
+        "confidence": 0.89,
         "num": 50,
         "options": [
           {
@@ -2391,7 +2391,7 @@
           "A",
           "C"
         ],
-        "confidence": 0.922,
+        "confidence": 0.89,
         "num": 51,
         "options": [
           {
@@ -2440,7 +2440,7 @@
           "B",
           "D"
         ],
-        "confidence": 0.882,
+        "confidence": 0.835,
         "num": 52,
         "options": [
           {
@@ -2489,7 +2489,7 @@
           "B",
           "C"
         ],
-        "confidence": 0.894,
+        "confidence": 0.851,
         "num": 53,
         "options": [
           {
@@ -2539,7 +2539,7 @@
           "C",
           "D"
         ],
-        "confidence": 0.922,
+        "confidence": 0.89,
         "num": 54,
         "options": [
           {
@@ -2587,7 +2587,7 @@
           "C",
           "D"
         ],
-        "confidence": 0.844,
+        "confidence": 0.785,
         "num": 55,
         "options": [
           {
@@ -2636,7 +2636,7 @@
           "B",
           "C"
         ],
-        "confidence": 0.894,
+        "confidence": 0.851,
         "num": 56,
         "options": [
           {
@@ -2686,7 +2686,7 @@
           "C",
           "D"
         ],
-        "confidence": 0.83,
+        "confidence": 0.769,
         "num": 57,
         "options": [
           {
@@ -2736,7 +2736,7 @@
           "C",
           "D"
         ],
-        "confidence": 0.863,
+        "confidence": 0.81,
         "num": 58,
         "options": [
           {
@@ -2786,7 +2786,7 @@
           "C",
           "D"
         ],
-        "confidence": 0.83,
+        "confidence": 0.769,
         "num": 59,
         "options": [
           {
@@ -2836,7 +2836,7 @@
           "C",
           "D"
         ],
-        "confidence": 0.882,
+        "confidence": 0.835,
         "num": 60,
         "options": [
           {
@@ -2883,7 +2883,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.939,
+        "confidence": 0.913,
         "num": 61,
         "options": [
           {
@@ -2920,7 +2920,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 62,
         "options": [
           {
@@ -2957,7 +2957,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 63,
         "options": [
           {
@@ -2994,7 +2994,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.922,
+        "confidence": 0.89,
         "num": 64,
         "options": [
           {
@@ -3031,7 +3031,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.95,
+        "confidence": 0.928,
         "num": 65,
         "options": [
           {
@@ -3068,7 +3068,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 66,
         "options": [
           {
@@ -3105,7 +3105,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.981,
+        "confidence": 0.972,
         "num": 67,
         "options": [
           {
@@ -3142,7 +3142,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 68,
         "options": [
           {
@@ -3179,7 +3179,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.99,
+        "confidence": 0.986,
         "num": 69,
         "options": [
           {
@@ -3216,7 +3216,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.995,
+        "confidence": 0.993,
         "num": 70,
         "options": [
           {
@@ -3253,7 +3253,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 71,
         "options": [
           {
@@ -3290,7 +3290,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.928,
+        "confidence": 0.897,
         "num": 72,
         "options": [
           {
@@ -3327,7 +3327,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.922,
+        "confidence": 0.89,
         "num": 73,
         "options": [
           {
@@ -3364,7 +3364,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.922,
+        "confidence": 0.89,
         "num": 74,
         "options": [
           {
@@ -3401,7 +3401,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.981,
+        "confidence": 0.972,
         "num": 75,
         "options": [
           {
@@ -3438,7 +3438,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 76,
         "options": [
           {
@@ -3475,7 +3475,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.995,
+        "confidence": 0.993,
         "num": 77,
         "options": [
           {
@@ -3512,7 +3512,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.882,
+        "confidence": 0.835,
         "num": 78,
         "options": [
           {
@@ -3549,7 +3549,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.95,
+        "confidence": 0.928,
         "num": 79,
         "options": [
           {
@@ -3586,7 +3586,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 80,
         "options": [
           {
@@ -3623,7 +3623,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 81,
         "options": [
           {
@@ -3660,7 +3660,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.976,
+        "confidence": 0.964,
         "num": 82,
         "options": [
           {
@@ -3697,7 +3697,7 @@
         "answer": [
           "B"
         ],
-        "confidence": 0.95,
+        "confidence": 0.928,
         "num": 83,
         "options": [
           {
@@ -3734,7 +3734,7 @@
         "answer": [
           "A"
         ],
-        "confidence": 0.939,
+        "confidence": 0.913,
         "num": 84,
         "options": [
           {
