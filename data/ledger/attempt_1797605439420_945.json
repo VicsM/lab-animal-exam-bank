@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:10:21.318Z",
+  "exportedAt": "2026-12-18T15:10:25.627Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:10:17.833Z",
-    "lastSeenAt": "2026-12-18T15:10:20.763Z",
+    "lastActiveAt": "2026-12-18T15:10:25.096Z",
+    "lastSeenAt": "2026-12-18T15:10:25.106Z",
     "questions": [
       {
         "answer": [
@@ -2842,6 +2842,57 @@
           "B": 0.04
         },
         "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 151,
+        "confidence": 0.92,
+        "num": 81,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-18T15:10:24.356Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "抓取成年大鼠时，要抓住尾根部，不能抓尾尖，也不能让大鼠倒悬在空中时间过长，否则易导致大鼠尾部皮肤脱落或咬伤实验者。( )",
+        "support": {
+          "A": 0.92,
+          "B": 0.08
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 82,
+        "type": "judgment",
+        "stem": "大鼠对外畀刺激反应敏感，在高分贝噪声刺激下，常常出现母鼠吃仔现象。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:10:25.106Z"
       }
     ],
     "startQuestion": 1,
