@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:14:15.552Z",
+  "updatedAt": "2026-12-18T12:14:56.548Z",
   "questions": [
     {
       "id": "q001",
@@ -7547,6 +7547,30 @@
       "explanation": "小鼠胆小怕惊、昼伏夜动，喜群居和啃咬，适应性强，寿命较短，通常约1.5～2年。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:12:38.637Z"
+    },
+    {
+      "id": "q261",
+      "number": 261,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "豚鼠对青霉素、四环素、红霉素等抗生素特别敏感，常在用药48 h后引起急性肠炎，甚至导致死亡。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "豚鼠肠道菌群对抗生素高度敏感，使用青霉素、四环素、红霉素等易导致菌群失调和急性肠炎，常在48小时内死亡。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T12:14:56.548Z"
     }
   ]
 }
