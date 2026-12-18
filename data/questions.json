@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:30:47.954Z",
+  "updatedAt": "2026-12-18T14:31:07.688Z",
   "questions": [
     {
       "id": "q001",
@@ -8210,6 +8210,30 @@
       "explanation": "《实验动物管理条例》规定，实验动物患病死亡的，应当及时查明原因，妥善处理，并记录在案；并非一律掩埋。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:30:47.954Z"
+    },
+    {
+      "id": "q283",
+      "number": 283,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "实验用动物是指用于科学实验的所有动物，包括实验动物，也包括野生动物、经济动物和伴侣动物。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "实验用动物是广义概念，指用于科学实验的所有动物，包括实验动物以及野生动物、经济动物和伴侣动物等。故正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:31:07.688Z"
     }
   ]
 }
