@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:24:08.876Z",
+  "exportedAt": "2026-12-18T14:24:16.967Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:24:07.271Z",
-    "lastSeenAt": "2026-12-18T14:24:07.274Z",
+    "lastActiveAt": "2026-12-18T14:24:15.092Z",
+    "lastSeenAt": "2026-12-18T14:24:15.096Z",
     "questions": [
       {
         "answer": [
@@ -993,9 +993,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 95,
+        "confidence": 0.95,
         "num": 27,
-        "type": "single",
-        "stem": "下列啮齿类动物属于食草类的有 ( ) ，所以它的饲料必须有10％以上的粗纤维。",
         "options": [
           {
             "key": "A",
@@ -1014,6 +1017,41 @@
             "text": "地鼠"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:24:14.365Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列啮齿类动物属于食草类的有 ( ) ，所以它的饲料必须有10％以上的粗纤维。",
+        "support": {
+          "A": 0.1,
+          "B": 0.1,
+          "C": 0.95,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 28,
+        "type": "single",
+        "stem": "下列动物中胸腔纵隔将胸腔分为左右两室，且互不相通，暴露心脏时动物不需做人工呼吸，这种动物是 （ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1021,7 +1059,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:24:07.274Z"
+        "seenAt": "2026-12-18T14:24:15.096Z"
       }
     ],
     "startQuestion": 1,
