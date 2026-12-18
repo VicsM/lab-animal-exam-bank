@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:55.112Z",
+  "exportedAt": "2026-12-18T15:02:01.306Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:53.429Z",
-    "lastSeenAt": "2026-12-18T15:01:53.437Z",
+    "lastActiveAt": "2026-12-18T15:01:59.236Z",
+    "lastSeenAt": "2026-12-18T15:01:59.244Z",
     "questions": [
       {
         "answer": [
@@ -1821,9 +1821,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 171,
+        "confidence": 0.76,
         "num": 49,
-        "type": "multiple",
-        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
         "options": [
           {
             "key": "A",
@@ -1842,6 +1848,41 @@
             "text": "龋齿"
           }
         ],
+        "rawConfidence": 0.76,
+        "recordedAt": "2026-12-18T15:01:58.499Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
+        "support": {
+          "A": 0.85,
+          "B": 0.78,
+          "C": 0.8,
+          "D": 0.76
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 50,
+        "type": "multiple",
+        "stem": "小型猪的（） 脏器系数与人接近。",
+        "options": [
+          {
+            "key": "A",
+            "text": "肝"
+          },
+          {
+            "key": "B",
+            "text": "心"
+          },
+          {
+            "key": "C",
+            "text": "肾"
+          },
+          {
+            "key": "D",
+            "text": "肺"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1849,7 +1890,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:53.437Z"
+        "seenAt": "2026-12-18T15:01:59.244Z"
       }
     ],
     "startQuestion": 1,
