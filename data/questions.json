@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:34:19.279Z",
+  "updatedAt": "2026-12-18T14:34:42.054Z",
   "questions": [
     {
       "id": "q001",
@@ -8378,6 +8378,30 @@
       "explanation": "雌性豚鼠阴道具有闭合膜，发情期开放，非发情期闭合，属于正常生殖生理特征。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:34:19.279Z"
+    },
+    {
+      "id": "q290",
+      "number": 290,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "大鼠脑垂体较松弛地附于漏斗下部，易制作去垂体模型。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "大鼠垂体与漏斗下部连接较疏松，便于手术完整摘除，常用于制作去垂体动物模型。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:34:42.054Z"
     }
   ]
 }
