@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:25:21.357Z",
+  "exportedAt": "2026-12-18T14:25:26.807Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:25:14.396Z",
-    "lastSeenAt": "2026-12-18T14:25:18.982Z",
+    "lastActiveAt": "2026-12-18T14:25:25.154Z",
+    "lastSeenAt": "2026-12-18T14:25:25.158Z",
     "questions": [
       {
         "answer": [
@@ -1325,9 +1325,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 274,
+        "confidence": null,
         "num": 36,
-        "type": "single",
-        "stem": "环境温度对动物生殖机能影响的表述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1346,16 +1349,44 @@
             "text": "高温可使胎儿的出生体重下降，离乳率和成活率降低"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:25:18.982Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "环境温度对动物生殖机能影响的表述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 37,
+        "type": "single",
+        "stem": "引起动物群体增重慢、饲料报酬低，肠内异常菌丛增加，并导致传染病的发生率增加、动物寿命缩短的环境因素是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "风速"
+          },
+          {
+            "key": "B",
+            "text": "氨浓度"
+          },
+          {
+            "key": "C",
+            "text": "饲养密度"
+          },
+          {
+            "key": "D",
+            "text": "粉尘"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:25:18.982Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:25:25.158Z"
       }
     ],
     "startQuestion": 1,
