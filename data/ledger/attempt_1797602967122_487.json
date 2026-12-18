@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-18T14:09:29.440Z",
+  "attempt": {
+    "attempt": 1,
+    "events": [
+      {
+        "at": "2026-12-18T14:09:27.122Z",
+        "num": 1,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797602967122_487",
+    "lastActiveAt": "2026-12-18T14:09:27.123Z",
+    "questions": [
+      {
+        "num": 1,
+        "type": "single",
+        "stem": "实验动物饲养管理是研究实验动物的( ) 和生产管理，并使管理标准化和规范化。",
+        "options": [
+          {
+            "key": "A",
+            "text": "繁育"
+          },
+          {
+            "key": "B",
+            "text": "刺激"
+          },
+          {
+            "key": "C",
+            "text": "试验"
+          },
+          {
+            "key": "D",
+            "text": "供应"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:09:27.125Z"
+      }
+    ],
+    "startQuestion": 1,
+    "startStem": "实验动物饲养管理是研究实验动物的( ) 和生产管理，并使管理标准化和规范化。",
+    "startedAt": "2026-12-18T14:09:27.122Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
+    "lastSeenAt": "2026-12-18T14:09:27.125Z"
+  }
+}
