@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:22:05.168Z",
+  "exportedAt": "2026-12-18T14:22:10.072Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:22:03.479Z",
-    "lastSeenAt": "2026-12-18T14:22:03.481Z",
+    "lastActiveAt": "2026-12-18T14:22:08.412Z",
+    "lastSeenAt": "2026-12-18T14:22:08.415Z",
     "questions": [
       {
         "answer": [
@@ -472,9 +472,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 163,
+        "confidence": 0.98,
         "num": 13,
-        "type": "single",
-        "stem": "下列动物中具有吞食软粪的行为，以补充体内的蛋白质和维生素的动物是上 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -493,6 +496,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:22:07.679Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中具有吞食软粪的行为，以补充体内的蛋白质和维生素的动物是上 （ ） 。",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.03
+        },
+        "type": "single"
+      },
+      {
+        "num": 14,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "雌鼠为双子宫型"
+          },
+          {
+            "key": "B",
+            "text": "无宫外孕"
+          },
+          {
+            "key": "C",
+            "text": "共有6对乳头"
+          },
+          {
+            "key": "D",
+            "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -500,7 +538,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:22:03.481Z"
+        "seenAt": "2026-12-18T14:22:08.415Z"
       }
     ],
     "startQuestion": 1,
