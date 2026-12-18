@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:22:38.342Z",
+  "exportedAt": "2026-12-18T14:22:53.349Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:22:36.708Z",
-    "lastSeenAt": "2026-12-18T14:22:36.711Z",
+    "lastActiveAt": "2026-12-18T14:22:51.722Z",
+    "lastSeenAt": "2026-12-18T14:22:51.725Z",
     "questions": [
       {
         "answer": [
@@ -614,9 +614,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 30,
+        "confidence": 0.96,
         "num": 17,
-        "type": "single",
-        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
         "options": [
           {
             "key": "A",
@@ -635,6 +638,45 @@
             "text": "胃管插入后，出现咳嗽情况"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T14:22:51.007Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
+        "support": {
+          "A": 0.05,
+          "B": 0.35,
+          "C": 0.05,
+          "D": 0.96,
+          "E": 0,
+          "F": 0,
+          "G": 0,
+          "H": 0
+        },
+        "type": "single"
+      },
+      {
+        "num": 18,
+        "type": "single",
+        "stem": "下列动物胆小，不会攀登、一般不伤人的动物是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -642,7 +684,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:22:36.711Z"
+        "seenAt": "2026-12-18T14:22:51.725Z"
       }
     ],
     "startQuestion": 1,
