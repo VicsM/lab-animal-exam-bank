@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T15:02:52.962Z",
+  "updatedAt": "2026-12-18T15:04:11.756Z",
   "questions": [
     {
       "id": "q001",
@@ -8743,6 +8743,30 @@
       "explanation": "小鼠为单室胃；无胆囊，胆总管直接开口于十二指肠；胰腺分叶状、色淡似脂肪组织；腭部及咽部无扁桃体。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:02:52.962Z"
+    },
+    {
+      "id": "q302",
+      "number": 302,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "NIH小鼠按实验动物学分类，其品种为白化小鼠，其品系是NIH小鼠，近交系。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "NIH小鼠为白化小鼠，但属封闭群（远交群），并非近交系，故错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T15:04:11.756Z"
     }
   ]
 }
