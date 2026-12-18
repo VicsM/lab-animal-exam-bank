@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:23:32.894Z",
+  "exportedAt": "2026-12-18T14:23:38.402Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:23:22.573Z",
-    "lastSeenAt": "2026-12-18T14:23:30.521Z",
+    "lastActiveAt": "2026-12-18T14:23:36.750Z",
+    "lastSeenAt": "2026-12-18T14:23:36.753Z",
     "questions": [
       {
         "answer": [
@@ -770,9 +770,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 271,
+        "confidence": null,
         "num": 21,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -791,16 +794,44 @@
             "text": "腭或咽部有扁桃体"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:23:30.521Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 22,
+        "type": "single",
+        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
+        "options": [
+          {
+            "key": "A",
+            "text": "刺激"
+          },
+          {
+            "key": "B",
+            "text": "定期"
+          },
+          {
+            "key": "C",
+            "text": "周期"
+          },
+          {
+            "key": "D",
+            "text": "超量"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:23:30.521Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:23:36.753Z"
       }
     ],
     "startQuestion": 1,
