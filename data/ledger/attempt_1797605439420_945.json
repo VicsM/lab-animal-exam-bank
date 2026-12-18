@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:57:30.325Z",
+  "exportedAt": "2026-12-18T14:59:50.305Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:56:05.862Z",
-    "lastSeenAt": "2026-12-18T14:57:27.980Z",
+    "lastActiveAt": "2026-12-18T14:59:48.565Z",
+    "lastSeenAt": "2026-12-18T14:59:48.573Z",
     "questions": [
       {
         "answer": [
@@ -1151,9 +1151,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 295,
+        "confidence": 0.93,
         "num": 31,
-        "type": "single",
-        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
         "options": [
           {
             "key": "A",
@@ -1172,16 +1175,49 @@
             "text": "惊厥"
           }
         ],
-        "answer": [
-          "A"
+        "rawConfidence": 0.93,
+        "recordedAt": "2026-12-18T14:59:47.825Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
+        "support": {
+          "A": 0.93,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 32,
+        "type": "single",
+        "stem": "犬常用的实验与研究是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "热原试验"
+          },
+          {
+            "key": "B",
+            "text": "新药临床前毒性试验"
+          },
+          {
+            "key": "C",
+            "text": "避孕药研究"
+          },
+          {
+            "key": "D",
+            "text": "抗艾滋病研究"
+          }
         ],
-        "source": "llm",
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:57:27.980Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:59:48.573Z"
       }
     ],
     "startQuestion": 1,
