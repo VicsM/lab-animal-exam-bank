@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:19.792Z",
+  "exportedAt": "2026-12-18T15:03:24.649Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:18.128Z",
-    "lastSeenAt": "2026-12-18T15:03:18.136Z",
+    "lastActiveAt": "2026-12-18T15:03:22.986Z",
+    "lastSeenAt": "2026-12-18T15:03:22.994Z",
     "questions": [
       {
         "answer": [
@@ -2137,9 +2137,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 57,
+        "confidence": 0.68,
         "num": 57,
-        "type": "multiple",
-        "stem": "实验猴安乐死时应该尽量 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2158,6 +2164,41 @@
             "text": "缩短致死时间"
           }
         ],
+        "rawConfidence": 0.68,
+        "recordedAt": "2026-12-18T15:03:22.250Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验猴安乐死时应该尽量 （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.85,
+          "C": 0.72,
+          "D": 0.68
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 58,
+        "type": "multiple",
+        "stem": "犬最常用的采血法是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "心脏采血"
+          },
+          {
+            "key": "B",
+            "text": "颈静脉采血"
+          },
+          {
+            "key": "C",
+            "text": "前肢内侧皮下头静脉采血"
+          },
+          {
+            "key": "D",
+            "text": "后肢外侧小隐静脉采血"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2165,7 +2206,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:18.136Z"
+        "seenAt": "2026-12-18T15:03:22.994Z"
       }
     ],
     "startQuestion": 1,
