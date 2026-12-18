@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:50.391Z",
+  "exportedAt": "2026-12-18T14:33:54.623Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:48.562Z",
-    "lastSeenAt": "2026-12-18T14:33:48.566Z",
+    "lastActiveAt": "2026-12-18T14:33:52.079Z",
+    "lastSeenAt": "2026-12-18T14:33:52.083Z",
     "questions": [
       {
         "answer": [
@@ -2542,9 +2542,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 77,
+        "confidence": 0.95,
         "num": 71,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:33:51.351Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "大鼠性周期为4-5 d，根据阴道黏膜上皮细胞的变化分为动情前期、动情期、动情后期、动情间期四个期。（ ）",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 72,
+        "type": "judgment",
+        "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2562,7 +2590,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:33:48.566Z"
+        "seenAt": "2026-12-18T14:33:52.083Z"
       }
     ],
     "startQuestion": 1,
