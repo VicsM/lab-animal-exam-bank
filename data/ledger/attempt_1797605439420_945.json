@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:09:31.348Z",
+  "exportedAt": "2026-12-18T15:09:38.047Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:09:01.665Z",
-    "lastSeenAt": "2026-12-18T15:09:28.756Z",
+    "lastActiveAt": "2026-12-18T15:09:36.348Z",
+    "lastSeenAt": "2026-12-18T15:09:36.359Z",
     "questions": [
       {
         "answer": [
@@ -2738,9 +2738,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 307,
+        "confidence": null,
         "num": 77,
-        "type": "judgment",
-        "stem": "大鼠骨髓无黄骨髓，为红骨髓，终生造血。（ ）",
         "options": [
           {
             "key": "A",
@@ -2751,16 +2754,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T15:09:28.756Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "大鼠骨髓无黄骨髓，为红骨髓，终生造血。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 78,
+        "type": "judgment",
+        "stem": "家兔可应用于发热及热原实验、皮肤刺激试验、制作动脉粥样硬化症模型、急性实验、计划生育研究等。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T15:09:28.756Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:09:36.359Z"
       }
     ],
     "startQuestion": 1,
