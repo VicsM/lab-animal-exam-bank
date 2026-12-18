@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:58.777Z",
+  "exportedAt": "2026-12-18T15:04:03.136Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:56.438Z",
-    "lastSeenAt": "2026-12-18T15:03:56.448Z",
+    "lastActiveAt": "2026-12-18T15:04:00.896Z",
+    "lastSeenAt": "2026-12-18T15:04:00.908Z",
     "questions": [
       {
         "answer": [
@@ -2383,9 +2383,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 136,
+        "confidence": 0.95,
         "num": 64,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T15:04:00.157Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "未取得实验动物生产许可证的单位，可饲养、繁育实验动物供本单位使用，如用于教学等，但不得经营实验动物。",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 65,
+        "type": "judgment",
+        "stem": "BALB／c小鼠、ICR小鼠的基础群饲养在同一间房间内，由于饲养人员的管理失误导致BALB／c 小鼠的遗传改变，称之为遗传漂变。（ ）",
         "options": [
           {
             "key": "A",
@@ -2403,7 +2431,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:56.448Z"
+        "seenAt": "2026-12-18T15:04:00.908Z"
       }
     ],
     "startQuestion": 1,
