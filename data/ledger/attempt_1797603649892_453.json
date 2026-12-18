@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:28:52.966Z",
+  "exportedAt": "2026-12-18T14:29:12.781Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:28:50.962Z",
-    "lastSeenAt": "2026-12-18T14:28:50.969Z",
+    "lastActiveAt": "2026-12-18T14:29:11.165Z",
+    "lastSeenAt": "2026-12-18T14:29:11.169Z",
     "questions": [
       {
         "answer": [
@@ -1727,9 +1727,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B"
+        ],
+        "bankNumber": 203,
+        "confidence": 0.95,
         "num": 47,
-        "type": "multiple",
-        "stem": "遗传修饰动物包括( ) 。",
         "options": [
           {
             "key": "A",
@@ -1748,6 +1752,41 @@
             "text": "克隆动物"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:29:10.442Z",
+        "selectedOk": true,
+        "source": "independent",
+        "stem": "遗传修饰动物包括( ) 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.95,
+          "C": 0.35,
+          "D": 0.12
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 48,
+        "type": "multiple",
+        "stem": "杂交群动物在生物医学研究中可用于 （ ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "外周血干细胞的研究"
+          },
+          {
+            "key": "B",
+            "text": "自身免疫缺陷动物模型的研究"
+          },
+          {
+            "key": "C",
+            "text": "复制先天性畸形和先天性疾病的动物模型"
+          },
+          {
+            "key": "D",
+            "text": "单克隆抗体研究"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1755,7 +1794,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:28:50.969Z"
+        "seenAt": "2026-12-18T14:29:11.169Z"
       }
     ],
     "startQuestion": 1,
