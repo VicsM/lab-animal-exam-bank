@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:00:00.641Z",
+  "exportedAt": "2026-12-18T15:00:04.652Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:59:59.003Z",
-    "lastSeenAt": "2026-12-18T14:59:59.009Z",
+    "lastActiveAt": "2026-12-18T15:00:02.509Z",
+    "lastSeenAt": "2026-12-18T15:00:02.516Z",
     "questions": [
       {
         "answer": [
@@ -1227,9 +1227,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 33,
+        "confidence": 0.95,
         "num": 33,
-        "type": "single",
-        "stem": "大鼠、小鼠可用水浸应激法诱发稳定的 （ ） 模型。",
         "options": [
           {
             "key": "A",
@@ -1248,6 +1251,41 @@
             "text": "肺炎"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T15:00:01.767Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠、小鼠可用水浸应激法诱发稳定的 （ ） 模型。",
+        "support": {
+          "A": 0.95,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.03
+        },
+        "type": "single"
+      },
+      {
+        "num": 34,
+        "type": "single",
+        "stem": "常用的实验动物被毛去除方法有（ ） 和脱毛法。",
+        "options": [
+          {
+            "key": "A",
+            "text": "拔毛法"
+          },
+          {
+            "key": "B",
+            "text": "剪毛法"
+          },
+          {
+            "key": "C",
+            "text": "剃毛法"
+          },
+          {
+            "key": "D",
+            "text": "以上都是"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1255,7 +1293,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:59:59.009Z"
+        "seenAt": "2026-12-18T15:00:02.516Z"
       }
     ],
     "startQuestion": 1,
