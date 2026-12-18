@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:52:22.508Z",
+  "exportedAt": "2026-12-18T14:52:26.329Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:52:20.821Z",
-    "lastSeenAt": "2026-12-18T14:52:20.828Z",
+    "lastActiveAt": "2026-12-18T14:52:24.079Z",
+    "lastSeenAt": "2026-12-18T14:52:24.086Z",
     "questions": [
       {
         "answer": [
@@ -700,9 +700,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 157,
+        "confidence": 0.99,
         "num": 19,
-        "type": "single",
-        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
         "options": [
           {
             "key": "A",
@@ -721,6 +724,41 @@
             "text": "超量"
           }
         ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-18T14:52:23.341Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
+        "support": {
+          "A": 0.99,
+          "B": 0.05,
+          "C": 0.08,
+          "D": 0.02
+        },
+        "type": "single"
+      },
+      {
+        "num": 20,
+        "type": "single",
+        "stem": "猪牙齿的解剖结构与人类相似，给予高糖食物可复制出 （ ）动物模型。",
+        "options": [
+          {
+            "key": "A",
+            "text": "牙周炎"
+          },
+          {
+            "key": "B",
+            "text": "龋齿"
+          },
+          {
+            "key": "C",
+            "text": "牙髓炎"
+          },
+          {
+            "key": "D",
+            "text": "牙本质过敏"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -728,7 +766,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:52:20.828Z"
+        "seenAt": "2026-12-18T14:52:24.086Z"
       }
     ],
     "startQuestion": 1,
