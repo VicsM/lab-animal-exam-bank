@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:10:44.204Z",
+  "exportedAt": "2026-12-18T15:13:05.354Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -20,7 +20,7 @@
           "A"
         ],
         "bankNumber": 155,
-        "confidence": 1,
+        "confidence": 0.988,
         "num": 1,
         "options": [
           {
@@ -40,25 +40,27 @@
             "text": "《实验动物使用许可证》"
           }
         ],
-        "rawConfidence": 1,
+        "rawConfidence": 0.99,
         "recordedAt": "2026-12-18T14:50:48.980Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "从事实验动物保种、繁育、生产、供应、运输、商业性经营以及实验动物相关产品生产、供应应当按照国家规定取得省科学技术行政部门颁发的 （ ） 。",
         "support": {
-          "A": 1,
-          "B": 0.1,
+          "A": 0.99,
+          "B": 0.12,
           "C": 0.05,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "实验动物生产许可证适用于从事实验动物及相关产品保种、繁育、生产、供应、运输及商业性经营等活动；不另设经营、供应许可证，使用许可证适用于使用环节。",
+        "reviewedAt": "2026-12-18T15:11:55.791Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 188,
-        "confidence": 0.92,
+        "confidence": 0.942,
         "num": 2,
         "options": [
           {
@@ -78,25 +80,27 @@
             "text": "重组近交系"
           }
         ],
-        "rawConfidence": 0.92,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T14:50:58.865Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ） 。",
         "support": {
-          "A": 0.15,
-          "B": 0.2,
-          "C": 0.92,
+          "A": 0.35,
+          "B": 0.25,
+          "C": 0.95,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "冷冻保存及胚胎移植等处理会使同一近交系或亚系产生需区分的群体，课程文本将其视为该品系或亚系的支系；遗传背景仍为BALB/c，但分类上属支系。",
+        "reviewedAt": "2026-12-18T15:11:59.967Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 247,
-        "confidence": 0.98,
+        "confidence": 0.977,
         "num": 3,
         "options": [
           {
@@ -123,18 +127,20 @@
         "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
         "support": {
           "A": 0.98,
-          "B": 0.15,
+          "B": 0.1,
           "C": 0.1,
           "D": 0.12
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本明确记载《实验动物管理条例》由国务院批准、国家科委发布；1988年由原国家科委颁布，故选A。",
+        "reviewedAt": "2026-12-18T15:11:54.796Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 154,
-        "confidence": 0.98,
+        "confidence": 0.977,
         "num": 4,
         "options": [
           {
@@ -160,19 +166,21 @@
         "source": "bank",
         "stem": "“普通级大鼠、小鼠”的等级已经被实验动物国家标准2001年修订版所 ( )",
         "support": {
-          "A": 0.05,
+          "A": 0.02,
           "B": 0.98,
           "C": 0.05,
-          "D": 0.05
+          "D": 0.02
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本明确记载：实验动物等级中“大、小鼠取消普通级”，故2001年新国标已取消普通级大鼠、小鼠，应选B。",
+        "reviewedAt": "2026-12-18T15:11:54.722Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 38,
-        "confidence": 0.96,
+        "confidence": 0.977,
         "num": 5,
         "options": [
           {
@@ -192,25 +200,27 @@
             "text": "不得同时进行大型和小型动物实验"
           }
         ],
-        "rawConfidence": 0.96,
+        "rawConfidence": 0.98,
         "recordedAt": "2026-12-18T14:51:10.842Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ） 。",
         "support": {
           "A": 0.1,
-          "B": 0.15,
-          "C": 0.96,
-          "D": 0.2
+          "B": 0.2,
+          "C": 0.98,
+          "D": 0.15
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "《广东省实验动物管理条例》规定，同一间实验室内不得同时进行不同品种、不同等级或者互有干扰的动物实验；C项直接对应。",
+        "reviewedAt": "2026-12-18T15:11:57.732Z"
       },
       {
         "answer": [
           "D"
         ],
         "bankNumber": 5,
-        "confidence": 0.9,
+        "confidence": 0.908,
         "num": 6,
         "options": [
           {
@@ -230,25 +240,27 @@
             "text": "突变系"
           }
         ],
-        "rawConfidence": 0.9,
+        "rawConfidence": 0.92,
         "recordedAt": "2026-12-18T14:51:16.434Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "按遗传学控制分类，可将实验动物分为3大类群，以下不属于3大类群之一的是（ ） 。",
         "support": {
-          "A": 0.1,
-          "B": 0.1,
-          "C": 0.15,
-          "D": 0.9
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.18,
+          "D": 0.92
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本列出的三大类群为近交系、封闭群、杂交群；“杂交系”应理解为杂交群，而突变系不属于这三大类群。",
+        "reviewedAt": "2026-12-18T15:12:06.273Z"
       },
       {
         "answer": [
           "D"
         ],
         "bankNumber": 267,
-        "confidence": 0.98,
+        "confidence": 0.977,
         "num": 7,
         "options": [
           {
@@ -274,19 +286,21 @@
         "source": "bank",
         "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
         "support": {
-          "A": 0.05,
-          "B": 0.05,
-          "C": 0.15,
+          "A": 0.02,
+          "B": 0.02,
+          "C": 0.18,
           "D": 0.98
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "TgN是转基因动物的命名标识；J为杰克逊研究院实验室编码，Jwg为Jon W. Gordon实验室编码，背景品系为C57BL/6。",
+        "reviewedAt": "2026-12-18T15:11:58.995Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 156,
-        "confidence": 0.98,
+        "confidence": 0.954,
         "num": 8,
         "options": [
           {
@@ -306,25 +320,27 @@
             "text": "5代以上"
           }
         ],
-        "rawConfidence": 0.98,
+        "rawConfidence": 0.96,
         "recordedAt": "2026-12-18T14:51:24.761Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "封闭群动物是指以非近亲交配方式进行繁殖，在不从外部引入新个体的条件下，连续繁殖 （ ） 的群体",
         "support": {
-          "A": 0.25,
+          "A": 0.45,
           "B": 0.1,
-          "C": 0.98,
-          "D": 0.12
+          "C": 0.96,
+          "D": 0.2
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确：封闭群是在不从外部引入新个体条件下至少连续繁殖4代以上的群体，故选C。",
+        "reviewedAt": "2026-12-18T15:11:59.624Z"
       },
       {
         "answer": [
-          "B"
+          "C"
         ],
         "bankNumber": 189,
-        "confidence": 0.98,
+        "confidence": 0.942,
         "num": 9,
         "options": [
           {
@@ -344,25 +360,27 @@
             "text": "重组近交系"
           }
         ],
-        "rawConfidence": 0.98,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T14:51:28.375Z",
         "selectedOk": true,
-        "source": "bank",
+        "source": "independent",
         "stem": "近交系的一个分支与另一个分支分开繁殖超过100代，并发现它与其它分支之间存在遗传差异，这个分支称之为 （ ） 。",
         "support": {
           "A": 0.1,
-          "B": 0.98,
-          "C": 0.1,
+          "B": 0.2,
+          "C": 0.95,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "分开繁殖超过100代并出现遗传差异的分支属于支系；亚系多指近交系早期（约F20～F40）因残余杂合基因分离形成的分支。",
+        "reviewedAt": "2026-12-18T15:12:10.534Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 88,
-        "confidence": 1,
+        "confidence": 0.977,
         "num": 10,
         "options": [
           {
@@ -382,25 +400,27 @@
             "text": "光照"
           }
         ],
-        "rawConfidence": 1,
+        "rawConfidence": 0.98,
         "recordedAt": "2026-12-18T14:51:32.114Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "一种会引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是",
         "support": {
-          "A": 0.05,
-          "B": 1,
-          "C": 0.05,
-          "D": 0.05
+          "A": 0.1,
+          "B": 0.98,
+          "C": 0.15,
+          "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确指出温度可使动物姿势、摄食量、饮水量、母性行为、心跳、呼吸、新陈代谢等发生相应改变。",
+        "reviewedAt": "2026-12-18T15:12:01.057Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 268,
-        "confidence": 0.82,
+        "confidence": 0.797,
         "num": 11,
         "options": [
           {
@@ -428,17 +448,19 @@
         "support": {
           "A": 0.05,
           "B": 0.82,
-          "C": 0.08,
-          "D": 0.05
+          "C": 0.1,
+          "D": 0.03
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "同一品系引种后在另一实验室长期繁殖，因遗传漂变等形成遗传上有差异的群体，称为亚系；故为美国原品的亚系。",
+        "reviewedAt": "2026-12-18T15:12:04.501Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 190,
-        "confidence": 0.98,
+        "confidence": 0.977,
         "num": 12,
         "options": [
           {
@@ -469,14 +491,16 @@
           "C": 0.05,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "按微生物控制程度可分为普通级、SPF级、无菌动物等；近交系动物是按遗传学特征分类，不属于该分类。",
+        "reviewedAt": "2026-12-18T15:12:03.019Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 162,
-        "confidence": 0.82,
+        "confidence": 0.689,
         "num": 13,
         "options": [
           {
@@ -496,25 +520,27 @@
             "text": "寿命短"
           }
         ],
-        "rawConfidence": 0.82,
+        "rawConfidence": 0.72,
         "recordedAt": "2026-12-18T14:51:48.653Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "下列描述小鼠的习性和行为特点错误的是 （ ） 。",
         "support": {
-          "A": 0.05,
-          "B": 0.05,
-          "C": 0.82,
-          "D": 0.08
+          "A": 0.2,
+          "B": 0.2,
+          "C": 0.72,
+          "D": 0.15
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "小鼠胆小怕惊、昼伏夜动、喜群居啃咬、寿命较短均属常见特点；实验小鼠通常适应性较弱，故“适应性强”错误。",
+        "reviewedAt": "2026-12-18T15:12:07.789Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 108,
-        "confidence": 0.96,
+        "confidence": 0.954,
         "num": 14,
         "options": [
           {
@@ -541,18 +567,20 @@
         "stem": "由于大鼠( )，导致大鼠不会呕吐。",
         "support": {
           "A": 0.96,
-          "B": 0.05,
-          "C": 0.05,
-          "D": 0.05
+          "B": 0.15,
+          "C": 0.08,
+          "D": 0.08
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文指出大鼠胃中皱褶收缩时堵住贲门口，是不会呕吐的主要原因，对应A；其余选项无直接依据。",
+        "reviewedAt": "2026-12-18T15:12:06.999Z"
       },
       {
         "answer": [
           "D"
         ],
         "bankNumber": 30,
-        "confidence": 0.9,
+        "confidence": 0.942,
         "num": 15,
         "options": [
           {
@@ -572,25 +600,27 @@
             "text": "胃管插入后，出现咳嗽情况"
           }
         ],
-        "rawConfidence": 0.9,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T14:52:07.471Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
         "support": {
-          "A": 0.05,
+          "A": 0.1,
           "B": 0.35,
           "C": 0.05,
-          "D": 0.9
+          "D": 0.95
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本指出气泡逸出提示误入气管、须拔出重插；咳嗽同样提示误入气道，应禁注。A、C提示位置正常，B多需调整而非必然禁注。",
+        "reviewedAt": "2026-12-18T15:12:11.120Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 106,
-        "confidence": 0.99,
+        "confidence": 0.977,
         "num": 16,
         "options": [
           {
@@ -610,25 +640,27 @@
             "text": "猴"
           }
         ],
-        "rawConfidence": 0.99,
+        "rawConfidence": 0.98,
         "recordedAt": "2026-12-18T14:52:11.165Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "一种动物牙齿的解剖结构与人类相似，给予致龋齿菌丛和致龋食物，可产生与人一样的龋损。它是复制人类龋齿的动物模型，这种动物是 （ ）",
         "support": {
-          "A": 0.99,
-          "B": 0.1,
-          "C": 0.05,
-          "D": 0.2
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.02,
+          "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本明确记载猪牙齿解剖结构与人类相似，给予致龋菌丛和致龋食物可产生与人类一样的龋损，是复制龋齿的良好动物模型。",
+        "reviewedAt": "2026-12-18T15:12:09.014Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 95,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 17,
         "options": [
           {
@@ -657,16 +689,18 @@
           "A": 0.05,
           "B": 0.05,
           "C": 0.95,
-          "D": 0.15
+          "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "豚鼠为典型食草性啮齿动物，日粮需含足够粗纤维（通常要求10%以上）；小鼠、大鼠和地鼠为杂食性，不符合题意。",
+        "reviewedAt": "2026-12-18T15:12:09.446Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 98,
-        "confidence": 0.96,
+        "confidence": 0.954,
         "num": 18,
         "options": [
           {
@@ -693,18 +727,20 @@
         "stem": "下列关于小鼠生殖生理描述错误的是 （ ） 。",
         "support": {
           "A": 0.96,
-          "B": 0.25,
-          "C": 0.08,
-          "D": 0.12
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "小鼠生长周期短、性成熟早而非成熟晚；性活动约1年、动情周期4–5天，且产后24小时内可发情。",
+        "reviewedAt": "2026-12-18T15:12:12.157Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 157,
-        "confidence": 0.99,
+        "confidence": 0.988,
         "num": 19,
         "options": [
           {
@@ -732,17 +768,19 @@
         "support": {
           "A": 0.99,
           "B": 0.05,
-          "C": 0.08,
-          "D": 0.02
+          "C": 0.05,
+          "D": 0.01
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本原文明确：兔属刺激性排卵，雄兔交配动作或注射绒毛膜促性腺激素均可诱发排卵。其余选项无依据。",
+        "reviewedAt": "2026-12-18T15:12:11.336Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 105,
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 20,
         "options": [
           {
@@ -762,25 +800,27 @@
             "text": "牙本质过敏"
           }
         ],
-        "rawConfidence": 0.96,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T14:52:26.310Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "猪牙齿的解剖结构与人类相似，给予高糖食物可复制出 （ ）动物模型。",
         "support": {
           "A": 0.1,
-          "B": 0.96,
-          "C": 0.12,
+          "B": 0.95,
+          "C": 0.1,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本明确：猪牙解剖与人类相似，给予致龋菌丛和致龋食物可产生类似龋损，是复制龋齿的良好模型。",
+        "reviewedAt": "2026-12-18T15:12:12.070Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 102,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 21,
         "options": [
           {
@@ -807,18 +847,20 @@
         "stem": "兔后肢（ ） 有卵圆形淋巴结，适于作淋巴结内注射。",
         "support": {
           "A": 0.95,
-          "B": 0.05,
-          "C": 0.1,
-          "D": 0.12
+          "B": 0.15,
+          "C": 0.25,
+          "D": 0.2
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本指出兔后肢腘窝部有粗大、易触摸固定的淋巴结，适于淋巴结内注射，与A相符。",
+        "reviewedAt": "2026-12-18T15:12:13.343Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 293,
-        "confidence": 1,
+        "confidence": 0.999,
         "num": 22,
         "options": [
           {
@@ -844,19 +886,21 @@
         "source": "bank",
         "stem": "家兔对 （ ） 敏感，照射后常发生特有的休克样反应或死亡。",
         "support": {
-          "A": 0,
-          "B": 0.05,
+          "A": 0.05,
+          "B": 0.1,
           "C": 1,
-          "D": 0
+          "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确：兔对射线非常敏感，射线照射后常发生休克或死亡。光照、紫外线无依据，D与原文相反。",
+        "reviewedAt": "2026-12-18T15:12:13.350Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 19,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 23,
         "options": [
           {
@@ -882,19 +926,21 @@
         "source": "bank",
         "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
         "support": {
-          "A": 0.05,
-          "B": 0.05,
+          "A": 0.1,
+          "B": 0.1,
           "C": 0.95,
-          "D": 0.05
+          "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "大鼠昼伏夜动、群居、胆小敏感且善啃咬，寿命一般2～3年；C称对外界刺激不敏感错误。",
+        "reviewedAt": "2026-12-18T15:12:14.804Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 96,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 24,
         "options": [
           {
@@ -921,18 +967,20 @@
         "stem": "家兔颈部有（ ） 神经的独立分支。",
         "support": {
           "A": 0.95,
-          "B": 0.35,
+          "B": 0.3,
           "C": 0.1,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确兔颈部减压神经独立走行，马牛犬猫等则否；本题特指该独立分支，故选A。",
+        "reviewedAt": "2026-12-18T15:12:16.616Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 17,
-        "confidence": 0.98,
+        "confidence": 0.977,
         "num": 25,
         "options": [
           {
@@ -961,16 +1009,18 @@
           "A": 0.05,
           "B": 0.98,
           "C": 0.1,
-          "D": 0.05
+          "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文指出小鼠仅有红骨髓而无黄骨髓，终身造血，故B表述错误。A原文直接支持；C、D符合小鼠解剖及巨核细胞常识。",
+        "reviewedAt": "2026-12-18T15:12:17.552Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 192,
-        "confidence": 1,
+        "confidence": 0.988,
         "num": 26,
         "options": [
           {
@@ -990,25 +1040,27 @@
             "text": "维生素K"
           }
         ],
-        "rawConfidence": 1,
+        "rawConfidence": 0.99,
         "recordedAt": "2026-12-18T14:55:39.511Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "猴体内不能合成 （ ） ，需要通过配合饲料和青饲料来补充。",
         "support": {
           "A": 0.05,
-          "B": 1,
+          "B": 0.99,
           "C": 0.05,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确：猴体内不能合成维生素C，需注意补充；其余维生素无原文支持。",
+        "reviewedAt": "2026-12-18T15:12:15.471Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 158,
-        "confidence": 0.95,
+        "confidence": 0.977,
         "num": 27,
         "options": [
           {
@@ -1028,25 +1080,27 @@
             "text": "一般拒绝苦、咸、辣和过甜的饲料，对限量喂饲料或饮水也不适应"
           }
         ],
-        "rawConfidence": 0.95,
+        "rawConfidence": 0.98,
         "recordedAt": "2026-12-18T14:55:44.635Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "下列对豚鼠的叙述错误的是 （ ） 。",
         "support": {
           "A": 0.05,
-          "B": 0.95,
+          "B": 0.98,
           "C": 0.1,
           "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确：豚鼠日夜自由采食，但两餐之间有较长的休息时间，不是较短，故B错误。其余叙述均有依据或无明显错误。",
+        "reviewedAt": "2026-12-18T15:12:17.780Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 97,
-        "confidence": 0.95,
+        "confidence": 0.954,
         "num": 28,
         "options": [
           {
@@ -1066,25 +1120,27 @@
             "text": "大鼠"
           }
         ],
-        "rawConfidence": 0.95,
+        "rawConfidence": 0.96,
         "recordedAt": "2026-12-18T14:55:48.620Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
         "support": {
-          "A": 0.15,
-          "B": 0.95,
-          "C": 0.05,
+          "A": 0.25,
+          "B": 0.96,
+          "C": 0.08,
           "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程文本指出犬消化系统发达、与人相似，适于消化系统慢性实验，并列举食道等消化道瘘管观察，故犬最符合。",
+        "reviewedAt": "2026-12-18T15:12:16.969Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 294,
-        "confidence": null,
+        "confidence": 0.721,
         "num": 29,
         "options": [
           {
@@ -1110,14 +1166,16 @@
         "source": "llm",
         "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "support": null,
-        "type": "single"
+        "type": "single",
+        "explanation": "小鼠通常有5对乳头，而非6对；雌鼠为双子宫型，无宫外孕，雄鼠睾丸性成熟后下降至阴囊。",
+        "reviewedAt": "2026-12-18T15:12:19.328Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 25,
-        "confidence": 0.98,
+        "confidence": 0.988,
         "num": 30,
         "options": [
           {
@@ -1137,7 +1195,7 @@
             "text": "猴"
           }
         ],
-        "rawConfidence": 0.98,
+        "rawConfidence": 0.99,
         "recordedAt": "2026-12-18T14:56:05.126Z",
         "selectedOk": true,
         "source": "bank",
@@ -1145,17 +1203,19 @@
         "support": {
           "A": 0.1,
           "B": 0.05,
-          "C": 0.98,
+          "C": 0.99,
           "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确指出猫具有极敏感的神经系统，头盖骨和脑的形状固定，是脑神经生理学研究的绝好实验动物，故选猫。",
+        "reviewedAt": "2026-12-18T15:12:19.058Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 295,
-        "confidence": 0.93,
+        "confidence": 0.942,
         "num": 31,
         "options": [
           {
@@ -1175,25 +1235,27 @@
             "text": "惊厥"
           }
         ],
-        "rawConfidence": 0.93,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T14:59:47.825Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
         "support": {
-          "A": 0.93,
-          "B": 0.1,
+          "A": 0.95,
+          "B": 0.05,
           "C": 0.05,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确记载：兔对射线非常敏感，照射后常发生休克或死亡；与“休克样”反应最相符。",
+        "reviewedAt": "2026-12-18T15:12:19.343Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 99,
-        "confidence": 0.9,
+        "confidence": 0.942,
         "num": 32,
         "options": [
           {
@@ -1213,25 +1275,27 @@
             "text": "抗艾滋病研究"
           }
         ],
-        "rawConfidence": 0.9,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T14:59:58.274Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "犬常用的实验与研究是（ ） 。",
         "support": {
-          "A": 0.2,
-          "B": 0.9,
-          "C": 0.3,
-          "D": 0.2
+          "A": 0.25,
+          "B": 0.95,
+          "C": 0.2,
+          "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确列出犬用于“各种新药临床前毒性实验”；热原试验常用家兔，避孕药及抗艾滋病研究缺乏课程依据。",
+        "reviewedAt": "2026-12-18T15:12:19.760Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 33,
-        "confidence": 0.95,
+        "confidence": 0.954,
         "num": 33,
         "options": [
           {
@@ -1251,25 +1315,27 @@
             "text": "肺炎"
           }
         ],
-        "rawConfidence": 0.95,
+        "rawConfidence": 0.96,
         "recordedAt": "2026-12-18T15:00:01.767Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "大鼠、小鼠可用水浸应激法诱发稳定的 （ ） 模型。",
         "support": {
-          "A": 0.95,
-          "B": 0.05,
-          "C": 0.05,
-          "D": 0.03
+          "A": 0.96,
+          "B": 0.03,
+          "C": 0.02,
+          "D": 0.02
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "水浸应激法是大鼠、小鼠胃溃疡模型的经典应激造模方法；现有课程文本未涉及该模型，但可靠常识明确支持A项。",
+        "reviewedAt": "2026-12-18T15:12:21.206Z"
       },
       {
         "answer": [
           "D"
         ],
         "bankNumber": 198,
-        "confidence": 0.9,
+        "confidence": 0.886,
         "num": 34,
         "options": [
           {
@@ -1295,19 +1361,21 @@
         "source": "bank",
         "stem": "常用的实验动物被毛去除方法有（ ） 和脱毛法。",
         "support": {
-          "A": 0.35,
-          "B": 0.4,
-          "C": 0.35,
+          "A": 0.15,
+          "B": 0.15,
+          "C": 0.15,
           "D": 0.9
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "实验动物去除被毛常用拔毛、剪毛、剃毛及脱毛法，A、B、C均属常用方法，故单选应选D。",
+        "reviewedAt": "2026-12-18T15:12:23.417Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 296,
-        "confidence": null,
+        "confidence": 0.942,
         "num": 35,
         "options": [
           {
@@ -1327,20 +1395,27 @@
             "text": "心脏采血"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:00:18.430Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "大鼠最常用的反复多次采血方法是 （ ） 。",
-        "support": null,
-        "type": "single"
+        "support": {
+          "A": 0.95,
+          "B": 0.45,
+          "C": 0.05,
+          "D": 0.1
+        },
+        "type": "single",
+        "explanation": "课程原文明确眼眶后静脉丛采血在短期内可重复采血；断头、心脏采血不宜作为常规反复多次采血。",
+        "reviewedAt": "2026-12-18T15:12:23.713Z"
       },
       {
         "answer": [
           "D"
         ],
         "bankNumber": 297,
-        "confidence": null,
+        "confidence": 0.942,
         "num": 36,
         "options": [
           {
@@ -1360,20 +1435,27 @@
             "text": "明暗周期"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:00:30.137Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "光照对动物的生殖影响很大，其关键在于每日光照的 （ ）。",
-        "support": null,
-        "type": "single"
+        "support": {
+          "A": 0.1,
+          "B": 0.2,
+          "C": 0.25,
+          "D": 0.95
+        },
+        "type": "single",
+        "explanation": "光照对动物生殖的影响主要取决于每日光照的长短，即明暗周期（光周期），而非光通量、波长或强度。",
+        "reviewedAt": "2026-12-18T15:12:21.774Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 166,
-        "confidence": 0.96,
+        "confidence": 0.999,
         "num": 37,
         "options": [
           {
@@ -1393,7 +1475,7 @@
             "text": "粉尘"
           }
         ],
-        "rawConfidence": 0.96,
+        "rawConfidence": 1,
         "recordedAt": "2026-12-18T15:00:38.743Z",
         "selectedOk": true,
         "source": "bank",
@@ -1401,17 +1483,19 @@
         "support": {
           "A": 0.05,
           "B": 0.1,
-          "C": 0.96,
+          "C": 1,
           "D": 0.2
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "氨刺激呼吸器官粘膜，可引起流泪、咳嗽、粘膜炎症，重者肺水肿和肺炎，且是动物室臭气主要来源。粉尘虽致病但不完全对应，风速和饲养密度非主要臭气源。",
+        "reviewedAt": "2026-12-18T15:12:22.931Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 298,
-        "confidence": null,
+        "confidence": 0.908,
         "num": 38,
         "options": [
           {
@@ -1431,20 +1515,27 @@
             "text": "淘汰的动物"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.92,
         "recordedAt": "2026-12-18T15:00:41.740Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "实验动物的隔离措施主要用于（ ）、患病和可疑感染的大动物。",
-        "support": null,
-        "type": "single"
+        "support": {
+          "A": 0.1,
+          "B": 0.05,
+          "C": 0.92,
+          "D": 0.05
+        },
+        "type": "single",
+        "explanation": "课程文本提到外购犬需隔离观察，患病动物应立即隔离；隔离主要用于新引入、患病及可疑感染动物，故选C。",
+        "reviewedAt": "2026-12-18T15:12:23.439Z"
       },
       {
         "answer": [
           "D"
         ],
         "bankNumber": 7,
-        "confidence": 0.92,
+        "confidence": 0.965,
         "num": 39,
         "options": [
           {
@@ -1464,25 +1555,27 @@
             "text": "间接接触生物性媒介传播"
           }
         ],
-        "rawConfidence": 0.92,
+        "rawConfidence": 0.97,
         "recordedAt": "2026-12-18T15:00:51.439Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
         "support": {
-          "A": 0.05,
-          "B": 0.03,
-          "C": 0.15,
-          "D": 0.92
+          "A": 0.02,
+          "B": 0.01,
+          "C": 0.05,
+          "D": 0.97
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "螨虫属于吸血节肢动物等生物性媒介，经其叮咬传播属于间接接触生物性媒介传播；非直接接触，也非垂直传播。",
+        "reviewedAt": "2026-12-18T15:12:25.320Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 38,
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 40,
         "options": [
           {
@@ -1502,25 +1595,27 @@
             "text": "不得同时进行大型和小型动物实验 \""
           }
         ],
-        "rawConfidence": 0.96,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:00:56.064Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
         "support": {
-          "A": 0.05,
-          "B": 0.1,
-          "C": 0.96,
-          "D": 0.15
+          "A": 0.12,
+          "B": 0.18,
+          "C": 0.95,
+          "D": 0.2
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "《广东省实验动物管理条例》规定，同一间实验室内不得同时进行不同品种、不同等级或者互有干扰的动物实验；C项直接对应，A、B、D无依据。",
+        "reviewedAt": "2026-12-18T15:12:27.440Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 235,
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 41,
         "options": [
           {
@@ -1540,25 +1635,27 @@
             "text": "松鼠狼疮疹病毒"
           }
         ],
-        "rawConfidence": 0.96,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:01:00.332Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "下列病原体中对人和动物均有较强致病性、人畜共患的病原体是（）",
         "support": {
-          "A": 0.96,
-          "B": 0.18,
-          "C": 0.1,
+          "A": 0.95,
+          "B": 0.1,
+          "C": 0.05,
           "D": 0.05
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "课程原文明确沙门氏菌病是人畜共患病；泰泽氏菌、鼠支原体及松鼠狼疮疹病毒主要危害实验动物，缺乏对人均有较强致病性的人畜共患依据。",
+        "reviewedAt": "2026-12-18T15:12:25.942Z"
       },
       {
         "answer": [
           "D"
         ],
         "bankNumber": 299,
-        "confidence": null,
+        "confidence": 0.942,
         "num": 42,
         "options": [
           {
@@ -1578,20 +1675,27 @@
             "text": "流行性出血热病毒"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:01:04.566Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
-        "support": null,
-        "type": "single"
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.1,
+          "D": 0.95
+        },
+        "type": "single",
+        "explanation": "流行性出血热病毒（汉坦病毒）以啮齿动物为自然宿主，在宿主中多呈隐性或弱致病，但可致人严重出血热甚至死亡；其余病毒不符合。",
+        "reviewedAt": "2026-12-18T15:12:26.999Z"
       },
       {
         "answer": [
           "D"
         ],
         "bankNumber": 278,
-        "confidence": 0.76,
+        "confidence": 0.797,
         "num": 43,
         "options": [
           {
@@ -1611,25 +1715,27 @@
             "text": "以上都是"
           }
         ],
-        "rawConfidence": 0.76,
+        "rawConfidence": 0.82,
         "recordedAt": "2026-12-18T15:01:19.084Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
         "support": {
-          "A": 0.25,
-          "B": 0.25,
-          "C": 0.45,
-          "D": 0.76
+          "A": 0.45,
+          "B": 0.45,
+          "C": 0.58,
+          "D": 0.82
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "原文明确动物福利为使动物“健康快乐”并满足舒适等需要；A、B、C均仅涉一方面，D概括最完整。",
+        "reviewedAt": "2026-12-18T15:12:33.178Z"
       },
       {
         "answer": [
           "C"
         ],
         "bankNumber": 44,
-        "confidence": 0.72,
+        "confidence": 0.753,
         "num": 44,
         "options": [
           {
@@ -1649,18 +1755,20 @@
             "text": "诊断"
           }
         ],
-        "rawConfidence": 0.72,
+        "rawConfidence": 0.78,
         "recordedAt": "2026-12-18T15:01:26.256Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "世界动物保护协会要求，实验动物室兽医应负责为实验动物提供全部____。",
         "support": {
-          "A": 0.3,
-          "B": 0.35,
-          "C": 0.72,
+          "A": 0.25,
+          "B": 0.3,
+          "C": 0.78,
           "D": 0.25
         },
-        "type": "single"
+        "type": "single",
+        "explanation": "现有课程原文未直接给出该句；按世界动物保护协会的动物福利职责定位，兽医应负责实验动物全面福利，而非仅某一诊疗环节。",
+        "reviewedAt": "2026-12-18T15:12:30.603Z"
       },
       {
         "answer": [
@@ -1669,7 +1777,7 @@
           "C"
         ],
         "bankNumber": 46,
-        "confidence": 0.78,
+        "confidence": 0.646,
         "num": 45,
         "options": [
           {
@@ -1689,18 +1797,20 @@
             "text": "以上都错"
           }
         ],
-        "rawConfidence": 0.78,
+        "rawConfidence": 0.68,
         "recordedAt": "2026-12-18T15:01:30.748Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "实验动物具有的三大特点是 （ ） 。",
         "support": {
-          "A": 0.82,
-          "B": 0.78,
-          "C": 0.92,
+          "A": 0.86,
+          "B": 0.68,
+          "C": 0.94,
           "D": 0.05
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "实验动物强调遗传背景明确或来源清楚、微生物和寄生虫受控，并用于科学实验等，故A、B、C均应选；D不选。\n边界加选：B（68%）",
+        "reviewedAt": "2026-12-18T15:12:33.843Z"
       },
       {
         "answer": [
@@ -1709,7 +1819,7 @@
           "C"
         ],
         "bankNumber": 201,
-        "confidence": 0.9,
+        "confidence": 0.797,
         "num": 46,
         "options": [
           {
@@ -1729,18 +1839,20 @@
             "text": "与军事研究无关"
           }
         ],
-        "rawConfidence": 0.9,
+        "rawConfidence": 0.82,
         "recordedAt": "2026-12-18T15:01:34.457Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "实验动物科学的重要性可概括为（ ） 。",
         "support": {
-          "A": 0.95,
-          "B": 0.95,
-          "C": 0.9,
+          "A": 0.9,
+          "B": 0.9,
+          "C": 0.82,
           "D": 0.05
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "实验动物科学是现代科技的重要组成部分，是生命科学的基础和条件，也是衡量科研水平的重要标志；其与军事医学研究密切相关，D错误。\n边界加选：C（82%）",
+        "reviewedAt": "2026-12-18T15:12:29.394Z"
       },
       {
         "answer": [
@@ -1748,7 +1860,7 @@
           "D"
         ],
         "bankNumber": 238,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 47,
         "options": [
           {
@@ -1774,12 +1886,14 @@
         "source": "bank",
         "stem": "根据命名原则，下列小鼠中属于近交系的是 ( ) 。",
         "support": {
-          "A": 0.96,
-          "B": 0.03,
-          "C": 0.05,
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.08,
           "D": 0.95
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "C3H与DBA/Ha均为近交系；B6D2F1是杂交一代，N:NIH为随机交配群，均非近交系。",
+        "reviewedAt": "2026-12-18T15:12:31.316Z"
       },
       {
         "answer": [
@@ -1787,7 +1901,7 @@
           "B"
         ],
         "bankNumber": 48,
-        "confidence": 0.96,
+        "confidence": 0.977,
         "num": 48,
         "options": [
           {
@@ -1807,18 +1921,20 @@
             "text": "群体内每个位点只有1种基因型，而不会存在其他等位基因"
           }
         ],
-        "rawConfidence": 0.96,
+        "rawConfidence": 0.98,
         "recordedAt": "2026-12-18T15:01:52.705Z",
         "selectedOk": true,
-        "source": "independent",
+        "source": "bank",
         "stem": "近交系动物的特点是（ ） 。",
         "support": {
-          "A": 0.96,
-          "B": 0.96,
-          "C": 0.08,
-          "D": 0.12
+          "A": 0.98,
+          "B": 0.98,
+          "C": 0.15,
+          "D": 0.1
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "原文直接支持A、B。近交系近交系数高于98.6%，并非每位点绝对纯合；兄妹交配每代近交系数增量也非题干所述15%，故C、D不选。",
+        "reviewedAt": "2026-12-18T15:12:33.709Z"
       },
       {
         "answer": [
@@ -1828,7 +1944,7 @@
           "D"
         ],
         "bankNumber": 171,
-        "confidence": 0.76,
+        "confidence": 0.753,
         "num": 49,
         "options": [
           {
@@ -1848,18 +1964,20 @@
             "text": "龋齿"
           }
         ],
-        "rawConfidence": 0.76,
+        "rawConfidence": 0.78,
         "recordedAt": "2026-12-18T15:01:58.499Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
         "support": {
-          "A": 0.85,
+          "A": 0.88,
           "B": 0.78,
-          "C": 0.8,
-          "D": 0.76
+          "C": 0.86,
+          "D": 0.88
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "小型猪牙齿解剖、咬合及龋病模型与人类较接近，常用于牙齿形态、咬合关系、龋齿及牙科材料生物安全性研究。\n边界加选：B（78%）",
+        "reviewedAt": "2026-12-18T15:12:34.164Z"
       },
       {
         "answer": [
@@ -1868,7 +1986,7 @@
           "C"
         ],
         "bankNumber": 51,
-        "confidence": 0.85,
+        "confidence": 0.775,
         "num": 50,
         "options": [
           {
@@ -1888,18 +2006,20 @@
             "text": "肺"
           }
         ],
-        "rawConfidence": 0.85,
+        "rawConfidence": 0.8,
         "recordedAt": "2026-12-18T15:02:08.912Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "小型猪的（） 脏器系数与人接近。",
         "support": {
-          "A": 0.88,
-          "B": 0.88,
-          "C": 0.85,
-          "D": 0.3
+          "A": 0.8,
+          "B": 0.8,
+          "C": 0.8,
+          "D": 0.45
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "课程原文称猪的脏器重量近似于人；结合比较解剖学常识，小型猪心、肝、肾的脏器系数较接近人，肺差异相对较大，故不选D。\n边界加选：A（80%）、B（80%）、C（80%）",
+        "reviewedAt": "2026-12-18T15:12:47.830Z"
       },
       {
         "answer": [
@@ -1909,7 +2029,7 @@
           "D"
         ],
         "bankNumber": 50,
-        "confidence": 0.75,
+        "confidence": 0.886,
         "num": 51,
         "options": [
           {
@@ -1929,18 +2049,20 @@
             "text": "小型猪烧伤皮肤的体液和代谢变化机制等与人类相似"
           }
         ],
-        "rawConfidence": 0.75,
+        "rawConfidence": 0.9,
         "recordedAt": "2026-12-18T15:02:14.710Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "选择小型猪作为实验性烧伤研究的较理想模型的原因，下列描述正确的是（ ） 。",
         "support": {
-          "A": 0.75,
+          "A": 0.9,
           "B": 0.95,
-          "C": 0.98,
-          "D": 0.98
+          "C": 0.95,
+          "D": 0.95
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "课程文本直接指出猪/小型猪皮肤组织与人类很相似，包括毛发疏密、表皮厚薄与形态、增生动力学、脂肪层及烧伤后体液和代谢变化机制，故四项均正确。",
+        "reviewedAt": "2026-12-18T15:12:35.716Z"
       },
       {
         "answer": [
@@ -1948,7 +2070,7 @@
           "D"
         ],
         "bankNumber": 129,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 52,
         "options": [
           {
@@ -1979,7 +2101,9 @@
           "C": 0.98,
           "D": 0.95
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "课程原文明确记载：家兔照射后常发生休克样的特有反应，并有部分动物立即或不久死亡；未支持抽搐、癫痫。",
+        "reviewedAt": "2026-12-18T15:12:34.948Z"
       },
       {
         "answer": [
@@ -1988,7 +2112,7 @@
           "D"
         ],
         "bankNumber": 301,
-        "confidence": null,
+        "confidence": 0.721,
         "num": 53,
         "options": [
           {
@@ -2014,7 +2138,9 @@
         "source": "llm",
         "stem": "下列关于小鼠的描述正确的是 （ ） 。",
         "support": null,
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "小鼠为单室胃，无胆囊；胰腺弥散、色淡，外观似脂肪组织；腭部及咽部无扁桃体。",
+        "reviewedAt": "2026-12-18T15:12:38.116Z"
       },
       {
         "answer": [
@@ -2023,7 +2149,7 @@
           "C"
         ],
         "bankNumber": 204,
-        "confidence": 0.78,
+        "confidence": 0.886,
         "num": 54,
         "options": [
           {
@@ -2043,18 +2169,20 @@
             "text": "冬眠、呕吐等机理的研究"
           }
         ],
-        "rawConfidence": 0.78,
+        "rawConfidence": 0.9,
         "recordedAt": "2026-12-18T15:03:05.441Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "使用大鼠可以进行（ ） 。",
         "support": {
-          "A": 0.82,
-          "B": 0.78,
-          "C": 0.82,
-          "D": 0.08
+          "A": 0.9,
+          "B": 0.9,
+          "C": 0.9,
+          "D": 0.1
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "大鼠常用于衰老生理变化、存活率与年龄曲线及胶原和器官老化、饮食与寿命关系研究；大鼠不能呕吐且不冬眠，D不选。",
+        "reviewedAt": "2026-12-18T15:12:37.848Z"
       },
       {
         "answer": [
@@ -2063,7 +2191,7 @@
           "C"
         ],
         "bankNumber": 172,
-        "confidence": 0.78,
+        "confidence": 0.71,
         "num": 55,
         "options": [
           {
@@ -2083,18 +2211,20 @@
             "text": "不能用于药物最大耐药量的测定"
           }
         ],
-        "rawConfidence": 0.78,
+        "rawConfidence": 0.74,
         "recordedAt": "2026-12-18T15:03:12.273Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "对小鼠在药物安全性评价试验中的应用描述正确的是 （ ） 。",
         "support": {
-          "A": 0.95,
-          "B": 0.92,
-          "C": 0.78,
-          "D": 0.1
+          "A": 0.96,
+          "B": 0.9,
+          "C": 0.74,
+          "D": 0.12
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "小鼠常用于急性、亚急性毒性及致癌、致突变等安全性评价，致畸试验亦可用；最大耐受量通常可用小鼠测定，故D错误。\n边界加选：C（74%）",
+        "reviewedAt": "2026-12-18T15:12:39.086Z"
       },
       {
         "answer": [
@@ -2103,7 +2233,7 @@
           "C"
         ],
         "bankNumber": 130,
-        "confidence": 0.95,
+        "confidence": 0.797,
         "num": 56,
         "options": [
           {
@@ -2123,18 +2253,20 @@
             "text": "遗传"
           }
         ],
-        "rawConfidence": 0.95,
+        "rawConfidence": 0.82,
         "recordedAt": "2026-12-18T15:03:17.399Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "诱发性疾病动物模型的致病因素有（ ） 性致病因素。",
         "support": {
-          "A": 0.95,
-          "B": 0.95,
-          "C": 0.95,
-          "D": 0.15
+          "A": 0.82,
+          "B": 0.82,
+          "C": 0.82,
+          "D": 0.2
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "诱发性疾病动物模型通常由物理、化学、生物等外源性致病因素人为诱发；遗传因素一般属于自发性或遗传性模型，不作为诱发性致病因素。\n边界加选：A（82%）、B（82%）、C（82%）",
+        "reviewedAt": "2026-12-18T15:12:40.279Z"
       },
       {
         "answer": [
@@ -2144,7 +2276,7 @@
           "D"
         ],
         "bankNumber": 57,
-        "confidence": 0.68,
+        "confidence": 0.646,
         "num": 57,
         "options": [
           {
@@ -2170,12 +2302,14 @@
         "source": "bank",
         "stem": "实验猴安乐死时应该尽量 （ ） 。",
         "support": {
-          "A": 0.95,
-          "B": 0.85,
+          "A": 0.92,
+          "B": 0.8,
           "C": 0.72,
           "D": 0.68
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "课程原文未直接涉及；按实验动物安乐死基本原则，应尽量减轻痛苦、避免惊恐与挣扎，并尽量缩短致死过程，四项均可入选。\n边界加选：B（80%）、C（72%）、D（68%）",
+        "reviewedAt": "2026-12-18T15:12:42.210Z"
       },
       {
         "answer": [
@@ -2183,7 +2317,7 @@
           "D"
         ],
         "bankNumber": 131,
-        "confidence": 0.78,
+        "confidence": 0.886,
         "num": 58,
         "options": [
           {
@@ -2203,18 +2337,20 @@
             "text": "后肢外侧小隐静脉采血"
           }
         ],
-        "rawConfidence": 0.78,
+        "rawConfidence": 0.9,
         "recordedAt": "2026-12-18T15:03:33.667Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "犬最常用的采血法是 ( ) 。",
         "support": {
           "A": 0.05,
-          "B": 0.35,
-          "C": 0.78,
-          "D": 0.95
+          "B": 0.4,
+          "C": 0.9,
+          "D": 0.92
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "教材所示犬实验常用采血部位为前肢皮下头静脉和后肢外侧小隐静脉；颈静脉可用但非最常用，心脏采血风险高且非常规。",
+        "reviewedAt": "2026-12-18T15:12:46.485Z"
       },
       {
         "answer": [
@@ -2224,7 +2360,7 @@
           "D"
         ],
         "bankNumber": 59,
-        "confidence": 0.92,
+        "confidence": 0.886,
         "num": 59,
         "options": [
           {
@@ -2244,18 +2380,20 @@
             "text": "表达天性"
           }
         ],
-        "rawConfidence": 0.92,
+        "rawConfidence": 0.9,
         "recordedAt": "2026-12-18T15:03:37.851Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "动物应享有的“五大自由”包括____等自由。",
         "support": {
-          "A": 0.92,
+          "A": 0.9,
           "B": 0.95,
-          "C": 0.96,
+          "C": 0.95,
           "D": 0.95
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "五大自由包括免受饥饿和干渴、免受不适、免受痛苦伤害和疾病、表达天性、免受恐惧和悲伤。四项均属其中，课程原文亦支持B、C、D。",
+        "reviewedAt": "2026-12-18T15:12:42.418Z"
       },
       {
         "answer": [
@@ -2265,7 +2403,7 @@
           "D"
         ],
         "bankNumber": 60,
-        "confidence": 0.75,
+        "confidence": 0.689,
         "num": 60,
         "options": [
           {
@@ -2285,25 +2423,27 @@
             "text": "犬苏醒后若无法进食，可经口饲或静注生理盐水或葡萄糖溶液"
           }
         ],
-        "rawConfidence": 0.75,
+        "rawConfidence": 0.72,
         "recordedAt": "2026-12-18T15:03:41.817Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "麻醉犬完成手术后应采取的措施包括____。",
         "support": {
-          "A": 0.9,
-          "B": 0.9,
-          "C": 0.95,
-          "D": 0.75
+          "A": 0.82,
+          "B": 0.92,
+          "C": 0.9,
+          "D": 0.72
         },
-        "type": "multiple"
+        "type": "multiple",
+        "explanation": "术后应专人监护至苏醒、保温并保持呼吸道通畅；苏醒后不能进食时可经口补充或静脉输注生理盐水、葡萄糖。课程原文不足，依兽医术后护理常识判断。\n边界加选：A（82%）、D（72%）",
+        "reviewedAt": "2026-12-18T15:12:44.800Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 64,
-        "confidence": 0.96,
+        "confidence": 0.797,
         "num": 61,
         "options": [
           {
@@ -2315,23 +2455,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.96,
+        "rawConfidence": 0.82,
         "recordedAt": "2026-12-18T15:03:46.465Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "为开发新品种而捕捉的野生动物，必须在当地进行隔离检疫，并取得动物部门出具的证明。野生动物运抵实验动物处所，需经再次检疫，方可进入实验动物饲育室。",
         "support": {
-          "A": 0.96,
-          "B": 0.08
+          "A": 0.82,
+          "B": 0.18
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程候选原文未直接涉及，但依据实验动物防疫与隔离检疫的通行要求，野生动物先当地隔离检疫、运抵后再检疫方可进入饲育室，表述合理，应判正确。",
+        "reviewedAt": "2026-12-18T15:12:46.578Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 63,
-        "confidence": 0.78,
+        "confidence": 0.886,
         "num": 62,
         "options": [
           {
@@ -2343,23 +2485,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.78,
+        "rawConfidence": 0.9,
         "recordedAt": "2026-12-18T15:03:51.457Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "1995年，广东省科学技术委员会率先在制度上对科研立项、成果鉴定、评奖实行实验动物一票否决。",
         "support": {
-          "A": 0.78,
-          "B": 0.22
+          "A": 0.9,
+          "B": 0.1
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "该表述符合我国实验动物管理历史沿革：广东省科委较早将实验动物管理要求纳入科研立项、成果鉴定和评奖，并实行一票否决。",
+        "reviewedAt": "2026-12-18T15:12:49.809Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 283,
-        "confidence": 0.9,
+        "confidence": 0.863,
         "num": 63,
         "options": [
           {
@@ -2371,23 +2515,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.9,
+        "rawConfidence": 0.88,
         "recordedAt": "2026-12-18T15:03:55.710Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "实验用动物是指用于科学实验的所有动物，包括实验动物，也包括野生动物、经济动物和伴侣动物。（ ）",
         "support": {
-          "A": 0.9,
-          "B": 0.1
+          "A": 0.88,
+          "B": 0.12
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程文本指出实验用动物是所有用于动物实验的动物且包括实验动物；结合所列野生动物、经济动物、伴侣动物等类别，题干表述成立。",
+        "reviewedAt": "2026-12-18T15:12:49.403Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 136,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 64,
         "options": [
           {
@@ -2405,17 +2551,19 @@
         "source": "bank",
         "stem": "未取得实验动物生产许可证的单位，可饲养、繁育实验动物供本单位使用，如用于教学等，但不得经营实验动物。",
         "support": {
-          "A": 0.05,
+          "A": 0.1,
           "B": 0.95
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程文本明确：取得生产许可证方可从事实验动物生产活动。饲养、繁育实验动物属于生产活动，即使仅供本单位教学使用，也不能在未取得生产许可证时进行，故该说法错误。",
+        "reviewedAt": "2026-12-18T15:12:50.633Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 68,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 65,
         "options": [
           {
@@ -2436,14 +2584,16 @@
           "A": 0.05,
           "B": 0.95
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "遗传漂变指小群体中随机交配繁殖致等位基因频率随机变化；管理失误造成的遗传改变不属于遗传漂变，故该说法错误。",
+        "reviewedAt": "2026-12-18T15:12:49.970Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 302,
-        "confidence": null,
+        "confidence": 0.942,
         "num": 66,
         "options": [
           {
@@ -2455,20 +2605,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:04:11.198Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "NIH小鼠按实验动物学分类，其品种为白化小鼠，其品系是NIH小鼠，近交系。（ ）",
-        "support": null,
-        "type": "judgment"
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment",
+        "explanation": "NIH小鼠为白化、远交群（封闭群）小鼠，并非近交系，故题干陈述错误。",
+        "reviewedAt": "2026-12-18T15:12:52.580Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 140,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 67,
         "options": [
           {
@@ -2489,14 +2644,16 @@
           "A": 0.95,
           "B": 0.05
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程文本明确要求封闭群每代近交系数增加量不得超过1%，并注为国际实验动物委员会规定，题干表述正确。",
+        "reviewedAt": "2026-12-18T15:12:51.577Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 303,
-        "confidence": null,
+        "confidence": 0.775,
         "num": 68,
         "options": [
           {
@@ -2508,20 +2665,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.8,
         "recordedAt": "2026-12-18T15:07:07.855Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "清洁级小鼠是目前国际上通用的动物。（ ）",
-        "support": null,
-        "type": "judgment"
+        "support": {
+          "A": 0.2,
+          "B": 0.8
+        },
+        "type": "judgment",
+        "explanation": "课程文本未涉及动物洁净等级。常识上国际通用的是SPF级等标准，清洁级并非“国际上通用的动物”的准确表述，故该说法错误。",
+        "reviewedAt": "2026-12-18T15:12:52.331Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 69,
-        "confidence": 0.95,
+        "confidence": 0.954,
         "num": 69,
         "options": [
           {
@@ -2533,23 +2695,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.95,
+        "rawConfidence": 0.96,
         "recordedAt": "2026-12-18T15:07:18.243Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "近交系动物所有个体可追溯起源于第20代或以后代数的l对共同祖先。（ ）",
         "support": {
-          "A": 0.95,
-          "B": 0.05
+          "A": 0.96,
+          "B": 0.04
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程原文明确：近交系内所有个体可追溯到第20代或以后代数的一对共同祖先，题干正确。",
+        "reviewedAt": "2026-12-18T15:12:52.142Z"
       },
       {
         "answer": [
           "A"
         ],
-        "bankNumber": 305,
-        "confidence": null,
+        "bankNumber": 304,
+        "confidence": 0.753,
         "num": 70,
         "options": [
           {
@@ -2561,20 +2725,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.78,
         "recordedAt": "2026-12-18T15:08:32.660Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "小型猪可以用于皮肤激光损伤的研究。（ ）",
-        "support": null,
-        "type": "judgment"
+        "support": {
+          "A": 0.78,
+          "B": 0.22
+        },
+        "type": "judgment",
+        "explanation": "课程文本支持小型猪经选育用于动物实验；结合其皮肤结构与人类相近的常识，可用于皮肤激光损伤研究。",
+        "reviewedAt": "2026-12-18T15:12:53.863Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 287,
-        "confidence": 0.98,
+        "confidence": 0.942,
         "num": 71,
         "options": [
           {
@@ -2586,23 +2755,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.98,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:08:41.225Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
         "support": {
           "A": 0.05,
-          "B": 0.98
+          "B": 0.95
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程原文明确说中国地鼠染色体“数量少”，题干写成“数量多”，故该说法错误，应选B。",
+        "reviewedAt": "2026-12-18T15:12:53.884Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 142,
-        "confidence": 0.9,
+        "confidence": 0.753,
         "num": 72,
         "options": [
           {
@@ -2614,23 +2785,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.9,
+        "rawConfidence": 0.78,
         "recordedAt": "2026-12-18T15:08:44.834Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "利用家兔刺激性排卵的特性，能够准确地掌握其排卵和怀孕的时间。（ ）",
         "support": {
-          "A": 0.9,
-          "B": 0.1
+          "A": 0.78,
+          "B": 0.22
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程文本指出家兔属刺激性排卵，交配动作或注射激素可诱发排卵，能准确检测排卵时间；据此可推算受精和怀孕时间，表述基本成立。",
+        "reviewedAt": "2026-12-18T15:12:55.331Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 146,
-        "confidence": 0.99,
+        "confidence": 0.977,
         "num": 73,
         "options": [
           {
@@ -2642,23 +2815,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.99,
+        "rawConfidence": 0.98,
         "recordedAt": "2026-12-18T15:08:48.910Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "大鼠对营养缺乏比较敏感是研究营养学的首选动物。（ ）",
         "support": {
-          "A": 0.99,
-          "B": 0.01
+          "A": 0.98,
+          "B": 0.02
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程原文直接写明：大鼠对营养缺乏敏感，可发生典型症状，是研究营养学的首选动物。",
+        "reviewedAt": "2026-12-18T15:12:54.188Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 147,
-        "confidence": 0.9,
+        "confidence": 0.797,
         "num": 74,
         "options": [
           {
@@ -2670,23 +2845,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.9,
+        "rawConfidence": 0.82,
         "recordedAt": "2026-12-18T15:08:52.388Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "家兔的听觉和嗅觉灵敏。（ ）",
         "support": {
-          "A": 0.9,
-          "B": 0.05
+          "A": 0.82,
+          "B": 0.18
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "可靠常识与家兔生物学特性资料表明，家兔听觉敏锐、嗅觉发达，嗅觉和听觉均较灵敏，题干正确。",
+        "reviewedAt": "2026-12-18T15:12:55.939Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 261,
-        "confidence": 0.82,
+        "confidence": 0.908,
         "num": 75,
         "options": [
           {
@@ -2698,23 +2875,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.82,
+        "rawConfidence": 0.92,
         "recordedAt": "2026-12-18T15:08:57.779Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "豚鼠对青霉素、四环素、红霉素等抗生素特别敏感，常在用药48 h后引起急性肠炎，甚至导致死亡。（ ）",
         "support": {
-          "A": 0.82,
-          "B": 0.18
+          "A": 0.92,
+          "B": 0.08
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "豚鼠肠道菌群对青霉素等抗生素敏感，易引发急性肠炎或肠毒血症而死亡，该表述正确。",
+        "reviewedAt": "2026-12-18T15:12:56.070Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 214,
-        "confidence": 1,
+        "confidence": 0.977,
         "num": 76,
         "options": [
           {
@@ -2726,23 +2905,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 1,
+        "rawConfidence": 0.98,
         "recordedAt": "2026-12-18T15:09:00.939Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "豚鼠肺部淋巴结对刺激具有高度的反应性，在少量机械或细菌刺激时，很快发生淋巴结炎。（ ）",
         "support": {
-          "A": 1,
-          "B": 0
+          "A": 0.98,
+          "B": 0.02
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程原文明确记载豚鼠肺部淋巴结反应性高，少量机械或细菌刺激即可引发淋巴腺炎，支持题干表述。",
+        "reviewedAt": "2026-12-18T15:12:55.582Z"
       },
       {
         "answer": [
           "A"
         ],
-        "bankNumber": 307,
-        "confidence": null,
+        "bankNumber": 306,
+        "confidence": 0.753,
         "num": 77,
         "options": [
           {
@@ -2754,20 +2935,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.78,
         "recordedAt": "2026-12-18T15:09:28.756Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "大鼠骨髓无黄骨髓，为红骨髓，终生造血。（ ）",
-        "support": null,
-        "type": "judgment"
+        "support": {
+          "A": 0.78,
+          "B": 0.18
+        },
+        "type": "judgment",
+        "explanation": "课程原文明确小鼠红骨髓、无黄骨髓且终身造血；大鼠虽未逐字列出，但作为近缘小型啮齿类通常同样终生保持红骨髓造血，故题干最可能正确。",
+        "reviewedAt": "2026-12-18T15:13:02.791Z"
       },
       {
         "answer": [
           "A"
         ],
-        "bankNumber": 309,
-        "confidence": null,
+        "bankNumber": 308,
+        "confidence": 0.863,
         "num": 78,
         "options": [
           {
@@ -2779,20 +2965,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": null,
+        "rawConfidence": 0.88,
         "recordedAt": "2026-12-18T15:10:07.741Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "家兔可应用于发热及热原实验、皮肤刺激试验、制作动脉粥样硬化症模型、急性实验、计划生育研究等。（ ）",
-        "support": null,
-        "type": "judgment"
+        "support": {
+          "A": 0.88,
+          "B": 0.12
+        },
+        "type": "judgment",
+        "explanation": "课程文本直接支持家兔用于动脉粥样硬化模型；其用于发热及热原、皮肤刺激、急性实验和计划生育研究也符合实验动物学常识，故题干正确。",
+        "reviewedAt": "2026-12-18T15:12:58.420Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 185,
-        "confidence": 0.78,
+        "confidence": 0.775,
         "num": 79,
         "options": [
           {
@@ -2804,23 +2995,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.78,
+        "rawConfidence": 0.8,
         "recordedAt": "2026-12-18T15:10:17.100Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "家兔眼球大，便于手术和观察，可以制作角膜瘢痕模型、眼球前房内组织移植模型。（ ）",
         "support": {
-          "A": 0.78,
-          "B": 0.12
+          "A": 0.8,
+          "B": 0.15
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "教材原文支持兔眼球大、便于手术操作和观察；角膜瘢痕及前房组织移植模型属眼科模型的合理延伸，判断为正确。",
+        "reviewedAt": "2026-12-18T15:12:58.004Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 217,
-        "confidence": 0.96,
+        "confidence": 0.942,
         "num": 80,
         "options": [
           {
@@ -2832,23 +3025,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.96,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:10:20.763Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "裸小鼠属于T淋巴细胞功能缺陷的动物模型。（ ）",
         "support": {
-          "A": 0.96,
-          "B": 0.04
+          "A": 0.95,
+          "B": 0.05
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "裸小鼠先天性无胸腺，T淋巴细胞分化成熟障碍，属于T细胞功能缺陷模型；其B细胞功能通常基本正常。",
+        "reviewedAt": "2026-12-18T15:12:58.600Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 151,
-        "confidence": 0.92,
+        "confidence": 0.886,
         "num": 81,
         "options": [
           {
@@ -2860,23 +3055,25 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.92,
+        "rawConfidence": 0.9,
         "recordedAt": "2026-12-18T15:10:24.356Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "抓取成年大鼠时，要抓住尾根部，不能抓尾尖，也不能让大鼠倒悬在空中时间过长，否则易导致大鼠尾部皮肤脱落或咬伤实验者。( )",
         "support": {
-          "A": 0.92,
-          "B": 0.08
+          "A": 0.9,
+          "B": 0.1
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程文本明确不能抓尾尖、不能悬空过久，并要求抓取小心以防咬伤；抓尾根部符合规范，题干正确。",
+        "reviewedAt": "2026-12-18T15:13:00.005Z"
       },
       {
         "answer": [
           "A"
         ],
         "bankNumber": 82,
-        "confidence": 0.82,
+        "confidence": 0.797,
         "num": 82,
         "options": [
           {
@@ -2895,16 +3092,18 @@
         "stem": "大鼠对外畀刺激反应敏感，在高分贝噪声刺激下，常常出现母鼠吃仔现象。（ ）",
         "support": {
           "A": 0.82,
-          "B": 0.18
+          "B": 0.12
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "强光或噪声刺激可使哺乳母鼠神经紊乱并发生食仔；大鼠同属敏感啮齿类，强烈噪声应激诱发食仔具合理性，故判断正确。",
+        "reviewedAt": "2026-12-18T15:13:02.157Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 153,
-        "confidence": 0.95,
+        "confidence": 0.942,
         "num": 83,
         "options": [
           {
@@ -2922,17 +3121,19 @@
         "source": "bank",
         "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
         "support": {
-          "A": 0.05,
+          "A": 0.1,
           "B": 0.95
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "原文将“不按规定采取麻醉或其他镇痛措施”列为违规，说明手术、解剖或器官移植时应按规定麻醉/镇痛，而非“有选择地”决定。题干表述错误，选B。",
+        "reviewedAt": "2026-12-18T15:13:02.314Z"
       },
       {
         "answer": [
           "B"
         ],
         "bankNumber": 218,
-        "confidence": 0.9,
+        "confidence": 0.942,
         "num": 84,
         "options": [
           {
@@ -2944,22 +3145,38 @@
             "text": "错误"
           }
         ],
-        "rawConfidence": 0.9,
+        "rawConfidence": 0.95,
         "recordedAt": "2026-12-18T15:10:40.693Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "人类对于动物的利用和动物福利是相互对立的两个方面。",
         "support": {
-          "A": 0.15,
-          "B": 0.9
+          "A": 0.1,
+          "B": 0.95
         },
-        "type": "judgment"
+        "type": "judgment",
+        "explanation": "课程文本强调动物实验与动物福利可相互监督、相互促进，并需在人类需要与减少动物痛苦间寻找平衡，而非相互对立。",
+        "reviewedAt": "2026-12-18T15:13:02.662Z"
       }
     ],
     "startQuestion": 1,
     "startStem": "从事实验动物保种、繁育、生产、供应、运输、商业性经营以及实验动物相关产品生产、供应应当按照国家规定取得省科学技术行政部门颁发的 （ ） 。",
     "startedAt": "2026-12-18T14:50:39.420Z",
-    "status": "in_progress",
-    "url": "https://lac1.jnu.edu.cn/examStart?examId=85"
+    "status": "scored",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=85",
+    "score": 88,
+    "total": 100,
+    "verdict": "通过",
+    "durationText": "21分16秒",
+    "takenAt": "2026-12-18 23:11:50",
+    "scoredAt": "2026-12-18T15:11:51.941Z",
+    "reviewedAt": "2026-12-18T15:13:02.791Z",
+    "enrichment": {
+      "total": 84,
+      "answered": 84,
+      "withSupport": 82,
+      "reviewer": "auto-after-score"
+    },
+    "confidenceMean": 0.8935238095238093
   }
 }
