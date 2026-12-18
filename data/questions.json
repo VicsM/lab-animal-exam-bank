@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:15:25.297Z",
+  "updatedAt": "2026-12-18T12:15:37.044Z",
   "questions": [
     {
       "id": "q001",
@@ -7619,6 +7619,30 @@
       "explanation": "大鼠视觉较差（昼伏夜出、辨色力弱），并非视觉灵敏；但其嗅觉灵敏、对光照和噪音较敏感。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:15:25.297Z"
+    },
+    {
+      "id": "q264",
+      "number": 264,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "大鼠对环境中的粉尘、氨气和硫化氢较为敏感。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "大鼠呼吸系统对粉尘、氨气和硫化氢等环境有害因素较敏感，饲养环境需控制。故正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T12:15:37.044Z"
     }
   ]
 }
