@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:28:37.429Z",
+  "exportedAt": "2026-12-18T14:28:42.560Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:27:48.990Z",
-    "lastSeenAt": "2026-12-18T14:28:35.073Z",
+    "lastActiveAt": "2026-12-18T14:28:40.695Z",
+    "lastSeenAt": "2026-12-18T14:28:40.698Z",
     "questions": [
       {
         "answer": [
@@ -1614,9 +1614,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 279,
+        "confidence": null,
         "num": 44,
-        "type": "single",
-        "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
         "options": [
           {
             "key": "A",
@@ -1635,16 +1638,44 @@
             "text": "以上都是"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:28:35.073Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 45,
+        "type": "multiple",
+        "stem": "购买实验动物的注意事项有（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "应购买有生产许可证单位生产繁育的实验动物"
+          },
+          {
+            "key": "B",
+            "text": "应索取实验动物的质量合格证明"
+          },
+          {
+            "key": "C",
+            "text": "若从外地购买动物，应查阅运输的检疫证明"
+          },
+          {
+            "key": "D",
+            "text": "应对动物进行标记或特殊编号"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:28:35.073Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:28:40.698Z"
       }
     ],
     "startQuestion": 1,
