@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:27:06.036Z",
+  "exportedAt": "2026-12-18T14:27:10.561Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:27:04.415Z",
-    "lastSeenAt": "2026-12-18T14:27:04.419Z",
+    "lastActiveAt": "2026-12-18T14:27:07.479Z",
+    "lastSeenAt": "2026-12-18T14:27:07.483Z",
     "questions": [
       {
         "answer": [
@@ -1396,9 +1396,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 41,
+        "confidence": 0.98,
         "num": 38,
-        "type": "single",
-        "stem": "实验动物尸体等废弃物均应作______处理。",
         "options": [
           {
             "key": "A",
@@ -1417,6 +1420,41 @@
             "text": "冷冻"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:27:06.747Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物尸体等废弃物均应作______处理。",
+        "support": {
+          "A": 0.02,
+          "B": 0.98,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 39,
+        "type": "single",
+        "stem": "下列病原体中对人和动物均有较强致病性、人畜共患的病原体是（）",
+        "options": [
+          {
+            "key": "A",
+            "text": "沙门氏菌"
+          },
+          {
+            "key": "B",
+            "text": "泰泽氏菌"
+          },
+          {
+            "key": "C",
+            "text": "鼠支原体"
+          },
+          {
+            "key": "D",
+            "text": "松鼠狼疮疹病毒"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1424,7 +1462,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:27:04.419Z"
+        "seenAt": "2026-12-18T14:27:07.483Z"
       }
     ],
     "startQuestion": 1,
