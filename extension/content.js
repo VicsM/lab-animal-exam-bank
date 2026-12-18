@@ -87,6 +87,8 @@
     .eb-nowbtn { border: 0; border-radius: 999px; height: 32px; padding: 0 13px; background: #eaf6ef; color: #08733a; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
     .eb-nowbtn:hover { background: #d4f0df; }
     .eb-autotoggle:hover { filter: brightness(.97); }
+    .eb-automode { height: 32px; border: 1px solid #c9d7e8; border-radius: 999px; padding: 0 7px; background: #fff; color: #27445f; font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; max-width: 190px; }
+    .eb-automode.eb-on { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
     .eb-typepick { height: 32px; border: 1px solid #c9d7e8; border-radius: 999px; padding: 0 6px; background: #fff; color: #27445f; font-size: 12.5px; font-weight: 600; cursor: pointer; }
     .eb-redobtn { border: 0; border-radius: 999px; height: 32px; padding: 0 13px; background: #fff3e6; color: #a25a00; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
     .eb-redobtn:hover { background: #ffe6c7; }
@@ -202,9 +204,15 @@
 
   // 旧的右下角「题库」浮窗不再显示；只保留「自动答题开关 + 识别并作答」控制条。
   const controls = mk('div', 'eb-controls');
-  const autoToggle = button('eb-autotoggle', '自动答题：开');
-  autoToggle.setAttribute('role', 'switch');
-  autoToggle.setAttribute('aria-label', '自动答题开关');
+  const autoModeSelect = document.createElement('select');
+  autoModeSelect.className = 'eb-automode';
+  autoModeSelect.setAttribute('aria-label', '自动回答模式');
+  for (const [val, label] of [['off', '不自动回答'], ['on', '自动回答'], ['next', '自动回答并且自动下一题']]) {
+    const op = document.createElement('option');
+    op.value = val;
+    op.textContent = label;
+    autoModeSelect.appendChild(op);
+  }
   const typeSelect = document.createElement('select');
   typeSelect.className = 'eb-typepick';
   typeSelect.setAttribute('aria-label', '手动选择题型');
@@ -221,7 +229,7 @@
   const settingsBtn = button('eb-settingsbtn', '⚙ 设置');
   settingsBtn.setAttribute('aria-label', '打开 API 设置');
   settingsBtn.title = '设置 DeepSeek / OpenAI API Key';
-  controls.appendChild(autoToggle);
+  controls.appendChild(autoModeSelect);
   controls.appendChild(typeSelect);
   controls.appendChild(manualRunBtn);
   controls.appendChild(redoBtn);
@@ -239,23 +247,26 @@
   let lastItems = [];
   const expanded = new Set();
   let asking = false;
-  let autoEnabled = true;
-  try { autoEnabled = localStorage.getItem('examBankAutoEnabled') !== '0'; } catch (e) {}
+  let autoMode = 'on';
+  try {
+    const savedMode = localStorage.getItem('examBankAutoMode');
+    if (savedMode === 'off' || savedMode === 'on' || savedMode === 'next') autoMode = savedMode;
+    else if (localStorage.getItem('examBankAutoEnabled') === '0') autoMode = 'off';
+  } catch (e) {}
   let manualType = 'auto';
   let manualTypeKey = '';
 
   function syncAutoControl() {
-    autoToggle.setAttribute('aria-checked', String(autoEnabled));
-    autoToggle.textContent = autoEnabled ? '自动答题：开' : '自动答题：关';
-    autoToggle.classList.toggle('eb-on', autoEnabled);
+    autoModeSelect.value = autoMode;
+    autoModeSelect.classList.toggle('eb-on', autoMode !== 'off');
   }
   syncAutoControl();
 
-  autoToggle.addEventListener('click', () => {
-    autoEnabled = !autoEnabled;
-    try { localStorage.setItem('examBankAutoEnabled', autoEnabled ? '1' : '0'); } catch (e) {}
+  autoModeSelect.addEventListener('change', () => {
+    autoMode = autoModeSelect.value;
+    try { localStorage.setItem('examBankAutoMode', autoMode); } catch (e) {}
     syncAutoControl();
-    if (autoEnabled) {
+    if (autoMode !== 'off') {
       autoKey = '';
       scheduleAuto(0);
     } else {
@@ -673,8 +684,32 @@
       : '自动选择未确认（应为 ' + want.join('') + '，当前 ' + (after || '未选') + '），请手动确认';
   }
 
+  function findNextQuestionButton() {
+    const all = document.querySelectorAll('button, a, [role="button"], input[type="button"], input[type="submit"]');
+    for (const el of all) {
+      const raw = (el.tagName === 'INPUT' ? el.value : (el.innerText || el.textContent || '')) || el.getAttribute('aria-label') || '';
+      if (String(raw).replace(/\s+/g, '') !== '下一题') continue;
+      if (el.disabled || el.getAttribute('aria-disabled') === 'true') continue;
+      const r = el.getBoundingClientRect();
+      if (r.width <= 0 || r.height <= 0) continue;
+      return el;
+    }
+    return null;
+  }
+
+  async function maybeAutoNext(key, seq, selectedOk) {
+    if (autoMode !== 'next' || !selectedOk || seq !== autoSeq) return;
+    await autoSleep(700);
+    if (autoMode !== 'next' || seq !== autoSeq) return;
+    const now = extractQuestionFromText(document.body.innerText || '');
+    if (!now || autoKeyOf(now) !== key) return;
+    const btn = findNextQuestionButton();
+    if (!btn) { autoDetail.textContent += '\n已到最后一题，没有可点的「下一题」。'; return; }
+    autoDetail.textContent += '\n已自动进入下一题';
+    btn.click();
+  }
   async function autoRun(force) {
-    if (!autoEnabled && !force) return;
+    if (autoMode === 'off' && !force) return;
     if (!location.pathname.startsWith('/examStart')) { autoKey = ''; autoBox.classList.remove('eb-on'); return; }
     const q = extractQuestionFromText(document.body.innerText || '');
     if (!q) { autoKey = ''; autoBox.classList.remove('eb-on'); return; }
@@ -754,6 +789,8 @@
     }).catch((e) => {
       if (seq === autoSeq) autoDetail.textContent += '\n题库记录失败：' + (e && e.message ? e.message : e);
     });
+ 
+    try { await maybeAutoNext(key, seq, typeof msg === 'string' && msg.indexOf('已自动选中') === 0); } catch (e) {}
   }
 
   const ebScoreBox = mk('div', 'eb-scorebox');
@@ -813,7 +850,7 @@
 
 
   function scheduleAuto(delay) {
-    if (!autoEnabled) return;
+    if (autoMode === 'off') return;
     clearTimeout(autoTimer);
     autoTimer = setTimeout(() => {
       autoRun().catch((e) => { autoState.textContent = '自动答题异常：' + (e && e.message ? e.message : e); });
