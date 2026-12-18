@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:29:26.774Z",
+  "updatedAt": "2026-12-18T14:30:29.203Z",
   "questions": [
     {
       "id": "q001",
@@ -8143,6 +8143,39 @@
       "explanation": "杂交群动物遗传背景均一并具杂交优势，可用于外周血干细胞、自身免疫缺陷模型及单克隆抗体研究；先天性畸形模型多用近交系或突变系。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:29:26.774Z"
+    },
+    {
+      "id": "q281",
+      "number": 281,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "豚鼠有（ ） 超敏反应，是研究超敏反应的良好模型。",
+      "options": [
+        {
+          "key": "A",
+          "text": "亚慢型"
+        },
+        {
+          "key": "B",
+          "text": "速发型"
+        },
+        {
+          "key": "C",
+          "text": "迟发型"
+        },
+        {
+          "key": "D",
+          "text": "超速发型"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "answerText": "B. 速发型；C. 迟发型",
+      "explanation": "豚鼠对速发型和迟发型超敏反应均敏感，常用于过敏反应及接触性皮炎等研究。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:30:29.203Z"
     }
   ]
 }
