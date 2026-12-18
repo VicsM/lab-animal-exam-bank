@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:22:53.349Z",
+  "exportedAt": "2026-12-18T14:23:00.932Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:22:51.722Z",
-    "lastSeenAt": "2026-12-18T14:22:51.725Z",
+    "lastActiveAt": "2026-12-18T14:22:59.083Z",
+    "lastSeenAt": "2026-12-18T14:22:59.086Z",
     "questions": [
       {
         "answer": [
@@ -656,9 +656,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 23,
+        "confidence": 0.95,
         "num": 18,
-        "type": "single",
-        "stem": "下列动物胆小，不会攀登、一般不伤人的动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -677,6 +680,41 @@
             "text": "地鼠"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:22:58.361Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物胆小，不会攀登、一般不伤人的动物是 （ ） 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.1,
+          "C": 0.95,
+          "D": 0.25
+        },
+        "type": "single"
+      },
+      {
+        "num": 19,
+        "type": "single",
+        "stem": "猕猴如果缺乏维生素C则发生内脏肿大、（ ） 和功能不全。",
+        "options": [
+          {
+            "key": "A",
+            "text": "出血"
+          },
+          {
+            "key": "B",
+            "text": "炎症"
+          },
+          {
+            "key": "C",
+            "text": "硬化"
+          },
+          {
+            "key": "D",
+            "text": "萎缩"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -684,7 +722,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:22:51.725Z"
+        "seenAt": "2026-12-18T14:22:59.086Z"
       }
     ],
     "startQuestion": 1,
