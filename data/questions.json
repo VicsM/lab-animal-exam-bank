@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:25:20.118Z",
+  "updatedAt": "2026-12-18T14:25:32.305Z",
   "questions": [
     {
       "id": "q001",
@@ -7949,6 +7949,38 @@
       "explanation": "高温常使哺乳动物性周期紊乱、延长或停止，而非单纯推迟；其余选项均为高温对生殖机能的不良影响。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:25:20.118Z"
+    },
+    {
+      "id": "q275",
+      "number": 275,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "引起动物群体增重慢、饲料报酬低，肠内异常菌丛增加，并导致传染病的发生率增加、动物寿命缩短的环境因素是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "风速"
+        },
+        {
+          "key": "B",
+          "text": "氨浓度"
+        },
+        {
+          "key": "C",
+          "text": "饲养密度"
+        },
+        {
+          "key": "D",
+          "text": "粉尘"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 饲养密度",
+      "explanation": "饲养密度过大造成拥挤应激，抑制生长和饲料利用，破坏肠道菌群平衡，降低免疫力，使传染病发生率和死亡率升高、寿命缩短。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:25:32.305Z"
     }
   ]
 }
