@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:33:55.697Z",
+  "updatedAt": "2026-12-18T14:34:09.944Z",
   "questions": [
     {
       "id": "q001",
@@ -8330,6 +8330,30 @@
       "explanation": "中国地鼠染色体较大但数量少（2n=22），并非数量多；其特点是少而大、易鉴别。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:33:55.697Z"
+    },
+    {
+      "id": "q288",
+      "number": 288,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "雌地鼠妊娠期为14 -17 d，是妊娠期最短的哺乳类实验动物。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "地鼠妊娠期约14～17天，是哺乳类实验动物中妊娠期最短者之一，表述正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:34:09.944Z"
     }
   ]
 }
