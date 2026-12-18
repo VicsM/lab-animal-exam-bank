@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:48.876Z",
+  "exportedAt": "2026-12-18T15:03:54.641Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:03:47.193Z",
-    "lastSeenAt": "2026-12-18T15:03:47.202Z",
+    "lastActiveAt": "2026-12-18T15:03:52.191Z",
+    "lastSeenAt": "2026-12-18T15:03:52.199Z",
     "questions": [
       {
         "answer": [
@@ -2327,9 +2327,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 63,
+        "confidence": 0.78,
         "num": 62,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T15:03:51.457Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "1995年，广东省科学技术委员会率先在制度上对科研立项、成果鉴定、评奖实行实验动物一票否决。",
+        "support": {
+          "A": 0.78,
+          "B": 0.22
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 63,
+        "type": "judgment",
+        "stem": "实验用动物是指用于科学实验的所有动物，包括实验动物，也包括野生动物、经济动物和伴侣动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2347,7 +2375,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:03:47.202Z"
+        "seenAt": "2026-12-18T15:03:52.199Z"
       }
     ],
     "startQuestion": 1,
