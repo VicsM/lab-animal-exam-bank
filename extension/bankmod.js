@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:38:54.583Z",
+  "updatedAt": "2026-12-18T01:39:26.699Z",
   "questions": [
     {
       "id": "q001",
@@ -6963,6 +6963,40 @@ const BANK = {
       "explanation": "小型猪消化道解剖、胃黏膜细胞类型及分泌物与人类相似，常用于全肠外营养、胃溃疡、肠移植和肠道对初乳反应等研究。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:38:53.387Z"
+    },
+    {
+      "id": "q241",
+      "number": 241,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "进行异种器官移植，可能会导致 ( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "跨物种的病原菌传播"
+        },
+        {
+          "key": "B",
+          "text": "移植物抗宿主反应"
+        },
+        {
+          "key": "C",
+          "text": "宿主抗移植物反应"
+        },
+        {
+          "key": "D",
+          "text": "急性免疫排斥反应"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 跨物种的病原菌传播；C. 宿主抗移植物反应；D. 急性免疫排斥反应",
+      "explanation": "异种移植可传播跨物种病原体，并引发宿主抗移植物反应及急性免疫排斥；移植物抗宿主反应主要见于造血细胞等移植，不是异种实体器官移植的典型风险。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:39:25.331Z"
     }
   ]
 };
