@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:28:42.560Z",
+  "exportedAt": "2026-12-18T14:28:46.614Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:28:40.695Z",
-    "lastSeenAt": "2026-12-18T14:28:40.698Z",
+    "lastActiveAt": "2026-12-18T14:28:44.460Z",
+    "lastSeenAt": "2026-12-18T14:28:44.464Z",
     "questions": [
       {
         "answer": [
@@ -1647,9 +1647,14 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 202,
+        "confidence": 0.7,
         "num": 45,
-        "type": "multiple",
-        "stem": "购买实验动物的注意事项有（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1668,6 +1673,41 @@
             "text": "应对动物进行标记或特殊编号"
           }
         ],
+        "rawConfidence": 0.7,
+        "recordedAt": "2026-12-18T14:28:43.739Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "购买实验动物的注意事项有（ ） 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.93,
+          "C": 0.7,
+          "D": 0.2
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 46,
+        "type": "multiple",
+        "stem": "1995年，广东省率先在制度上对 （ ）实行实验动物一票否决。",
+        "options": [
+          {
+            "key": "A",
+            "text": "科研立项"
+          },
+          {
+            "key": "B",
+            "text": "成果鉴定"
+          },
+          {
+            "key": "C",
+            "text": "药品检定"
+          },
+          {
+            "key": "D",
+            "text": "成果评奖"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1675,7 +1715,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:28:40.698Z"
+        "seenAt": "2026-12-18T14:28:44.464Z"
       }
     ],
     "startQuestion": 1,
