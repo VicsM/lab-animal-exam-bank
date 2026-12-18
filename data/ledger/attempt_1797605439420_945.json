@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:28.702Z",
+  "exportedAt": "2026-12-18T15:01:33.426Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:26.988Z",
-    "lastSeenAt": "2026-12-18T15:01:26.995Z",
+    "lastActiveAt": "2026-12-18T15:01:31.475Z",
+    "lastSeenAt": "2026-12-18T15:01:31.482Z",
     "questions": [
       {
         "answer": [
@@ -1663,9 +1663,14 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 46,
+        "confidence": 0.78,
         "num": 45,
-        "type": "multiple",
-        "stem": "实验动物具有的三大特点是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1684,6 +1689,41 @@
             "text": "以上都错"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T15:01:30.748Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物具有的三大特点是 （ ） 。",
+        "support": {
+          "A": 0.82,
+          "B": 0.78,
+          "C": 0.92,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 46,
+        "type": "multiple",
+        "stem": "实验动物科学的重要性可概括为（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "是现代科学技术的重要组成部分"
+          },
+          {
+            "key": "B",
+            "text": "是生命科学的基础和条件"
+          },
+          {
+            "key": "C",
+            "text": "是衡量科研水平的重要标志"
+          },
+          {
+            "key": "D",
+            "text": "与军事研究无关"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1691,7 +1731,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:26.995Z"
+        "seenAt": "2026-12-18T15:01:31.482Z"
       }
     ],
     "startQuestion": 1,
