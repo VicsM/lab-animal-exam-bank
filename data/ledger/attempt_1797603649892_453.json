@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:29:53.805Z",
+  "exportedAt": "2026-12-18T14:29:59.318Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:29:52.160Z",
-    "lastSeenAt": "2026-12-18T14:29:52.165Z",
+    "lastActiveAt": "2026-12-18T14:29:57.459Z",
+    "lastSeenAt": "2026-12-18T14:29:57.463Z",
     "questions": [
       {
         "answer": [
@@ -1881,9 +1881,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 207,
+        "confidence": 0.9,
         "num": 51,
-        "type": "multiple",
-        "stem": "下列对大鼠描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1902,6 +1907,41 @@
             "text": "心脏有4个腔，即左心房、左心室、右心房和右心室"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T14:29:56.733Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列对大鼠描述正确的是 （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.1,
+          "C": 0.9,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 52,
+        "type": "multiple",
+        "stem": "小型猪的（） 脏器系数与人接近。",
+        "options": [
+          {
+            "key": "A",
+            "text": "肝"
+          },
+          {
+            "key": "B",
+            "text": "心"
+          },
+          {
+            "key": "C",
+            "text": "肾"
+          },
+          {
+            "key": "D",
+            "text": "肺"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1909,7 +1949,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:29:52.165Z"
+        "seenAt": "2026-12-18T14:29:57.463Z"
       }
     ],
     "startQuestion": 1,
