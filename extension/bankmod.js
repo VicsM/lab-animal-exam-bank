@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:33:17.380Z",
+  "updatedAt": "2026-12-18T01:34:29.624Z",
   "questions": [
     {
       "id": "q001",
@@ -6636,6 +6636,38 @@ const BANK = {
       "explanation": "猪的皮肤在毛发疏密、表皮厚度与形态、增生动力学及烧伤后体液代谢变化等方面与人皮肤高度相似，常作为烧伤研究动物模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:33:15.802Z"
+    },
+    {
+      "id": "q231",
+      "number": 231,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列动物中具有冬眠习性，9℃以下即会出现冬眠的动物是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "小鼠"
+        },
+        {
+          "key": "B",
+          "text": "大鼠"
+        },
+        {
+          "key": "C",
+          "text": "豚鼠"
+        },
+        {
+          "key": "D",
+          "text": "地鼠"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 地鼠",
+      "explanation": "地鼠具有冬眠习性，环境温度降至9℃以下即可出现冬眠；小鼠、大鼠和豚鼠通常无冬眠习性。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:34:27.872Z"
     }
   ]
 };
