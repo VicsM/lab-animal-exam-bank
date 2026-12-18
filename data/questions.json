@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:21:16.538Z",
+  "updatedAt": "2026-12-18T01:33:17.380Z",
   "questions": [
     {
       "id": "q001",
@@ -6604,6 +6604,38 @@
       "explanation": "比较医学主要比较实验动物与人类基本生命现象的异同，因此选A。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:21:15.073Z"
+    },
+    {
+      "id": "q230",
+      "number": 230,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在皮肤烧伤研究中，一种动物的皮肤与人的皮肤非常相似，如毛发疏密、表皮厚度、表皮形态和增生动力学，烧伤皮肤体液和代谢变化等。这种动物是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "猪"
+        },
+        {
+          "key": "B",
+          "text": "犬"
+        },
+        {
+          "key": "C",
+          "text": "猫"
+        },
+        {
+          "key": "D",
+          "text": "猴"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 猪",
+      "explanation": "猪的皮肤在毛发疏密、表皮厚度与形态、增生动力学及烧伤后体液代谢变化等方面与人皮肤高度相似，常作为烧伤研究动物模型。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:33:15.802Z"
     }
   ]
 }
