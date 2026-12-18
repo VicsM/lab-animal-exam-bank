@@ -90,6 +90,8 @@
     .eb-typepick { height: 32px; border: 1px solid #c9d7e8; border-radius: 999px; padding: 0 6px; background: #fff; color: #27445f; font-size: 12.5px; font-weight: 600; cursor: pointer; }
     .eb-redobtn { border: 0; border-radius: 999px; height: 32px; padding: 0 13px; background: #fff3e6; color: #a25a00; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
     .eb-redobtn:hover { background: #ffe6c7; }
+    .eb-settingsbtn { border: 1px solid #c9d7e8; border-radius: 999px; height: 32px; padding: 0 12px; background: #fff; color: #27445f; font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+    .eb-settingsbtn:hover { background: #eef3f9; }
   `;
 
   const host = document.createElement('div');
@@ -216,10 +218,14 @@
   manualRunBtn.setAttribute('aria-label', '重新识别当前题目并出答案');
   const redoBtn = button('eb-redobtn', '重做');
   redoBtn.setAttribute('aria-label', '清空当前选择并重做');
+  const settingsBtn = button('eb-settingsbtn', '⚙ 设置');
+  settingsBtn.setAttribute('aria-label', '打开 API 设置');
+  settingsBtn.title = '设置 DeepSeek / OpenAI API Key';
   controls.appendChild(autoToggle);
   controls.appendChild(typeSelect);
   controls.appendChild(manualRunBtn);
   controls.appendChild(redoBtn);
+  controls.appendChild(settingsBtn);
 
   root.appendChild(autoBox);
   root.appendChild(controls);
@@ -278,6 +284,15 @@
   }
   manualRunBtn.addEventListener('click', () => runManualAgain(false));
   redoBtn.addEventListener('click', () => runManualAgain(true));
+  settingsBtn.addEventListener('click', () => {
+    try {
+      chrome.runtime.sendMessage({ type: 'examBankOpenOptions' }, () => {
+        if (chrome.runtime.lastError) window.open(chrome.runtime.getURL('options.html'), '_blank');
+      });
+    } catch (e) {
+      window.open(chrome.runtime.getURL('options.html'), '_blank');
+    }
+  });
   typeSelect.addEventListener('change', () => {
     manualType = typeSelect.value;
     const qNow = extractQuestionFromText(document.body.innerText || '');
