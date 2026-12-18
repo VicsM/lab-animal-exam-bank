@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:04:18.698Z",
+  "exportedAt": "2026-12-18T15:04:23.464Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:04:17.050Z",
-    "lastSeenAt": "2026-12-18T15:04:17.060Z",
+    "lastActiveAt": "2026-12-18T15:04:21.384Z",
+    "lastSeenAt": "2026-12-18T15:04:21.397Z",
     "questions": [
       {
         "answer": [
@@ -2464,9 +2464,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 140,
+        "confidence": 0.95,
         "num": 67,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T15:04:20.650Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "国际实验动物科学委员会规定封闭群动物每代近交系数上升不能超过1%。（ ）",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 68,
+        "type": "judgment",
+        "stem": "清洁级小鼠是目前国际上通用的动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2484,7 +2512,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:04:17.060Z"
+        "seenAt": "2026-12-18T15:04:21.397Z"
       }
     ],
     "startQuestion": 1,
