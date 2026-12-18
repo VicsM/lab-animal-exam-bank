@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:02:01.306Z",
+  "exportedAt": "2026-12-18T15:02:11.712Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:59.236Z",
-    "lastSeenAt": "2026-12-18T15:01:59.244Z",
+    "lastActiveAt": "2026-12-18T15:02:09.638Z",
+    "lastSeenAt": "2026-12-18T15:02:09.646Z",
     "questions": [
       {
         "answer": [
@@ -1862,9 +1862,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 51,
+        "confidence": 0.85,
         "num": 50,
-        "type": "multiple",
-        "stem": "小型猪的（） 脏器系数与人接近。",
         "options": [
           {
             "key": "A",
@@ -1883,6 +1888,41 @@
             "text": "肺"
           }
         ],
+        "rawConfidence": 0.85,
+        "recordedAt": "2026-12-18T15:02:08.912Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "小型猪的（） 脏器系数与人接近。",
+        "support": {
+          "A": 0.88,
+          "B": 0.88,
+          "C": 0.85,
+          "D": 0.3
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 51,
+        "type": "multiple",
+        "stem": "选择小型猪作为实验性烧伤研究的较理想模型的原因，下列描述正确的是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小型猪具有的脂肪层与人类相似"
+          },
+          {
+            "key": "B",
+            "text": "小型猪皮肤的增生动力学与人类相似"
+          },
+          {
+            "key": "C",
+            "text": "小型猪体表毛发的疏密、表皮厚薄、表皮形态学与人类相似"
+          },
+          {
+            "key": "D",
+            "text": "小型猪烧伤皮肤的体液和代谢变化机制等与人类相似"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1890,7 +1930,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:59.244Z"
+        "seenAt": "2026-12-18T15:02:09.646Z"
       }
     ],
     "startQuestion": 1,
