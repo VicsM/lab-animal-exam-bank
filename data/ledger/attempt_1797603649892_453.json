@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:30:26.323Z",
+  "exportedAt": "2026-12-18T14:30:30.941Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797603649892_453",
     "lastActiveAt": "2026-12-18T14:30:24.655Z",
-    "lastSeenAt": "2026-12-18T14:30:24.660Z",
+    "lastSeenAt": "2026-12-18T14:30:28.386Z",
     "questions": [
       {
         "answer": [
@@ -2063,14 +2063,17 @@
             "text": "超速发型"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "B",
+          "C"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T14:30:24.660Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-18T14:30:28.386Z"
       }
     ],
     "startQuestion": 1,
