@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:55:14.456Z",
+  "exportedAt": "2026-12-18T14:55:20.473Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:55:12.761Z",
-    "lastSeenAt": "2026-12-18T14:55:12.768Z",
+    "lastActiveAt": "2026-12-18T14:55:18.769Z",
+    "lastSeenAt": "2026-12-18T14:55:18.775Z",
     "questions": [
       {
         "answer": [
@@ -852,9 +852,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 19,
+        "confidence": 0.95,
         "num": 23,
-        "type": "single",
-        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
         "options": [
           {
             "key": "A",
@@ -873,6 +876,41 @@
             "text": "寿命短，只有2.5 -3年"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:55:18.037Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 24,
+        "type": "single",
+        "stem": "家兔颈部有（ ） 神经的独立分支。",
+        "options": [
+          {
+            "key": "A",
+            "text": "减压"
+          },
+          {
+            "key": "B",
+            "text": "迷走"
+          },
+          {
+            "key": "C",
+            "text": "植物"
+          },
+          {
+            "key": "D",
+            "text": "中枢"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -880,7 +918,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:55:12.768Z"
+        "seenAt": "2026-12-18T14:55:18.775Z"
       }
     ],
     "startQuestion": 1,
