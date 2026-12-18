@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:23.371Z",
+  "exportedAt": "2026-12-18T14:51:27.142Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:21.719Z",
-    "lastSeenAt": "2026-12-18T14:51:21.724Z",
+    "lastActiveAt": "2026-12-18T14:51:25.485Z",
+    "lastSeenAt": "2026-12-18T14:51:25.492Z",
     "questions": [
       {
         "answer": [
@@ -282,9 +282,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 156,
+        "confidence": 0.98,
         "num": 8,
-        "type": "single",
-        "stem": "封闭群动物是指以非近亲交配方式进行繁殖，在不从外部引入新个体的条件下，连续繁殖 （ ） 的群体",
         "options": [
           {
             "key": "A",
@@ -303,6 +306,41 @@
             "text": "5代以上"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T14:51:24.761Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "封闭群动物是指以非近亲交配方式进行繁殖，在不从外部引入新个体的条件下，连续繁殖 （ ） 的群体",
+        "support": {
+          "A": 0.25,
+          "B": 0.1,
+          "C": 0.98,
+          "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "num": 9,
+        "type": "single",
+        "stem": "近交系的一个分支与另一个分支分开繁殖超过100代，并发现它与其它分支之间存在遗传差异，这个分支称之为 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "品系"
+          },
+          {
+            "key": "B",
+            "text": "亚系"
+          },
+          {
+            "key": "C",
+            "text": "支系"
+          },
+          {
+            "key": "D",
+            "text": "重组近交系"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -310,7 +348,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:21.724Z"
+        "seenAt": "2026-12-18T14:51:25.492Z"
       }
     ],
     "startQuestion": 1,
