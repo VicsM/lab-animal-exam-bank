@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:34:29.624Z",
+  "updatedAt": "2026-12-18T01:35:09.763Z",
   "questions": [
     {
       "id": "q001",
@@ -6668,6 +6668,38 @@
       "explanation": "地鼠具有冬眠习性，环境温度降至9℃以下即可出现冬眠；小鼠、大鼠和豚鼠通常无冬眠习性。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:34:27.872Z"
+    },
+    {
+      "id": "q232",
+      "number": 232,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物自发性肿瘤多发生于（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "近交系动物"
+        },
+        {
+          "key": "B",
+          "text": "封闭群动物"
+        },
+        {
+          "key": "C",
+          "text": "系统杂交动物"
+        },
+        {
+          "key": "D",
+          "text": "遗传非限定动物"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 近交系动物",
+      "explanation": "近交系动物遗传背景一致，某些品系具有较高的自发性肿瘤发生率，因此自发性肿瘤多见于近交系动物。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:35:09.735Z"
     }
   ]
 }
