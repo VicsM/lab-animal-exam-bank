@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:06.932Z",
+  "exportedAt": "2026-12-18T15:01:12.767Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:01.070Z",
-    "lastSeenAt": "2026-12-18T15:01:04.566Z",
+    "lastActiveAt": "2026-12-18T15:01:10.844Z",
+    "lastSeenAt": "2026-12-18T15:01:10.853Z",
     "questions": [
       {
         "answer": [
@@ -1554,9 +1554,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 299,
+        "confidence": null,
         "num": 42,
-        "type": "single",
-        "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
         "options": [
           {
             "key": "A",
@@ -1575,16 +1578,44 @@
             "text": "流行性出血热病毒"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T15:01:04.566Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 43,
+        "type": "single",
+        "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
+        "options": [
+          {
+            "key": "A",
+            "text": "健康"
+          },
+          {
+            "key": "B",
+            "text": "快乐"
+          },
+          {
+            "key": "C",
+            "text": "舒适"
+          },
+          {
+            "key": "D",
+            "text": "以上都是"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T15:01:04.566Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:01:10.853Z"
       }
     ],
     "startQuestion": 1,
