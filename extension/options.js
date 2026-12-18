@@ -63,6 +63,18 @@
     });
     document.querySelectorAll('input[name=provider]').forEach(function (e) { e.addEventListener('change', function () { syncProviderUI(); save(true); }); });
     $('saveBtn').addEventListener('click', function () { save(false); });
+    let autoTimer = null;
+    function autoSave() {
+      clearTimeout(autoTimer);
+      autoTimer = setTimeout(function () {
+        chrome.storage.local.set(collect()).then(function () { setStatus('stSave', '已自动保存（仅本机浏览器）。', 'ok'); }).catch(function (e) { setStatus('stSave', '自动保存失败：' + String(e && e.message || e), 'err'); });
+      }, 120);
+    }
+    document.querySelectorAll('input[type=text], input[type=password]').forEach(function (e) {
+      e.addEventListener('input', autoSave);
+      e.addEventListener('change', autoSave);
+    });
+
     $('testDeepseek').addEventListener('click', function () { test('deepseek'); });
     $('testOpenai').addEventListener('click', function () { test('openai'); });
     $('testGithub').addEventListener('click', function () {
