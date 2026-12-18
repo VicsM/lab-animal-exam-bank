@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:13.368Z",
+  "exportedAt": "2026-12-18T14:51:18.849Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:11.570Z",
-    "lastSeenAt": "2026-12-18T14:51:11.576Z",
+    "lastActiveAt": "2026-12-18T14:51:17.153Z",
+    "lastSeenAt": "2026-12-18T14:51:17.159Z",
     "questions": [
       {
         "answer": [
@@ -206,9 +206,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 5,
+        "confidence": 0.9,
         "num": 6,
-        "type": "single",
-        "stem": "按遗传学控制分类，可将实验动物分为3大类群，以下不属于3大类群之一的是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -227,6 +230,41 @@
             "text": "突变系"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T14:51:16.434Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "按遗传学控制分类，可将实验动物分为3大类群，以下不属于3大类群之一的是（ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.1,
+          "C": 0.15,
+          "D": 0.9
+        },
+        "type": "single"
+      },
+      {
+        "num": 7,
+        "type": "single",
+        "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
+        "options": [
+          {
+            "key": "A",
+            "text": "封闭群"
+          },
+          {
+            "key": "B",
+            "text": "杂交一代"
+          },
+          {
+            "key": "C",
+            "text": "近交系"
+          },
+          {
+            "key": "D",
+            "text": "转基因"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -234,7 +272,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:11.576Z"
+        "seenAt": "2026-12-18T14:51:17.159Z"
       }
     ],
     "startQuestion": 1,
