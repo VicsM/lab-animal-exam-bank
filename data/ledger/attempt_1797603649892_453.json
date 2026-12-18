@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:45.000Z",
+  "exportedAt": "2026-12-18T14:33:50.391Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:37.938Z",
-    "lastSeenAt": "2026-12-18T14:33:42.268Z",
+    "lastActiveAt": "2026-12-18T14:33:48.562Z",
+    "lastSeenAt": "2026-12-18T14:33:48.566Z",
     "questions": [
       {
         "answer": [
@@ -2517,9 +2517,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 286,
+        "confidence": null,
         "num": 70,
-        "type": "judgment",
-        "stem": "豚鼠属于胚胎发育完善动物，在胚胎期42 -45 d就已经成熟，新生第1天的豚鼠有被毛、牙齿和视力，生后4h就能行走和进食，3-4 d后就能独立生活。（ ）",
         "options": [
           {
             "key": "A",
@@ -2530,16 +2533,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:33:42.268Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "豚鼠属于胚胎发育完善动物，在胚胎期42 -45 d就已经成熟，新生第1天的豚鼠有被毛、牙齿和视力，生后4h就能行走和进食，3-4 d后就能独立生活。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 71,
+        "type": "judgment",
+        "stem": "大鼠性周期为4-5 d，根据阴道黏膜上皮细胞的变化分为动情前期、动情期、动情后期、动情间期四个期。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:33:42.268Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:33:48.566Z"
       }
     ],
     "startQuestion": 1,
