@@ -3,14 +3,28 @@
   const $ = function (id) { return document.getElementById(id); };
   function setStatus(id, text, cls) { const e = $(id); e.textContent = text || ''; e.className = 'status' + (cls ? ' ' + cls : ''); }
   function currentProvider() { return $('pOpenai').checked ? 'openai' : 'deepseek'; }
+  const DEF_DEEPSEEK_MODEL = 'deepseek-flash';
+  const DEF_OPENAI_MODEL = 'gpt-6.3-astra';
+
+  function syncProviderUI() {
+    const p = currentProvider();
+    $('cardDeepseek').hidden = p !== 'deepseek';
+    $('cardOpenai').hidden = p !== 'openai';
+    $('providerHint').textContent = p === 'openai'
+      ? '已选择 OpenAI / GPT：下方只显示 OpenAI API Key、模型和测试；DeepSeek 设置已隐藏。'
+      : '已选择 DeepSeek：下方只显示 DeepSeek API Key、模型和测试；OpenAI / GPT 设置已隐藏。';
+    $('providerNote').textContent = p === 'openai'
+      ? '已选择 OpenAI / GPT（api.openai.com）：默认模型 gpt-6.3-astra（GPT-6.3 Astra）。如果网络访问不了 api.openai.com，连接测试会报“模型 API 请求失败”或 HTTP 错误；此时可改用 DeepSeek，或检查网络/代理。'
+      : '已选择 DeepSeek（api.deepseek.com）：默认模型 deepseek-flash，即 DeepSeek-V4.1-Flash。若该模型对当前 Key 不可用，可在上面改成 deepseek-chat 后测试。';
+  }
 
   function collect() {
     return {
       llmProvider: currentProvider(),
       deepseekKey: $('deepseekKey').value.trim(),
-      deepseekModel: $('deepseekModel').value.trim() || 'deepseek-chat',
+      deepseekModel: $('deepseekModel').value.trim() || DEF_DEEPSEEK_MODEL,
       openaiKey: $('openaiKey').value.trim(),
-      openaiModel: $('openaiModel').value.trim() || 'gpt-4o-mini',
+      openaiModel: $('openaiModel').value.trim() || DEF_OPENAI_MODEL,
     };
   }
   function save(silent) {
@@ -41,10 +55,11 @@
   document.addEventListener('DOMContentLoaded', function () {
     chrome.storage.local.get(['llmProvider','deepseekKey','deepseekModel','openaiKey','openaiModel']).then(function (s) {
       $('pOpenai').checked = s.llmProvider === 'openai'; $('pDeepseek').checked = s.llmProvider !== 'openai';
-      $('deepseekKey').value = s.deepseekKey || ''; $('deepseekModel').value = s.deepseekModel || 'deepseek-chat';
-      $('openaiKey').value = s.openaiKey || ''; $('openaiModel').value = s.openaiModel || 'gpt-4o-mini';
+      $('deepseekKey').value = s.deepseekKey || ''; $('deepseekModel').value = (!s.deepseekModel || s.deepseekModel === 'deepseek-chat') ? DEF_DEEPSEEK_MODEL : s.deepseekModel;
+      $('openaiKey').value = s.openaiKey || ''; $('openaiModel').value = (!s.openaiModel || s.openaiModel === 'gpt-4o-mini') ? DEF_OPENAI_MODEL : s.openaiModel;
+      syncProviderUI();
     });
-    document.querySelectorAll('input[name=provider]').forEach(function (e) { e.addEventListener('change', function () { save(true); }); });
+    document.querySelectorAll('input[name=provider]').forEach(function (e) { e.addEventListener('change', function () { syncProviderUI(); save(true); }); });
     $('saveBtn').addEventListener('click', function () { save(false); });
     $('testDeepseek').addEventListener('click', function () { test('deepseek'); });
     $('testOpenai').addEventListener('click', function () { test('openai'); });
