@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:08:41.215Z",
+  "exportedAt": "2026-12-18T15:08:45.708Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:08:39.151Z",
-    "lastSeenAt": "2026-12-18T15:08:39.161Z",
+    "lastActiveAt": "2026-12-18T15:08:41.952Z",
+    "lastSeenAt": "2026-12-18T15:08:44.834Z",
     "questions": [
       {
         "answer": [
@@ -2570,9 +2570,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 287,
+        "confidence": 0.98,
         "num": 71,
-        "type": "judgment",
-        "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2583,14 +2586,44 @@
             "text": "错误"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T15:08:39.161Z"
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-18T15:08:41.225Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.98
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 142,
+        "confidence": 0.9,
+        "num": 72,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T15:08:44.834Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "利用家兔刺激性排卵的特性，能够准确地掌握其排卵和怀孕的时间。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
+        },
+        "type": "judgment"
       }
     ],
     "startQuestion": 1,
