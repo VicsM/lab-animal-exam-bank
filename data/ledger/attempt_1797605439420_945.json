@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:53:25.880Z",
+  "exportedAt": "2026-12-18T14:55:14.456Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:52:30.810Z",
-    "lastSeenAt": "2026-12-18T14:53:23.485Z",
+    "lastActiveAt": "2026-12-18T14:55:12.761Z",
+    "lastSeenAt": "2026-12-18T14:55:12.768Z",
     "questions": [
       {
         "answer": [
@@ -814,9 +814,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 293,
+        "confidence": 1,
         "num": 22,
-        "type": "single",
-        "stem": "家兔对 （ ） 敏感，照射后常发生特有的休克样反应或死亡。",
         "options": [
           {
             "key": "A",
@@ -835,16 +838,49 @@
             "text": "以上都不是"
           }
         ],
-        "answer": [
-          "C"
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-18T14:55:12.029Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对 （ ） 敏感，照射后常发生特有的休克样反应或死亡。",
+        "support": {
+          "A": 0,
+          "B": 0.05,
+          "C": 1,
+          "D": 0
+        },
+        "type": "single"
+      },
+      {
+        "num": 23,
+        "type": "single",
+        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "昼伏夜动，喜群居"
+          },
+          {
+            "key": "B",
+            "text": "胆小怕惊，喜啃咬"
+          },
+          {
+            "key": "C",
+            "text": "抗病力较强，对外界刺激不敏感"
+          },
+          {
+            "key": "D",
+            "text": "寿命短，只有2.5 -3年"
+          }
         ],
-        "source": "llm",
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:53:23.485Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:55:12.768Z"
       }
     ],
     "startQuestion": 1,
