@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:12.767Z",
+  "exportedAt": "2026-12-18T15:01:21.448Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:10.844Z",
-    "lastSeenAt": "2026-12-18T15:01:10.853Z",
+    "lastActiveAt": "2026-12-18T15:01:19.818Z",
+    "lastSeenAt": "2026-12-18T15:01:19.826Z",
     "questions": [
       {
         "answer": [
@@ -1587,9 +1587,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 278,
+        "confidence": 0.76,
         "num": 43,
-        "type": "single",
-        "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
         "options": [
           {
             "key": "A",
@@ -1608,6 +1611,41 @@
             "text": "以上都是"
           }
         ],
+        "rawConfidence": 0.76,
+        "recordedAt": "2026-12-18T15:01:19.084Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
+        "support": {
+          "A": 0.25,
+          "B": 0.25,
+          "C": 0.45,
+          "D": 0.76
+        },
+        "type": "single"
+      },
+      {
+        "num": 44,
+        "type": "single",
+        "stem": "世界动物保护协会要求，实验动物室兽医应负责为实验动物提供全部____。",
+        "options": [
+          {
+            "key": "A",
+            "text": "防疫"
+          },
+          {
+            "key": "B",
+            "text": "治疗"
+          },
+          {
+            "key": "C",
+            "text": "福利"
+          },
+          {
+            "key": "D",
+            "text": "诊断"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1615,7 +1653,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:10.853Z"
+        "seenAt": "2026-12-18T15:01:19.826Z"
       }
     ],
     "startQuestion": 1,
