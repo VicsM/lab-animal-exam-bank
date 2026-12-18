@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:08:49.948Z",
+  "exportedAt": "2026-12-18T15:08:54.226Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:08:45.573Z",
-    "lastSeenAt": "2026-12-18T15:08:48.910Z",
+    "lastActiveAt": "2026-12-18T15:08:53.126Z",
+    "lastSeenAt": "2026-12-18T15:08:53.135Z",
     "questions": [
       {
         "answer": [
@@ -2652,6 +2652,57 @@
           "B": 0.01
         },
         "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 147,
+        "confidence": 0.9,
+        "num": 74,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T15:08:52.388Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔的听觉和嗅觉灵敏。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 75,
+        "type": "judgment",
+        "stem": "豚鼠对青霉素、四环素、红霉素等抗生素特别敏感，常在用药48 h后引起急性肠炎，甚至导致死亡。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:08:53.135Z"
       }
     ],
     "startQuestion": 1,
