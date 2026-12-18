@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T10:29:05.099Z",
+  "updatedAt": "2026-12-18T11:19:15.387Z",
   "questions": [
     {
       "id": "q001",
@@ -7120,6 +7120,38 @@
       "explanation": "小鼠静脉注射通常选用尾静脉，操作方便且安全。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:42:08.422Z"
+    },
+    {
+      "id": "q247",
+      "number": 247,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "实验动物管理条例"
+        },
+        {
+          "key": "B",
+          "text": "实验动物管理办法"
+        },
+        {
+          "key": "C",
+          "text": "实验动物质量管理办法"
+        },
+        {
+          "key": "D",
+          "text": "实验动物许可证管理办法"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 实验动物管理条例",
+      "explanation": "1988年10月31日国务院批准、1988年11月14日国家科学技术委员会令第2号发布《实验动物管理条例》。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T11:19:15.387Z"
     }
   ]
 }
