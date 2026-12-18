@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:27:42.425Z",
+  "exportedAt": "2026-12-18T14:27:50.610Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:27:40.617Z",
-    "lastSeenAt": "2026-12-18T14:27:40.620Z",
+    "lastActiveAt": "2026-12-18T14:27:48.990Z",
+    "lastSeenAt": "2026-12-18T14:27:48.995Z",
     "questions": [
       {
         "answer": [
@@ -1576,9 +1576,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 44,
+        "confidence": 0.78,
         "num": 43,
-        "type": "single",
-        "stem": "世界动物保护协会要求，实验动物室兽医应负责为实验动物提供全部____。",
         "options": [
           {
             "key": "A",
@@ -1597,6 +1600,41 @@
             "text": "诊断"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T14:27:48.266Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "世界动物保护协会要求，实验动物室兽医应负责为实验动物提供全部____。",
+        "support": {
+          "A": 0.2,
+          "B": 0.18,
+          "C": 0.78,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 44,
+        "type": "single",
+        "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
+        "options": [
+          {
+            "key": "A",
+            "text": "健康"
+          },
+          {
+            "key": "B",
+            "text": "快乐"
+          },
+          {
+            "key": "C",
+            "text": "舒适"
+          },
+          {
+            "key": "D",
+            "text": "以上都是"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1604,7 +1642,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:27:40.620Z"
+        "seenAt": "2026-12-18T14:27:48.995Z"
       }
     ],
     "startQuestion": 1,
