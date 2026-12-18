@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:42:01.259Z",
+  "updatedAt": "2026-12-18T01:42:09.301Z",
   "questions": [
     {
       "id": "q001",
@@ -7093,6 +7093,30 @@ const BANK = {
       "explanation": "大鼠是心血管疾病研究常用实验动物，可用于制作心肌缺血、心律失常和高血压等模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:42:01.138Z"
+    },
+    {
+      "id": "q246",
+      "number": 246,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "小鼠静脉注射给药一般选择尾静脉注射。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "小鼠静脉注射通常选用尾静脉，操作方便且安全。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:42:08.422Z"
     }
   ]
 };
