@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:22:28.105Z",
+  "exportedAt": "2026-12-18T14:22:32.876Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797603649892_453",
     "lastActiveAt": "2026-12-18T14:22:26.487Z",
-    "lastSeenAt": "2026-12-18T14:22:26.492Z",
+    "lastSeenAt": "2026-12-18T14:22:30.336Z",
     "questions": [
       {
         "answer": [
@@ -602,14 +602,16 @@
             "text": "肝再生能力极强，被切除95%后仍可再生"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "C"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T14:22:26.492Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-18T14:22:30.336Z"
       }
     ],
     "startQuestion": 1,
