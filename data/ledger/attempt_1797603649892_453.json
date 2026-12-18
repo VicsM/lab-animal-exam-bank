@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:21:56.747Z",
+  "exportedAt": "2026-12-18T14:22:05.168Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:21:55.070Z",
-    "lastSeenAt": "2026-12-18T14:21:55.073Z",
+    "lastActiveAt": "2026-12-18T14:22:03.479Z",
+    "lastSeenAt": "2026-12-18T14:22:03.481Z",
     "questions": [
       {
         "answer": [
@@ -434,9 +434,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 92,
+        "confidence": 0.86,
         "num": 12,
-        "type": "single",
-        "stem": "杂交一代动物的遗传组成（ ） .",
         "options": [
           {
             "key": "A",
@@ -455,6 +458,41 @@
             "text": "来自母系"
           }
         ],
+        "rawConfidence": 0.86,
+        "recordedAt": "2026-12-18T14:22:02.764Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "杂交一代动物的遗传组成（ ） .",
+        "support": {
+          "A": 0.45,
+          "B": 0.86,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 13,
+        "type": "single",
+        "stem": "下列动物中具有吞食软粪的行为，以补充体内的蛋白质和维生素的动物是上 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -462,7 +500,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:21:55.073Z"
+        "seenAt": "2026-12-18T14:22:03.481Z"
       }
     ],
     "startQuestion": 1,
