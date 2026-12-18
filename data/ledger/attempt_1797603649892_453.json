@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:23:42.400Z",
+  "exportedAt": "2026-12-18T14:23:48.881Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:23:40.794Z",
-    "lastSeenAt": "2026-12-18T14:23:40.798Z",
+    "lastActiveAt": "2026-12-18T14:23:47.249Z",
+    "lastSeenAt": "2026-12-18T14:23:47.252Z",
     "questions": [
       {
         "answer": [
@@ -841,9 +841,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 102,
+        "confidence": 0.99,
         "num": 23,
-        "type": "single",
-        "stem": "兔后肢（ ） 有卵圆形淋巴结，适于作淋巴结内注射。",
         "options": [
           {
             "key": "A",
@@ -862,6 +865,41 @@
             "text": "膝关节外侧"
           }
         ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-18T14:23:46.522Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "兔后肢（ ） 有卵圆形淋巴结，适于作淋巴结内注射。",
+        "support": {
+          "A": 0.99,
+          "B": 0.05,
+          "C": 0.12,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 24,
+        "type": "single",
+        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "昼伏夜动，喜群居"
+          },
+          {
+            "key": "B",
+            "text": "胆小怕惊，喜啃咬"
+          },
+          {
+            "key": "C",
+            "text": "抗病力较强，对外界刺激不敏感"
+          },
+          {
+            "key": "D",
+            "text": "寿命短，只有2.5 -3年"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -869,7 +907,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:23:40.798Z"
+        "seenAt": "2026-12-18T14:23:47.252Z"
       }
     ],
     "startQuestion": 1,
