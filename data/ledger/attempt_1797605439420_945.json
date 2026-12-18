@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:03:00.500Z",
+  "exportedAt": "2026-12-18T15:03:08.045Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:02:59.130Z",
-    "lastSeenAt": "2026-12-18T15:02:59.142Z",
+    "lastActiveAt": "2026-12-18T15:03:06.174Z",
+    "lastSeenAt": "2026-12-18T15:03:06.182Z",
     "questions": [
       {
         "answer": [
@@ -2017,9 +2017,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 204,
+        "confidence": 0.78,
         "num": 54,
-        "type": "multiple",
-        "stem": "使用大鼠可以进行（ ） 。",
         "options": [
           {
             "key": "A",
@@ -2038,6 +2043,41 @@
             "text": "冬眠、呕吐等机理的研究"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T15:03:05.441Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "使用大鼠可以进行（ ） 。",
+        "support": {
+          "A": 0.82,
+          "B": 0.78,
+          "C": 0.82,
+          "D": 0.08
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 55,
+        "type": "multiple",
+        "stem": "对小鼠在药物安全性评价试验中的应用描述正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "可用于急性毒性试验"
+          },
+          {
+            "key": "B",
+            "text": "可用于亚急性毒性试验"
+          },
+          {
+            "key": "C",
+            "text": "可用于致畸、致癌、致突变试验"
+          },
+          {
+            "key": "D",
+            "text": "不能用于药物最大耐药量的测定"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2045,7 +2085,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:02:59.142Z"
+        "seenAt": "2026-12-18T15:03:06.182Z"
       }
     ],
     "startQuestion": 1,
