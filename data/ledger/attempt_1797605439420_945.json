@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:50:45.344Z",
+  "exportedAt": "2026-12-18T14:50:51.384Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,13 +12,15 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:50:42.468Z",
-    "lastSeenAt": "2026-12-18T14:50:42.475Z",
+    "lastActiveAt": "2026-12-18T14:50:49.702Z",
+    "lastSeenAt": "2026-12-18T14:50:49.708Z",
     "questions": [
       {
-        "answer": [],
-        "bankNumber": null,
-        "confidence": null,
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 155,
+        "confidence": 1,
         "num": 1,
         "options": [
           {
@@ -38,13 +40,49 @@
             "text": "《实验动物使用许可证》"
           }
         ],
-        "rawConfidence": null,
-        "seenAt": "2026-12-18T14:50:39.430Z",
-        "selectedOk": false,
-        "source": "",
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-18T14:50:48.980Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "从事实验动物保种、繁育、生产、供应、运输、商业性经营以及实验动物相关产品生产、供应应当按照国家规定取得省科学技术行政部门颁发的 （ ） 。",
-        "support": null,
+        "support": {
+          "A": 1,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.05
+        },
         "type": "single"
+      },
+      {
+        "num": 2,
+        "type": "single",
+        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "品系"
+          },
+          {
+            "key": "B",
+            "text": "亚系"
+          },
+          {
+            "key": "C",
+            "text": "支系"
+          },
+          {
+            "key": "D",
+            "text": "重组近交系"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:50:49.708Z"
       }
     ],
     "startQuestion": 1,
