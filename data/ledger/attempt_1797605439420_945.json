@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:33.426Z",
+  "exportedAt": "2026-12-18T15:01:37.511Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:31.475Z",
-    "lastSeenAt": "2026-12-18T15:01:31.482Z",
+    "lastActiveAt": "2026-12-18T15:01:35.194Z",
+    "lastSeenAt": "2026-12-18T15:01:35.201Z",
     "questions": [
       {
         "answer": [
@@ -1703,9 +1703,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 201,
+        "confidence": 0.9,
         "num": 46,
-        "type": "multiple",
-        "stem": "实验动物科学的重要性可概括为（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1724,6 +1729,41 @@
             "text": "与军事研究无关"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T15:01:34.457Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物科学的重要性可概括为（ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.95,
+          "C": 0.9,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 47,
+        "type": "multiple",
+        "stem": "根据命名原则，下列小鼠中属于近交系的是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "C3H (F130)"
+          },
+          {
+            "key": "B",
+            "text": "B6D2F1"
+          },
+          {
+            "key": "C",
+            "text": "N: NIH"
+          },
+          {
+            "key": "D",
+            "text": "DBA/Ha"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1731,7 +1771,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:31.482Z"
+        "seenAt": "2026-12-18T15:01:35.201Z"
       }
     ],
     "startQuestion": 1,
