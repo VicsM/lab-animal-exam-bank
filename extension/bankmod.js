@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:16:22.521Z",
+  "updatedAt": "2026-12-18T01:21:16.538Z",
   "questions": [
     {
       "id": "q001",
@@ -6572,6 +6572,38 @@ const BANK = {
       "explanation": "错误。实验记录写错时应规范划改并保留原始数据，不能用涂改液覆盖，以保证记录真实、可追溯。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:13:25.649Z"
+    },
+    {
+      "id": "q229",
+      "number": 229,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "比较医学是对实验动物与( ) 基本生命现象的异同进行比较研究的分支学科。",
+      "options": [
+        {
+          "key": "A",
+          "text": "人类"
+        },
+        {
+          "key": "B",
+          "text": "禽类"
+        },
+        {
+          "key": "C",
+          "text": "家畜类"
+        },
+        {
+          "key": "D",
+          "text": "鱼类"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 人类",
+      "explanation": "比较医学主要比较实验动物与人类基本生命现象的异同，因此选A。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:21:15.073Z"
     }
   ]
 };
