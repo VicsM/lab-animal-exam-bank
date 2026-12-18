@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:52:30.224Z",
+  "exportedAt": "2026-12-18T14:52:34.098Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:52:27.031Z",
-    "lastSeenAt": "2026-12-18T14:52:27.038Z",
+    "lastActiveAt": "2026-12-18T14:52:30.810Z",
+    "lastSeenAt": "2026-12-18T14:52:30.816Z",
     "questions": [
       {
         "answer": [
@@ -776,9 +776,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 102,
+        "confidence": 0.95,
         "num": 21,
-        "type": "single",
-        "stem": "兔后肢（ ） 有卵圆形淋巴结，适于作淋巴结内注射。",
         "options": [
           {
             "key": "A",
@@ -797,6 +800,41 @@
             "text": "膝关节外侧"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:52:30.077Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "兔后肢（ ） 有卵圆形淋巴结，适于作淋巴结内注射。",
+        "support": {
+          "A": 0.95,
+          "B": 0.05,
+          "C": 0.1,
+          "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "num": 22,
+        "type": "single",
+        "stem": "家兔对 （ ） 敏感，照射后常发生特有的休克样反应或死亡。",
+        "options": [
+          {
+            "key": "A",
+            "text": "光照"
+          },
+          {
+            "key": "B",
+            "text": "紫外线"
+          },
+          {
+            "key": "C",
+            "text": "射线"
+          },
+          {
+            "key": "D",
+            "text": "以上都不是"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -804,7 +842,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:52:27.038Z"
+        "seenAt": "2026-12-18T14:52:30.816Z"
       }
     ],
     "startQuestion": 1,
