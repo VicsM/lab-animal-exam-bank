@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:24:27.352Z",
+  "updatedAt": "2026-12-18T14:25:04.025Z",
   "questions": [
     {
       "id": "q001",
@@ -7885,6 +7885,38 @@
       "explanation": "小鼠出生时体重约1～1.5 g，而非5 g；其余描述均符合小鼠特征。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:24:27.352Z"
+    },
+    {
+      "id": "q273",
+      "number": 273,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物单次最大采血量最好不超过自身血容量的 （ ） %。",
+      "options": [
+        {
+          "key": "A",
+          "text": "2"
+        },
+        {
+          "key": "B",
+          "text": "5"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "30"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 10",
+      "explanation": "实验动物单次采血量一般以不超过自身血容量的10%为宜，以免引起明显失血性休克或影响生理状态。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:25:04.025Z"
     }
   ]
 }
