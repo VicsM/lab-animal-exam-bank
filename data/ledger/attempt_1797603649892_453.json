@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:34:44.741Z",
+  "exportedAt": "2026-12-18T14:37:53.990Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:34:33.792Z",
-    "lastSeenAt": "2026-12-18T14:34:41.508Z",
+    "lastActiveAt": "2026-12-18T14:37:52.372Z",
+    "lastSeenAt": "2026-12-18T14:37:52.377Z",
     "questions": [
       {
         "answer": [
@@ -2729,9 +2729,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 290,
+        "confidence": 0.9,
         "num": 78,
-        "type": "judgment",
-        "stem": "大鼠脑垂体较松弛地附于漏斗下部，易制作去垂体模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2742,16 +2745,39 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T14:37:51.647Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠脑垂体较松弛地附于漏斗下部，易制作去垂体模型。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 79,
+        "type": "judgment",
+        "stem": "犬是动脉粥样硬化较为理想的动物模型，给予高胆固醇、高脂肪的饲料后，在较短时间内即可产生大动脉、冠状动脉及脑血管的粥样硬化。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
         ],
-        "source": "llm",
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:34:41.508Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:37:52.377Z"
       }
     ],
     "startQuestion": 1,
