@@ -784,12 +784,11 @@
     const still2 = extractQuestionFromText(document.body.innerText || '');
     if (seq !== autoSeq || !still2 || autoKeyOf(still2) !== key) return;
     autoDetail.textContent = (autoDetail.textContent ? autoDetail.textContent + '\n' : '') + msg;
-    recordCaptured(q, res, letters).then((note) => {
-      if (seq === autoSeq) autoDetail.textContent += (autoDetail.textContent ? '\n' : '') + note;
-    }).catch((e) => {
-      if (seq === autoSeq) autoDetail.textContent += '\n题库记录失败：' + (e && e.message ? e.message : e);
-    });
- 
+    let note = '';
+    try { note = await recordCaptured(q, res, letters); } catch (e) { note = '题库记录失败：' + (e && e.message ? e.message : e); }
+    if (seq === autoSeq) autoDetail.textContent += (autoDetail.textContent ? '\n' : '') + note;
+    if (typeof note === 'string' && note.indexOf('题库记录失败') === 0) return;
+    if (seq !== autoSeq) return;
     try { await maybeAutoNext(key, seq, typeof msg === 'string' && msg.indexOf('已自动选中') === 0); } catch (e) {}
   }
 
