@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:10:25.627Z",
+  "exportedAt": "2026-12-18T15:10:35.235Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:10:25.096Z",
-    "lastSeenAt": "2026-12-18T15:10:25.106Z",
+    "lastActiveAt": "2026-12-18T15:10:33.019Z",
+    "lastSeenAt": "2026-12-18T15:10:33.028Z",
     "questions": [
       {
         "answer": [
@@ -2872,9 +2872,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 82,
+        "confidence": 0.82,
         "num": 82,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-18T15:10:32.284Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "大鼠对外畀刺激反应敏感，在高分贝噪声刺激下，常常出现母鼠吃仔现象。（ ）",
+        "support": {
+          "A": 0.82,
+          "B": 0.18
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 83,
+        "type": "judgment",
+        "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
         "options": [
           {
             "key": "A",
@@ -2892,7 +2920,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:10:25.106Z"
+        "seenAt": "2026-12-18T15:10:33.028Z"
       }
     ],
     "startQuestion": 1,
