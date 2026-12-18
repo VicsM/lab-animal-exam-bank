@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:08:45.708Z",
+  "exportedAt": "2026-12-18T15:08:49.948Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:08:41.952Z",
-    "lastSeenAt": "2026-12-18T15:08:44.834Z",
+    "lastActiveAt": "2026-12-18T15:08:45.573Z",
+    "lastSeenAt": "2026-12-18T15:08:48.910Z",
     "questions": [
       {
         "answer": [
@@ -2622,6 +2622,34 @@
         "support": {
           "A": 0.9,
           "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 146,
+        "confidence": 0.99,
+        "num": 73,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-18T15:08:48.910Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠对营养缺乏比较敏感是研究营养学的首选动物。（ ）",
+        "support": {
+          "A": 0.99,
+          "B": 0.01
         },
         "type": "judgment"
       }
