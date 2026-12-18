@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:07:10.248Z",
+  "exportedAt": "2026-12-18T15:07:17.104Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:04:21.384Z",
-    "lastSeenAt": "2026-12-18T15:07:07.855Z",
+    "lastActiveAt": "2026-12-18T15:07:15.307Z",
+    "lastSeenAt": "2026-12-18T15:07:15.315Z",
     "questions": [
       {
         "answer": [
@@ -2492,9 +2492,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 303,
+        "confidence": null,
         "num": 68,
-        "type": "judgment",
-        "stem": "清洁级小鼠是目前国际上通用的动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2505,16 +2508,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "B"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T15:07:07.855Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "清洁级小鼠是目前国际上通用的动物。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 69,
+        "type": "judgment",
+        "stem": "近交系动物所有个体可追溯起源于第20代或以后代数的l对共同祖先。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T15:07:07.855Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:07:15.315Z"
       }
     ],
     "startQuestion": 1,
