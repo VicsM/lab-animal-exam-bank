@@ -1,39 +1,40 @@
 # 医学实验动物学 · 考试题库 + Edge 自动答题扩展
 
-[在线演示（GitHub Pages）](https://vicsm.github.io/lab-animal-exam-bank/) · [查看全部题库（224 题）](https://vicsm.github.io/lab-animal-exam-bank/bank.html)
+[在线演示（GitHub Pages）](https://vicsm.github.io/lab-animal-exam-bank/) · [查看题库页面](https://vicsm.github.io/lab-animal-exam-bank/bank.html)
 
-本仓库收录 224 道实验动物学题目（含答案、来源与三级判断依据）、5346 条课程文本，以及 Edge 用的考试页浮窗扩展。
+本仓库收录 246 道实验动物学题目（含答案与三级判断依据）、5346 条课程文本，以及 **v0.4.0** 发布版 Edge / Chrome 扩展。
 
 ## 安装 / 更新
 
-1. 从本仓库的 **`extension/`** 文件夹（或 v0.3.7 离线 zip）加载：`edge://extensions` → 开发人员模式 → 「加载解压缩的扩展」→ 选 `extension/`。
-2. 已装旧版：在 `edge://extensions` 点该扩展的「重新加载」，再刷新考试页或演示页。
+1. 从本仓库 **`extension/`** 文件夹（或 v0.4.0 release zip）加载：`edge://extensions` → 开发人员模式 → 「加载解压缩的扩展」→ 选 `extension/`。
+2. 已装旧版：在 `edge://extensions` 点该扩展的「重新加载」，**再刷新考试页**。
+3. **点工具栏里的扩展图标**，在 API 设置页填入自己的 DeepSeek 或 OpenAI API Key，点对应「测试连接」成功后再「保存设置」。
+   - Key 只保存本机浏览器 `chrome.storage.local`，不上传到其它服务器。
+   - 不配置 Key 时，自动答题会提示先配置；不会把未复核的旧题库答案当成结论。
 
-## v0.3.7 功能
+## v0.4.0（发布版）
 
-- **手动选择题型**：右下角 `题型：自动` 可切 单选题 / 多选题 / 判断题；手动指定后对当前题有效，换题后自动回到自动判断。
-- **重做**：清空当前题已勾选项并重新作答；**重新识别并出答案**：保留当前选择再识别一次并显示最新答案。
-- **自动答题开关**：右下角控制条的「自动答题：开/关」，默认开；关闭后翻题不会自动作答，也不会勾选。状态存 localStorage。
-- **识别并作答**：点按钮即识别当前页面的完整题干和选项，作答并自动勾选；自动开关关闭时也可以手动用。
-- **不再显示「题库 224」胶囊**：原来的浮动按钮/搜索面板已移除，只保留右下角控制条。
-- **题型自动判断**：优先读页面上的「单选题/多选题/判断题」标签；读不到时再按题号回退（1–44 单选、45–60 多选、61–84 判断）。
-- **自动读题**：MutationObserver 监听换题，从页面文本提取题号、题干、选项。
-- **答案按选项文字映射**：同题干但选项顺序不同的题（如第 2 题 vs 第 9 题）按 option text 重映射字母，对不上回退模型。
-- **三级判断依据**：① 原题/相似题（仅参考） → ② 课程文本原文（BM25 + 同 section 并行） → ③ 政府/高校/国际权威网络信源（附 URL）。
-- **新题自动入库**：新题会写入本地题库并同步到 GitHub（见 `exam-bank-auto-sync.mjs` / Actions）。
+- **完全脱离本机数据源**：不再调用 `127.0.0.1:3080` 的 DSH host。题库和课程文本全部从 GitHub 源头加载（jsDelivr CDN → GitHub API contents 回退）。
+- **没有内置题库、课程文本**（发布版 `extension/` 目录已删除 `bankmod.js` / `course-chunks.jsonl`）。
+- **自备模型 API**：DeepSeek（`https://api.deepseek.com/chat/completions`，默认 `deepseek-chat`）或 OpenAI/GPT（`https://api.openai.com/v1/chat/completions`，默认 `gpt-4o-mini`）；设置页可改模型名。
+- **测试连接**：设置页每个厂商有独立测试按钮，显示成功/HTTP 错误/超时；测试不写回考试。
+- **答案先查 GitHub 题库，再独立复核**：按选项文字映射答案字母（同题干不同选项顺序不会套错）；即使原题命中，也会调用模型复核并给出每项 support 支持度（≥85% 硬选，60–84% 边界加选，<60% 不选）。
+- **三级依据**：① 原题/相似题（仅供参考）→ ② 课程文本原文 → ③ 可靠网络信源（附 URL）。
+- 自动答题默认开，可在右下角关闭；支持重新识别、重做、手动选择题型。
+- 新题不会自动写入 GitHub（发布版只读）；`/add` 只做本地查重。
+- 成绩页自动保存成绩到本机扩展存储。
 
 ## 目录
 
 | 路径 | 说明 |
 |---|---|
-| `extension/` | Edge Manifest V3 扩展（v0.3.7） |
-| `data/questions.json` | 题库源文件（224 题） |
+| `extension/` | v0.4.0 发布版扩展（Manifest V3） |
+| `data/questions.json` | GitHub 题库源文件（246 题） |
 | `data/course-chunks.jsonl` | 课程文本 5346 块 |
-| `data/scores.json` | 成绩记录 |
-| `docs/` | GitHub Pages 演示站 + bank.html 全题库查看页 |
-| `host-plugin/` | DSH 本机插件（模型作答 + 题库 API） |
-| `scripts/ingest-issue.mjs` | 把新题 Issue 写回题库的脚本 |
+| `docs/` | GitHub Pages 演示站 + bank 题库查看页 |
+| `host-plugin/` | 本地 DSH 插件（开发用，发布版扩展不再依赖） |
+| `scripts/` | Issue 入库 workflow 等开发脚本 |
 
 ## 声明
 
-题目和答案来自个人考试记录与课程资料整理，不是官方标准答案；请以课程教材和任课老师为准。
+题目和答案来自个人考试记录与课程资料整理，不是官方标准答案；请以课程教材和任课老师为准。使用本扩展请遵守考试规则。
