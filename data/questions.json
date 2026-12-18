@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:33:22.906Z",
+  "updatedAt": "2026-12-18T14:33:32.368Z",
   "questions": [
     {
       "id": "q001",
@@ -8258,6 +8258,30 @@
       "explanation": "屏障环境可控制微生物污染，适用于饲养SPF级（无特定病原体）实验动物。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:33:22.906Z"
+    },
+    {
+      "id": "q285",
+      "number": 285,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "普通环境设施适用于饲育教学等用途的普通级实验动物。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "普通环境设施适用于饲育普通级实验动物，可用于教学等用途，符合标准规定。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:33:32.368Z"
     }
   ]
 }
