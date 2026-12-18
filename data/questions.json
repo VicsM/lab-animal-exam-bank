@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:16:43.987Z",
+  "updatedAt": "2026-12-18T14:20:07.810Z",
   "questions": [
     {
       "id": "q001",
@@ -7691,6 +7691,38 @@
       "explanation": "符合实验动物伦理规定：猿类等灵长类实验动物原则上不予处死，实验结束后单独饲养直至自然死亡。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:16:43.987Z"
+    },
+    {
+      "id": "q267",
+      "number": 267,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
+      "options": [
+        {
+          "key": "A",
+          "text": "封闭群"
+        },
+        {
+          "key": "B",
+          "text": "杂交一代"
+        },
+        {
+          "key": "C",
+          "text": "近交系"
+        },
+        {
+          "key": "D",
+          "text": "转基因"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 转基因",
+      "explanation": "名称中的TgN表示转基因小鼠，C57BL/6为背景品系，Jwg表示由Jon W. Gordon实验室完成。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:20:07.810Z"
     }
   ]
 }
