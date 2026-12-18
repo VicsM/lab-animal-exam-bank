@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:24:47.961Z",
+  "exportedAt": "2026-12-18T14:24:54.209Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:24:46.329Z",
-    "lastSeenAt": "2026-12-18T14:24:46.333Z",
+    "lastActiveAt": "2026-12-18T14:24:52.545Z",
+    "lastSeenAt": "2026-12-18T14:24:52.548Z",
     "questions": [
       {
         "answer": [
@@ -1178,9 +1178,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 108,
+        "confidence": 0.96,
         "num": 32,
-        "type": "single",
-        "stem": "由于大鼠( )，导致大鼠不会呕吐。",
         "options": [
           {
             "key": "A",
@@ -1199,6 +1202,41 @@
             "text": "食管细长"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T14:24:51.822Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "由于大鼠( )，导致大鼠不会呕吐。",
+        "support": {
+          "A": 0.96,
+          "B": 0.12,
+          "C": 0.05,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 33,
+        "type": "single",
+        "stem": "大鼠、小鼠可用水浸应激法诱发稳定的 （ ） 模型。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胃溃疡."
+          },
+          {
+            "key": "B",
+            "text": "肝炎"
+          },
+          {
+            "key": "C",
+            "text": "胆结石"
+          },
+          {
+            "key": "D",
+            "text": "肺炎"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1206,7 +1244,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:24:46.333Z"
+        "seenAt": "2026-12-18T14:24:52.548Z"
       }
     ],
     "startQuestion": 1,
