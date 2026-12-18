@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:31:07.688Z",
+  "updatedAt": "2026-12-18T14:33:22.906Z",
   "questions": [
     {
       "id": "q001",
@@ -8234,6 +8234,30 @@
       "explanation": "实验用动物是广义概念，指用于科学实验的所有动物，包括实验动物以及野生动物、经济动物和伴侣动物等。故正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:31:07.688Z"
+    },
+    {
+      "id": "q284",
+      "number": 284,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "屏障环境适合于饲养SPF级实验动物。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "屏障环境可控制微生物污染，适用于饲养SPF级（无特定病原体）实验动物。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:33:22.906Z"
     }
   ]
 }
