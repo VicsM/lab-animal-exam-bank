@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:01:16.069Z",
+  "updatedAt": "2026-12-18T01:01:26.114Z",
   "questions": [
     {
       "id": "q001",
@@ -6478,6 +6478,30 @@ const BANK = {
       "explanation": "进入动物房前应按设施要求更换洁净服、佩戴口罩和手套并做好个人防护，符合实验动物从业人员规范。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:01:16.028Z"
+    },
+    {
+      "id": "q226",
+      "number": 226,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "实验记录写错时，可以直接用涂改液覆盖原记录，不需要保留原始数据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "错误。实验记录写错时应规范划改并保留原始数据，不能用涂改液覆盖，以保证记录真实可追溯。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:01:25.400Z"
     }
   ]
 };
