@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:22.266Z",
+  "exportedAt": "2026-12-18T14:33:30.524Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:18.873Z",
-    "lastSeenAt": "2026-12-18T14:33:18.877Z",
+    "lastActiveAt": "2026-12-18T14:33:28.260Z",
+    "lastSeenAt": "2026-12-18T14:33:28.264Z",
     "questions": [
       {
         "answer": [
@@ -2467,9 +2467,34 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 284,
+        "confidence": null,
         "num": 68,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:33:21.992Z",
+        "selectedOk": true,
+        "source": "llm",
         "stem": "屏障环境适合于饲养SPF级实验动物。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 69,
+        "type": "judgment",
+        "stem": "普通环境设施适用于饲育教学等用途的普通级实验动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2487,7 +2512,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:33:18.877Z"
+        "seenAt": "2026-12-18T14:33:28.264Z"
       }
     ],
     "startQuestion": 1,
