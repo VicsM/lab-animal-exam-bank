@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:33:43.504Z",
+  "updatedAt": "2026-12-18T14:33:55.697Z",
   "questions": [
     {
       "id": "q001",
@@ -8306,6 +8306,30 @@
       "explanation": "豚鼠为早成性动物，胚胎发育完善，初生即有被毛、牙齿和视力，生后短时间可行走进食，数日后独立生活，题干表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:33:43.504Z"
+    },
+    {
+      "id": "q287",
+      "number": 287,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "中国地鼠染色体较大但数量少（2n=22），并非数量多；其特点是少而大、易鉴别。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:33:55.697Z"
     }
   ]
 }
