@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T11:51:19.363Z",
+  "updatedAt": "2026-12-18T12:00:44.614Z",
   "questions": [
     {
       "id": "q001",
@@ -7376,6 +7376,38 @@
       "explanation": "温度是影响动物姿势、采食饮水、母性行为、心跳呼吸及新陈代谢等多种生理和行为的重要环境因素。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T11:51:19.363Z"
+    },
+    {
+      "id": "q256",
+      "number": 256,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物生物安全实验室分为（）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "BSL-1实验室、BSL-2实验室、BSL-3实验室、BSL-4实验室。"
+        },
+        {
+          "key": "B",
+          "text": "P-1实验室、P-2实验室、P-3实验室和P-4实验室。"
+        },
+        {
+          "key": "C",
+          "text": "Ⅰ级实验室、Ⅱ级实验室、Ⅲ级实验室、Ⅳ级实验室。"
+        },
+        {
+          "key": "D",
+          "text": "ABSL-1实验室、ABSL-2实验室、ABSL-3实验室、ABSL-4实验室"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. ABSL-1实验室、ABSL-2实验室、ABSL-3实验室、ABSL-4实验室",
+      "explanation": "动物生物安全实验室按防护水平分为ABSL-1、ABSL-2、ABSL-3和ABSL-4四级。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T12:00:44.614Z"
     }
   ]
 }
