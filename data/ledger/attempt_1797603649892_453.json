@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:32:55.353Z",
+  "exportedAt": "2026-12-18T14:33:00.102Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:32:53.488Z",
-    "lastSeenAt": "2026-12-18T14:32:53.494Z",
+    "lastActiveAt": "2026-12-18T14:32:57.680Z",
+    "lastSeenAt": "2026-12-18T14:32:57.684Z",
     "questions": [
       {
         "answer": [
@@ -2299,9 +2299,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 136,
+        "confidence": 0.95,
         "num": 62,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:32:56.958Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "未取得实验动物生产许可证的单位，可饲养、繁育实验动物供本单位使用，如用于教学等，但不得经营实验动物。",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 63,
+        "type": "judgment",
+        "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病动物模型，做人与动物的类比研究，探讨人类疾病的病因、发展规律、最终战胜人类疾病。（ ）",
         "options": [
           {
             "key": "A",
@@ -2319,7 +2347,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:32:53.494Z"
+        "seenAt": "2026-12-18T14:32:57.684Z"
       }
     ],
     "startQuestion": 1,
