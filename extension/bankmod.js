@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:01:26.114Z",
+  "updatedAt": "2026-12-18T01:02:24.226Z",
   "questions": [
     {
       "id": "q001",
@@ -6382,8 +6382,8 @@ const BANK = {
     {
       "id": "q223",
       "number": 223,
-      "type": "single",
-      "typeLabel": "单选题",
+      "type": "multiple",
+      "typeLabel": "多选题",
       "stem": "实验动物福利的“五项自由”包括下列哪些内容？（ ）",
       "options": [
         {
@@ -6412,9 +6412,13 @@ const BANK = {
         }
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
       ],
-      "answerText": "A. 不受饥渴的自由",
+      "answerText": "A. 不受饥渴的自由；B. 生活舒适的自由；C. 不受疼痛、伤害和疾病的自由；D. 表达天性的自由；E. 不受恐惧和焦虑的自由",
       "explanation": "“五项自由”包括不受饥渴、生活舒适、不受疼痛伤害和疾病、表达天性、不受恐惧和焦虑；F明显错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T00:58:34.804Z"
@@ -6422,8 +6426,8 @@ const BANK = {
     {
       "id": "q224",
       "number": 224,
-      "type": "single",
-      "typeLabel": "单选题",
+      "type": "multiple",
+      "typeLabel": "多选题",
       "stem": "下列做法中，符合实验动物管理规范要求的有（ ）。",
       "options": [
         {
@@ -6448,60 +6452,14 @@ const BANK = {
         }
       ],
       "answer": [
-        "A"
+        "A",
+        "B",
+        "C"
       ],
-      "answerText": "A. 新购入动物先隔离检疫或适应观察",
+      "answerText": "A. 新购入动物先隔离检疫或适应观察；B. 实验动物废水和废弃物按规定处理；C. 记录动物来源、使用与死亡情况",
       "explanation": "新购入动物应隔离检疫或适应观察，废水废弃物按规定处理，并记录来源使用死亡情况；未经培训不得独立实验，且应保障动物福利。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:01:03.996Z"
-    },
-    {
-      "id": "q225",
-      "number": 225,
-      "type": "judgment",
-      "typeLabel": "判断题",
-      "stem": "实验动物从业人员进入动物房前，应按设施要求更换洁净服、佩戴口罩和手套，并做好个人防护。",
-      "options": [
-        {
-          "key": "A",
-          "text": "正确"
-        },
-        {
-          "key": "B",
-          "text": "错误"
-        }
-      ],
-      "answer": [
-        "A"
-      ],
-      "answerText": "A. 正确",
-      "explanation": "进入动物房前应按设施要求更换洁净服、佩戴口罩和手套并做好个人防护，符合实验动物从业人员规范。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T01:01:16.028Z"
-    },
-    {
-      "id": "q226",
-      "number": 226,
-      "type": "judgment",
-      "typeLabel": "判断题",
-      "stem": "实验记录写错时，可以直接用涂改液覆盖原记录，不需要保留原始数据。",
-      "options": [
-        {
-          "key": "A",
-          "text": "正确"
-        },
-        {
-          "key": "B",
-          "text": "错误"
-        }
-      ],
-      "answer": [
-        "B"
-      ],
-      "answerText": "B. 错误",
-      "explanation": "错误。实验记录写错时应规范划改并保留原始数据，不能用涂改液覆盖，以保证记录真实可追溯。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T01:01:25.400Z"
     }
   ]
 };
