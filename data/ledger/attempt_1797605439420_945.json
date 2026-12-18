@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:02.918Z",
+  "exportedAt": "2026-12-18T15:01:06.932Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797605439420_945",
     "lastActiveAt": "2026-12-18T15:01:01.070Z",
-    "lastSeenAt": "2026-12-18T15:01:01.078Z",
+    "lastSeenAt": "2026-12-18T15:01:04.566Z",
     "questions": [
       {
         "answer": [
@@ -1575,14 +1575,16 @@
             "text": "流行性出血热病毒"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "D"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:01.078Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-18T15:01:04.566Z"
       }
     ],
     "startQuestion": 1,
