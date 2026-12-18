@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:15:37.044Z",
+  "updatedAt": "2026-12-18T12:16:21.399Z",
   "questions": [
     {
       "id": "q001",
@@ -7643,6 +7643,30 @@
       "explanation": "大鼠呼吸系统对粉尘、氨气和硫化氢等环境有害因素较敏感，饲养环境需控制。故正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:15:37.044Z"
+    },
+    {
+      "id": "q265",
+      "number": 265,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "局部麻醉方法有表面麻醉和局部浸润麻醉等。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "局部麻醉包括表面麻醉、局部浸润麻醉、神经阻滞麻醉、椎管内麻醉等，题干表述正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T12:16:21.399Z"
     }
   ]
 }
