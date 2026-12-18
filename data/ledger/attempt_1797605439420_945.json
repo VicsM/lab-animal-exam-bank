@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:01:41.858Z",
+  "exportedAt": "2026-12-18T15:01:55.112Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:01:39.917Z",
-    "lastSeenAt": "2026-12-18T15:01:39.924Z",
+    "lastActiveAt": "2026-12-18T15:01:53.429Z",
+    "lastSeenAt": "2026-12-18T15:01:53.437Z",
     "questions": [
       {
         "answer": [
@@ -1782,9 +1782,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B"
+        ],
+        "bankNumber": 48,
+        "confidence": 0.96,
         "num": 48,
-        "type": "multiple",
-        "stem": "近交系动物的特点是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1803,6 +1807,41 @@
             "text": "群体内每个位点只有1种基因型，而不会存在其他等位基因"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T15:01:52.705Z",
+        "selectedOk": true,
+        "source": "independent",
+        "stem": "近交系动物的特点是（ ） 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.96,
+          "C": 0.08,
+          "D": 0.12
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 49,
+        "type": "multiple",
+        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
+        "options": [
+          {
+            "key": "A",
+            "text": "A.牙齿形态学"
+          },
+          {
+            "key": "B",
+            "text": "口腔咬合关系"
+          },
+          {
+            "key": "C",
+            "text": "牙齿填补材料的生物安全性"
+          },
+          {
+            "key": "D",
+            "text": "龋齿"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1810,7 +1849,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:01:39.924Z"
+        "seenAt": "2026-12-18T15:01:53.437Z"
       }
     ],
     "startQuestion": 1,
