@@ -561,6 +561,26 @@ async function updateBankAnswerGithub(bank, number, answer, explanation) {
   return { ok: true, changed: true, questionNumber: number, from: before, to: after.join('') };
 }
 
+async function uploadLedgerGithub(attempt) {
+  const token = await githubTokenValue();
+  if (!token) throw new Error('未配置 GitHub 写入令牌');
+  if (!attempt || !attempt.id) throw new Error('invalid attempt');
+  const safe = String(attempt.id).replace(/[^A-Za-z0-9._-]/g, '_');
+  const path = 'data/ledger/' + safe + '.json';
+  const api = 'https://api.github.com/repos/VicsM/lab-animal-exam-bank/contents/' + path;
+  let sha = null;
+  const q = await fetch(api + '?ref=main', { headers: ghHeaders(token), cache: 'no-store' });
+  if (q.status === 200) { const j = await q.json(); sha = j.sha; }
+  else if (q.status !== 404) throw new Error('读取 ledger HTTP ' + q.status);
+  const doc = { schemaVersion: 1, exportedAt: new Date().toISOString(), attempt: attempt };
+  const body = { message: 'ledger: sync ' + attempt.id + ' examId ' + (attempt.examId || ''), content: utf8B64(JSON.stringify(doc, null, 2)), branch: 'main' };
+  if (sha) body.sha = sha;
+  const r = await fetch(api, { method: 'PUT', headers: ghHeaders(token), body: JSON.stringify(body) });
+  if (!r.ok) throw new Error('写入 ledger HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200));
+  const j = await r.json();
+  return { ok: true, path: path, sha: (j.content && j.content.sha) || '', commit: j.commit && j.commit.sha };
+}
+
 chrome.runtime.onMessage.addListener(function (message, _sender, sendResponse) {
   if (message && message.type === 'examBankLLMTest') {
     testLLMProvider(message).then(sendResponse).catch(function (e) { sendResponse({ ok: false, error: String(e && e.message ? e.message : e) }); });
@@ -568,6 +588,10 @@ chrome.runtime.onMessage.addListener(function (message, _sender, sendResponse) {
   }
   if (message && message.type === 'examBankGithubTest') {
     githubTest(message.token).then(sendResponse).catch(function (e) { sendResponse({ ok: false, error: String(e && e.message ? e.message : e) }); });
+    return true;
+  }
+  if (message && message.type === 'examBankLedgerSync') {
+    uploadLedgerGithub(message.attempt).then(sendResponse).catch(function (e) { sendResponse({ ok: false, error: String(e && e.message ? e.message : e) }); });
     return true;
   }
   if (message && message.type === 'examBankOpenOptions') {
@@ -579,4 +603,4 @@ chrome.runtime.onMessage.addListener(function (message, _sender, sendResponse) {
   return true;
 });
 
-export { handle, getCourseIndex, fetch360, fetchBaidu, attachWeb360, getBank, callChat, testLLMProvider, githubTest };
+export { handle, getCourseIndex, fetch360, fetchBaidu, attachWeb360, getBank, callChat, testLLMProvider, githubTest, uploadLedgerGithub };
