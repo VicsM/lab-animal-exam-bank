@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:29:28.908Z",
+  "exportedAt": "2026-12-18T14:29:33.641Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:29:11.165Z",
-    "lastSeenAt": "2026-12-18T14:29:26.372Z",
+    "lastActiveAt": "2026-12-18T14:29:32.009Z",
+    "lastSeenAt": "2026-12-18T14:29:32.013Z",
     "questions": [
       {
         "answer": [
@@ -1766,9 +1766,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 280,
+        "confidence": null,
         "num": 48,
-        "type": "multiple",
-        "stem": "杂交群动物在生物医学研究中可用于 （ ) 。",
         "options": [
           {
             "key": "A",
@@ -1787,18 +1792,44 @@
             "text": "单克隆抗体研究"
           }
         ],
-        "answer": [
-          "A",
-          "B",
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:29:26.372Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "杂交群动物在生物医学研究中可用于 （ ) 。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
+        "num": 49,
+        "type": "multiple",
+        "stem": "大鼠对某些营养缺乏非常敏感，下列描述不正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "对蛋白质、维生素A和E的缺乏敏感"
+          },
+          {
+            "key": "B",
+            "text": "对某些营养的缺乏不敏感"
+          },
+          {
+            "key": "C",
+            "text": "对脂肪、维生素A和E的缺乏敏感"
+          },
+          {
+            "key": "D",
+            "text": "对微量元素、维生素A和B的缺乏敏感"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:29:26.372Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:29:32.013Z"
       }
     ],
     "startQuestion": 1,
