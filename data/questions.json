@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:12:38.637Z",
+  "updatedAt": "2026-12-18T12:14:15.552Z",
   "questions": [
     {
       "id": "q001",
@@ -1905,9 +1905,11 @@
         }
       ],
       "answer": [
-        "A"
+        "B"
       ],
-      "answerText": "A. 正确"
+      "answerText": "B. 错误",
+      "explanation": "课程原文规定封闭群还须以非近亲交配方式繁殖，并至少连续繁殖4代以上；题干遗漏这些关键条件，故错误。",
+      "verifiedAt": "2026-12-18T12:14:15.552Z"
     },
     {
       "id": "q067",
