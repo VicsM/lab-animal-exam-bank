@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T11:43:11.536Z",
+  "updatedAt": "2026-12-18T11:44:05.828Z",
   "questions": [
     {
       "id": "q001",
@@ -7186,38 +7186,6 @@
       "createdAt": "2026-12-18T11:29:03.118Z"
     },
     {
-      "id": "q249",
-      "number": 249,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "动物进入屏障环境设施须经( ) 途径传入。",
-      "options": [
-        {
-          "key": "A",
-          "text": "走廊"
-        },
-        {
-          "key": "B",
-          "text": "传递窗"
-        },
-        {
-          "key": "C",
-          "text": "风淋室"
-        },
-        {
-          "key": "D",
-          "text": "双门高压灭菌器"
-        }
-      ],
-      "answer": [
-        "B"
-      ],
-      "answerText": "B. 传递窗",
-      "explanation": "屏障环境设施的动物应经传递窗传入，并经消毒处理；风淋室用于人员，双门高压灭菌器主要用于物品灭菌。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T11:30:43.522Z"
-    },
-    {
       "id": "q250",
       "number": 250,
       "type": "single",
@@ -7280,38 +7248,6 @@
       "explanation": "猴为杂食动物，体内缺乏合成维生素C的酶，必须从饲料中摄取；犬、猫、兔能自身合成。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T11:41:34.205Z"
-    },
-    {
-      "id": "q252",
-      "number": 252,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "杂食、体内不能合成维生素C，必须从饲料中摄取的动物是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "兔"
-        },
-        {
-          "key": "B",
-          "text": "犬"
-        },
-        {
-          "key": "C",
-          "text": "猫"
-        },
-        {
-          "key": "D",
-          "text": "猴"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 猴",
-      "explanation": "猴为杂食动物，体内不能合成维生素C，必须从饲料中摄取；兔、犬、猫通常可自行合成。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T11:43:11.536Z"
     }
   ]
 }
