@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:34.600Z",
+  "exportedAt": "2026-12-18T14:33:39.944Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:28.260Z",
-    "lastSeenAt": "2026-12-18T14:33:31.611Z",
+    "lastActiveAt": "2026-12-18T14:33:37.938Z",
+    "lastSeenAt": "2026-12-18T14:33:37.942Z",
     "questions": [
       {
         "answer": [
@@ -2492,9 +2492,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 285,
+        "confidence": null,
         "num": 69,
-        "type": "judgment",
-        "stem": "普通环境设施适用于饲育教学等用途的普通级实验动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2505,16 +2508,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:33:31.611Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "普通环境设施适用于饲育教学等用途的普通级实验动物。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 70,
+        "type": "judgment",
+        "stem": "豚鼠属于胚胎发育完善动物，在胚胎期42 -45 d就已经成熟，新生第1天的豚鼠有被毛、牙齿和视力，生后4h就能行走和进食，3-4 d后就能独立生活。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:33:31.611Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:33:37.942Z"
       }
     ],
     "startQuestion": 1,
