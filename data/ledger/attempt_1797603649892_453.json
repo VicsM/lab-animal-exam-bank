@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:30:12.767Z",
+  "exportedAt": "2026-12-18T14:30:26.323Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:30:10.758Z",
-    "lastSeenAt": "2026-12-18T14:30:10.763Z",
+    "lastActiveAt": "2026-12-18T14:30:24.655Z",
+    "lastSeenAt": "2026-12-18T14:30:24.660Z",
     "questions": [
       {
         "answer": [
@@ -2002,9 +2002,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 172,
+        "confidence": 0.75,
         "num": 54,
-        "type": "multiple",
-        "stem": "对小鼠在药物安全性评价试验中的应用描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2023,6 +2028,41 @@
             "text": "不能用于药物最大耐药量的测定"
           }
         ],
+        "rawConfidence": 0.75,
+        "recordedAt": "2026-12-18T14:30:23.935Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对小鼠在药物安全性评价试验中的应用描述正确的是 （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.9,
+          "C": 0.75,
+          "D": 0.1
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 55,
+        "type": "multiple",
+        "stem": "豚鼠有（ ） 超敏反应，是研究超敏反应的良好模型。",
+        "options": [
+          {
+            "key": "A",
+            "text": "亚慢型"
+          },
+          {
+            "key": "B",
+            "text": "速发型"
+          },
+          {
+            "key": "C",
+            "text": "迟发型"
+          },
+          {
+            "key": "D",
+            "text": "超速发型"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2030,7 +2070,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:30:10.763Z"
+        "seenAt": "2026-12-18T14:30:24.660Z"
       }
     ],
     "startQuestion": 1,
