@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:37:53.990Z",
+  "exportedAt": "2026-12-18T14:37:58.339Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:37:52.372Z",
-    "lastSeenAt": "2026-12-18T14:37:52.377Z",
+    "lastActiveAt": "2026-12-18T14:37:56.133Z",
+    "lastSeenAt": "2026-12-18T14:37:56.139Z",
     "questions": [
       {
         "answer": [
@@ -2757,9 +2757,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 216,
+        "confidence": 0.95,
         "num": 79,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:37:55.408Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "犬是动脉粥样硬化较为理想的动物模型，给予高胆固醇、高脂肪的饲料后，在较短时间内即可产生大动脉、冠状动脉及脑血管的粥样硬化。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 80,
+        "type": "judgment",
+        "stem": "NCG/NSG/NOG小鼠属于只有T淋巴细胞和B淋巴细胞免疫缺陷的动物模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2777,7 +2805,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:37:52.377Z"
+        "seenAt": "2026-12-18T14:37:56.139Z"
       }
     ],
     "startQuestion": 1,
