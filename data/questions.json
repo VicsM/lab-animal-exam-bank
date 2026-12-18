@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T15:00:30.556Z",
+  "updatedAt": "2026-12-18T15:00:42.443Z",
   "questions": [
     {
       "id": "q001",
@@ -8610,6 +8610,38 @@
       "explanation": "动物生殖主要受光周期调节，即每日光照与黑暗交替的明暗周期，而非单纯的光照强度、波长或光通量。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:00:30.556Z"
+    },
+    {
+      "id": "q298",
+      "number": 298,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物的隔离措施主要用于（ ）、患病和可疑感染的大动物。",
+      "options": [
+        {
+          "key": "A",
+          "text": "新出生的动物"
+        },
+        {
+          "key": "B",
+          "text": "将要死亡的动物"
+        },
+        {
+          "key": "C",
+          "text": "新引入的动物"
+        },
+        {
+          "key": "D",
+          "text": "淘汰的动物"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 新引入的动物",
+      "explanation": "隔离主要用于新引入的动物以及患病、可疑感染的动物，防止疫病传入和扩散。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T15:00:42.443Z"
     }
   ]
 }
