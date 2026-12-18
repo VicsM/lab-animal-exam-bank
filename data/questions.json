@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T00:57:49.311Z",
+  "updatedAt": "2026-12-18T00:58:01.344Z",
   "questions": [
     {
       "id": "q001",
@@ -6282,6 +6282,38 @@
       "explanation": "尽量用非动物方法或低等生物替代活体哺乳动物实验，符合动物实验伦理中的“替代”原则。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T00:57:48.446Z"
+    },
+    {
+      "id": "q220",
+      "number": 220,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "SPF 级动物屏障设施中，垫料、饲料和饮水在进入洁净区前通常应进行（ ）处理。",
+      "options": [
+        {
+          "key": "A",
+          "text": "高压蒸汽灭菌"
+        },
+        {
+          "key": "B",
+          "text": "自来水浸泡"
+        },
+        {
+          "key": "C",
+          "text": "仅紫外灯表面照射"
+        },
+        {
+          "key": "D",
+          "text": "常温通风晾干"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 高压蒸汽灭菌",
+      "explanation": "SPF级屏障设施要求垫料、饲料和饮水进入洁净区前进行灭菌，通常采用高压蒸汽灭菌。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T00:57:59.336Z"
     }
   ]
 }
