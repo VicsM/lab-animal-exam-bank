@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:02:24.226Z",
+  "updatedAt": "2026-12-18T01:15:34.776Z",
   "questions": [
     {
       "id": "q001",
@@ -6460,6 +6460,118 @@ const BANK = {
       "explanation": "新购入动物应隔离检疫或适应观察，废水废弃物按规定处理，并记录来源使用死亡情况；未经培训不得独立实验，且应保障动物福利。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:01:03.996Z"
+    },
+    {
+      "id": "q225",
+      "number": 225,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "给小鼠灌胃前，常用的徒手保定方法是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "用拇指和食指捏住颈背部皮肤，并用无名指和小指夹住尾巴"
+        },
+        {
+          "key": "B",
+          "text": "单手抓住尾巴将小鼠悬空提起"
+        },
+        {
+          "key": "C",
+          "text": "捏住鼻尖使小鼠张口"
+        },
+        {
+          "key": "D",
+          "text": "双手倒提小鼠后肢"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 用拇指和食指捏住颈背部皮肤，并用无名指和小指夹住尾巴",
+      "explanation": "灌胃前常用左手拇指和食指捏住小鼠颈背部皮肤，其余手指夹住尾巴，使头颈固定、口腔张开。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:12:56.206Z"
+    },
+    {
+      "id": "q226",
+      "number": 226,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "为减少实验系统误差，实验动物分组时通常应遵循（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "随机化原则"
+        },
+        {
+          "key": "B",
+          "text": "主观择优原则"
+        },
+        {
+          "key": "C",
+          "text": "只选同一笼内个体原则"
+        },
+        {
+          "key": "D",
+          "text": "按毛色剔除原则"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 随机化原则",
+      "explanation": "随机化分组可使非处理因素均衡分布于各组，减少系统误差和选择偏倚。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:13:06.475Z"
+    },
+    {
+      "id": "q227",
+      "number": 227,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "实验动物从业人员进入动物房前，应按设施要求更换洁净服、佩戴口罩和手套，并做好个人防护。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "进入动物房前应按设施要求更换洁净服、佩戴口罩和手套，做好个人防护，符合实验动物管理规范。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:13:19.400Z"
+    },
+    {
+      "id": "q228",
+      "number": 228,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "实验记录写错时，可以直接用涂改液覆盖原记录，不需要保留原始数据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "错误。实验记录写错时应规范划改并保留原始数据，不能用涂改液覆盖，以保证记录真实、可追溯。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:13:25.649Z"
     }
   ]
 };
