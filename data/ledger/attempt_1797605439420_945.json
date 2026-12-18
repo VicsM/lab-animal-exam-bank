@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:59:50.305Z",
+  "exportedAt": "2026-12-18T15:00:00.641Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:59:48.565Z",
-    "lastSeenAt": "2026-12-18T14:59:48.573Z",
+    "lastActiveAt": "2026-12-18T14:59:59.003Z",
+    "lastSeenAt": "2026-12-18T14:59:59.009Z",
     "questions": [
       {
         "answer": [
@@ -1189,9 +1189,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 99,
+        "confidence": 0.9,
         "num": 32,
-        "type": "single",
-        "stem": "犬常用的实验与研究是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1210,6 +1213,41 @@
             "text": "抗艾滋病研究"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T14:59:58.274Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬常用的实验与研究是（ ） 。",
+        "support": {
+          "A": 0.2,
+          "B": 0.9,
+          "C": 0.3,
+          "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "num": 33,
+        "type": "single",
+        "stem": "大鼠、小鼠可用水浸应激法诱发稳定的 （ ） 模型。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胃溃疡."
+          },
+          {
+            "key": "B",
+            "text": "肝炎"
+          },
+          {
+            "key": "C",
+            "text": "胆结石"
+          },
+          {
+            "key": "D",
+            "text": "肺炎"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1217,7 +1255,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:59:48.573Z"
+        "seenAt": "2026-12-18T14:59:59.009Z"
       }
     ],
     "startQuestion": 1,
