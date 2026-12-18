@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:30:06.513Z",
+  "exportedAt": "2026-12-18T14:30:12.767Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:30:04.674Z",
-    "lastSeenAt": "2026-12-18T14:30:04.678Z",
+    "lastActiveAt": "2026-12-18T14:30:10.758Z",
+    "lastSeenAt": "2026-12-18T14:30:10.763Z",
     "questions": [
       {
         "answer": [
@@ -1961,9 +1961,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 240,
+        "confidence": 0.78,
         "num": 53,
-        "type": "multiple",
-        "stem": "小型猪的胃细胞类型、绒毛及分泌物与人类似，多用于 （ ） 等的研究。",
         "options": [
           {
             "key": "A",
@@ -1982,6 +1988,41 @@
             "text": "肠道对初乳的反应"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T14:30:10.033Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "小型猪的胃细胞类型、绒毛及分泌物与人类似，多用于 （ ） 等的研究。",
+        "support": {
+          "A": 0.8,
+          "B": 0.82,
+          "C": 0.78,
+          "D": 0.78
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 54,
+        "type": "multiple",
+        "stem": "对小鼠在药物安全性评价试验中的应用描述正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "可用于急性毒性试验"
+          },
+          {
+            "key": "B",
+            "text": "可用于亚急性毒性试验"
+          },
+          {
+            "key": "C",
+            "text": "可用于致畸、致癌、致突变试验"
+          },
+          {
+            "key": "D",
+            "text": "不能用于药物最大耐药量的测定"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1989,7 +2030,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:30:04.678Z"
+        "seenAt": "2026-12-18T14:30:10.763Z"
       }
     ],
     "startQuestion": 1,
