@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:15:06.716Z",
+  "updatedAt": "2026-12-18T12:15:25.297Z",
   "questions": [
     {
       "id": "q001",
@@ -7595,6 +7595,30 @@
       "explanation": "地鼠对移植瘤接受性强、肿瘤易生长，常用于肿瘤增殖、致癌、抗癌、移植、药物筛选及X射线治疗等研究。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:15:06.716Z"
+    },
+    {
+      "id": "q263",
+      "number": 263,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "大鼠视觉灵敏，对光照较敏感，嗅觉灵敏，对噪音较敏感。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "大鼠视觉较差（昼伏夜出、辨色力弱），并非视觉灵敏；但其嗅觉灵敏、对光照和噪音较敏感。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T12:15:25.297Z"
     }
   ]
 }
