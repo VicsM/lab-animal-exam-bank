@@ -1,4 +1,4 @@
-# 实验动物学题库 · 考试页浮窗（发布版 v0.4.0）
+# 实验动物学题库 · 考试页浮窗（发布版 v0.4.1）
 
 Edge / Chrome 扩展：在 `lac1.jnu.edu.cn` 考试页（及 GitHub Pages 演示页）悬浮显示题目、自动作答、展示三级判断依据。
 
@@ -7,7 +7,7 @@ Edge / Chrome 扩展：在 `lac1.jnu.edu.cn` 考试页（及 GitHub Pages 演示
 1. 解压发行包，或克隆仓库 `https://github.com/VicsM/lab-animal-exam-bank`。
 2. 打开 `edge://extensions`（Chrome 为 `chrome://extensions`），打开「开发人员模式」。
 3. 点「加载解压缩的扩展」，选择本目录（`extension/`）。
-4. 点浏览器工具栏里的扩展图标，打开 **API 设置**。
+4. 点浏览器工具栏里的扩展图标，或点考试页右下角控制条里的「⚙ 设置」，打开 **API 设置**。
 
 ## 必须配置自己的模型 API
 
@@ -40,7 +40,7 @@ Key 只保存在本机 `chrome.storage.local`，不会上传到其他服务器�
 
 ## 文件
 
-- `manifest.json` — v0.4.0（含 API 设置页、存储权限、GitHub/CDN/模型域名权限）
+- `manifest.json` — v0.4.1（含 API 设置页、存储权限、GitHub/CDN/模型域名权限）
 - `options.html` / `options.js` — DeepSeek & OpenAI Key 设置、测试连接、保存
 - `background.js` — GitHub 数据加载、模型直调、独立复核、三级依据、本机成绩存储
 - `core.js` / `evidence.js` — 题干/选项匹配、相似题、证据、支持度逻辑
