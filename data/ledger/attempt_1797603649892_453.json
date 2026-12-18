@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:22:18.092Z",
+  "exportedAt": "2026-12-18T14:22:24.353Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:22:08.412Z",
-    "lastSeenAt": "2026-12-18T14:22:15.724Z",
+    "lastActiveAt": "2026-12-18T14:22:22.155Z",
+    "lastSeenAt": "2026-12-18T14:22:22.158Z",
     "questions": [
       {
         "answer": [
@@ -510,9 +510,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 269,
+        "confidence": null,
         "num": 14,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -531,16 +534,44 @@
             "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
           }
         ],
-        "answer": [
-          "C"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:22:15.724Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 15,
+        "type": "single",
+        "stem": "实验猴安乐死常用的方法是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "颈椎脱臼处死"
+          },
+          {
+            "key": "B",
+            "text": "戊巴比妥钠深麻后处死"
+          },
+          {
+            "key": "C",
+            "text": "空气栓塞处死"
+          },
+          {
+            "key": "D",
+            "text": "直接放血处死"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:22:15.724Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:22:22.158Z"
       }
     ],
     "startQuestion": 1,
