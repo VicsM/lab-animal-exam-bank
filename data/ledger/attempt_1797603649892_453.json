@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:23:00.932Z",
+  "exportedAt": "2026-12-18T14:23:08.794Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:22:59.083Z",
-    "lastSeenAt": "2026-12-18T14:22:59.086Z",
+    "lastActiveAt": "2026-12-18T14:23:06.982Z",
+    "lastSeenAt": "2026-12-18T14:23:06.986Z",
     "questions": [
       {
         "answer": [
@@ -694,9 +694,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 29,
+        "confidence": 0.9,
         "num": 19,
-        "type": "single",
-        "stem": "猕猴如果缺乏维生素C则发生内脏肿大、（ ） 和功能不全。",
         "options": [
           {
             "key": "A",
@@ -715,6 +718,41 @@
             "text": "萎缩"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T14:23:06.267Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "猕猴如果缺乏维生素C则发生内脏肿大、（ ） 和功能不全。",
+        "support": {
+          "A": 0.9,
+          "B": 0.15,
+          "C": 0.05,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 20,
+        "type": "single",
+        "stem": "下列动物中，对致畸药物十分敏感，适宜做致畸实验的动物是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "犬"
+          },
+          {
+            "key": "B",
+            "text": "兔"
+          },
+          {
+            "key": "C",
+            "text": "大鼠"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -722,7 +760,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:22:59.086Z"
+        "seenAt": "2026-12-18T14:23:06.986Z"
       }
     ],
     "startQuestion": 1,
