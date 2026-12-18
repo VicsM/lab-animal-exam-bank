@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:35:09.763Z",
+  "updatedAt": "2026-12-18T01:35:19.821Z",
   "questions": [
     {
       "id": "q001",
@@ -6700,6 +6700,38 @@ const BANK = {
       "explanation": "近交系动物遗传背景一致，某些品系具有较高的自发性肿瘤发生率，因此自发性肿瘤多见于近交系动物。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:35:09.735Z"
+    },
+    {
+      "id": "q233",
+      "number": 233,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "大鼠灌胃容量通常为（ ） mL。",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.2 -0.8"
+        },
+        {
+          "key": "B",
+          "text": "1-4"
+        },
+        {
+          "key": "C",
+          "text": "5-6"
+        },
+        {
+          "key": "D",
+          "text": "6-7"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 1-4",
+      "explanation": "大鼠灌胃给药常用容量为每只1～4 mL，故选择B。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:35:18.398Z"
     }
   ]
 };
