@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:22:32.876Z",
+  "exportedAt": "2026-12-18T14:22:38.342Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:22:26.487Z",
-    "lastSeenAt": "2026-12-18T14:22:30.336Z",
+    "lastActiveAt": "2026-12-18T14:22:36.708Z",
+    "lastSeenAt": "2026-12-18T14:22:36.711Z",
     "questions": [
       {
         "answer": [
@@ -581,9 +581,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 270,
+        "confidence": null,
         "num": 16,
-        "type": "single",
-        "stem": "下列对大鼠描述正确的是 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -602,16 +605,44 @@
             "text": "肝再生能力极强，被切除95%后仍可再生"
           }
         ],
-        "answer": [
-          "C"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:22:30.336Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列对大鼠描述正确的是 ( ) 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 17,
+        "type": "single",
+        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
+        "options": [
+          {
+            "key": "A",
+            "text": "回抽胃管时有食糜抽出"
+          },
+          {
+            "key": "B",
+            "text": "回抽胃管时感觉有阻力，注射器活塞被吸回"
+          },
+          {
+            "key": "C",
+            "text": "胃管置于水中无气泡出现"
+          },
+          {
+            "key": "D",
+            "text": "胃管插入后，出现咳嗽情况"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:22:30.336Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:22:36.711Z"
       }
     ],
     "startQuestion": 1,
