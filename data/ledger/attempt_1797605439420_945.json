@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:08:54.226Z",
+  "exportedAt": "2026-12-18T15:09:00.333Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:08:53.126Z",
-    "lastSeenAt": "2026-12-18T15:08:53.135Z",
+    "lastActiveAt": "2026-12-18T15:08:58.523Z",
+    "lastSeenAt": "2026-12-18T15:08:58.532Z",
     "questions": [
       {
         "answer": [
@@ -2682,9 +2682,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 261,
+        "confidence": 0.82,
         "num": 75,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-18T15:08:57.779Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "豚鼠对青霉素、四环素、红霉素等抗生素特别敏感，常在用药48 h后引起急性肠炎，甚至导致死亡。（ ）",
+        "support": {
+          "A": 0.82,
+          "B": 0.18
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 76,
+        "type": "judgment",
+        "stem": "豚鼠肺部淋巴结对刺激具有高度的反应性，在少量机械或细菌刺激时，很快发生淋巴结炎。（ ）",
         "options": [
           {
             "key": "A",
@@ -2702,7 +2730,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T15:08:53.135Z"
+        "seenAt": "2026-12-18T15:08:58.532Z"
       }
     ],
     "startQuestion": 1,
