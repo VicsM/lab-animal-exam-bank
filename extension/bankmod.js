@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T00:58:27.423Z",
+  "updatedAt": "2026-12-18T00:58:35.459Z",
   "questions": [
     {
       "id": "q001",
@@ -6378,6 +6378,46 @@ const BANK = {
       "explanation": "实验动物尸体须按实验动物尸体管理要求集中进行无害化处理，不得混入生活垃圾、随意填埋或冲入下水道。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T00:58:26.929Z"
+    },
+    {
+      "id": "q223",
+      "number": 223,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物福利的“五项自由”包括下列哪些内容？（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "不受饥渴的自由"
+        },
+        {
+          "key": "B",
+          "text": "生活舒适的自由"
+        },
+        {
+          "key": "C",
+          "text": "不受疼痛、伤害和疾病的自由"
+        },
+        {
+          "key": "D",
+          "text": "表达天性的自由"
+        },
+        {
+          "key": "E",
+          "text": "不受恐惧和焦虑的自由"
+        },
+        {
+          "key": "F",
+          "text": "实验者无须考虑动物感受的自由"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 不受饥渴的自由",
+      "explanation": "“五项自由”包括不受饥渴、生活舒适、不受疼痛伤害和疾病、表达天性、不受恐惧和焦虑；F明显错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T00:58:34.804Z"
     }
   ]
 };
