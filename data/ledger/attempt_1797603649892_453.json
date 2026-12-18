@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:21:18.916Z",
+  "exportedAt": "2026-12-18T14:21:31.774Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:21:17.308Z",
-    "lastSeenAt": "2026-12-18T14:21:17.310Z",
+    "lastActiveAt": "2026-12-18T14:21:30.167Z",
+    "lastSeenAt": "2026-12-18T14:21:30.170Z",
     "questions": [
       {
         "answer": [
@@ -206,9 +206,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 188,
+        "confidence": 0.9,
         "num": 6,
-        "type": "single",
-        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ）",
         "options": [
           {
             "key": "A",
@@ -227,6 +230,41 @@
             "text": "重组近交系"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T14:21:29.441Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ）",
+        "support": {
+          "A": 0.25,
+          "B": 0.9,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 7,
+        "type": "single",
+        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -234,7 +272,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:21:17.310Z"
+        "seenAt": "2026-12-18T14:21:30.170Z"
       }
     ],
     "startQuestion": 1,
