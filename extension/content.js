@@ -586,6 +586,32 @@
     try { const st = await chrome.storage.local.get(['examBankLedger']); const L = st.examBankLedger; if (L && Array.isArray(L.attempts)) return L; } catch (e) {}
     return { schemaVersion: 1, updatedAt: new Date().toISOString(), attempts: [] };
   }
+
+  let ledgerSyncTimer = null, ledgerSyncBusy = false, ledgerSyncQueued = null;
+  function ledgerQueueSync(led) {
+    try {
+      const arr = (led && led.attempts) || [];
+      if (!arr.length) return;
+      ledgerSyncQueued = JSON.parse(JSON.stringify(arr[arr.length - 1]));
+      if (!ledgerSyncTimer && !ledgerSyncBusy) ledgerSyncTimer = setTimeout(ledgerFlushSync, 2000);
+    } catch (e) {}
+  }
+  async function ledgerFlushSync() {
+    ledgerSyncTimer = null;
+    if (ledgerSyncBusy || !ledgerSyncQueued) return;
+    ledgerSyncBusy = true;
+    const attempt = ledgerSyncQueued; ledgerSyncQueued = null;
+    try {
+      const resp = await new Promise(function (resolve) {
+        try { chrome.runtime.sendMessage({ type: 'examBankLedgerSync', attempt: attempt }, function (r) { void chrome.runtime.lastError; resolve(r || { ok: false }); }); }
+        catch (e) { resolve({ ok: false, error: String(e) }); }
+      });
+      window.__examBankLastLedgerSync = resp;
+    } catch (e) {}
+    ledgerSyncBusy = false;
+    if (ledgerSyncQueued) ledgerSyncTimer = setTimeout(ledgerFlushSync, 2000);
+  }
+
   async function ledgerEnsureStart() {
     try {
       const led = await ledgerLoad();
@@ -593,7 +619,7 @@
       const cur = led.attempts.find(a => a.status === 'in_progress' && String(a.examId) === examId);
       if (!cur) return null;
       cur.lastActiveAt = new Date().toISOString();
-      await chrome.storage.local.set({ examBankLedger: led });
+      await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
       return cur;
     } catch (e) { return null; }
   }
@@ -608,7 +634,7 @@
       const now = new Date().toISOString();
       const cur = { id: 'attempt_' + Date.now() + '_' + Math.floor(Math.random() * 1000), attempt: led.attempts.length + 1, examId: examId, url: location.href, startedAt: now, startQuestion: q0 ? q0.num : null, startStem: q0 ? q0.stem : '', status: 'in_progress', events: [{ type: 'manual_start', at: now, num: q0 ? q0.num : null }], questions: [] };
       led.attempts.push(cur); led.updatedAt = now;
-      await chrome.storage.local.set({ examBankLedger: led });
+      await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
       ledgerSeenKey = '';
       await ledgerCaptureCurrent();
       return cur;
@@ -628,7 +654,7 @@
       if (!rec) { rec = { num: q.num, type: detectQuestionType(q), stem: q.stem, options: q.options, answer: [], source: '', bankNumber: null, support: null, rawConfidence: null, confidence: null, selectedOk: false, seenAt: new Date().toISOString() }; cur.questions.push(rec); }
       else { rec.type = detectQuestionType(q); rec.stem = q.stem; rec.options = q.options; rec.seenAt = rec.seenAt || new Date().toISOString(); }
       cur.questions.sort(function(a,b){ return a.num - b.num; }); cur.lastSeenAt = new Date().toISOString(); led.updatedAt = new Date().toISOString();
-      await chrome.storage.local.set({ examBankLedger: led });
+      await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
     } catch (e) {}
   }
 
@@ -644,7 +670,7 @@
       const rec = { num: q.num, type: expectedType || '', stem: q.stem, options: q.options, answer: letters.slice(), source: (res && res.source) || '', bankNumber: (res && res.questionNumber) ? res.questionNumber : null, support: support, rawConfidence: conf, confidence: conf, selectedOk: typeof msg === 'string' && msg.indexOf('已自动选中') === 0, recordedAt: new Date().toISOString() };
       const idx = cur.questions.findIndex(x => x.num === q.num); if (idx >= 0) cur.questions[idx] = rec; else cur.questions.push(rec);
       cur.questions.sort(function(a,b){ return a.num - b.num; }); cur.lastSeenAt = new Date().toISOString(); led.updatedAt = new Date().toISOString();
-      await chrome.storage.local.set({ examBankLedger: led });
+      await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
       return '已写入本场台账：第 ' + q.num + ' 题（' + cur.questions.length + ' 题）';
     } catch (e) { return ''; }
   }
@@ -662,12 +688,12 @@
       const shift = (lo + hi) / 2;
       for (let i = 0; i < qs.length; i++) qs[i].confidence = Number(ledgerSig(ledgerLogit(c0[i]) + shift).toFixed(3));
       cur.confidenceMean = qs.length ? qs.reduce((s,q)=>s+Number(q.confidence||0),0)/qs.length : null;
-      led.updatedAt = new Date().toISOString(); await chrome.storage.local.set({ examBankLedger: led });
+      led.updatedAt = new Date().toISOString(); await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
       return '逐题台账已存：' + qs.length + ' 题（题号/答案/置信度，按最终得分 ' + p.score + ' 校准）';
     } catch (e) { return ''; }
   }
   async function ledgerSetBankNumber(qnum, bn) {
-    try { const led = await ledgerLoad(); const examId = new URLSearchParams(location.search).get('examId') || ''; const cur = led.attempts.find(a => a.status === 'in_progress' && String(a.examId) === examId); if (!cur) return; const rec = cur.questions.find(x => x.num === qnum); if (!rec) return; rec.bankNumber = bn; await chrome.storage.local.set({ examBankLedger: led }); } catch (e) {}
+    try { const led = await ledgerLoad(); const examId = new URLSearchParams(location.search).get('examId') || ''; const cur = led.attempts.find(a => a.status === 'in_progress' && String(a.examId) === examId); if (!cur) return; const rec = cur.questions.find(x => x.num === qnum); if (!rec) return; rec.bankNumber = bn; await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led); } catch (e) {}
   }
   function renderAutoQuestion(q, chosen) {
     autoQuestion.replaceChildren();
