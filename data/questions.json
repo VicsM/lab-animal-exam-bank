@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T11:50:56.792Z",
+  "updatedAt": "2026-12-18T11:51:19.363Z",
   "questions": [
     {
       "id": "q001",
@@ -7344,6 +7344,38 @@
       "explanation": "动物实验室污物应分类收集，实验动物废垫料与实验废弃品应分开存放，避免交叉污染。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T11:50:56.792Z"
+    },
+    {
+      "id": "q255",
+      "number": 255,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "噪音"
+        },
+        {
+          "key": "B",
+          "text": "温度"
+        },
+        {
+          "key": "C",
+          "text": "湿度"
+        },
+        {
+          "key": "D",
+          "text": "光照"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 温度",
+      "explanation": "温度是影响动物姿势、采食饮水、母性行为、心跳呼吸及新陈代谢等多种生理和行为的重要环境因素。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T11:51:19.363Z"
     }
   ]
 }
