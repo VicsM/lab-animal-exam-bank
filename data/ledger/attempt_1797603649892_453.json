@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:33:54.623Z",
+  "exportedAt": "2026-12-18T14:34:03.000Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:33:52.079Z",
-    "lastSeenAt": "2026-12-18T14:33:52.083Z",
+    "lastActiveAt": "2026-12-18T14:34:00.811Z",
+    "lastSeenAt": "2026-12-18T14:34:00.815Z",
     "questions": [
       {
         "answer": [
@@ -2570,9 +2570,34 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 287,
+        "confidence": null,
         "num": 72,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:33:55.357Z",
+        "selectedOk": true,
+        "source": "llm",
         "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 73,
+        "type": "judgment",
+        "stem": "豚鼠是进行过敏性休克和变态反应研究的理想动物模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2590,7 +2615,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:33:52.083Z"
+        "seenAt": "2026-12-18T14:34:00.815Z"
       }
     ],
     "startQuestion": 1,
