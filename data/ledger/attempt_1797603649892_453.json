@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:25:26.807Z",
+  "exportedAt": "2026-12-18T14:25:34.465Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797603649892_453",
     "lastActiveAt": "2026-12-18T14:25:25.154Z",
-    "lastSeenAt": "2026-12-18T14:25:25.158Z",
+    "lastSeenAt": "2026-12-18T14:25:31.900Z",
     "questions": [
       {
         "answer": [
@@ -1379,14 +1379,16 @@
             "text": "粉尘"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "C"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-18T14:25:25.158Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-18T14:25:31.900Z"
       }
     ],
     "startQuestion": 1,
