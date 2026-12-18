@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:09:32.919Z",
+  "exportedAt": "2026-12-18T14:10:20.984Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797602967122_487",
-    "lastActiveAt": "2026-12-18T14:09:30.412Z",
-    "lastSeenAt": "2026-12-18T14:09:30.413Z",
+    "lastActiveAt": "2026-12-18T14:10:18.266Z",
+    "lastSeenAt": "2026-12-18T14:10:18.267Z",
     "questions": [
       {
         "answer": [],
