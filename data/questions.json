@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:56:09.371Z",
+  "updatedAt": "2026-12-18T15:00:19.842Z",
   "questions": [
     {
       "id": "q001",
@@ -8546,6 +8546,38 @@
       "explanation": "家兔对射线较敏感，受照射后常出现特有的休克样反应，严重时可导致死亡。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:56:09.371Z"
+    },
+    {
+      "id": "q296",
+      "number": 296,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "大鼠最常用的反复多次采血方法是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "眼眶静脉丛采血"
+        },
+        {
+          "key": "B",
+          "text": "尾静脉采血"
+        },
+        {
+          "key": "C",
+          "text": "断头取血"
+        },
+        {
+          "key": "D",
+          "text": "心脏采血"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 眼眶静脉丛采血",
+      "explanation": "眼眶静脉丛采血操作较简便、采血量适度，可间隔一定时间反复采血，是大鼠常用的多次采血方法。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T15:00:19.842Z"
     }
   ]
 }
