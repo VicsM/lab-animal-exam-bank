@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:08.663Z",
+  "exportedAt": "2026-12-18T14:51:13.368Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:06.554Z",
-    "lastSeenAt": "2026-12-18T14:51:06.560Z",
+    "lastActiveAt": "2026-12-18T14:51:11.570Z",
+    "lastSeenAt": "2026-12-18T14:51:11.576Z",
     "questions": [
       {
         "answer": [
@@ -168,9 +168,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 38,
+        "confidence": 0.96,
         "num": 5,
-        "type": "single",
-        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ） 。",
         "options": [
           {
             "key": "A",
@@ -189,6 +192,41 @@
             "text": "不得同时进行大型和小型动物实验"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T14:51:10.842Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.15,
+          "C": 0.96,
+          "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "num": 6,
+        "type": "single",
+        "stem": "按遗传学控制分类，可将实验动物分为3大类群，以下不属于3大类群之一的是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系"
+          },
+          {
+            "key": "B",
+            "text": "封闭群"
+          },
+          {
+            "key": "C",
+            "text": "杂交系"
+          },
+          {
+            "key": "D",
+            "text": "突变系"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -196,7 +234,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:06.560Z"
+        "seenAt": "2026-12-18T14:51:11.576Z"
       }
     ],
     "startQuestion": 1,
