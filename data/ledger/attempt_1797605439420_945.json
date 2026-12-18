@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:10:10.271Z",
+  "exportedAt": "2026-12-18T15:10:17.280Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:09:36.348Z",
-    "lastSeenAt": "2026-12-18T15:10:07.741Z",
+    "lastActiveAt": "2026-12-18T15:10:14.455Z",
+    "lastSeenAt": "2026-12-18T15:10:14.465Z",
     "questions": [
       {
         "answer": [
@@ -2763,9 +2763,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 309,
+        "confidence": null,
         "num": 78,
-        "type": "judgment",
-        "stem": "家兔可应用于发热及热原实验、皮肤刺激试验、制作动脉粥样硬化症模型、急性实验、计划生育研究等。（ ）",
         "options": [
           {
             "key": "A",
@@ -2776,16 +2779,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-18T15:10:07.741Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-18T15:10:07.741Z"
+        "source": "llm",
+        "stem": "家兔可应用于发热及热原实验、皮肤刺激试验、制作动脉粥样硬化症模型、急性实验、计划生育研究等。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "answer": [],
+        "bankNumber": null,
+        "confidence": null,
+        "num": 79,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "seenAt": "2026-12-18T15:10:14.465Z",
+        "selectedOk": false,
+        "source": "",
+        "stem": "家兔眼球大，便于手术和观察，可以制作角膜瘢痕模型、眼球前房内组织移植模型。（ ）",
+        "support": null,
+        "type": "judgment"
       }
     ],
     "startQuestion": 1,
