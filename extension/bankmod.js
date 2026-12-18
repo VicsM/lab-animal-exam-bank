@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:41:11.077Z",
+  "updatedAt": "2026-12-18T01:41:23.103Z",
   "questions": [
     {
       "id": "q001",
@@ -7045,6 +7045,30 @@ const BANK = {
       "explanation": "犬作为伴侣动物和实验动物，社会及伦理关注度通常高于小型猪，题干说法错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:41:10.518Z"
+    },
+    {
+      "id": "q244",
+      "number": 244,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "豚鼠自动调节体温能力较强。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "豚鼠体温调节能力较弱，对环境温度变化较敏感，并非较强。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:41:21.892Z"
     }
   ]
 };
