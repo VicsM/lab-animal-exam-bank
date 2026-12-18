@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:22:24.353Z",
+  "exportedAt": "2026-12-18T14:22:28.105Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:22:22.155Z",
-    "lastSeenAt": "2026-12-18T14:22:22.158Z",
+    "lastActiveAt": "2026-12-18T14:22:26.487Z",
+    "lastSeenAt": "2026-12-18T14:22:26.492Z",
     "questions": [
       {
         "answer": [
@@ -543,9 +543,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 195,
+        "confidence": 0.95,
         "num": 15,
-        "type": "single",
-        "stem": "实验猴安乐死常用的方法是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -564,6 +567,41 @@
             "text": "直接放血处死"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:22:25.773Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验猴安乐死常用的方法是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.95,
+          "C": 0.05,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 16,
+        "type": "single",
+        "stem": "下列对大鼠描述正确的是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "肝再生能力极强，被切除90%后仍可再生"
+          },
+          {
+            "key": "B",
+            "text": "肝再生能力差，被切除60% - 70% 后不可再生"
+          },
+          {
+            "key": "C",
+            "text": "肝再生能力极强，被切除60% -70%后仍可再生"
+          },
+          {
+            "key": "D",
+            "text": "肝再生能力极强，被切除95%后仍可再生"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -571,7 +609,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:22:22.158Z"
+        "seenAt": "2026-12-18T14:22:26.492Z"
       }
     ],
     "startQuestion": 1,
