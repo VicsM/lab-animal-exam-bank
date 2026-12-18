@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:23:08.794Z",
+  "exportedAt": "2026-12-18T14:23:24.202Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:23:06.982Z",
-    "lastSeenAt": "2026-12-18T14:23:06.986Z",
+    "lastActiveAt": "2026-12-18T14:23:22.573Z",
+    "lastSeenAt": "2026-12-18T14:23:22.578Z",
     "questions": [
       {
         "answer": [
@@ -732,9 +732,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 93,
+        "confidence": 0.95,
         "num": 20,
-        "type": "single",
-        "stem": "下列动物中，对致畸药物十分敏感，适宜做致畸实验的动物是 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -753,6 +756,41 @@
             "text": "豚鼠"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:23:21.851Z",
+        "selectedOk": true,
+        "source": "independent",
+        "stem": "下列动物中，对致畸药物十分敏感，适宜做致畸实验的动物是 ( ) 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.95,
+          "C": 0.45,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 21,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胃属单室胃"
+          },
+          {
+            "key": "B",
+            "text": "小鼠有胆囊"
+          },
+          {
+            "key": "C",
+            "text": "胰腺像脂肪组织"
+          },
+          {
+            "key": "D",
+            "text": "腭或咽部有扁桃体"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -760,7 +798,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:23:06.986Z"
+        "seenAt": "2026-12-18T14:23:22.578Z"
       }
     ],
     "startQuestion": 1,
