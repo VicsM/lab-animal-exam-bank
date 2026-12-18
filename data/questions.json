@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:22:30.902Z",
+  "updatedAt": "2026-12-18T14:23:15.303Z",
   "questions": [
     {
       "id": "q001",
@@ -2562,11 +2562,13 @@
         }
       ],
       "answer": [
-        "C"
+        "B"
       ],
-      "answerText": "C. 大鼠",
+      "answerText": "B. 兔",
       "session": 2,
-      "sourceExam": 85
+      "sourceExam": 85,
+      "explanation": "教材常述家兔对致畸药物十分敏感，适合做致畸实验；犬、豚鼠不具此特点，大鼠虽用于毒理但非题干所问的特异敏感动物。",
+      "verifiedAt": "2026-12-18T14:23:15.303Z"
     },
     {
       "id": "q094",
