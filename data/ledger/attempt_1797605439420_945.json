@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:50:42.481Z",
+  "exportedAt": "2026-12-18T14:50:45.344Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,12 +12,14 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:50:39.426Z",
+    "lastActiveAt": "2026-12-18T14:50:42.468Z",
+    "lastSeenAt": "2026-12-18T14:50:42.475Z",
     "questions": [
       {
+        "answer": [],
+        "bankNumber": null,
+        "confidence": null,
         "num": 1,
-        "type": "single",
-        "stem": "从事实验动物保种、繁育、生产、供应、运输、商业性经营以及实验动物相关产品生产、供应应当按照国家规定取得省科学技术行政部门颁发的 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -36,21 +38,19 @@
             "text": "《实验动物使用许可证》"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "seenAt": "2026-12-18T14:50:39.430Z",
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:50:39.430Z"
+        "source": "",
+        "stem": "从事实验动物保种、繁育、生产、供应、运输、商业性经营以及实验动物相关产品生产、供应应当按照国家规定取得省科学技术行政部门颁发的 （ ） 。",
+        "support": null,
+        "type": "single"
       }
     ],
     "startQuestion": 1,
     "startStem": "从事实验动物保种、繁育、生产、供应、运输、商业性经营以及实验动物相关产品生产、供应应当按照国家规定取得省科学技术行政部门颁发的 （ ） 。",
     "startedAt": "2026-12-18T14:50:39.420Z",
     "status": "in_progress",
-    "url": "https://lac1.jnu.edu.cn/examStart?examId=85",
-    "lastSeenAt": "2026-12-18T14:50:39.430Z"
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=85"
   }
 }
