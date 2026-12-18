@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:55.429Z",
+  "exportedAt": "2026-12-18T14:52:09.845Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:53.780Z",
-    "lastSeenAt": "2026-12-18T14:51:53.787Z",
+    "lastActiveAt": "2026-12-18T14:52:08.198Z",
+    "lastSeenAt": "2026-12-18T14:52:08.204Z",
     "questions": [
       {
         "answer": [
@@ -548,9 +548,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 30,
+        "confidence": 0.9,
         "num": 15,
-        "type": "single",
-        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
         "options": [
           {
             "key": "A",
@@ -569,6 +572,41 @@
             "text": "胃管插入后，出现咳嗽情况"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-18T14:52:07.471Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
+        "support": {
+          "A": 0.05,
+          "B": 0.35,
+          "C": 0.05,
+          "D": 0.9
+        },
+        "type": "single"
+      },
+      {
+        "num": 16,
+        "type": "single",
+        "stem": "一种动物牙齿的解剖结构与人类相似，给予致龋齿菌丛和致龋食物，可产生与人一样的龋损。它是复制人类龋齿的动物模型，这种动物是 （ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "猪"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -576,7 +614,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:53.787Z"
+        "seenAt": "2026-12-18T14:52:08.204Z"
       }
     ],
     "startQuestion": 1,
