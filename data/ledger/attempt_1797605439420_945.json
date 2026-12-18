@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:55:47.087Z",
+  "exportedAt": "2026-12-18T14:55:51.030Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:55:45.364Z",
-    "lastSeenAt": "2026-12-18T14:55:45.370Z",
+    "lastActiveAt": "2026-12-18T14:55:49.359Z",
+    "lastSeenAt": "2026-12-18T14:55:49.366Z",
     "questions": [
       {
         "answer": [
@@ -1042,9 +1042,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 97,
+        "confidence": 0.95,
         "num": 28,
-        "type": "single",
-        "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
         "options": [
           {
             "key": "A",
@@ -1063,6 +1066,41 @@
             "text": "大鼠"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-18T14:55:48.620Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
+        "support": {
+          "A": 0.15,
+          "B": 0.95,
+          "C": 0.05,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 29,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "雌鼠为双子宫型"
+          },
+          {
+            "key": "B",
+            "text": "无宫外孕"
+          },
+          {
+            "key": "C",
+            "text": "共有6对乳头"
+          },
+          {
+            "key": "D",
+            "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1070,7 +1108,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:55:45.370Z"
+        "seenAt": "2026-12-18T14:55:49.366Z"
       }
     ],
     "startQuestion": 1,
