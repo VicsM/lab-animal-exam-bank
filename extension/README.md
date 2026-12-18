@@ -1,4 +1,4 @@
-# 实验动物学题库 · 考试页浮窗（v0.4.17 发布版）
+# 实验动物学题库 · 考试页浮窗（v0.4.22 发布版）
 
 在暨南大学实验动物管理系统考试页（https://lac1.jnu.edu.cn/examStart?...）右下角注入控制条。
 
@@ -35,3 +35,11 @@
 2. 「加载解压缩的扩展」 → 选择本目录
 3. 更新后：点扩展的「重新加载」，再刷新考试页（F5）重新注入
    （扩展重新加载后旧页面的 content script 会失效，报 Extension context invalidated 时刷新页面即可）
+
+
+## 测试台账（v0.4.18+）
+
+- 底栏「开始测试并记录本场题目」手动开始台账；之后每道题的题号/题干/选项记入 chrome.storage.local.examBankLedger。
+- 出分后按最终得分校准逐题置信度。
+- v0.4.22 起每个 attempt 自动上传 GitHub：data/ledger/<attemptId>.json（独立文件，多人不互相覆盖）。
+- 也可打开扩展页 ledger.html，查看台账；点「同步最近一场到 GitHub」手动同步。
