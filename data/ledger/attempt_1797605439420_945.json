@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:51:44.793Z",
+  "exportedAt": "2026-12-18T14:51:51.042Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:51:42.087Z",
-    "lastSeenAt": "2026-12-18T14:51:42.093Z",
+    "lastActiveAt": "2026-12-18T14:51:49.396Z",
+    "lastSeenAt": "2026-12-18T14:51:49.402Z",
     "questions": [
       {
         "answer": [
@@ -472,9 +472,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 162,
+        "confidence": 0.82,
         "num": 13,
-        "type": "single",
-        "stem": "下列描述小鼠的习性和行为特点错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -493,6 +496,41 @@
             "text": "寿命短"
           }
         ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-18T14:51:48.653Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列描述小鼠的习性和行为特点错误的是 （ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.82,
+          "D": 0.08
+        },
+        "type": "single"
+      },
+      {
+        "num": 14,
+        "type": "single",
+        "stem": "由于大鼠( )，导致大鼠不会呕吐。",
+        "options": [
+          {
+            "key": "A",
+            "text": "在界限嵴存在一个皱褶"
+          },
+          {
+            "key": "B",
+            "text": "属于双室胃"
+          },
+          {
+            "key": "C",
+            "text": "胃只有腺胃"
+          },
+          {
+            "key": "D",
+            "text": "食管细长"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -500,7 +538,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:51:42.093Z"
+        "seenAt": "2026-12-18T14:51:49.402Z"
       }
     ],
     "startQuestion": 1,
