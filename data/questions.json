@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T12:14:56.548Z",
+  "updatedAt": "2026-12-18T12:15:06.716Z",
   "questions": [
     {
       "id": "q001",
@@ -7571,6 +7571,30 @@
       "explanation": "豚鼠肠道菌群对抗生素高度敏感，使用青霉素、四环素、红霉素等易导致菌群失调和急性肠炎，常在48小时内死亡。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:14:56.548Z"
+    },
+    {
+      "id": "q262",
+      "number": 262,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "地鼠对移植瘤接受性强．肿瘤易生长，被广泛应用于肿瘤增殖、致癌、抗癌、移植、药物筛选、X射线治疗等的研究。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "地鼠对移植瘤接受性强、肿瘤易生长，常用于肿瘤增殖、致癌、抗癌、移植、药物筛选及X射线治疗等研究。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T12:15:06.716Z"
     }
   ]
 }
