@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:25:05.128Z",
+  "exportedAt": "2026-12-18T14:25:11.122Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:24:58.546Z",
-    "lastSeenAt": "2026-12-18T14:25:02.773Z",
+    "lastActiveAt": "2026-12-18T14:25:09.024Z",
+    "lastSeenAt": "2026-12-18T14:25:09.028Z",
     "questions": [
       {
         "answer": [
@@ -1254,9 +1254,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 273,
+        "confidence": null,
         "num": 34,
-        "type": "single",
-        "stem": "实验动物单次最大采血量最好不超过自身血容量的 （ ） %。",
         "options": [
           {
             "key": "A",
@@ -1275,16 +1278,44 @@
             "text": "30"
           }
         ],
-        "answer": [
-          "C"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:25:02.773Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "实验动物单次最大采血量最好不超过自身血容量的 （ ） %。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 35,
+        "type": "single",
+        "stem": "小鼠灌胃容量通常为 （ ） mL。",
+        "options": [
+          {
+            "key": "A",
+            "text": "0.2 -1"
+          },
+          {
+            "key": "B",
+            "text": "1.1-1.5"
+          },
+          {
+            "key": "C",
+            "text": "1.6-2"
+          },
+          {
+            "key": "D",
+            "text": "2.1-2.5"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:25:02.773Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:25:09.028Z"
       }
     ],
     "startQuestion": 1,
