@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:09:08.795Z",
+  "exportedAt": "2026-12-18T15:09:31.348Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797605439420_945",
     "lastActiveAt": "2026-12-18T15:09:01.665Z",
-    "lastSeenAt": "2026-12-18T15:09:05.879Z",
+    "lastSeenAt": "2026-12-18T15:09:28.756Z",
     "questions": [
       {
         "answer": [
@@ -2760,7 +2760,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": true,
-        "recordedAt": "2026-12-18T15:09:05.879Z"
+        "recordedAt": "2026-12-18T15:09:28.756Z"
       }
     ],
     "startQuestion": 1,
