@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T14:27:26.570Z",
+  "updatedAt": "2026-12-18T14:27:53.177Z",
   "questions": [
     {
       "id": "q001",
@@ -8045,6 +8045,38 @@
       "explanation": "弓形虫主要经口感染，误食被成熟卵囊污染的食物、水或含包囊的肉类；伤口接触排泄物、咬伤和吸入子孢子一般不是传播途径。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:27:26.570Z"
+    },
+    {
+      "id": "q278",
+      "number": 278,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
+      "options": [
+        {
+          "key": "A",
+          "text": "健康"
+        },
+        {
+          "key": "B",
+          "text": "快乐"
+        },
+        {
+          "key": "C",
+          "text": "舒适"
+        },
+        {
+          "key": "D",
+          "text": "以上都是"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 以上都是",
+      "explanation": "动物福利旨在保障动物健康、快乐和舒适，包括采取相应行为并提供适宜的外部条件，故以上都是。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T14:27:53.177Z"
     }
   ]
 }
