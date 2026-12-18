@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:24:28.774Z",
+  "exportedAt": "2026-12-18T14:24:35.093Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:24:20.377Z",
-    "lastSeenAt": "2026-12-18T14:24:26.304Z",
+    "lastActiveAt": "2026-12-18T14:24:33.265Z",
+    "lastSeenAt": "2026-12-18T14:24:33.268Z",
     "questions": [
       {
         "answer": [
@@ -1069,9 +1069,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 272,
+        "confidence": null,
         "num": 29,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1090,16 +1093,44 @@
             "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T14:24:26.304Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 30,
+        "type": "single",
+        "stem": "大鼠对( )极为敏感，长期的慢性刺激会引起大鼠肺炎和进行性肺组织坏死.",
+        "options": [
+          {
+            "key": "A",
+            "text": "噪声"
+          },
+          {
+            "key": "B",
+            "text": "高于临界的温度"
+          },
+          {
+            "key": "C",
+            "text": "粉尘、氨气"
+          },
+          {
+            "key": "D",
+            "text": "光照强度"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T14:24:26.304Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T14:24:33.268Z"
       }
     ],
     "startQuestion": 1,
