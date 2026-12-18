@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T15:00:20.869Z",
+  "exportedAt": "2026-12-18T15:00:28.772Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T15:00:13.128Z",
-    "lastSeenAt": "2026-12-18T15:00:18.430Z",
+    "lastActiveAt": "2026-12-18T15:00:26.914Z",
+    "lastSeenAt": "2026-12-18T15:00:26.921Z",
     "questions": [
       {
         "answer": [
@@ -1303,9 +1303,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 296,
+        "confidence": null,
         "num": 35,
-        "type": "single",
-        "stem": "大鼠最常用的反复多次采血方法是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1324,16 +1327,44 @@
             "text": "心脏采血"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-18T15:00:18.430Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "大鼠最常用的反复多次采血方法是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 36,
+        "type": "single",
+        "stem": "光照对动物的生殖影响很大，其关键在于每日光照的 （ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "光通量"
+          },
+          {
+            "key": "B",
+            "text": "波长"
+          },
+          {
+            "key": "C",
+            "text": "强度"
+          },
+          {
+            "key": "D",
+            "text": "明暗周期"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-18T15:00:18.430Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-18T15:00:26.921Z"
       }
     ],
     "startQuestion": 1,
