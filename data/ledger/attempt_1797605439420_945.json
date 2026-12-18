@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:52:18.140Z",
+  "exportedAt": "2026-12-18T14:52:22.508Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797605439420_945",
-    "lastActiveAt": "2026-12-18T14:52:15.632Z",
-    "lastSeenAt": "2026-12-18T14:52:15.639Z",
+    "lastActiveAt": "2026-12-18T14:52:20.821Z",
+    "lastSeenAt": "2026-12-18T14:52:20.828Z",
     "questions": [
       {
         "answer": [
@@ -662,9 +662,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 98,
+        "confidence": 0.96,
         "num": 18,
-        "type": "single",
-        "stem": "下列关于小鼠生殖生理描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -683,6 +686,41 @@
             "text": "有产后24 h内发情的特点"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-18T14:52:20.096Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于小鼠生殖生理描述错误的是 （ ） 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.25,
+          "C": 0.08,
+          "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "num": 19,
+        "type": "single",
+        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
+        "options": [
+          {
+            "key": "A",
+            "text": "刺激"
+          },
+          {
+            "key": "B",
+            "text": "定期"
+          },
+          {
+            "key": "C",
+            "text": "周期"
+          },
+          {
+            "key": "D",
+            "text": "超量"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -690,7 +728,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:52:15.639Z"
+        "seenAt": "2026-12-18T14:52:20.828Z"
       }
     ],
     "startQuestion": 1,
