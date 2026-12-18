@@ -4,7 +4,7 @@ const BANK = {
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:35:19.821Z",
+  "updatedAt": "2026-12-18T01:35:45.910Z",
   "questions": [
     {
       "id": "q001",
@@ -6732,6 +6732,38 @@ const BANK = {
       "explanation": "大鼠灌胃给药常用容量为每只1～4 mL，故选择B。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:35:18.398Z"
+    },
+    {
+      "id": "q234",
+      "number": 234,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物剖检的检查内容包括脏器的（ ）等。",
+      "options": [
+        {
+          "key": "A",
+          "text": "位置、大小"
+        },
+        {
+          "key": "B",
+          "text": "色泽、附加物"
+        },
+        {
+          "key": "C",
+          "text": "质地、切面"
+        },
+        {
+          "key": "D",
+          "text": "以上都是"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 以上都是",
+      "explanation": "实验动物剖检需检查脏器的位置、大小、色泽、附加物、质地及切面等，故以上都是。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:35:45.119Z"
     }
   ]
 };
