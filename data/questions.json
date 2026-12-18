@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T01:38:00.366Z",
+  "updatedAt": "2026-12-18T01:38:54.583Z",
   "questions": [
     {
       "id": "q001",
@@ -6928,6 +6928,41 @@
       "explanation": "家兔体温稳定、皮肤敏感且易操作，常用于发热试验、热原检查、皮肤刺激试验及急性动物实验。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T01:37:59.578Z"
+    },
+    {
+      "id": "q240",
+      "number": 240,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "小型猪的胃细胞类型、绒毛及分泌物与人类似，多用于 （ ） 等的研究。",
+      "options": [
+        {
+          "key": "A",
+          "text": "全肠外营养"
+        },
+        {
+          "key": "B",
+          "text": "胃溃疡"
+        },
+        {
+          "key": "C",
+          "text": "肠移植"
+        },
+        {
+          "key": "D",
+          "text": "肠道对初乳的反应"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 全肠外营养；B. 胃溃疡；C. 肠移植；D. 肠道对初乳的反应",
+      "explanation": "小型猪消化道解剖、胃黏膜细胞类型及分泌物与人类相似，常用于全肠外营养、胃溃疡、肠移植和肠道对初乳反应等研究。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-18T01:38:53.387Z"
     }
   ]
 }
