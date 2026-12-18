@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T14:29:33.641Z",
+  "exportedAt": "2026-12-18T14:29:49.424Z",
   "attempt": {
     "attempt": 1,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "84",
     "id": "attempt_1797603649892_453",
-    "lastActiveAt": "2026-12-18T14:29:32.009Z",
-    "lastSeenAt": "2026-12-18T14:29:32.013Z",
+    "lastActiveAt": "2026-12-18T14:29:47.628Z",
+    "lastSeenAt": "2026-12-18T14:29:47.632Z",
     "questions": [
       {
         "answer": [
@@ -1801,9 +1801,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 173,
+        "confidence": 0.78,
         "num": 49,
-        "type": "multiple",
-        "stem": "大鼠对某些营养缺乏非常敏感，下列描述不正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1822,6 +1826,41 @@
             "text": "对微量元素、维生素A和B的缺乏敏感"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-18T14:29:46.902Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠对某些营养缺乏非常敏感，下列描述不正确的是 （ ） 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.2,
+          "C": 0.8,
+          "D": 0.78
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 50,
+        "type": "multiple",
+        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
+        "options": [
+          {
+            "key": "A",
+            "text": "A.牙齿形态学"
+          },
+          {
+            "key": "B",
+            "text": "口腔咬合关系"
+          },
+          {
+            "key": "C",
+            "text": "牙齿填补材料的生物安全性"
+          },
+          {
+            "key": "D",
+            "text": "龋齿"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1829,7 +1868,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-18T14:29:32.013Z"
+        "seenAt": "2026-12-18T14:29:47.632Z"
       }
     ],
     "startQuestion": 1,
