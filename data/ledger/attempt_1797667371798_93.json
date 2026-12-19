@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:00.153Z",
+  "exportedAt": "2026-12-19T08:14:23.524Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:13:53.556Z",
-    "lastSeenAt": "2026-12-19T08:13:56.876Z",
+    "lastActiveAt": "2026-12-19T08:14:20.522Z",
+    "lastSeenAt": "2026-12-19T08:14:20.531Z",
     "questions": [
       {
         "answer": [
@@ -2765,9 +2765,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": null,
+        "confidence": null,
         "num": 80,
-        "type": "judgment",
-        "stem": "SCID小鼠是T淋巴细胞、B淋巴细胞联合免疫缺陷动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2778,16 +2781,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:13:56.876Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "SCID小鼠是T淋巴细胞、B淋巴细胞联合免疫缺陷动物。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 81,
+        "type": "judgment",
+        "stem": "豚鼠皮内注射给药时，首先剪去皮内注射区域的毛，然后用脱毛剂除毛，间隔1d后才能进行皮内注射，注射方法与大鼠相同。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:13:56.876Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:14:20.531Z"
       }
     ],
     "startQuestion": 2,
