@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:59.532Z",
+  "exportedAt": "2026-12-19T08:13:03.825Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:12:57.885Z",
-    "lastSeenAt": "2026-12-19T08:12:57.893Z",
+    "lastActiveAt": "2026-12-19T08:13:01.983Z",
+    "lastSeenAt": "2026-12-19T08:13:01.994Z",
     "questions": [
       {
         "answer": [
@@ -2547,9 +2547,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 262,
+        "confidence": 0.96,
         "num": 72,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:13:01.260Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "地鼠对移植瘤接受性强．肿瘤易生长，被广泛应用于肿瘤增殖、致癌、抗癌、移植、药物筛选、X射线治疗等的研究。（ ）",
+        "support": {
+          "A": 0.96,
+          "B": 0.04
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 73,
+        "type": "judgment",
+        "stem": "利用家兔刺激性排卵的特性，能够准确地掌握其排卵和怀孕的时间。（ ）",
         "options": [
           {
             "key": "A",
@@ -2567,7 +2595,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:12:57.893Z"
+        "seenAt": "2026-12-19T08:13:01.994Z"
       }
     ],
     "startQuestion": 2,
