@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:45.563Z",
+  "exportedAt": "2026-12-19T08:16:36.398Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797667371798_93",
     "lastActiveAt": "2026-12-19T08:15:40.819Z",
-    "lastSeenAt": "2026-12-19T08:15:42.891Z",
+    "lastSeenAt": "2026-12-19T08:16:33.544Z",
     "questions": [
       {
         "answer": [
@@ -782,7 +782,7 @@
           "C"
         ],
         "bankNumber": 18,
-        "confidence": 0.98,
+        "confidence": 0.96,
         "num": 21,
         "options": [
           {
@@ -802,15 +802,15 @@
             "text": "光照强度"
           }
         ],
-        "rawConfidence": 0.98,
-        "recordedAt": "2026-12-19T08:15:42.891Z",
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:16:33.544Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "大鼠对( )极为敏感，长期的慢性刺激会引起大鼠肺炎和进行性肺组织坏死.",
         "support": {
           "A": 0.1,
           "B": 0.05,
-          "C": 0.98,
+          "C": 0.96,
           "D": 0.05
         },
         "type": "single"
