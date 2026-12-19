@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:21.147Z",
+  "exportedAt": "2026-12-19T08:34:26.112Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:34:13.478Z",
+    "lastSeenAt": "2026-12-19T08:34:22.497Z",
     "questions": [
       {
         "answer": [
@@ -1237,6 +1237,44 @@
         "source": "llm",
         "stem": "热原试验最常使用的实验动物是 （ ） 。",
         "support": null,
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 233,
+        "confidence": 0.96,
+        "num": 34,
+        "options": [
+          {
+            "key": "A",
+            "text": "0.2 -0.8"
+          },
+          {
+            "key": "B",
+            "text": "1-4"
+          },
+          {
+            "key": "C",
+            "text": "5-6"
+          },
+          {
+            "key": "D",
+            "text": "6-7"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:34:22.497Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠灌胃容量通常为（ ） mL。",
+        "support": {
+          "A": 0.15,
+          "B": 0.96,
+          "C": 0.18,
+          "D": 0.05
+        },
         "type": "single"
       }
     ],
