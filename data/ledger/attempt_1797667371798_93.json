@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:29.923Z",
+  "exportedAt": "2026-12-19T08:12:37.026Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:12:28.105Z",
-    "lastSeenAt": "2026-12-19T08:12:28.111Z",
+    "lastActiveAt": "2026-12-19T08:12:35.397Z",
+    "lastSeenAt": "2026-12-19T08:12:35.406Z",
     "questions": [
       {
         "answer": [
@@ -2407,9 +2407,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 210,
+        "confidence": 0.9,
         "num": 67,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:12:34.666Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "近交系动物发生遗传变化的主要原因是环境发生了变化。（ ）",
+        "support": {
+          "A": 0.1,
+          "B": 0.9
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 68,
+        "type": "judgment",
+        "stem": "进行动物实验的设施应符合国家实验动物设施各项指标。（ ）",
         "options": [
           {
             "key": "A",
@@ -2427,7 +2455,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:12:28.111Z"
+        "seenAt": "2026-12-19T08:12:35.406Z"
       }
     ],
     "startQuestion": 2,
