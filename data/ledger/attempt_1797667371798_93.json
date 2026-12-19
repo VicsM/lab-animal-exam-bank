@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:20.154Z",
+  "exportedAt": "2026-12-19T08:13:34.229Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:13:18.537Z",
-    "lastSeenAt": "2026-12-19T08:13:18.544Z",
+    "lastActiveAt": "2026-12-19T08:13:32.240Z",
+    "lastSeenAt": "2026-12-19T08:13:32.247Z",
     "questions": [
       {
         "answer": [
@@ -2628,9 +2628,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 73,
+        "confidence": 0.95,
         "num": 75,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:13:31.504Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "家兔的习性和行为具有昼伏夜动、胆小怕惊、群居性差、食粪癖等特征。（ ）",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 76,
+        "type": "judgment",
+        "stem": "豚鼠在分类学上是属于哺乳纲、啮齿目、豚鼠科、豚鼠属。（ ）",
         "options": [
           {
             "key": "A",
@@ -2648,7 +2676,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:13:18.544Z"
+        "seenAt": "2026-12-19T08:13:32.247Z"
       }
     ],
     "startQuestion": 2,
