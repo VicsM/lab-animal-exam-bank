@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:20:45.363Z",
+  "exportedAt": "2026-12-19T08:20:50.298Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -362,9 +362,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "B",
+          "D"
+        ],
+        "bankNumber": 339,
+        "confidence": null,
         "num": 57,
-        "type": "multiple",
-        "stem": "直接标号法是使用染色剂直接在实验动物的（ ） 上编写号码的方法。",
         "options": [
           {
             "key": "A",
@@ -383,17 +387,13 @@
             "text": "耳朵"
           }
         ],
-        "answer": [
-          "B",
-          "D"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:20:42.859Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:20:42.859Z"
+        "source": "llm",
+        "stem": "直接标号法是使用染色剂直接在实验动物的（ ） 上编写号码的方法。",
+        "support": null,
+        "type": "multiple"
       }
     ],
     "startQuestion": 48,
