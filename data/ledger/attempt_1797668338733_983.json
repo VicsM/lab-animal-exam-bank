@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:24:27.565Z",
+  "exportedAt": "2026-12-19T08:24:48.170Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:24:24.532Z",
+    "lastSeenAt": "2026-12-19T08:24:45.830Z",
     "questions": [
       {
         "answer": [
@@ -899,6 +899,34 @@
         "support": {
           "A": 0.1,
           "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 245,
+        "confidence": 0.78,
+        "num": 80,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:24:45.830Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "常用大鼠制作心肌缺血、心律失常、高血压等模型。（ ）",
+        "support": {
+          "A": 0.78,
+          "B": 0.15
         },
         "type": "judgment"
       }
