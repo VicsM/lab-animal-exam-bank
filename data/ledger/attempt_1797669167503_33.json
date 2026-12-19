@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:36:07.296Z",
+  "exportedAt": "2026-12-19T08:36:11.520Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797669167503_33",
     "lastActiveAt": "2026-12-19T08:36:05.395Z",
-    "lastSeenAt": "2026-12-19T08:36:05.407Z",
+    "lastSeenAt": "2026-12-19T08:36:08.212Z",
     "questions": [
       {
         "answer": [
@@ -1129,14 +1129,16 @@
             "text": "受到惊吓时，小鼠尾巴会挺直并猛力甩动"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "C"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:36:05.407Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:36:08.212Z"
       }
     ],
     "startQuestion": 2,
