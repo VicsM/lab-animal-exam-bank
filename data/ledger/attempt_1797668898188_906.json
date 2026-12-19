@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:42:41.061Z",
+  "exportedAt": "2026-12-19T08:42:51.251Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:42:38.314Z",
+    "lastSeenAt": "2026-12-19T08:42:48.902Z",
     "questions": [
       {
         "answer": [
@@ -2863,6 +2863,34 @@
         "support": {
           "A": 0.92,
           "B": 0.08
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 82,
+        "confidence": 0.78,
+        "num": 82,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:42:48.902Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠对外畀刺激反应敏感，在高分贝噪声刺激下，常常出现母鼠吃仔现象。（ ）",
+        "support": {
+          "A": 0.78,
+          "B": 0.22
         },
         "type": "judgment"
       }
