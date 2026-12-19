@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:54:34.522Z",
+  "updatedAt": "2026-12-19T08:54:43.281Z",
   "questions": [
     {
       "id": "q001",
@@ -10000,6 +10000,38 @@
       "explanation": "自发性疾病动物模型在自然条件下发病，疾病发生、发展过程与人类相应疾病很相似，最能模拟人类自然发病状态。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:54:34.522Z"
+    },
+    {
+      "id": "q367",
+      "number": 367,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "小鼠皮内注射给药注射剂量为每次（ ） mL。",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.1"
+        },
+        {
+          "key": "B",
+          "text": "0.2"
+        },
+        {
+          "key": "C",
+          "text": "0.3"
+        },
+        {
+          "key": "D",
+          "text": "0.4"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 0.1",
+      "explanation": "小鼠皮内注射常用剂量为每次0.1 mL，故选A。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:54:43.281Z"
     }
   ]
 }
