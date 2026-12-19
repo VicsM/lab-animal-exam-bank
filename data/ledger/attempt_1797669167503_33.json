@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:45.253Z",
+  "exportedAt": "2026-12-19T08:35:50.741Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:43.460Z",
-    "lastSeenAt": "2026-12-19T08:35:43.470Z",
+    "lastActiveAt": "2026-12-19T08:35:48.908Z",
+    "lastSeenAt": "2026-12-19T08:35:48.922Z",
     "questions": [
       {
         "answer": [
@@ -994,9 +994,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 354,
+        "confidence": 0.92,
         "num": 28,
-        "type": "single",
-        "stem": "下列关于地鼠在医学研究中的应用的描述错误的是 （ ) 。",
         "options": [
           {
             "key": "A",
@@ -1015,6 +1018,41 @@
             "text": "对维生素A、B2及E缺乏不敏感，适宜用于营养学研究"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:35:48.165Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于地鼠在医学研究中的应用的描述错误的是 （ ) 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.15,
+          "C": 0.05,
+          "D": 0.92
+        },
+        "type": "single"
+      },
+      {
+        "num": 29,
+        "type": "single",
+        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
+        "options": [
+          {
+            "key": "A",
+            "text": "回抽胃管时有食糜抽出"
+          },
+          {
+            "key": "B",
+            "text": "回抽胃管时感觉有阻力，注射器活塞被吸回"
+          },
+          {
+            "key": "C",
+            "text": "胃管置于水中无气泡出现"
+          },
+          {
+            "key": "D",
+            "text": "胃管插入后，出现咳嗽情况"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1022,7 +1060,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:43.470Z"
+        "seenAt": "2026-12-19T08:35:48.922Z"
       }
     ],
     "startQuestion": 2,
