@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:23:22.933Z",
+  "updatedAt": "2026-12-19T08:24:11.327Z",
   "questions": [
     {
       "id": "q001",
@@ -9330,6 +9330,38 @@
       "explanation": "大鼠无呕吐反射，不能用于催吐药试验；其余亚急性、慢性毒性及致畸试验均可用大鼠。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:23:22.933Z"
+    },
+    {
+      "id": "q345",
+      "number": 345,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物的处死方法很多，不论采用哪种方法都应遵循（ ） 死的原则。",
+      "options": [
+        {
+          "key": "A",
+          "text": "快"
+        },
+        {
+          "key": "B",
+          "text": "猝"
+        },
+        {
+          "key": "C",
+          "text": "急"
+        },
+        {
+          "key": "D",
+          "text": "安乐"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 安乐",
+      "explanation": "实验动物处死应遵循安乐死原则，使动物在尽量不受痛苦、惊恐和折磨的情况下死亡。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:24:11.327Z"
     }
   ]
 }
