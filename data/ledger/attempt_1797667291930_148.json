@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:01:34.384Z",
+  "attempt": {
+    "id": "attempt_1797667291930_148",
+    "attempt": 1,
+    "examId": "",
+    "url": "https://lac1.jnu.edu.cn/exam/myExam",
+    "startedAt": "2026-12-19T08:01:31.930Z",
+    "startQuestion": null,
+    "startStem": "",
+    "status": "in_progress",
+    "events": [
+      {
+        "type": "manual_start",
+        "at": "2026-12-19T08:01:31.930Z",
+        "num": null
+      }
+    ],
+    "questions": []
+  }
+}
