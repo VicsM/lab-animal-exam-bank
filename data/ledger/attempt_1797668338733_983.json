@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:22:53.989Z",
+  "exportedAt": "2026-12-19T08:22:57.416Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:22:45.433Z",
+    "lastSeenAt": "2026-12-19T08:22:54.738Z",
     "questions": [
       {
         "answer": [
@@ -595,6 +595,34 @@
         "source": "llm",
         "stem": "比较医学是对比研究人与实验动物，动物与实验动物，不同种的实验动物，不同品种、品系的实验动物间的基本生命现象及其相互关系的一门新兴学科。（ ）",
         "support": null,
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 285,
+        "confidence": 0.82,
+        "num": 65,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-19T08:22:54.738Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "普通环境设施适用于饲育教学等用途的普通级实验动物。（ ）",
+        "support": {
+          "A": 0.82,
+          "B": 0.18
+        },
         "type": "judgment"
       }
     ],
