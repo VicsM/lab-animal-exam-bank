@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:05.674Z",
+  "exportedAt": "2026-12-19T08:15:18.927Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,9 +12,40 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:15:04.025Z",
-    "lastSeenAt": "2026-12-19T08:15:04.033Z",
+    "lastActiveAt": "2026-12-19T08:15:16.372Z",
+    "lastSeenAt": "2026-12-19T08:15:16.379Z",
     "questions": [
+      {
+        "num": 1,
+        "type": "single",
+        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "品系"
+          },
+          {
+            "key": "B",
+            "text": "亚系"
+          },
+          {
+            "key": "C",
+            "text": "支系"
+          },
+          {
+            "key": "D",
+            "text": "重组近交系"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:15:16.379Z"
+      },
       {
         "answer": [
           "D"
@@ -2871,9 +2902,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 153,
+        "confidence": 0.95,
         "num": 84,
-        "type": "judgment",
-        "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
         "options": [
           {
             "key": "A",
@@ -2884,14 +2918,16 @@
             "text": "错误"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:15:04.033Z"
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:15:08.419Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
+        "support": {
+          "A": 0.1,
+          "B": 0.95
+        },
+        "type": "judgment"
       }
     ],
     "startQuestion": 2,
