@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:03.825Z",
+  "exportedAt": "2026-12-19T08:13:10.742Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:13:01.983Z",
-    "lastSeenAt": "2026-12-19T08:13:01.994Z",
+    "lastActiveAt": "2026-12-19T08:13:09.103Z",
+    "lastSeenAt": "2026-12-19T08:13:09.110Z",
     "questions": [
       {
         "answer": [
@@ -2575,9 +2575,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 142,
+        "confidence": 0.88,
         "num": 73,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-19T08:13:08.366Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "利用家兔刺激性排卵的特性，能够准确地掌握其排卵和怀孕的时间。（ ）",
+        "support": {
+          "A": 0.88,
+          "B": 0.12
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 74,
+        "type": "judgment",
+        "stem": "小鼠的寿命一般为2-3年。（ ）",
         "options": [
           {
             "key": "A",
@@ -2595,7 +2623,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:13:01.994Z"
+        "seenAt": "2026-12-19T08:13:09.110Z"
       }
     ],
     "startQuestion": 2,
