@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:31:05.191Z",
+  "exportedAt": "2026-12-19T08:31:10.706Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -571,9 +571,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 354,
+        "confidence": null,
         "num": 16,
-        "type": "single",
-        "stem": "下列关于地鼠在医学研究中的应用的描述错误的是 （ ) 。",
         "options": [
           {
             "key": "A",
@@ -592,16 +595,13 @@
             "text": "对维生素A、B2及E缺乏不敏感，适宜用于营养学研究"
           }
         ],
-        "answer": [
-          "D"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:31:02.893Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:31:02.893Z"
+        "source": "llm",
+        "stem": "下列关于地鼠在医学研究中的应用的描述错误的是 （ ) 。",
+        "support": null,
+        "type": "single"
       }
     ],
     "startQuestion": 1,
