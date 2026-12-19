@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:17.544Z",
+  "exportedAt": "2026-12-19T08:41:22.373Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:41:15.771Z",
-    "lastSeenAt": "2026-12-19T08:41:15.784Z",
+    "lastActiveAt": "2026-12-19T08:41:20.507Z",
+    "lastSeenAt": "2026-12-19T08:41:20.521Z",
     "questions": [
       {
         "answer": [
@@ -2777,9 +2777,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 142,
+        "confidence": 0.78,
         "num": 79,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:41:19.767Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "利用家兔刺激性排卵的特性，能够准确地掌握其排卵和怀孕的时间。（ ）",
+        "support": {
+          "A": 0.78,
+          "B": 0.22
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 80,
+        "type": "judgment",
+        "stem": "给大鼠腹腔注射链霉素可制作诱发性糖尿病动物模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2797,7 +2825,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:41:15.784Z"
+        "seenAt": "2026-12-19T08:41:20.521Z"
       }
     ],
     "startQuestion": 2,
