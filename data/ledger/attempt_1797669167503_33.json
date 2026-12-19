@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:51.437Z",
+  "exportedAt": "2026-12-19T08:37:56.873Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:49.059Z",
-    "lastSeenAt": "2026-12-19T08:37:49.071Z",
+    "lastActiveAt": "2026-12-19T08:37:54.959Z",
+    "lastSeenAt": "2026-12-19T08:37:54.969Z",
     "questions": [
       {
         "answer": [
@@ -1630,9 +1630,14 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 122,
+        "confidence": 0.78,
         "num": 45,
-        "type": "multiple",
-        "stem": "实验用动物包括 （ ） 等动物。",
         "options": [
           {
             "key": "A",
@@ -1651,6 +1656,41 @@
             "text": "动物细胞"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:37:54.214Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验用动物包括 （ ） 等动物。",
+        "support": {
+          "A": 0.95,
+          "B": 0.78,
+          "C": 0.78,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 46,
+        "type": "multiple",
+        "stem": "实验动物具有的三大特点是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "遗传学要求"
+          },
+          {
+            "key": "B",
+            "text": "应用要求"
+          },
+          {
+            "key": "C",
+            "text": "微生物寄生虫监控要求"
+          },
+          {
+            "key": "D",
+            "text": "以上都错"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1658,7 +1698,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:49.071Z"
+        "seenAt": "2026-12-19T08:37:54.969Z"
       }
     ],
     "startQuestion": 2,
