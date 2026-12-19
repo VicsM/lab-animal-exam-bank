@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:03:13.225Z",
+  "exportedAt": "2026-12-19T08:03:17.309Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,13 +13,12 @@
     "examId": "85",
     "id": "attempt_1797667371798_93",
     "lastActiveAt": "2026-12-19T08:03:10.284Z",
-    "lastSeenAt": "2026-12-19T08:03:10.285Z",
+    "lastSeenAt": "2026-12-19T08:03:14.949Z",
     "questions": [
       {
-        "answer": [],
-        "bankNumber": null,
-        "confidence": null,
         "num": 2,
+        "type": "single",
+        "stem": "实验动物是指对其（ ）实行控制的动物",
         "options": [
           {
             "key": "A",
@@ -38,13 +37,16 @@
             "text": "微生物和寄生虫"
           }
         ],
-        "rawConfidence": null,
-        "seenAt": "2026-12-19T08:02:51.801Z",
-        "selectedOk": false,
-        "source": "",
-        "stem": "实验动物是指对其（ ）实行控制的动物",
+        "answer": [
+          "D"
+        ],
+        "source": "llm",
+        "bankNumber": null,
         "support": null,
-        "type": "single"
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:03:14.949Z"
       }
     ],
     "startQuestion": 2,
