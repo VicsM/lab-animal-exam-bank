@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:50.741Z",
+  "exportedAt": "2026-12-19T08:36:03.702Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:48.908Z",
-    "lastSeenAt": "2026-12-19T08:35:48.922Z",
+    "lastActiveAt": "2026-12-19T08:36:01.321Z",
+    "lastSeenAt": "2026-12-19T08:36:01.332Z",
     "questions": [
       {
         "answer": [
@@ -1032,9 +1032,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 30,
+        "confidence": 0.96,
         "num": 29,
-        "type": "single",
-        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
         "options": [
           {
             "key": "A",
@@ -1053,6 +1056,41 @@
             "text": "胃管插入后，出现咳嗽情况"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:36:00.581Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
+        "support": {
+          "A": 0.1,
+          "B": 0.45,
+          "C": 0.1,
+          "D": 0.96
+        },
+        "type": "single"
+      },
+      {
+        "num": 30,
+        "type": "single",
+        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "昼伏夜动，喜群居"
+          },
+          {
+            "key": "B",
+            "text": "胆小怕惊，喜啃咬"
+          },
+          {
+            "key": "C",
+            "text": "抗病力较强，对外界刺激不敏感"
+          },
+          {
+            "key": "D",
+            "text": "寿命短，只有2.5 -3年"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1060,7 +1098,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:48.922Z"
+        "seenAt": "2026-12-19T08:36:01.332Z"
       }
     ],
     "startQuestion": 2,
