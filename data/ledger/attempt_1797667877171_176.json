@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:05.190Z",
+  "exportedAt": "2026-12-19T08:14:12.735Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:14:02.853Z",
+    "lastSeenAt": "2026-12-19T08:14:10.352Z",
     "questions": [
       {
         "answer": [
@@ -691,6 +691,44 @@
           "B": 0.05,
           "C": 0.05,
           "D": 0.02
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 22,
+        "confidence": 0.95,
+        "num": 24,
+        "options": [
+          {
+            "key": "A",
+            "text": "大鼠"
+          },
+          {
+            "key": "B",
+            "text": "小鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:14:10.352Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中对青霉素十分敏感，注射后极易导致过敏死亡的动物是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.15
         },
         "type": "single"
       }
