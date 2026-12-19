@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:34.712Z",
+  "exportedAt": "2026-12-19T08:40:42.343Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:40:32.356Z",
+    "lastSeenAt": "2026-12-19T08:40:39.982Z",
     "questions": [
       {
         "answer": [
@@ -2421,6 +2421,34 @@
         "support": {
           "A": 0.88,
           "B": 0.12
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 284,
+        "confidence": 0.98,
+        "num": 66,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:40:39.982Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "屏障环境适合于饲养SPF级实验动物。（ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.05
         },
         "type": "judgment"
       }
