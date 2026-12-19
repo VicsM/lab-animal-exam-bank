@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:35.167Z",
+  "exportedAt": "2026-12-19T08:11:42.042Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:11:33.412Z",
-    "lastSeenAt": "2026-12-19T08:11:33.420Z",
+    "lastActiveAt": "2026-12-19T08:11:40.396Z",
+    "lastSeenAt": "2026-12-19T08:11:40.402Z",
     "questions": [
       {
         "answer": [
@@ -2165,9 +2165,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 59,
+        "confidence": 0.8,
         "num": 59,
-        "type": "multiple",
-        "stem": "动物应享有的“五大自由”包括____等自由。",
         "options": [
           {
             "key": "A",
@@ -2186,6 +2192,41 @@
             "text": "表达天性"
           }
         ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:11:39.666Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物应享有的“五大自由”包括____等自由。",
+        "support": {
+          "A": 0.8,
+          "B": 0.82,
+          "C": 0.95,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 60,
+        "type": "multiple",
+        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
+        "options": [
+          {
+            "key": "A",
+            "text": "项目"
+          },
+          {
+            "key": "B",
+            "text": "计划"
+          },
+          {
+            "key": "C",
+            "text": "设计"
+          },
+          {
+            "key": "D",
+            "text": "操作"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2193,7 +2234,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:11:33.420Z"
+        "seenAt": "2026-12-19T08:11:40.402Z"
       }
     ],
     "startQuestion": 2,
