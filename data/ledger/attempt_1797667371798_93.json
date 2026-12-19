@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:02:54.242Z",
+  "attempt": {
+    "attempt": 2,
+    "events": [
+      {
+        "at": "2026-12-19T08:02:51.798Z",
+        "num": 2,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "85",
+    "id": "attempt_1797667371798_93",
+    "lastActiveAt": "2026-12-19T08:02:51.800Z",
+    "questions": [
+      {
+        "num": 2,
+        "type": "single",
+        "stem": "实验动物是指对其（ ）实行控制的动物",
+        "options": [
+          {
+            "key": "A",
+            "text": "运动"
+          },
+          {
+            "key": "B",
+            "text": "生长"
+          },
+          {
+            "key": "C",
+            "text": "活动"
+          },
+          {
+            "key": "D",
+            "text": "微生物和寄生虫"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:02:51.801Z"
+      }
+    ],
+    "startQuestion": 2,
+    "startStem": "实验动物是指对其（ ）实行控制的动物",
+    "startedAt": "2026-12-19T08:02:51.798Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=85",
+    "lastSeenAt": "2026-12-19T08:02:51.801Z"
+  }
+}
