@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:48.285Z",
+  "exportedAt": "2026-12-19T08:14:53.537Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:14:45.785Z",
+    "lastSeenAt": "2026-12-19T08:14:50.987Z",
     "questions": [
       {
         "answer": [
@@ -881,6 +881,44 @@
           "B": 0.1,
           "C": 0.72,
           "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 27,
+        "confidence": 0.98,
+        "num": 29,
+        "options": [
+          {
+            "key": "A",
+            "text": "不典型"
+          },
+          {
+            "key": "B",
+            "text": "易波动"
+          },
+          {
+            "key": "C",
+            "text": "不恒定"
+          },
+          {
+            "key": "D",
+            "text": "典型"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:14:50.986Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔体温变化十分灵敏，最容易产生发热反应，发热过程（ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.98
         },
         "type": "single"
       }
