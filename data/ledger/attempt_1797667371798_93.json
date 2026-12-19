@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:37.026Z",
+  "exportedAt": "2026-12-19T08:12:42.708Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:12:35.397Z",
-    "lastSeenAt": "2026-12-19T08:12:35.406Z",
+    "lastActiveAt": "2026-12-19T08:12:41.067Z",
+    "lastSeenAt": "2026-12-19T08:12:41.074Z",
     "questions": [
       {
         "answer": [
@@ -2435,9 +2435,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 139,
+        "confidence": 0.9,
         "num": 68,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:12:40.342Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "进行动物实验的设施应符合国家实验动物设施各项指标。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 69,
+        "type": "judgment",
+        "stem": "杂交群动物具有杂交优势，生活力和抗病力比近交系强。（ ）",
         "options": [
           {
             "key": "A",
@@ -2455,7 +2483,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:12:35.406Z"
+        "seenAt": "2026-12-19T08:12:41.074Z"
       }
     ],
     "startQuestion": 2,
