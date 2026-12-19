@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:24:08.543Z",
+  "exportedAt": "2026-12-19T08:24:27.565Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:24:06.161Z",
+    "lastSeenAt": "2026-12-19T08:24:24.532Z",
     "questions": [
       {
         "answer": [
@@ -846,6 +846,59 @@
         "support": {
           "A": 0.96,
           "B": 0.04
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 346,
+        "confidence": null,
+        "num": 78,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:24:18.913Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "鼠心电图中没有S-T段。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 76,
+        "confidence": 0.95,
+        "num": 79,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:24:24.532Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "夏天天气炎热，小鼠可用出汗来调节体温。",
+        "support": {
+          "A": 0.1,
+          "B": 0.95
         },
         "type": "judgment"
       }
