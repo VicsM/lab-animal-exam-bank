@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:02.656Z",
+  "exportedAt": "2026-12-19T08:40:07.701Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:39:59.827Z",
+    "lastSeenAt": "2026-12-19T08:40:05.143Z",
     "questions": [
       {
         "answer": [
@@ -2309,6 +2309,34 @@
         "support": {
           "A": 0.1,
           "B": 0.9
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 321,
+        "confidence": 0.86,
+        "num": 62,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.86,
+        "recordedAt": "2026-12-19T08:40:05.143Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "比较医学是对比研究人与实验动物，动物与实验动物，不同种的实验动物，不同品种、品系的实验动物间的基本生命现象及其相互关系的一门新兴学科。（ ）",
+        "support": {
+          "A": 0.86,
+          "B": 0.14
         },
         "type": "judgment"
       }
