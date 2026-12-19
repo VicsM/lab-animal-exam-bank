@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:48.027Z",
+  "exportedAt": "2026-12-19T08:37:54.702Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:37:45.653Z",
+    "lastSeenAt": "2026-12-19T08:37:52.270Z",
     "questions": [
       {
         "answer": [
@@ -1892,6 +1892,46 @@
           "B": 0.05,
           "C": 0.95,
           "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 172,
+        "confidence": 0.84,
+        "num": 51,
+        "options": [
+          {
+            "key": "A",
+            "text": "可用于急性毒性试验"
+          },
+          {
+            "key": "B",
+            "text": "可用于亚急性毒性试验"
+          },
+          {
+            "key": "C",
+            "text": "可用于致畸、致癌、致突变试验"
+          },
+          {
+            "key": "D",
+            "text": "不能用于药物最大耐药量的测定"
+          }
+        ],
+        "rawConfidence": 0.84,
+        "recordedAt": "2026-12-19T08:37:52.270Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对小鼠在药物安全性评价试验中的应用描述正确的是 （ ） 。",
+        "support": {
+          "A": 0.92,
+          "B": 0.88,
+          "C": 0.84,
+          "D": 0.12
         },
         "type": "multiple"
       }
