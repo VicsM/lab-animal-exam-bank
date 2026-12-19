@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:16.651Z",
+  "exportedAt": "2026-12-19T08:38:28.034Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:38:14.260Z",
+    "lastSeenAt": "2026-12-19T08:38:22.366Z",
     "questions": [
       {
         "answer": [
@@ -2010,9 +2010,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 361,
+        "confidence": null,
         "num": 54,
-        "type": "multiple",
-        "stem": "下面关于裸大鼠的描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2031,18 +2036,53 @@
             "text": "B淋巴细胞正常，在开放环境中饲养不会立刻死亡"
           }
         ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:38:14.260Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "下面关于裸大鼠的描述正确的是 （ ） 。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
         "answer": [
           "A",
           "B",
-          "D"
+          "C"
         ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
+        "bankNumber": 124,
+        "confidence": 0.75,
+        "num": 55,
+        "options": [
+          {
+            "key": "A",
+            "text": "研究地鼠冬眠时的代谢特点，适宜做冬眠生理研究"
+          },
+          {
+            "key": "B",
+            "text": "可用于内分泌如肾上腺、脑垂体、甲状腺等功能的研究"
+          },
+          {
+            "key": "C",
+            "text": "中国地鼠易发生自发性遗传性糖尿病，是研究真性糖尿病的良好动物模型"
+          },
+          {
+            "key": "D",
+            "text": "对维生素A、B2及E缺乏不敏感，适宜用于营养学研究"
+          }
+        ],
+        "rawConfidence": 0.75,
+        "recordedAt": "2026-12-19T08:38:22.366Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:38:14.260Z"
+        "source": "bank",
+        "stem": "下列关于地鼠在医学研究中的应用的描述正确的是 （ ） 。",
+        "support": {
+          "A": 0.75,
+          "B": 0.78,
+          "C": 0.95,
+          "D": 0.15
+        },
+        "type": "multiple"
       }
     ],
     "startQuestion": 1,
