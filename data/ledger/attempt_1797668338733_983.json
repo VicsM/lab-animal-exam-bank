@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:20:36.233Z",
+  "exportedAt": "2026-12-19T08:20:41.387Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -327,9 +327,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 338,
+        "confidence": null,
         "num": 56,
-        "type": "multiple",
-        "stem": "一个良好的疾病动物模型应具有以下特点: （ ） 。",
         "options": [
           {
             "key": "A",
@@ -348,18 +353,13 @@
             "text": "动物背景资料完整"
           }
         ],
-        "answer": [
-          "A",
-          "B",
-          "D"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:20:33.713Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:20:33.713Z"
+        "source": "llm",
+        "stem": "一个良好的疾病动物模型应具有以下特点: （ ） 。",
+        "support": null,
+        "type": "multiple"
       }
     ],
     "startQuestion": 48,
