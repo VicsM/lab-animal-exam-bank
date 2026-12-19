@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:36:48.819Z",
+  "exportedAt": "2026-12-19T08:36:52.595Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:36:46.221Z",
-    "lastSeenAt": "2026-12-19T08:36:46.232Z",
+    "lastActiveAt": "2026-12-19T08:36:50.209Z",
+    "lastSeenAt": "2026-12-19T08:36:50.221Z",
     "questions": [
       {
         "answer": [
@@ -1179,9 +1179,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 33,
+        "confidence": 0.96,
         "num": 33,
-        "type": "single",
-        "stem": "大鼠、小鼠可用水浸应激法诱发稳定的 （ ） 模型。",
         "options": [
           {
             "key": "A",
@@ -1200,6 +1203,41 @@
             "text": "肺炎"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:36:49.469Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠、小鼠可用水浸应激法诱发稳定的 （ ） 模型。",
+        "support": {
+          "A": 0.96,
+          "B": 0.05,
+          "C": 0.04,
+          "D": 0.04
+        },
+        "type": "single"
+      },
+      {
+        "num": 34,
+        "type": "single",
+        "stem": "动物实验中可能产生的废弃物有（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "污水"
+          },
+          {
+            "key": "B",
+            "text": "污物"
+          },
+          {
+            "key": "C",
+            "text": "动物尸体"
+          },
+          {
+            "key": "D",
+            "text": "以上三种都是"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1207,7 +1245,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:36:46.232Z"
+        "seenAt": "2026-12-19T08:36:50.221Z"
       }
     ],
     "startQuestion": 2,
