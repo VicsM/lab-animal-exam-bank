@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:30:30.731Z",
+  "exportedAt": "2026-12-19T08:30:36.874Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -429,9 +429,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 352,
+        "confidence": null,
         "num": 12,
-        "type": "single",
-        "stem": "近交系动物的缺点表现在 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -450,16 +453,13 @@
             "text": "易于产生突变基因，产生自发性疾病"
           }
         ],
-        "answer": [
-          "A"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:30:28.265Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:30:28.265Z"
+        "source": "llm",
+        "stem": "近交系动物的缺点表现在 （ ） 。",
+        "support": null,
+        "type": "single"
       }
     ],
     "startQuestion": 1,
