@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:12.735Z",
+  "exportedAt": "2026-12-19T08:14:19.557Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:14:10.352Z",
+    "lastSeenAt": "2026-12-19T08:14:17.179Z",
     "questions": [
       {
         "answer": [
@@ -729,6 +729,44 @@
           "B": 0.05,
           "C": 0.95,
           "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 96,
+        "confidence": 0.96,
+        "num": 25,
+        "options": [
+          {
+            "key": "A",
+            "text": "减压"
+          },
+          {
+            "key": "B",
+            "text": "迷走"
+          },
+          {
+            "key": "C",
+            "text": "植物"
+          },
+          {
+            "key": "D",
+            "text": "中枢"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:14:17.179Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔颈部有（ ） 神经的独立分支。",
+        "support": {
+          "A": 0.96,
+          "B": 0.45,
+          "C": 0.1,
+          "D": 0.05
         },
         "type": "single"
       }
