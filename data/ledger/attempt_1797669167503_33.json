@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:26.729Z",
+  "exportedAt": "2026-12-19T08:40:35.209Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:40:24.887Z",
-    "lastSeenAt": "2026-12-19T08:40:24.903Z",
+    "lastActiveAt": "2026-12-19T08:40:32.335Z",
+    "lastSeenAt": "2026-12-19T08:40:32.348Z",
     "questions": [
       {
         "answer": [
@@ -2494,9 +2494,65 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 303,
+        "confidence": 0.9,
         "num": 69,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:40:28.421Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "清洁级小鼠是目前国际上通用的动物。（ ）",
+        "support": {
+          "A": 0.1,
+          "B": 0.9
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 141,
+        "confidence": 0.95,
+        "num": 70,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:40:31.596Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠肝脏再生能力极强，被切除60% -70%后仍可再生。（ ）",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 71,
+        "type": "judgment",
+        "stem": "成年大鼠的胃容量为4 -7 mL。（ ）",
         "options": [
           {
             "key": "A",
@@ -2514,7 +2570,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:40:24.903Z"
+        "seenAt": "2026-12-19T08:40:32.348Z"
       }
     ],
     "startQuestion": 2,
