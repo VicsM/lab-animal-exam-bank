@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:05.739Z",
+  "exportedAt": "2026-12-19T08:39:10.707Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:04.082Z",
-    "lastSeenAt": "2026-12-19T08:39:04.093Z",
+    "lastActiveAt": "2026-12-19T08:39:08.913Z",
+    "lastSeenAt": "2026-12-19T08:39:08.924Z",
     "questions": [
       {
         "answer": [
@@ -1986,9 +1986,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "B",
+          "C"
+        ],
+        "bankNumber": 281,
+        "confidence": 0.92,
         "num": 54,
-        "type": "multiple",
-        "stem": "豚鼠有（ ） 超敏反应，是研究超敏反应的良好模型。",
         "options": [
           {
             "key": "A",
@@ -2007,6 +2011,41 @@
             "text": "超速发型"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:39:08.159Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "豚鼠有（ ） 超敏反应，是研究超敏反应的良好模型。",
+        "support": {
+          "A": 0.1,
+          "B": 0.92,
+          "C": 0.92,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 55,
+        "type": "multiple",
+        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胃属单室胃"
+          },
+          {
+            "key": "B",
+            "text": "小鼠有胆囊"
+          },
+          {
+            "key": "C",
+            "text": "胰腺像脂肪组织"
+          },
+          {
+            "key": "D",
+            "text": "腭或咽部无扁桃体"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2014,7 +2053,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:39:04.093Z"
+        "seenAt": "2026-12-19T08:39:08.924Z"
       }
     ],
     "startQuestion": 2,
