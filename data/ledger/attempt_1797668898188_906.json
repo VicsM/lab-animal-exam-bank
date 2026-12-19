@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:32:32.656Z",
+  "exportedAt": "2026-12-19T08:32:38.789Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:32:30.048Z",
+    "lastSeenAt": "2026-12-19T08:32:36.241Z",
     "questions": [
       {
         "answer": [
@@ -937,6 +937,44 @@
           "B": 0.92,
           "C": 0.1,
           "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 343,
+        "confidence": 0.8,
+        "num": 26,
+        "options": [
+          {
+            "key": "A",
+            "text": "全年多发情、发情周期4-5天"
+          },
+          {
+            "key": "B",
+            "text": "全年多发情、发情周期7-8天"
+          },
+          {
+            "key": "C",
+            "text": "小鼠是季节发情动物"
+          },
+          {
+            "key": "D",
+            "text": "有月经"
+          }
+        ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:32:36.241Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "小鼠适合于做计划生育研究，这是因为小鼠繁殖力强、妊娠期短，且（ ） 。",
+        "support": {
+          "A": 0.8,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.05
         },
         "type": "single"
       }
