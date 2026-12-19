@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:33:26.688Z",
+  "exportedAt": "2026-12-19T08:33:33.391Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:32:47.512Z",
-    "lastSeenAt": "2026-12-19T08:33:24.338Z",
+    "lastActiveAt": "2026-12-19T08:33:31.012Z",
+    "lastSeenAt": "2026-12-19T08:33:31.021Z",
     "questions": [
       {
         "answer": [
@@ -166,6 +166,37 @@
           "D": 0.12
         },
         "type": "single"
+      },
+      {
+        "num": 6,
+        "type": "single",
+        "stem": "无特定病原体是指: （ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "机体内不带有特定的微生物和寄生虫存在。"
+          },
+          {
+            "key": "B",
+            "text": "机体外不带有特定的微生物和寄生虫存在。"
+          },
+          {
+            "key": "C",
+            "text": "机体内外不带有特定的微生物和寄生虫存在，也不带有非特定的微生物和寄生虫的动物。"
+          },
+          {
+            "key": "D",
+            "text": "机体内外不带有特定的微生物和寄生虫存在，但可能带有非特定的微生物和寄生虫的动物。"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:33:31.021Z"
       }
     ],
     "startQuestion": 2,
