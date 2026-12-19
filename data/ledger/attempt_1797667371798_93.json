@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:07:21.351Z",
+  "exportedAt": "2026-12-19T08:07:26.407Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797667371798_93",
     "lastActiveAt": "2026-12-19T08:07:19.728Z",
-    "lastSeenAt": "2026-12-19T08:07:19.734Z",
+    "lastSeenAt": "2026-12-19T08:07:23.372Z",
     "questions": [
       {
         "answer": [
@@ -1243,14 +1243,16 @@
             "text": "酒精"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "A"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:07:19.734Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:07:23.372Z"
       }
     ],
     "startQuestion": 2,
