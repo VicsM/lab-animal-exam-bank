@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:00.471Z",
+  "exportedAt": "2026-12-19T08:15:05.674Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:14:58.620Z",
-    "lastSeenAt": "2026-12-19T08:14:58.630Z",
+    "lastActiveAt": "2026-12-19T08:15:04.025Z",
+    "lastSeenAt": "2026-12-19T08:15:04.033Z",
     "questions": [
       {
         "answer": [
@@ -2843,9 +2843,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 83,
+        "confidence": 0.76,
         "num": 83,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.76,
+        "recordedAt": "2026-12-19T08:15:03.289Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "动物康乐是指动物自身感受的状态，指动物个体在某个特定时间段或整个生命周期内生理和精神与所处环境的协调状况。",
+        "support": {
+          "A": 0.76,
+          "B": 0.18
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 84,
+        "type": "judgment",
+        "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
         "options": [
           {
             "key": "A",
@@ -2863,7 +2891,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:14:58.630Z"
+        "seenAt": "2026-12-19T08:15:04.033Z"
       }
     ],
     "startQuestion": 2,
