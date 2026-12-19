@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:02:54.242Z",
+  "exportedAt": "2026-12-19T08:03:13.225Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,12 +12,14 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:02:51.800Z",
+    "lastActiveAt": "2026-12-19T08:03:10.284Z",
+    "lastSeenAt": "2026-12-19T08:03:10.285Z",
     "questions": [
       {
+        "answer": [],
+        "bankNumber": null,
+        "confidence": null,
         "num": 2,
-        "type": "single",
-        "stem": "实验动物是指对其（ ）实行控制的动物",
         "options": [
           {
             "key": "A",
@@ -36,21 +38,19 @@
             "text": "微生物和寄生虫"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "seenAt": "2026-12-19T08:02:51.801Z",
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:02:51.801Z"
+        "source": "",
+        "stem": "实验动物是指对其（ ）实行控制的动物",
+        "support": null,
+        "type": "single"
       }
     ],
     "startQuestion": 2,
     "startStem": "实验动物是指对其（ ）实行控制的动物",
     "startedAt": "2026-12-19T08:02:51.798Z",
     "status": "in_progress",
-    "url": "https://lac1.jnu.edu.cn/examStart?examId=85",
-    "lastSeenAt": "2026-12-19T08:02:51.801Z"
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=85"
   }
 }
