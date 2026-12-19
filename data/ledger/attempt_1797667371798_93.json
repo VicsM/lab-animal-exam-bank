@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:09:07.045Z",
+  "exportedAt": "2026-12-19T08:09:12.998Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:09:01.091Z",
-    "lastSeenAt": "2026-12-19T08:09:04.467Z",
+    "lastActiveAt": "2026-12-19T08:09:11.251Z",
+    "lastSeenAt": "2026-12-19T08:09:11.257Z",
     "questions": [
       {
         "answer": [
@@ -1549,9 +1549,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 318,
+        "confidence": null,
         "num": 43,
-        "type": "single",
-        "stem": "实验动物的“3R”原则，是指在动物实验设计中对使用实验动物遵循____原则。",
         "options": [
           {
             "key": "A",
@@ -1570,16 +1573,44 @@
             "text": "重复、准确、优化"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:09:04.467Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "实验动物的“3R”原则，是指在动物实验设计中对使用实验动物遵循____原则。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 44,
+        "type": "single",
+        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验设计和操作，以减轻动物的（） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "负担"
+          },
+          {
+            "key": "B",
+            "text": "痛苦"
+          },
+          {
+            "key": "C",
+            "text": "成本"
+          },
+          {
+            "key": "D",
+            "text": "数量"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:09:04.467Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:09:11.257Z"
       }
     ],
     "startQuestion": 2,
