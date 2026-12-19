@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:20:50.298Z",
+  "exportedAt": "2026-12-19T08:21:34.171Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:20:42.859Z",
+    "lastSeenAt": "2026-12-19T08:21:31.814Z",
     "questions": [
       {
         "answer": [
@@ -393,6 +393,47 @@
         "source": "llm",
         "stem": "直接标号法是使用染色剂直接在实验动物的（ ） 上编写号码的方法。",
         "support": null,
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 58,
+        "confidence": 0.75,
+        "num": 58,
+        "options": [
+          {
+            "key": "A",
+            "text": "股部 ."
+          },
+          {
+            "key": "B",
+            "text": "臀部"
+          },
+          {
+            "key": "C",
+            "text": "腰椎旁"
+          },
+          {
+            "key": "D",
+            "text": "大腿外侧"
+          }
+        ],
+        "rawConfidence": 0.75,
+        "recordedAt": "2026-12-19T08:21:31.814Z",
+        "selectedOk": true,
+        "source": "independent",
+        "stem": "犬的肌肉注射部位是 ( )。",
+        "support": {
+          "A": 0.95,
+          "B": 0.95,
+          "C": 0.75,
+          "D": 0.75
+        },
         "type": "multiple"
       }
     ],
