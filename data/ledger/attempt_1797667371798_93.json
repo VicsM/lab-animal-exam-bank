@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:04:49.364Z",
+  "exportedAt": "2026-12-19T08:04:55.044Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:04:47.750Z",
-    "lastSeenAt": "2026-12-19T08:04:47.755Z",
+    "lastActiveAt": "2026-12-19T08:04:53.241Z",
+    "lastSeenAt": "2026-12-19T08:04:53.245Z",
     "questions": [
       {
         "answer": [
@@ -505,9 +505,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 99,
+        "confidence": 0.95,
         "num": 15,
-        "type": "single",
-        "stem": "犬常用的实验与研究是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -526,6 +529,41 @@
             "text": "抗艾滋病研究"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:04:52.524Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬常用的实验与研究是（ ） 。",
+        "support": {
+          "A": 0.25,
+          "B": 0.95,
+          "C": 0.2,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 16,
+        "type": "single",
+        "stem": "下列动物中被抗原致敏后，再次接触这种抗原即可引起强烈的过敏反应，药品生产中用于探测注射液中过敏物质的动物是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -533,7 +571,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:04:47.755Z"
+        "seenAt": "2026-12-19T08:04:53.245Z"
       }
     ],
     "startQuestion": 2,
