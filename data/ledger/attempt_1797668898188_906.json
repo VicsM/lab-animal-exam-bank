@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:15.840Z",
+  "exportedAt": "2026-12-19T08:34:21.147Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -1207,9 +1207,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 356,
+        "confidence": null,
         "num": 33,
-        "type": "single",
-        "stem": "热原试验最常使用的实验动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1228,16 +1231,13 @@
             "text": "家兔"
           }
         ],
-        "answer": [
-          "D"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:34:13.478Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:34:13.478Z"
+        "source": "llm",
+        "stem": "热原试验最常使用的实验动物是 （ ） 。",
+        "support": null,
+        "type": "single"
       }
     ],
     "startQuestion": 1,
