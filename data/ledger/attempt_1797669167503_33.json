@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:06.135Z",
+  "exportedAt": "2026-12-19T08:37:09.862Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:04.005Z",
-    "lastSeenAt": "2026-12-19T08:37:04.015Z",
+    "lastActiveAt": "2026-12-19T08:37:08.214Z",
+    "lastSeenAt": "2026-12-19T08:37:08.226Z",
     "questions": [
       {
         "answer": [
@@ -1288,9 +1288,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 316,
+        "confidence": 0.99,
         "num": 36,
-        "type": "single",
-        "stem": "动物实验可用 R=（A＋B＋C）*D+E公式表示，其中R表示在动物实验中实验动物的总反应而D表示（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1309,6 +1312,41 @@
             "text": "环境因素"
           }
         ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:37:07.470Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物实验可用 R=（A＋B＋C）*D+E公式表示，其中R表示在动物实验中实验动物的总反应而D表示（ ） 。",
+        "support": {
+          "A": 0.01,
+          "B": 0.01,
+          "C": 0.01,
+          "D": 0.99
+        },
+        "type": "single"
+      },
+      {
+        "num": 37,
+        "type": "single",
+        "stem": "环境温度对动物实验反应性的影响表现在（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠的呼吸次数、发热量随着气温的升高而加快"
+          },
+          {
+            "key": "B",
+            "text": "卵蛋白引起变态反应所致小鼠的过敏性休克的死亡率，随温度升高而减少"
+          },
+          {
+            "key": "C",
+            "text": "药物的LD50随环境温度而变化"
+          },
+          {
+            "key": "D",
+            "text": "麻醉期间的心跳数和呼吸数，在低温环境下不变"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1316,7 +1354,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:04.015Z"
+        "seenAt": "2026-12-19T08:37:08.226Z"
       }
     ],
     "startQuestion": 2,
