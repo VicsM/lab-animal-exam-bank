@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:32.844Z",
+  "exportedAt": "2026-12-19T08:11:42.074Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:11:30.381Z",
+    "lastSeenAt": "2026-12-19T08:11:39.734Z",
     "questions": [
       {
         "answer": [
@@ -88,6 +88,44 @@
           "B": 0.03,
           "C": 0.08,
           "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 9,
+        "confidence": 0.92,
+        "num": 8,
+        "options": [
+          {
+            "key": "A",
+            "text": "基因的纯合性"
+          },
+          {
+            "key": "B",
+            "text": "遗传的同源性"
+          },
+          {
+            "key": "C",
+            "text": "表型的一致性"
+          },
+          {
+            "key": "D",
+            "text": "遗传组成的个体性"
+          }
+        ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:11:39.734Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "近交系动物遗传的稳定性归因于 （ ） 。",
+        "support": {
+          "A": 0.92,
+          "B": 0.45,
+          "C": 0.3,
+          "D": 0.1
         },
         "type": "single"
       }
