@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:25.394Z",
+  "exportedAt": "2026-12-19T08:12:29.923Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:12:23.547Z",
-    "lastSeenAt": "2026-12-19T08:12:23.555Z",
+    "lastActiveAt": "2026-12-19T08:12:28.105Z",
+    "lastSeenAt": "2026-12-19T08:12:28.111Z",
     "questions": [
       {
         "answer": [
@@ -2379,9 +2379,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 68,
+        "confidence": 0.96,
         "num": 66,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:12:27.369Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "BALB／c小鼠、ICR小鼠的基础群饲养在同一间房间内，由于饲养人员的管理失误导致BALB／c 小鼠的遗传改变，称之为遗传漂变。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.96
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 67,
+        "type": "judgment",
+        "stem": "近交系动物发生遗传变化的主要原因是环境发生了变化。（ ）",
         "options": [
           {
             "key": "A",
@@ -2399,7 +2427,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:12:23.555Z"
+        "seenAt": "2026-12-19T08:12:28.111Z"
       }
     ],
     "startQuestion": 2,
