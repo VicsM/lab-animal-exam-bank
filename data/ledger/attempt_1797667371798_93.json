@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:03:38.195Z",
+  "exportedAt": "2026-12-19T08:03:41.581Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,13 +13,13 @@
     "examId": "85",
     "id": "attempt_1797667371798_93",
     "lastActiveAt": "2026-12-19T08:03:34.933Z",
-    "lastSeenAt": "2026-12-19T08:03:34.937Z",
+    "lastSeenAt": "2026-12-19T08:03:39.406Z",
     "questions": [
       {
         "answer": [
           "D"
         ],
-        "bankNumber": null,
+        "bankNumber": 311,
         "confidence": null,
         "num": 2,
         "options": [
@@ -49,9 +49,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 229,
+        "confidence": 0.98,
         "num": 3,
-        "type": "single",
-        "stem": "比较医学是对实验动物与( ) 基本生命现象的异同进行比较研究的分支学科。",
         "options": [
           {
             "key": "A",
@@ -70,14 +73,18 @@
             "text": "鱼类"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:03:34.937Z"
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:03:39.406Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "比较医学是对实验动物与( ) 基本生命现象的异同进行比较研究的分支学科。",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.08,
+          "D": 0.04
+        },
+        "type": "single"
       }
     ],
     "startQuestion": 2,
