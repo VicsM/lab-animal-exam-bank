@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:04:14.819Z",
+  "exportedAt": "2026-12-19T08:04:20.159Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:04:12.696Z",
-    "lastSeenAt": "2026-12-19T08:04:12.700Z",
+    "lastActiveAt": "2026-12-19T08:04:18.553Z",
+    "lastSeenAt": "2026-12-19T08:04:18.557Z",
     "questions": [
       {
         "answer": [
@@ -277,9 +277,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 90,
+        "confidence": 0.96,
         "num": 9,
-        "type": "single",
-        "stem": "符合无菌动物的正确描述是：（ ）",
         "options": [
           {
             "key": "A",
@@ -298,6 +301,41 @@
             "text": "用现有的检验技术在动物体内外的任何部位均检不出任何活生物的动物；生活在隔离系统内；来源于剖腹产或无菌动物的生产；是我国特有动物"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:04:17.829Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "符合无菌动物的正确描述是：（ ）",
+        "support": {
+          "A": 0.3,
+          "B": 0.96,
+          "C": 0.25,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 10,
+        "type": "single",
+        "stem": "与体热的发散有关的环境因素是",
+        "options": [
+          {
+            "key": "A",
+            "text": "风速"
+          },
+          {
+            "key": "B",
+            "text": "饲养密度"
+          },
+          {
+            "key": "C",
+            "text": "粉尘"
+          },
+          {
+            "key": "D",
+            "text": "氨浓度"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -305,7 +343,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:04:12.700Z"
+        "seenAt": "2026-12-19T08:04:18.557Z"
       }
     ],
     "startQuestion": 2,
