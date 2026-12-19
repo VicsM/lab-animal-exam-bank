@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:00.544Z",
+  "exportedAt": "2026-12-19T08:08:07.434Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:07:58.185Z",
-    "lastSeenAt": "2026-12-19T08:07:58.189Z",
+    "lastActiveAt": "2026-12-19T08:08:05.812Z",
+    "lastSeenAt": "2026-12-19T08:08:05.817Z",
     "questions": [
       {
         "answer": [
@@ -1255,9 +1255,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 111,
+        "confidence": 0.98,
         "num": 35,
-        "type": "single",
-        "stem": "一种动物冠状动脉循环的解剖与血液动力学上均与人相似，高胆固醇食物极易出现典型的动脉粥样硬化病灶，其是研究人动脉粥样硬化的极好动物模型。这种动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1276,6 +1279,41 @@
             "text": "猫"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:08:05.096Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种动物冠状动脉循环的解剖与血液动力学上均与人相似，高胆固醇食物极易出现典型的动脉粥样硬化病灶，其是研究人动脉粥样硬化的极好动物模型。这种动物是 （ ） 。",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.15,
+          "D": 0.02
+        },
+        "type": "single"
+      },
+      {
+        "num": 36,
+        "type": "single",
+        "stem": "动物实验可用 R=（A＋B＋C）*D+E公式表示，其中R表示在动物实验中实验动物的总反应而D表示（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "动物种间的共同反应"
+          },
+          {
+            "key": "B",
+            "text": "动物的品种品系特有反应"
+          },
+          {
+            "key": "C",
+            "text": "动物的个体反应"
+          },
+          {
+            "key": "D",
+            "text": "环境因素"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1283,7 +1321,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:07:58.189Z"
+        "seenAt": "2026-12-19T08:08:05.817Z"
       }
     ],
     "startQuestion": 2,
