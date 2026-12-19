@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:03:41.581Z",
+  "exportedAt": "2026-12-19T08:03:45.841Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:03:34.933Z",
-    "lastSeenAt": "2026-12-19T08:03:39.406Z",
+    "lastActiveAt": "2026-12-19T08:03:44.213Z",
+    "lastSeenAt": "2026-12-19T08:03:44.217Z",
     "questions": [
       {
         "answer": [
@@ -53,7 +53,7 @@
           "A"
         ],
         "bankNumber": 229,
-        "confidence": 0.98,
+        "confidence": 0.99,
         "num": 3,
         "options": [
           {
@@ -73,18 +73,49 @@
             "text": "鱼类"
           }
         ],
-        "rawConfidence": 0.98,
-        "recordedAt": "2026-12-19T08:03:39.406Z",
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:03:43.483Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "比较医学是对实验动物与( ) 基本生命现象的异同进行比较研究的分支学科。",
         "support": {
-          "A": 0.98,
+          "A": 0.99,
           "B": 0.05,
           "C": 0.08,
-          "D": 0.04
+          "D": 0.03
         },
         "type": "single"
+      },
+      {
+        "num": 4,
+        "type": "single",
+        "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
+        "options": [
+          {
+            "key": "A",
+            "text": "实验动物管理条例"
+          },
+          {
+            "key": "B",
+            "text": "实验动物管理办法"
+          },
+          {
+            "key": "C",
+            "text": "实验动物质量管理办法"
+          },
+          {
+            "key": "D",
+            "text": "实验动物许可证管理办法"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:03:44.217Z"
       }
     ],
     "startQuestion": 2,
