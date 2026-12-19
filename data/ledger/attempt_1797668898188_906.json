@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:36:55.237Z",
+  "exportedAt": "2026-12-19T08:37:03.838Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:36:52.503Z",
+    "lastSeenAt": "2026-12-19T08:37:01.425Z",
     "questions": [
       {
         "answer": [
@@ -1656,6 +1656,46 @@
           "D": 0.8
         },
         "type": "single"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 122,
+        "confidence": 0.75,
+        "num": 45,
+        "options": [
+          {
+            "key": "A",
+            "text": "实验动物"
+          },
+          {
+            "key": "B",
+            "text": "野生动物"
+          },
+          {
+            "key": "C",
+            "text": "家畜（禽）"
+          },
+          {
+            "key": "D",
+            "text": "动物细胞"
+          }
+        ],
+        "rawConfidence": 0.75,
+        "recordedAt": "2026-12-19T08:37:01.425Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验用动物包括 （ ） 等动物。",
+        "support": {
+          "A": 1,
+          "B": 0.78,
+          "C": 0.75,
+          "D": 0.05
+        },
+        "type": "multiple"
       }
     ],
     "startQuestion": 1,
