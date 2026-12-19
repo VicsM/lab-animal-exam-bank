@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:04.716Z",
+  "exportedAt": "2026-12-19T08:34:09.148Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:34:01.978Z",
+    "lastSeenAt": "2026-12-19T08:34:06.746Z",
     "questions": [
       {
         "answer": [
@@ -1165,6 +1165,44 @@
           "B": 0.08,
           "C": 0.08,
           "D": 0.08
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 106,
+        "confidence": 0.99,
+        "num": 32,
+        "options": [
+          {
+            "key": "A",
+            "text": "猪"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:34:06.746Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种动物牙齿的解剖结构与人类相似，给予致龋齿菌丛和致龋食物，可产生与人一样的龋损。它是复制人类龋齿的动物模型，这种动物是 （ ）",
+        "support": {
+          "A": 0.99,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.15
         },
         "type": "single"
       }
