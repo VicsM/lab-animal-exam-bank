@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:24.497Z",
+  "exportedAt": "2026-12-19T08:38:40.809Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:38:22.898Z",
-    "lastSeenAt": "2026-12-19T08:38:22.912Z",
+    "lastActiveAt": "2026-12-19T08:38:39.013Z",
+    "lastSeenAt": "2026-12-19T08:38:39.024Z",
     "questions": [
       {
         "answer": [
@@ -1828,9 +1828,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 171,
+        "confidence": 0.8,
         "num": 50,
-        "type": "multiple",
-        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
         "options": [
           {
             "key": "A",
@@ -1849,6 +1855,82 @@
             "text": "龋齿"
           }
         ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:38:27.218Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
+        "support": {
+          "A": 0.88,
+          "B": 0.85,
+          "C": 0.8,
+          "D": 0.8
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 259,
+        "confidence": 0.64,
+        "num": 51,
+        "options": [
+          {
+            "key": "A",
+            "text": "缺铁性贫血"
+          },
+          {
+            "key": "B",
+            "text": "先天性心脏病"
+          },
+          {
+            "key": "C",
+            "text": "先天性卟啉症"
+          },
+          {
+            "key": "D",
+            "text": "蛋白和氨基酸代谢"
+          }
+        ],
+        "rawConfidence": 0.64,
+        "recordedAt": "2026-12-19T08:38:38.269Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "小型猪出生时的发育程度与入类相似，出生后的生长发育也与新生儿类似，是儿科研究的良好模型，常用于新生儿 （） 等的研究。",
+        "support": {
+          "A": 0.78,
+          "B": 0.68,
+          "C": 0.64,
+          "D": 0.8
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 52,
+        "type": "multiple",
+        "stem": "家兔常用于（ ） 等研究。",
+        "options": [
+          {
+            "key": "A",
+            "text": "微生物学"
+          },
+          {
+            "key": "B",
+            "text": "眼科学"
+          },
+          {
+            "key": "C",
+            "text": "口腔科学"
+          },
+          {
+            "key": "D",
+            "text": "遗传学"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1856,7 +1938,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:38:22.912Z"
+        "seenAt": "2026-12-19T08:38:39.024Z"
       }
     ],
     "startQuestion": 2,
