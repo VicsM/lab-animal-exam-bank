@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:36:00.308Z",
+  "exportedAt": "2026-12-19T08:36:07.796Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:35:57.944Z",
+    "lastSeenAt": "2026-12-19T08:36:05.253Z",
     "questions": [
       {
         "answer": [
@@ -1426,6 +1426,44 @@
           "B": 0.05,
           "C": 0.1,
           "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 334,
+        "confidence": 0.96,
+        "num": 39,
+        "options": [
+          {
+            "key": "A",
+            "text": "热水器"
+          },
+          {
+            "key": "B",
+            "text": "紫外线灯"
+          },
+          {
+            "key": "C",
+            "text": "臭氧发生器"
+          },
+          {
+            "key": "D",
+            "text": "高压灭菌柜"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:36:05.253Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对动物实验室的器材进行消毒灭菌效果最好的设备是（）",
+        "support": {
+          "A": 0.05,
+          "B": 0.2,
+          "C": 0.15,
+          "D": 0.96
         },
         "type": "single"
       }
