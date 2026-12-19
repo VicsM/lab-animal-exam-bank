@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:40.424Z",
+  "exportedAt": "2026-12-19T08:08:50.265Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:08:38.341Z",
-    "lastSeenAt": "2026-12-19T08:08:38.347Z",
+    "lastActiveAt": "2026-12-19T08:08:48.649Z",
+    "lastSeenAt": "2026-12-19T08:08:48.654Z",
     "questions": [
       {
         "answer": [
@@ -1435,9 +1435,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 256,
+        "confidence": 0.88,
         "num": 40,
-        "type": "single",
-        "stem": "动物生物安全实验室分为（）。",
         "options": [
           {
             "key": "A",
@@ -1456,6 +1459,41 @@
             "text": "ABSL-1实验室、ABSL-2实验室、ABSL-3实验室、ABSL-4实验室"
           }
         ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-19T08:08:47.926Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物生物安全实验室分为（）。",
+        "support": {
+          "A": 0.45,
+          "B": 0.3,
+          "C": 0.1,
+          "D": 0.88
+        },
+        "type": "single"
+      },
+      {
+        "num": 41,
+        "type": "single",
+        "stem": "下列病原体中对人和动物均有较强致病性的人畜共患的病原体是（）",
+        "options": [
+          {
+            "key": "A",
+            "text": "淋巴细胞脉络丛脑膜炎病毒"
+          },
+          {
+            "key": "B",
+            "text": "鼠痘病毒"
+          },
+          {
+            "key": "C",
+            "text": "仙台病毒"
+          },
+          {
+            "key": "D",
+            "text": "鼠肝炎"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1463,7 +1501,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:08:38.347Z"
+        "seenAt": "2026-12-19T08:08:48.654Z"
       }
     ],
     "startQuestion": 2,
