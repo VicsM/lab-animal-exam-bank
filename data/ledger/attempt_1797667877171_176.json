@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:42.074Z",
+  "exportedAt": "2026-12-19T08:11:54.683Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:11:39.734Z",
+    "lastSeenAt": "2026-12-19T08:11:52.175Z",
     "questions": [
       {
         "answer": [
@@ -126,6 +126,44 @@
           "B": 0.45,
           "C": 0.3,
           "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 7,
+        "confidence": 0.95,
+        "num": 9,
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:11:52.175Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.1,
+          "D": 0.95
         },
         "type": "single"
       }
