@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:07.261Z",
+  "exportedAt": "2026-12-19T08:38:11.198Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:37:59.014Z",
+    "lastSeenAt": "2026-12-19T08:38:07.045Z",
     "questions": [
       {
         "answer": [
@@ -1968,6 +1968,45 @@
         "source": "llm",
         "stem": "下列关于小鼠的描述正确的是 （ ） 。",
         "support": null,
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 129,
+        "confidence": 0.96,
+        "num": 53,
+        "options": [
+          {
+            "key": "A",
+            "text": "抽搐"
+          },
+          {
+            "key": "B",
+            "text": "癫痫"
+          },
+          {
+            "key": "C",
+            "text": "休克样反应"
+          },
+          {
+            "key": "D",
+            "text": "死亡"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:38:07.045Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对射线敏感，照射后常发生 （ ） 等特有表现。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.98,
+          "D": 0.96
+        },
         "type": "multiple"
       }
     ],
