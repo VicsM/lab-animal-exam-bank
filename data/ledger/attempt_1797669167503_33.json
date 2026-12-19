@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:32:49.839Z",
+  "attempt": {
+    "attempt": 4,
+    "events": [
+      {
+        "at": "2026-12-19T08:32:47.503Z",
+        "num": 2,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "85",
+    "id": "attempt_1797669167503_33",
+    "lastActiveAt": "2026-12-19T08:32:47.512Z",
+    "questions": [
+      {
+        "num": 2,
+        "type": "single",
+        "stem": "使用实验动物及相关产品进行科研、检定、检验和以实验动物为原材料或者载体生产产品等活动，应当按照国家规定取得省科学技术部门颁发的 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "《实验动物生产许可证》"
+          },
+          {
+            "key": "B",
+            "text": "《实验动物经营许可证》"
+          },
+          {
+            "key": "C",
+            "text": "《实验动物供应许可证》"
+          },
+          {
+            "key": "D",
+            "text": "《实验动物使用许可证》"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:32:47.519Z"
+      }
+    ],
+    "startQuestion": 2,
+    "startStem": "使用实验动物及相关产品进行科研、检定、检验和以实验动物为原材料或者载体生产产品等活动，应当按照国家规定取得省科学技术部门颁发的 （ ） 。",
+    "startedAt": "2026-12-19T08:32:47.503Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=85",
+    "lastSeenAt": "2026-12-19T08:32:47.519Z"
+  }
+}
