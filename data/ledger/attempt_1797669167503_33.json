@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:36.810Z",
+  "exportedAt": "2026-12-19T08:35:40.458Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:34.597Z",
-    "lastSeenAt": "2026-12-19T08:35:34.608Z",
+    "lastActiveAt": "2026-12-19T08:35:38.830Z",
+    "lastSeenAt": "2026-12-19T08:35:38.839Z",
     "questions": [
       {
         "answer": [
@@ -918,9 +918,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 29,
+        "confidence": 0.78,
         "num": 26,
-        "type": "single",
-        "stem": "猕猴如果缺乏维生素C则发生内脏肿大、（ ） 和功能不全。",
         "options": [
           {
             "key": "A",
@@ -939,6 +942,41 @@
             "text": "萎缩"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:35:38.094Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "猕猴如果缺乏维生素C则发生内脏肿大、（ ） 和功能不全。",
+        "support": {
+          "A": 0.78,
+          "B": 0.18,
+          "C": 0.1,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 27,
+        "type": "single",
+        "stem": "药物发挥作用最快的给药方式是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "静脉注射"
+          },
+          {
+            "key": "B",
+            "text": "皮下注射"
+          },
+          {
+            "key": "C",
+            "text": "肌肉注射"
+          },
+          {
+            "key": "D",
+            "text": "腹腔注射"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -946,7 +984,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:34.608Z"
+        "seenAt": "2026-12-19T08:35:38.839Z"
       }
     ],
     "startQuestion": 2,
