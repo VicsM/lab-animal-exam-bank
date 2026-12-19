@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:58:09.084Z",
+  "updatedAt": "2026-12-19T08:58:33.225Z",
   "questions": [
     {
       "id": "q001",
@@ -8582,12 +8582,13 @@
         }
       ],
       "answer": [
-        "A"
+        "B"
       ],
-      "answerText": "A. 正确",
-      "explanation": "大鼠骨髓终生以红骨髓为主，无黄骨髓，持续造血，故该说法正确。",
+      "answerText": "B. 错误",
+      "explanation": "课程原文只指出“小鼠”无黄骨髓、终生造血；不能移用于大鼠。大鼠并非终身全部为红骨髓，随年龄可出现黄骨髓，故该说法错误。",
       "source": "exam-capture",
-      "createdAt": "2026-12-18T15:09:06.257Z"
+      "createdAt": "2026-12-18T15:09:06.257Z",
+      "verifiedAt": "2026-12-19T08:58:33.225Z"
     },
     {
       "id": "q308",
