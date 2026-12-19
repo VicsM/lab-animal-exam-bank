@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:54:43.281Z",
+  "updatedAt": "2026-12-19T08:55:07.431Z",
   "questions": [
     {
       "id": "q001",
@@ -10032,6 +10032,38 @@
       "explanation": "小鼠皮内注射常用剂量为每次0.1 mL，故选A。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:54:43.281Z"
+    },
+    {
+      "id": "q368",
+      "number": 368,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "人被犬类咬伤后，伤口应 （ ），并立即进行预防注射。",
+      "options": [
+        {
+          "key": "A",
+          "text": "不做任何处理，保持开放状态。"
+        },
+        {
+          "key": "B",
+          "text": "用碘酒进行处理后，进行包扎。"
+        },
+        {
+          "key": "C",
+          "text": "立即彻底清洗，不用包扎。"
+        },
+        {
+          "key": "D",
+          "text": "用酒精处理后，包扎防止再度感染。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 立即彻底清洗，不用包扎。",
+      "explanation": "犬咬伤后应立即用肥皂水和流动清水彻底冲洗伤口，尽量不包扎，并尽快进行狂犬病预防注射。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:55:07.431Z"
     }
   ]
 }
