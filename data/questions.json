@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:40:55.866Z",
+  "updatedAt": "2026-12-19T08:42:12.056Z",
   "questions": [
     {
       "id": "q001",
@@ -9943,6 +9943,30 @@
       "explanation": "大鼠等啮齿类动物不易发生呕吐，故不宜用于催吐实验；催吐实验常选用犬、猫等动物。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:40:55.866Z"
+    },
+    {
+      "id": "q365",
+      "number": 365,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "小型猪不是研究辐照对皮肤影响的首选模型。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "小型猪皮肤结构与人类相似，是研究辐照对皮肤影响的首选动物模型之一，故题干说法错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:42:12.056Z"
     }
   ]
 }
