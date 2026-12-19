@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:28:48.946Z",
+  "exportedAt": "2026-12-19T08:29:08.142Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:28:46.562Z",
+    "lastSeenAt": "2026-12-19T08:29:05.287Z",
     "questions": [
       {
         "answer": [
@@ -126,6 +126,44 @@
           "B": 0.05,
           "C": 0.95,
           "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 155,
+        "confidence": 0.98,
+        "num": 4,
+        "options": [
+          {
+            "key": "A",
+            "text": "《实验动物生产许可证》"
+          },
+          {
+            "key": "B",
+            "text": "《实验动物经营许可证》"
+          },
+          {
+            "key": "C",
+            "text": "《实验动物供应许可证》"
+          },
+          {
+            "key": "D",
+            "text": "《实验动物使用许可证》"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:29:05.287Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "从事实验动物保种、繁育、生产、供应、运输、商业性经营以及实验动物相关产品生产、供应应当按照国家规定取得省科学技术行政部门颁发的 （ ） 。",
+        "support": {
+          "A": 0.98,
+          "B": 0.15,
+          "C": 0.05,
+          "D": 0.15
         },
         "type": "single"
       }
