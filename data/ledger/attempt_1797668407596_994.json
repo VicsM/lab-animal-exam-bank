@@ -1,22 +1,29 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:20:10.024Z",
+  "exportedAt": "2026-12-19T08:29:08.868Z",
   "attempt": {
-    "id": "attempt_1797668407596_994",
     "attempt": 3,
-    "examId": "",
-    "url": "https://lac1.jnu.edu.cn/exam/myExam",
-    "startedAt": "2026-12-19T08:20:07.596Z",
-    "startQuestion": null,
-    "startStem": "",
-    "status": "in_progress",
     "events": [
       {
-        "type": "manual_start",
         "at": "2026-12-19T08:20:07.596Z",
-        "num": null
+        "num": null,
+        "type": "manual_start"
       }
     ],
-    "questions": []
+    "examId": "",
+    "id": "attempt_1797668407596_994",
+    "questions": [],
+    "startQuestion": null,
+    "startStem": "",
+    "startedAt": "2026-12-19T08:20:07.596Z",
+    "status": "scored",
+    "url": "https://lac1.jnu.edu.cn/exam/myExam",
+    "score": 89,
+    "total": 100,
+    "verdict": "通过",
+    "durationText": "8分52秒",
+    "takenAt": "2026-12-19 16:29:05",
+    "scoredAt": "2026-12-19T08:29:06.411Z",
+    "confidenceMean": null
   }
 }
