@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:20:07.969Z",
+  "exportedAt": "2026-12-19T08:20:20.950Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:20:05.639Z",
+    "lastSeenAt": "2026-12-19T08:20:18.618Z",
     "questions": [
       {
         "answer": [
@@ -243,6 +243,46 @@
           "B": 0.15,
           "C": 0.95,
           "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 204,
+        "confidence": 0.74,
+        "num": 54,
+        "options": [
+          {
+            "key": "A",
+            "text": "衰老的生理变化的研究"
+          },
+          {
+            "key": "B",
+            "text": "成活率与年龄相关曲线的关系研究"
+          },
+          {
+            "key": "C",
+            "text": "胶原老化、器官老化、饮食方式与寿命的关系等方面的研究"
+          },
+          {
+            "key": "D",
+            "text": "冬眠、呕吐等机理的研究"
+          }
+        ],
+        "rawConfidence": 0.74,
+        "recordedAt": "2026-12-19T08:20:18.618Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "使用大鼠可以进行（ ） 。",
+        "support": {
+          "A": 0.8,
+          "B": 0.74,
+          "C": 0.8,
+          "D": 0.1
         },
         "type": "multiple"
       }
