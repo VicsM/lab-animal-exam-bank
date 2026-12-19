@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:57.248Z",
+  "exportedAt": "2026-12-19T08:40:01.213Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:55.455Z",
-    "lastSeenAt": "2026-12-19T08:39:55.467Z",
+    "lastActiveAt": "2026-12-19T08:39:59.239Z",
+    "lastSeenAt": "2026-12-19T08:39:59.252Z",
     "questions": [
       {
         "answer": [
@@ -2298,9 +2298,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 137,
+        "confidence": 0.9,
         "num": 62,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:39:58.488Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病动物模型，做人与动物的类比研究，探讨人类疾病的病因、发展规律、最终战胜人类疾病。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 63,
+        "type": "judgment",
+        "stem": "申报科研课题和鉴定科研成果，应当把应用合格实验动物作为基本条件。应用不合格实验动物取得的检定或者安全评价结果无效，所生产的制品不得使用。",
         "options": [
           {
             "key": "A",
@@ -2318,7 +2346,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:39:55.467Z"
+        "seenAt": "2026-12-19T08:39:59.252Z"
       }
     ],
     "startQuestion": 2,
