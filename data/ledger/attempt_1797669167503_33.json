@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:40.809Z",
+  "exportedAt": "2026-12-19T08:38:56.558Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:38:39.013Z",
-    "lastSeenAt": "2026-12-19T08:38:39.024Z",
+    "lastActiveAt": "2026-12-19T08:38:54.933Z",
+    "lastSeenAt": "2026-12-19T08:38:54.945Z",
     "questions": [
       {
         "answer": [
@@ -1910,9 +1910,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 54,
+        "confidence": 0.68,
         "num": 52,
-        "type": "multiple",
-        "stem": "家兔常用于（ ） 等研究。",
         "options": [
           {
             "key": "A",
@@ -1931,6 +1937,41 @@
             "text": "遗传学"
           }
         ],
+        "rawConfidence": 0.68,
+        "recordedAt": "2026-12-19T08:38:54.177Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔常用于（ ） 等研究。",
+        "support": {
+          "A": 0.95,
+          "B": 0.98,
+          "C": 0.72,
+          "D": 0.68
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 53,
+        "type": "multiple",
+        "stem": "大鼠常用于（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "神经系统药物的评价"
+          },
+          {
+            "key": "B",
+            "text": "抗呕吐药的筛选和评价"
+          },
+          {
+            "key": "C",
+            "text": "抗炎药物的筛选和评价"
+          },
+          {
+            "key": "D",
+            "text": "心血管系统药物的评价"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1938,7 +1979,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:38:39.024Z"
+        "seenAt": "2026-12-19T08:38:54.945Z"
       }
     ],
     "startQuestion": 2,
