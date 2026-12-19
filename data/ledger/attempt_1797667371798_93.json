@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:27.551Z",
+  "exportedAt": "2026-12-19T08:14:56.234Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:14:20.522Z",
-    "lastSeenAt": "2026-12-19T08:14:25.009Z",
+    "lastActiveAt": "2026-12-19T08:14:53.892Z",
+    "lastSeenAt": "2026-12-19T08:14:53.899Z",
     "questions": [
       {
         "answer": [
@@ -2790,9 +2790,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": null,
+        "confidence": null,
         "num": 81,
-        "type": "judgment",
-        "stem": "豚鼠皮内注射给药时，首先剪去皮内注射区域的毛，然后用脱毛剂除毛，间隔1d后才能进行皮内注射，注射方法与大鼠相同。（ ）",
         "options": [
           {
             "key": "A",
@@ -2803,16 +2806,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:14:25.009Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "豚鼠皮内注射给药时，首先剪去皮内注射区域的毛，然后用脱毛剂除毛，间隔1d后才能进行皮内注射，注射方法与大鼠相同。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 82,
+        "type": "judgment",
+        "stem": "樟树刨花有一定的刺鼻气味、无粉尘、不可食，很适合做小鼠的垫料。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:14:25.009Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:14:53.899Z"
       }
     ],
     "startQuestion": 2,
