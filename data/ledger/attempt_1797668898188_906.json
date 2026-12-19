@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:29:28.685Z",
+  "exportedAt": "2026-12-19T08:29:34.396Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:29:25.471Z",
+    "lastSeenAt": "2026-12-19T08:29:32.022Z",
     "questions": [
       {
         "answer": [
@@ -240,6 +240,44 @@
           "B": 0.05,
           "C": 0.96,
           "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 91,
+        "confidence": 0.96,
+        "num": 7,
+        "options": [
+          {
+            "key": "A",
+            "text": "阴道口留有血迹"
+          },
+          {
+            "key": "B",
+            "text": "阴道口留有奶酪状、芳香味栓塞"
+          },
+          {
+            "key": "C",
+            "text": "阴道口留有白色栓塞"
+          },
+          {
+            "key": "D",
+            "text": "粪盘上可见白色、裂成几块的栓塞"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:29:32.022Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "雌性小鼠成功配种的标志是合笼后第二的天早晨可见上 （ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.15,
+          "C": 0.96,
+          "D": 0.2
         },
         "type": "single"
       }
