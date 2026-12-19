@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:39:13.897Z",
+  "updatedAt": "2026-12-19T08:39:20.051Z",
   "questions": [
     {
       "id": "q001",
@@ -9884,6 +9884,41 @@
       "explanation": "大鼠常用于神经系统、抗炎及心血管系统药物的评价；大鼠无呕吐反射，不宜用于抗呕吐药筛选评价。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:38:58.483Z"
+    },
+    {
+      "id": "q363",
+      "number": 363,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列关于小鼠的描述正确的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "胃属单室胃"
+        },
+        {
+          "key": "B",
+          "text": "小鼠有胆囊"
+        },
+        {
+          "key": "C",
+          "text": "胰腺像脂肪组织"
+        },
+        {
+          "key": "D",
+          "text": "腭或咽部无扁桃体"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 胃属单室胃；B. 小鼠有胆囊；C. 胰腺像脂肪组织；D. 腭或咽部无扁桃体",
+      "explanation": "小鼠为单室胃且有胆囊；胰脏色淡红、不规则、似脂肪组织；无腭或咽扁桃体。B项有课程原文直接支持。\n边界加选：A（80%）",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:39:20.051Z"
     }
   ]
 }
