@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:42.983Z",
+  "exportedAt": "2026-12-19T08:37:47.429Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:41.320Z",
-    "lastSeenAt": "2026-12-19T08:37:41.331Z",
+    "lastActiveAt": "2026-12-19T08:37:45.563Z",
+    "lastSeenAt": "2026-12-19T08:37:45.582Z",
     "questions": [
       {
         "answer": [
@@ -1554,9 +1554,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 119,
+        "confidence": 0.9,
         "num": 43,
-        "type": "single",
-        "stem": "实验动物福利伦理审查包括对项目设计、实施和操作过程是否采取了避免动物受____和虐待的措施进行审查。",
         "options": [
           {
             "key": "A",
@@ -1575,6 +1578,41 @@
             "text": "伤害"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:37:44.819Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物福利伦理审查包括对项目设计、实施和操作过程是否采取了避免动物受____和虐待的措施进行审查。",
+        "support": {
+          "A": 0.2,
+          "B": 0.15,
+          "C": 0.1,
+          "D": 0.9
+        },
+        "type": "single"
+      },
+      {
+        "num": 44,
+        "type": "single",
+        "stem": "实验动物“3R”原则中的“替代原则”，要求尽可能采用低等实验动物或非实验动物，以替代____实验动物进行实验",
+        "options": [
+          {
+            "key": "A",
+            "text": "非"
+          },
+          {
+            "key": "B",
+            "text": "低等"
+          },
+          {
+            "key": "C",
+            "text": "中等"
+          },
+          {
+            "key": "D",
+            "text": "高等"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1582,7 +1620,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:41.331Z"
+        "seenAt": "2026-12-19T08:37:45.582Z"
       }
     ],
     "startQuestion": 2,
