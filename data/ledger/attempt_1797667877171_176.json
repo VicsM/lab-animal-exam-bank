@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:20.338Z",
+  "exportedAt": "2026-12-19T08:13:24.737Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:13:17.966Z",
+    "lastSeenAt": "2026-12-19T08:13:22.394Z",
     "questions": [
       {
         "answer": [
@@ -425,6 +425,44 @@
           "B": 0.95,
           "C": 0.1,
           "D": 0.3
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 21,
+        "confidence": 0.98,
+        "num": 17,
+        "options": [
+          {
+            "key": "A",
+            "text": "豚鼠常用于研究化妆品和外用药品对局部皮肤的刺激反应"
+          },
+          {
+            "key": "B",
+            "text": "吸入氨气、二氧化硫、柠檬酸能引起豚鼠咳嗽，常用于对镇咳药的评价"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠常用于对局部麻醉药的药效评价"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠对结核杆菌、白喉杆菌、鼠疫杆菌、钩端螺旋体等病原体不敏感"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:13:22.394Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列描述错误的是（ ） 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.98
         },
         "type": "single"
       }
