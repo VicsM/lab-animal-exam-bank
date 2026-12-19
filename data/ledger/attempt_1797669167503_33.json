@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:01.213Z",
+  "exportedAt": "2026-12-19T08:40:05.250Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:59.239Z",
-    "lastSeenAt": "2026-12-19T08:39:59.252Z",
+    "lastActiveAt": "2026-12-19T08:40:03.284Z",
+    "lastSeenAt": "2026-12-19T08:40:03.298Z",
     "questions": [
       {
         "answer": [
@@ -2326,9 +2326,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 323,
+        "confidence": 0.96,
         "num": 63,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:40:02.532Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "申报科研课题和鉴定科研成果，应当把应用合格实验动物作为基本条件。应用不合格实验动物取得的检定或者安全评价结果无效，所生产的制品不得使用。",
+        "support": {
+          "A": 0.96,
+          "B": 0.04
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 64,
+        "type": "judgment",
+        "stem": "未取得实验动物生产许可证的单位，可饲养、繁育实验动物供本单位使用，如用于教学等，但不得经营实验动物。",
         "options": [
           {
             "key": "A",
@@ -2346,7 +2374,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:39:59.252Z"
+        "seenAt": "2026-12-19T08:40:03.297Z"
       }
     ],
     "startQuestion": 2,
