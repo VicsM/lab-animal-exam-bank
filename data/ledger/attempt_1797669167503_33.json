@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:33:49.626Z",
+  "exportedAt": "2026-12-19T08:33:55.824Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:33:48.004Z",
-    "lastSeenAt": "2026-12-19T08:33:48.014Z",
+    "lastActiveAt": "2026-12-19T08:33:54.191Z",
+    "lastSeenAt": "2026-12-19T08:33:54.200Z",
     "questions": [
       {
         "answer": [
@@ -282,9 +282,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 268,
+        "confidence": 0.82,
         "num": 9,
-        "type": "single",
-        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
         "options": [
           {
             "key": "A",
@@ -303,6 +306,41 @@
             "text": "重组"
           }
         ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-19T08:33:53.461Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.82,
+          "C": 0.18,
+          "D": 0.03
+        },
+        "type": "single"
+      },
+      {
+        "num": 10,
+        "type": "single",
+        "stem": "一种会引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是",
+        "options": [
+          {
+            "key": "A",
+            "text": "噪音"
+          },
+          {
+            "key": "B",
+            "text": "温度"
+          },
+          {
+            "key": "C",
+            "text": "湿度"
+          },
+          {
+            "key": "D",
+            "text": "光照"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -310,7 +348,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:33:48.014Z"
+        "seenAt": "2026-12-19T08:33:54.200Z"
       }
     ],
     "startQuestion": 2,
