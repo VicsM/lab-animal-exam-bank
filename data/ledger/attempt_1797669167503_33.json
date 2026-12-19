@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:28.445Z",
+  "exportedAt": "2026-12-19T08:35:32.537Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:26.793Z",
-    "lastSeenAt": "2026-12-19T08:35:26.803Z",
+    "lastActiveAt": "2026-12-19T08:35:30.880Z",
+    "lastSeenAt": "2026-12-19T08:35:30.889Z",
     "questions": [
       {
         "answer": [
@@ -842,9 +842,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 161,
+        "confidence": 0.96,
         "num": 24,
-        "type": "single",
-        "stem": "下列动物中妊娠期最短，仅15-17天的动物是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -863,6 +866,41 @@
             "text": "地鼠"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:35:30.142Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中妊娠期最短，仅15-17天的动物是（ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.96
+        },
+        "type": "single"
+      },
+      {
+        "num": 25,
+        "type": "single",
+        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
+        "options": [
+          {
+            "key": "A",
+            "text": "休克样"
+          },
+          {
+            "key": "B",
+            "text": "发热"
+          },
+          {
+            "key": "C",
+            "text": "抽搐"
+          },
+          {
+            "key": "D",
+            "text": "惊厥"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -870,7 +908,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:26.803Z"
+        "seenAt": "2026-12-19T08:35:30.889Z"
       }
     ],
     "startQuestion": 2,
