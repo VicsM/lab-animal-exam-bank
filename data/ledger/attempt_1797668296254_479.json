@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:18:19.276Z",
+  "attempt": {
+    "attempt": 9,
+    "events": [
+      {
+        "at": "2026-12-19T08:18:16.254Z",
+        "num": 47,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797668296254_479",
+    "lastActiveAt": "2026-12-19T08:18:16.261Z",
+    "questions": [
+      {
+        "num": 47,
+        "type": "multiple",
+        "stem": "遗传修饰动物包括( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "转基因动物"
+          },
+          {
+            "key": "B",
+            "text": "基因定位突变动物"
+          },
+          {
+            "key": "C",
+            "text": "诱变突变动物"
+          },
+          {
+            "key": "D",
+            "text": "克隆动物"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:18:16.266Z"
+      }
+    ],
+    "startQuestion": 47,
+    "startStem": "遗传修饰动物包括( ) 。",
+    "startedAt": "2026-12-19T08:18:16.254Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
+    "lastSeenAt": "2026-12-19T08:18:16.266Z"
+  }
+}
