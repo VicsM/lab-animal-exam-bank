@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:06.714Z",
+  "exportedAt": "2026-12-19T08:11:13.763Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797667371798_93",
     "lastActiveAt": "2026-12-19T08:11:05.055Z",
-    "lastSeenAt": "2026-12-19T08:11:05.063Z",
+    "lastSeenAt": "2026-12-19T08:11:10.640Z",
     "questions": [
       {
         "answer": [
@@ -2072,14 +2072,17 @@
             "text": "激素"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "A",
+          "C"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:11:05.063Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:11:10.640Z"
       }
     ],
     "startQuestion": 2,
