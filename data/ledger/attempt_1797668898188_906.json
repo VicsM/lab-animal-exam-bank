@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:30:52.889Z",
+  "exportedAt": "2026-12-19T08:31:05.191Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:30:50.306Z",
+    "lastSeenAt": "2026-12-19T08:31:02.893Z",
     "questions": [
       {
         "answer": [
@@ -536,6 +536,72 @@
           "D": 0
         },
         "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 353,
+        "confidence": null,
+        "num": 15,
+        "options": [
+          {
+            "key": "A",
+            "text": "面部尖突，嘴脸前部有19根触须"
+          },
+          {
+            "key": "B",
+            "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
+          },
+          {
+            "key": "C",
+            "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
+          },
+          {
+            "key": "D",
+            "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:30:57.820Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 16,
+        "type": "single",
+        "stem": "下列关于地鼠在医学研究中的应用的描述错误的是 （ ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "研究地鼠冬眠时的代谢特点，适宜做冬眠生理研究"
+          },
+          {
+            "key": "B",
+            "text": "可用于内分泌如肾上腺、脑垂体、甲状腺等功能的研究"
+          },
+          {
+            "key": "C",
+            "text": "中国地鼠易发生自发性遗传性糖尿病，是研究真性糖尿病的良好动物模型"
+          },
+          {
+            "key": "D",
+            "text": "对维生素A、B2及E缺乏不敏感，适宜用于营养学研究"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:31:02.893Z"
       }
     ],
     "startQuestion": 1,
