@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:24.113Z",
+  "exportedAt": "2026-12-19T08:35:28.445Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:22.511Z",
-    "lastSeenAt": "2026-12-19T08:35:22.524Z",
+    "lastActiveAt": "2026-12-19T08:35:26.793Z",
+    "lastSeenAt": "2026-12-19T08:35:26.803Z",
     "questions": [
       {
         "answer": [
@@ -804,9 +804,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 344,
+        "confidence": 0.95,
         "num": 23,
-        "type": "single",
-        "stem": "在药物安全性评价试验中，大鼠不能用于( ) 。",
         "options": [
           {
             "key": "A",
@@ -825,6 +828,41 @@
             "text": "致畸试验"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:35:26.063Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "在药物安全性评价试验中，大鼠不能用于( ) 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 24,
+        "type": "single",
+        "stem": "下列动物中妊娠期最短，仅15-17天的动物是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -832,7 +870,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:22.524Z"
+        "seenAt": "2026-12-19T08:35:26.803Z"
       }
     ],
     "startQuestion": 2,
