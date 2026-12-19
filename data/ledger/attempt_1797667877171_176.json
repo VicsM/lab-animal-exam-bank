@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:11:19.548Z",
+  "attempt": {
+    "attempt": 8,
+    "events": [
+      {
+        "at": "2026-12-19T08:11:17.171Z",
+        "num": 6,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797667877171_176",
+    "lastActiveAt": "2026-12-19T08:11:17.175Z",
+    "questions": [
+      {
+        "num": 6,
+        "type": "single",
+        "stem": "N：NIH表示由美国国立卫生研究院（N）保持的NIH （ ）小鼠。",
+        "options": [
+          {
+            "key": "A",
+            "text": "封闭群"
+          },
+          {
+            "key": "B",
+            "text": "杂交一代"
+          },
+          {
+            "key": "C",
+            "text": "近交系"
+          },
+          {
+            "key": "D",
+            "text": "转基因"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:11:17.177Z"
+      }
+    ],
+    "startQuestion": 6,
+    "startStem": "N：NIH表示由美国国立卫生研究院（N）保持的NIH （ ）小鼠。",
+    "startedAt": "2026-12-19T08:11:17.171Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
+    "lastSeenAt": "2026-12-19T08:11:17.177Z"
+  }
+}
