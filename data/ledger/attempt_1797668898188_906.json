@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:42:18.526Z",
+  "exportedAt": "2026-12-19T08:42:28.476Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:42:15.972Z",
+    "lastSeenAt": "2026-12-19T08:42:26.094Z",
     "questions": [
       {
         "answer": [
@@ -2807,6 +2807,34 @@
         "support": {
           "A": 0.95,
           "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 150,
+        "confidence": 0.95,
+        "num": 80,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:42:26.094Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "给大鼠腹腔注射链霉素可制作诱发性糖尿病动物模型。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
         },
         "type": "judgment"
       }
