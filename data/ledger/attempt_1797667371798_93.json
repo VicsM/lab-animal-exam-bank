@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:28.671Z",
+  "exportedAt": "2026-12-19T08:15:41.322Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:15:27.209Z",
-    "lastSeenAt": "2026-12-19T08:15:27.217Z",
+    "lastActiveAt": "2026-12-19T08:15:40.819Z",
+    "lastSeenAt": "2026-12-19T08:15:40.827Z",
     "questions": [
       {
         "answer": [
@@ -135,7 +135,7 @@
           "A"
         ],
         "bankNumber": 247,
-        "confidence": 0.98,
+        "confidence": 0.96,
         "num": 4,
         "options": [
           {
@@ -155,19 +155,18 @@
             "text": "实验动物许可证管理办法"
           }
         ],
-        "rawConfidence": 0.98,
-        "recordedAt": "2026-12-19T08:03:48.504Z",
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:15:38.940Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
         "support": {
-          "A": 0.98,
-          "B": 0.1,
-          "C": 0.08,
-          "D": 0.08
+          "A": 0.96,
+          "B": 0.18,
+          "C": 0.15,
+          "D": 0.15
         },
-        "type": "single",
-        "seenAt": "2026-12-19T08:15:27.217Z"
+        "type": "single"
       },
       {
         "answer": [
@@ -196,6 +195,7 @@
         ],
         "rawConfidence": 0.98,
         "recordedAt": "2026-12-19T08:03:54.183Z",
+        "seenAt": "2026-12-19T08:15:31.934Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
@@ -813,7 +813,8 @@
           "C": 0.95,
           "D": 0.1
         },
-        "type": "single"
+        "type": "single",
+        "seenAt": "2026-12-19T08:15:40.827Z"
       },
       {
         "answer": [
