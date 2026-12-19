@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:15:09.000Z",
+  "updatedAt": "2026-12-19T08:15:30.945Z",
   "questions": [
     {
       "id": "q001",
@@ -9565,6 +9565,38 @@
       "explanation": "小鼠通常有5对乳头，而非6对；雌鼠为双子宫型，无宫外孕，雄鼠睾丸性成熟后下降至阴囊。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:15:09.000Z"
+    },
+    {
+      "id": "q331",
+      "number": 331,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "用外科手术方法复制大鼠肺水肿动物模型，应属于（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "诱发性疾病动物模型"
+        },
+        {
+          "key": "B",
+          "text": "自发性疾病动物模型"
+        },
+        {
+          "key": "C",
+          "text": "抗疾病动物模型"
+        },
+        {
+          "key": "D",
+          "text": "免疫缺陷动物模型"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 诱发性疾病动物模型",
+      "explanation": "用外科手术等方法人为诱发大鼠肺水肿，属于诱发性疾病动物模型。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:15:30.945Z"
     }
   ]
 }
