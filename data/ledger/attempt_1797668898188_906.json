@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:15.156Z",
+  "exportedAt": "2026-12-19T08:39:34.980Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:39:12.296Z",
+    "lastSeenAt": "2026-12-19T08:39:32.228Z",
     "questions": [
       {
         "answer": [
@@ -2160,6 +2160,47 @@
           "B": 0.93,
           "C": 0.22,
           "D": 0.64
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 58,
+        "confidence": 0.68,
+        "num": 58,
+        "options": [
+          {
+            "key": "A",
+            "text": "股部 ."
+          },
+          {
+            "key": "B",
+            "text": "臀部"
+          },
+          {
+            "key": "C",
+            "text": "腰椎旁"
+          },
+          {
+            "key": "D",
+            "text": "大腿外侧"
+          }
+        ],
+        "rawConfidence": 0.68,
+        "recordedAt": "2026-12-19T08:39:32.228Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬的肌肉注射部位是 ( )。",
+        "support": {
+          "A": 0.95,
+          "B": 0.95,
+          "C": 0.72,
+          "D": 0.68
         },
         "type": "multiple"
       }
