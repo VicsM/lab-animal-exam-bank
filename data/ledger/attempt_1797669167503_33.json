@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:26.643Z",
+  "exportedAt": "2026-12-19T08:34:41.780Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:34:15.991Z",
-    "lastSeenAt": "2026-12-19T08:34:24.252Z",
+    "lastActiveAt": "2026-12-19T08:34:39.375Z",
+    "lastSeenAt": "2026-12-19T08:34:39.385Z",
     "questions": [
       {
         "answer": [
@@ -472,9 +472,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": null,
+        "confidence": null,
         "num": 14,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -493,16 +496,44 @@
             "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
           }
         ],
-        "answer": [
-          "C"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:34:24.252Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 15,
+        "type": "single",
+        "stem": "进行热原试验，首选的实验动物为 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "豚鼠"
+          },
+          {
+            "key": "B",
+            "text": "家兔"
+          },
+          {
+            "key": "C",
+            "text": "犬"
+          },
+          {
+            "key": "D",
+            "text": "猪"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:34:24.252Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:34:39.385Z"
       }
     ],
     "startQuestion": 2,
