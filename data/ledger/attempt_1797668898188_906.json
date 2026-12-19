@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:32:13.533Z",
+  "exportedAt": "2026-12-19T08:32:32.656Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:32:11.082Z",
+    "lastSeenAt": "2026-12-19T08:32:30.048Z",
     "questions": [
       {
         "answer": [
@@ -899,6 +899,44 @@
           "B": 0.1,
           "C": 0.05,
           "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 195,
+        "confidence": 0.92,
+        "num": 25,
+        "options": [
+          {
+            "key": "A",
+            "text": "颈椎脱臼处死"
+          },
+          {
+            "key": "B",
+            "text": "戊巴比妥钠深麻后处死"
+          },
+          {
+            "key": "C",
+            "text": "空气栓塞处死"
+          },
+          {
+            "key": "D",
+            "text": "直接放血处死"
+          }
+        ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:32:30.048Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验猴安乐死常用的方法是 （ ） 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.92,
+          "C": 0.1,
+          "D": 0.1
         },
         "type": "single"
       }
