@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:18:06.302Z",
+  "exportedAt": "2026-12-19T08:18:15.341Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:18:03.882Z",
+    "lastSeenAt": "2026-12-19T08:18:12.878Z",
     "questions": [
       {
         "answer": [
@@ -1514,6 +1514,46 @@
           "B": 0.78,
           "C": 0.78,
           "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 46,
+        "confidence": 0.72,
+        "num": 46,
+        "options": [
+          {
+            "key": "A",
+            "text": "遗传学要求"
+          },
+          {
+            "key": "B",
+            "text": "应用要求"
+          },
+          {
+            "key": "C",
+            "text": "微生物寄生虫监控要求"
+          },
+          {
+            "key": "D",
+            "text": "以上都错"
+          }
+        ],
+        "rawConfidence": 0.72,
+        "recordedAt": "2026-12-19T08:18:12.878Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物具有的三大特点是 （ ） 。",
+        "support": {
+          "A": 0.78,
+          "B": 0.72,
+          "C": 0.9,
+          "D": 0.08
         },
         "type": "multiple"
       }
