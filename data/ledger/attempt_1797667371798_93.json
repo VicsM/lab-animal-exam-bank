@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:10:01.356Z",
+  "exportedAt": "2026-12-19T08:10:08.056Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:09:59.714Z",
-    "lastSeenAt": "2026-12-19T08:09:59.719Z",
+    "lastActiveAt": "2026-12-19T08:10:06.422Z",
+    "lastSeenAt": "2026-12-19T08:10:06.429Z",
     "questions": [
       {
         "answer": [
@@ -1779,9 +1779,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 53,
+        "confidence": 0.98,
         "num": 49,
-        "type": "multiple",
-        "stem": "家兔耳郭大，血管清晰，便于（ ） 。家兔眼球大，有利于眼科做实验。",
         "options": [
           {
             "key": "A",
@@ -1800,6 +1804,41 @@
             "text": "采血"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:10:05.698Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔耳郭大，血管清晰，便于（ ） 。家兔眼球大，有利于眼科做实验。",
+        "support": {
+          "A": 0.25,
+          "B": 0.2,
+          "C": 0.98,
+          "D": 0.98
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 50,
+        "type": "multiple",
+        "stem": "大鼠对某些营养缺乏非常敏感，下列描述不正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "对蛋白质、维生素A和E的缺乏敏感"
+          },
+          {
+            "key": "B",
+            "text": "对某些营养的缺乏不敏感"
+          },
+          {
+            "key": "C",
+            "text": "对脂肪、维生素A和E的缺乏敏感"
+          },
+          {
+            "key": "D",
+            "text": "对微量元素、维生素A和B的缺乏敏感"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1807,7 +1846,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:09:59.719Z"
+        "seenAt": "2026-12-19T08:10:06.429Z"
       }
     ],
     "startQuestion": 2,
