@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:17:21.425Z",
+  "exportedAt": "2026-12-19T08:17:37.033Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:17:19.051Z",
+    "lastSeenAt": "2026-12-19T08:17:34.685Z",
     "questions": [
       {
         "answer": [
@@ -1398,6 +1398,44 @@
           "B": 0.45,
           "C": 0.1,
           "D": 0.08
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 278,
+        "confidence": 0.78,
+        "num": 43,
+        "options": [
+          {
+            "key": "A",
+            "text": "健康"
+          },
+          {
+            "key": "B",
+            "text": "快乐"
+          },
+          {
+            "key": "C",
+            "text": "舒适"
+          },
+          {
+            "key": "D",
+            "text": "以上都是"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:17:34.685Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
+        "support": {
+          "A": 0.65,
+          "B": 0.65,
+          "C": 0.6,
+          "D": 0.78
         },
         "type": "single"
       }
