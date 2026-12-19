@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:56.052Z",
+  "exportedAt": "2026-12-19T08:14:01.427Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:13:53.660Z",
+    "lastSeenAt": "2026-12-19T08:13:59.048Z",
     "questions": [
       {
         "answer": [
@@ -615,6 +615,44 @@
           "B": 0.98,
           "C": 0.05,
           "D": 0.03
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 95,
+        "confidence": 0.96,
+        "num": 22,
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:13:59.048Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列啮齿类动物属于食草类的有 ( ) ，所以它的饲料必须有10％以上的粗纤维。",
+        "support": {
+          "A": 0.15,
+          "B": 0.15,
+          "C": 0.96,
+          "D": 0.25
         },
         "type": "single"
       }
