@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:19.548Z",
+  "exportedAt": "2026-12-19T08:11:26.759Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,11 +13,15 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
+    "lastSeenAt": "2026-12-19T08:11:24.014Z",
     "questions": [
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 12,
+        "confidence": 0.96,
         "num": 6,
-        "type": "single",
-        "stem": "N：NIH表示由美国国立卫生研究院（N）保持的NIH （ ）小鼠。",
         "options": [
           {
             "key": "A",
@@ -36,21 +40,24 @@
             "text": "转基因"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:11:17.177Z"
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:11:24.014Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "N：NIH表示由美国国立卫生研究院（N）保持的NIH （ ）小鼠。",
+        "support": {
+          "A": 0.96,
+          "B": 0.05,
+          "C": 0.08,
+          "D": 0.03
+        },
+        "type": "single"
       }
     ],
     "startQuestion": 6,
     "startStem": "N：NIH表示由美国国立卫生研究院（N）保持的NIH （ ）小鼠。",
     "startedAt": "2026-12-19T08:11:17.171Z",
     "status": "in_progress",
-    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
-    "lastSeenAt": "2026-12-19T08:11:17.177Z"
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84"
   }
 }
