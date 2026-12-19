@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:32:38.789Z",
+  "exportedAt": "2026-12-19T08:33:26.011Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:32:36.241Z",
+    "lastSeenAt": "2026-12-19T08:33:23.612Z",
     "questions": [
       {
         "answer": [
@@ -974,6 +974,82 @@
           "A": 0.8,
           "B": 0.1,
           "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 13,
+        "confidence": 0.92,
+        "num": 27,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "小鼠"
+          },
+          {
+            "key": "D",
+            "text": "大鼠"
+          }
+        ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:33:10.778Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "视力很差、视角小、看不清正面景物，且红绿色盲的动物是（ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.15,
+          "C": 0.35,
+          "D": 0.92
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 101,
+        "confidence": 0.78,
+        "num": 28,
+        "options": [
+          {
+            "key": "A",
+            "text": "生长速度和成年猪的体重"
+          },
+          {
+            "key": "B",
+            "text": "外貌"
+          },
+          {
+            "key": "C",
+            "text": "生理生化指标"
+          },
+          {
+            "key": "D",
+            "text": "无区别"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:33:23.612Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验小型猪与肉用猪的主要区别在于（ ） 。",
+        "support": {
+          "A": 0.78,
+          "B": 0.25,
+          "C": 0.15,
           "D": 0.05
         },
         "type": "single"
