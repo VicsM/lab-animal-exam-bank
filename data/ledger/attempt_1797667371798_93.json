@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:50.265Z",
+  "exportedAt": "2026-12-19T08:08:57.839Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:08:48.649Z",
-    "lastSeenAt": "2026-12-19T08:08:48.654Z",
+    "lastActiveAt": "2026-12-19T08:08:56.194Z",
+    "lastSeenAt": "2026-12-19T08:08:56.199Z",
     "questions": [
       {
         "answer": [
@@ -1473,9 +1473,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 116,
+        "confidence": 0.88,
         "num": 41,
-        "type": "single",
-        "stem": "下列病原体中对人和动物均有较强致病性的人畜共患的病原体是（）",
         "options": [
           {
             "key": "A",
@@ -1494,6 +1497,41 @@
             "text": "鼠肝炎"
           }
         ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-19T08:08:55.462Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列病原体中对人和动物均有较强致病性的人畜共患的病原体是（）",
+        "support": {
+          "A": 0.88,
+          "B": 0.25,
+          "C": 0.2,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 42,
+        "type": "single",
+        "stem": "三级生物安全实验室（BSL-3），适用于（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "具有明确的、已知在健康成人中不能引起疾病的、活的微生物菌株的研究。"
+          },
+          {
+            "key": "B",
+            "text": "各种不同严重程度的人类疾病相关的、本国的中等危险的、广谱的致病微生物的研究。"
+          },
+          {
+            "key": "C",
+            "text": "具有可能经呼吸道传播以及可以引起严重的和潜在的致病微生物的研究。"
+          },
+          {
+            "key": "D",
+            "text": "高度威胁生命，可以通过气溶胶途径传播的没有疫苗可防、没有药物可治的微生物。"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1501,7 +1539,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:08:48.654Z"
+        "seenAt": "2026-12-19T08:08:56.199Z"
       }
     ],
     "startQuestion": 2,
