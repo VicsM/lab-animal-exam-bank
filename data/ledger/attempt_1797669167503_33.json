@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:27.223Z",
+  "exportedAt": "2026-12-19T08:37:30.894Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:25.214Z",
-    "lastSeenAt": "2026-12-19T08:37:25.226Z",
+    "lastActiveAt": "2026-12-19T08:37:29.068Z",
+    "lastSeenAt": "2026-12-19T08:37:29.078Z",
     "questions": [
       {
         "answer": [
@@ -1402,9 +1402,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 7,
+        "confidence": 0.95,
         "num": 39,
-        "type": "single",
-        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
         "options": [
           {
             "key": "A",
@@ -1423,6 +1426,41 @@
             "text": "间接接触生物性媒介传播"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:37:28.332Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.1,
+          "D": 0.95
+        },
+        "type": "single"
+      },
+      {
+        "num": 40,
+        "type": "single",
+        "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "鼠脱脚病病毒"
+          },
+          {
+            "key": "B",
+            "text": "兔出血症病毒"
+          },
+          {
+            "key": "C",
+            "text": "小鼠肝炎病毒"
+          },
+          {
+            "key": "D",
+            "text": "流行性出血热病毒"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1430,7 +1468,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:25.226Z"
+        "seenAt": "2026-12-19T08:37:29.078Z"
       }
     ],
     "startQuestion": 2,
