@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:13.315Z",
+  "exportedAt": "2026-12-19T08:12:19.625Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:12:11.760Z",
-    "lastSeenAt": "2026-12-19T08:12:11.766Z",
+    "lastActiveAt": "2026-12-19T08:12:17.992Z",
+    "lastSeenAt": "2026-12-19T08:12:17.999Z",
     "questions": [
       {
         "answer": [
@@ -2323,9 +2323,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 135,
+        "confidence": 0.87,
         "num": 64,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.87,
+        "recordedAt": "2026-12-19T08:12:17.265Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "实验动物具有对遗传学、应用、微生物学监控、生长速度控制方面要求的四大特点。",
+        "support": {
+          "A": 0.15,
+          "B": 0.87
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 65,
+        "type": "judgment",
+        "stem": "BALB／c小鼠基础群中残留杂合基因的分离，造成BALB/c小鼠遗传上的改变称之为遗传污染。（ ）",
         "options": [
           {
             "key": "A",
@@ -2343,7 +2371,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:12:11.766Z"
+        "seenAt": "2026-12-19T08:12:17.999Z"
       }
     ],
     "startQuestion": 2,
