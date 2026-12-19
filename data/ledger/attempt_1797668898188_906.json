@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:29:38.306Z",
+  "exportedAt": "2026-12-19T08:29:50.098Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:29:35.953Z",
+    "lastSeenAt": "2026-12-19T08:29:41.280Z",
     "questions": [
       {
         "answer": [
@@ -317,6 +317,39 @@
           "C": 0.15,
           "D": 0.95
         },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 351,
+        "confidence": null,
+        "num": 9,
+        "options": [
+          {
+            "key": "A",
+            "text": "不携带所规定的人兽共患病病原、不携带动物烈性传染性的病原"
+          },
+          {
+            "key": "B",
+            "text": "不携带所规定的人兽共患病寄生虫、不携带对动物危害大对实验干扰大的病原"
+          },
+          {
+            "key": "C",
+            "text": "不携带所规定的对动物危害大的病原、不携带对科学研究干扰的病原"
+          },
+          {
+            "key": "D",
+            "text": "不携带所规定的人兽共患病原、不携带对实验干扰大的寄生虫的病原"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:29:41.280Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "普通动物的概念应该包括（ ） 。",
+        "support": null,
         "type": "single"
       }
     ],
