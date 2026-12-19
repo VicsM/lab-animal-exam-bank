@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:17:28.121Z",
+  "updatedAt": "2026-12-19T08:18:09.570Z",
   "questions": [
     {
       "id": "q001",
@@ -7258,38 +7258,6 @@
       "createdAt": "2026-12-18T11:41:34.205Z"
     },
     {
-      "id": "q252",
-      "number": 252,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "面部尖突，嘴脸前部有19根触须"
-        },
-        {
-          "key": "B",
-          "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
-        },
-        {
-          "key": "C",
-          "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
-        },
-        {
-          "key": "D",
-          "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g",
-      "explanation": "小鼠出生时体重约1～1.5 g，而非5 g；其余描述符合小鼠外形特征。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T11:48:25.915Z"
-    },
-    {
       "id": "q253",
       "number": 253,
       "type": "single",
@@ -7795,102 +7763,6 @@
       "createdAt": "2026-12-18T14:22:16.111Z"
     },
     {
-      "id": "q270",
-      "number": 270,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列对大鼠描述正确的是 ( ) 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "肝再生能力极强，被切除90%后仍可再生"
-        },
-        {
-          "key": "B",
-          "text": "肝再生能力差，被切除60% - 70% 后不可再生"
-        },
-        {
-          "key": "C",
-          "text": "肝再生能力极强，被切除60% -70%后仍可再生"
-        },
-        {
-          "key": "D",
-          "text": "肝再生能力极强，被切除95%后仍可再生"
-        }
-      ],
-      "answer": [
-        "C"
-      ],
-      "answerText": "C. 肝再生能力极强，被切除60% -70%后仍可再生",
-      "explanation": "大鼠肝再生能力极强，肝部分切除60%～70%后仍可再生；90%或95%切除超出可代偿范围。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T14:22:30.902Z"
-    },
-    {
-      "id": "q271",
-      "number": 271,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "胃属单室胃"
-        },
-        {
-          "key": "B",
-          "text": "小鼠有胆囊"
-        },
-        {
-          "key": "C",
-          "text": "胰腺像脂肪组织"
-        },
-        {
-          "key": "D",
-          "text": "腭或咽部有扁桃体"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 腭或咽部有扁桃体",
-      "explanation": "小鼠胃为单室胃，有胆囊，胰腺弥散且色浅似脂肪组织；小鼠无腭扁桃体或咽扁桃体。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T14:23:31.256Z"
-    },
-    {
-      "id": "q272",
-      "number": 272,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "面部尖突，嘴脸前部有19根触须"
-        },
-        {
-          "key": "B",
-          "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
-        },
-        {
-          "key": "C",
-          "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
-        },
-        {
-          "key": "D",
-          "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g",
-      "explanation": "小鼠出生时体重约1～1.5 g，而非5 g；其余描述均符合小鼠特征。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T14:24:27.352Z"
-    },
-    {
       "id": "q273",
       "number": 273,
       "type": "single",
@@ -8081,38 +7953,6 @@
       "explanation": "动物福利旨在保障动物健康、快乐和舒适，包括采取相应行为并提供适宜的外部条件，故以上都是。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T14:27:53.177Z"
-    },
-    {
-      "id": "q279",
-      "number": 279,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "动物福利是指为了使动物能够 （） 而采取的一系列行为和给动物提供相应的外部条件。",
-      "options": [
-        {
-          "key": "A",
-          "text": "健康"
-        },
-        {
-          "key": "B",
-          "text": "快乐"
-        },
-        {
-          "key": "C",
-          "text": "舒适"
-        },
-        {
-          "key": "D",
-          "text": "以上都是"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 以上都是",
-      "explanation": "动物福利旨在使动物健康、快乐、舒适，并为其提供相应外部条件，故以上都是。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T14:28:35.655Z"
     },
     {
       "id": "q280",
@@ -8488,38 +8328,6 @@
       "createdAt": "2026-12-18T14:52:35.071Z"
     },
     {
-      "id": "q294",
-      "number": 294,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "雌鼠为双子宫型"
-        },
-        {
-          "key": "B",
-          "text": "无宫外孕"
-        },
-        {
-          "key": "C",
-          "text": "共有6对乳头"
-        },
-        {
-          "key": "D",
-          "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
-        }
-      ],
-      "answer": [
-        "C"
-      ],
-      "answerText": "C. 共有6对乳头",
-      "explanation": "小鼠通常有5对乳头，大鼠有6对乳头；其余关于双子宫、无宫外孕及睾丸下降的描述均符合小鼠特点。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T14:55:56.365Z"
-    },
-    {
       "id": "q295",
       "number": 295,
       "type": "single",
@@ -8680,74 +8488,6 @@
       "createdAt": "2026-12-18T15:01:05.563Z"
     },
     {
-      "id": "q300",
-      "number": 300,
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列关于小鼠的描述正确的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "胃属单室胃"
-        },
-        {
-          "key": "B",
-          "text": "小鼠有胆囊"
-        },
-        {
-          "key": "C",
-          "text": "胰腺像脂肪组织"
-        },
-        {
-          "key": "D",
-          "text": "腭或咽部无扁桃体"
-        }
-      ],
-      "answer": [
-        "A",
-        "C",
-        "D"
-      ],
-      "answerText": "A. 胃属单室胃；C. 胰腺像脂肪组织；D. 腭或咽部无扁桃体",
-      "explanation": "小鼠为单室胃；无胆囊；胰腺弥散色淡似脂肪组织；腭及咽部无扁桃体。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T15:02:22.785Z"
-    },
-    {
-      "id": "q301",
-      "number": 301,
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列关于小鼠的描述正确的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "胃属单室胃"
-        },
-        {
-          "key": "B",
-          "text": "小鼠有胆囊"
-        },
-        {
-          "key": "C",
-          "text": "胰腺像脂肪组织"
-        },
-        {
-          "key": "D",
-          "text": "腭或咽部无扁桃体"
-        }
-      ],
-      "answer": [
-        "A",
-        "C",
-        "D"
-      ],
-      "answerText": "A. 胃属单室胃；C. 胰腺像脂肪组织；D. 腭或咽部无扁桃体",
-      "explanation": "小鼠为单室胃；无胆囊，胆总管直接开口于十二指肠；胰腺分叶状、色淡似脂肪组织；腭部及咽部无扁桃体。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T15:02:52.962Z"
-    },
-    {
       "id": "q302",
       "number": 302,
       "type": "judgment",
@@ -8820,30 +8560,6 @@
       "createdAt": "2026-12-18T15:07:22.274Z"
     },
     {
-      "id": "q305",
-      "number": 305,
-      "type": "judgment",
-      "typeLabel": "判断题",
-      "stem": "小型猪可以用于皮肤激光损伤的研究。（ ）",
-      "options": [
-        {
-          "key": "A",
-          "text": "正确"
-        },
-        {
-          "key": "B",
-          "text": "错误"
-        }
-      ],
-      "answer": [
-        "A"
-      ],
-      "answerText": "A. 正确",
-      "explanation": "小型猪皮肤结构与人类相近，常作为皮肤激光损伤及创伤修复研究的动物模型。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T15:08:33.589Z"
-    },
-    {
       "id": "q306",
       "number": 306,
       "type": "judgment",
@@ -8868,30 +8584,6 @@
       "createdAt": "2026-12-18T15:09:06.257Z"
     },
     {
-      "id": "q307",
-      "number": 307,
-      "type": "judgment",
-      "typeLabel": "判断题",
-      "stem": "大鼠骨髓无黄骨髓，为红骨髓，终生造血。（ ）",
-      "options": [
-        {
-          "key": "A",
-          "text": "正确"
-        },
-        {
-          "key": "B",
-          "text": "错误"
-        }
-      ],
-      "answer": [
-        "A"
-      ],
-      "answerText": "A. 正确",
-      "explanation": "大鼠骨髓终生均为红骨髓，无黄骨髓，持续造血，故该说法正确。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T15:09:29.569Z"
-    },
-    {
       "id": "q308",
       "number": 308,
       "type": "judgment",
@@ -8914,30 +8606,6 @@
       "explanation": "家兔常用于发热与热原试验、皮肤刺激试验、动脉粥样硬化模型、急性实验及计划生育研究，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:09:39.944Z"
-    },
-    {
-      "id": "q309",
-      "number": 309,
-      "type": "judgment",
-      "typeLabel": "判断题",
-      "stem": "家兔可应用于发热及热原实验、皮肤刺激试验、制作动脉粥样硬化症模型、急性实验、计划生育研究等。（ ）",
-      "options": [
-        {
-          "key": "A",
-          "text": "正确"
-        },
-        {
-          "key": "B",
-          "text": "错误"
-        }
-      ],
-      "answer": [
-        "A"
-      ],
-      "answerText": "A. 正确",
-      "explanation": "家兔是常用实验动物，可用于发热及热原试验、皮肤刺激试验、动脉粥样硬化模型、急性实验和计划生育研究等，表述正确。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-18T15:10:09.337Z"
     },
     {
       "id": "q310",
@@ -8970,134 +8638,6 @@
       "explanation": "实验动物需人工饲养，并对其携带的微生物和寄生虫实行控制。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:03:15.302Z"
-    },
-    {
-      "id": "q311",
-      "number": 311,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "实验动物是指对其（ ）实行控制的动物",
-      "options": [
-        {
-          "key": "A",
-          "text": "运动"
-        },
-        {
-          "key": "B",
-          "text": "生长"
-        },
-        {
-          "key": "C",
-          "text": "活动"
-        },
-        {
-          "key": "D",
-          "text": "微生物和寄生虫"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 微生物和寄生虫",
-      "explanation": "实验动物是经人工饲育，对其携带的微生物和寄生虫实行控制，遗传背景明确或来源清楚的动物。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:03:33.203Z"
-    },
-    {
-      "id": "q312",
-      "number": 312,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "面部尖突，嘴脸前部有19根触须"
-        },
-        {
-          "key": "B",
-          "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
-        },
-        {
-          "key": "C",
-          "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
-        },
-        {
-          "key": "D",
-          "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g",
-      "explanation": "小鼠出生时体重约1.5 g，并非5 g；其余描述符合小鼠特征。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:05:34.764Z"
-    },
-    {
-      "id": "q313",
-      "number": 313,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "面部尖突，嘴脸前部有19根触须"
-        },
-        {
-          "key": "B",
-          "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
-        },
-        {
-          "key": "C",
-          "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
-        },
-        {
-          "key": "D",
-          "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g",
-      "explanation": "小鼠出生时体重约1～1.5 g，而非5 g；其余描述基本符合小鼠特征。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:06:11.005Z"
-    },
-    {
-      "id": "q314",
-      "number": 314,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "实验动物质量控制是指 ( ) 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "控制实验动物携带的微生物"
-        },
-        {
-          "key": "B",
-          "text": "控制其遗传组成"
-        },
-        {
-          "key": "C",
-          "text": "控制其营养和环境"
-        },
-        {
-          "key": "D",
-          "text": "以上都是"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 以上都是",
-      "explanation": "课程文本列出遗传学、微生物及寄生虫学、环境、营养等质量控制；A、B、C均为其组成部分，综合应为D。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:06:57.565Z"
     },
     {
       "id": "q315",
@@ -9228,40 +8768,6 @@
       "createdAt": "2026-12-19T08:09:05.732Z"
     },
     {
-      "id": "q319",
-      "number": 319,
-      "type": "multiple",
-      "typeLabel": "多选题",
-      "stem": "下列关于小鼠的描述正确的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "胃属单室胃"
-        },
-        {
-          "key": "B",
-          "text": "小鼠有胆囊"
-        },
-        {
-          "key": "C",
-          "text": "胰腺像脂肪组织"
-        },
-        {
-          "key": "D",
-          "text": "腭或咽部无扁桃体"
-        }
-      ],
-      "answer": [
-        "A",
-        "C",
-        "D"
-      ],
-      "answerText": "A. 胃属单室胃；C. 胰腺像脂肪组织；D. 腭或咽部无扁桃体",
-      "explanation": "小鼠为单室胃；无胆囊；胰腺弥散、色淡似脂肪组织；腭及咽部无扁桃体。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:10:28.393Z"
-    },
-    {
       "id": "q320",
       "number": 320,
       "type": "multiple",
@@ -9319,38 +8825,6 @@
       "createdAt": "2026-12-19T08:11:50.076Z"
     },
     {
-      "id": "q322",
-      "number": 322,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "实验动物质量控制是指 ( ) 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "控制实验动物携带的微生物"
-        },
-        {
-          "key": "B",
-          "text": "控制其遗传组成"
-        },
-        {
-          "key": "C",
-          "text": "控制其营养和环境"
-        },
-        {
-          "key": "D",
-          "text": "以上都是"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 以上都是",
-      "explanation": "实验动物质量控制包括微生物、遗传、营养和环境等方面的控制，故以上都是。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:11:59.519Z"
-    },
-    {
       "id": "q323",
       "number": 323,
       "type": "judgment",
@@ -9373,70 +8847,6 @@
       "explanation": "符合实验动物管理相关规定，科研课题申报、成果鉴定及检定评价均须使用合格实验动物，否则结果无效、制品不得使用。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:12:05.748Z"
-    },
-    {
-      "id": "q324",
-      "number": 324,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "实验动物质量控制是指 ( ) 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "控制实验动物携带的微生物"
-        },
-        {
-          "key": "B",
-          "text": "控制其遗传组成"
-        },
-        {
-          "key": "C",
-          "text": "控制其营养和环境"
-        },
-        {
-          "key": "D",
-          "text": "以上都是"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 以上都是",
-      "explanation": "实验动物质量控制包括微生物、遗传、营养和环境等多方面控制，故以上都是。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:12:21.110Z"
-    },
-    {
-      "id": "q325",
-      "number": 325,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "实验动物质量控制是指 ( ) 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "控制实验动物携带的微生物"
-        },
-        {
-          "key": "B",
-          "text": "控制其遗传组成"
-        },
-        {
-          "key": "C",
-          "text": "控制其营养和环境"
-        },
-        {
-          "key": "D",
-          "text": "以上都是"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 以上都是",
-      "explanation": "实验动物质量控制涵盖微生物、遗传、营养和环境等多方面，故A、B、C均属于其内容。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:12:26.669Z"
     },
     {
       "id": "q326",
@@ -9535,38 +8945,6 @@
       "createdAt": "2026-12-19T08:14:25.605Z"
     },
     {
-      "id": "q330",
-      "number": 330,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "雌鼠为双子宫型"
-        },
-        {
-          "key": "B",
-          "text": "无宫外孕"
-        },
-        {
-          "key": "C",
-          "text": "共有6对乳头"
-        },
-        {
-          "key": "D",
-          "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
-        }
-      ],
-      "answer": [
-        "C"
-      ],
-      "answerText": "C. 共有6对乳头",
-      "explanation": "小鼠通常有5对乳头，而非6对；雌鼠为双子宫型，无宫外孕，雄鼠睾丸性成熟后下降至阴囊。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:15:09.000Z"
-    },
-    {
       "id": "q331",
       "number": 331,
       "type": "single",
@@ -9599,70 +8977,6 @@
       "createdAt": "2026-12-19T08:15:30.945Z"
     },
     {
-      "id": "q332",
-      "number": 332,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "面部尖突，嘴脸前部有19根触须"
-        },
-        {
-          "key": "B",
-          "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
-        },
-        {
-          "key": "C",
-          "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
-        },
-        {
-          "key": "D",
-          "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g",
-      "explanation": "小鼠出生时体重约1.5g，不是5g；其余描述符合小鼠外形特征。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:17:00.901Z"
-    },
-    {
-      "id": "q333",
-      "number": 333,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "面部尖突，嘴脸前部有19根触须"
-        },
-        {
-          "key": "B",
-          "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
-        },
-        {
-          "key": "C",
-          "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
-        },
-        {
-          "key": "D",
-          "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g",
-      "explanation": "小鼠出生时体重约1～1.5 g，并非5 g；其余描述符合小鼠特征。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:17:09.085Z"
-    },
-    {
       "id": "q334",
       "number": 334,
       "type": "single",
@@ -9693,38 +9007,6 @@
       "explanation": "高压灭菌柜利用高压蒸汽可有效杀灭细菌、芽孢等，灭菌彻底，适用于耐高温高压的实验器材。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:17:12.593Z"
-    },
-    {
-      "id": "q335",
-      "number": 335,
-      "type": "single",
-      "typeLabel": "单选题",
-      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
-      "options": [
-        {
-          "key": "A",
-          "text": "面部尖突，嘴脸前部有19根触须"
-        },
-        {
-          "key": "B",
-          "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
-        },
-        {
-          "key": "C",
-          "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
-        },
-        {
-          "key": "D",
-          "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
-        }
-      ],
-      "answer": [
-        "D"
-      ],
-      "answerText": "D. 小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g",
-      "explanation": "小鼠出生时体重约1～1.5 g，而非5 g；其余描述均符合小鼠特征。",
-      "source": "exam-capture",
-      "createdAt": "2026-12-19T08:17:28.121Z"
     }
   ]
 }
