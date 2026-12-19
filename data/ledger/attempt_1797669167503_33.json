@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:33:55.824Z",
+  "exportedAt": "2026-12-19T08:33:59.516Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:33:54.191Z",
-    "lastSeenAt": "2026-12-19T08:33:54.200Z",
+    "lastActiveAt": "2026-12-19T08:33:57.887Z",
+    "lastSeenAt": "2026-12-19T08:33:57.897Z",
     "questions": [
       {
         "answer": [
@@ -320,9 +320,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 88,
+        "confidence": 1,
         "num": 10,
-        "type": "single",
-        "stem": "一种会引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是",
         "options": [
           {
             "key": "A",
@@ -341,6 +344,41 @@
             "text": "光照"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-19T08:33:57.146Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种会引起动物的姿式、摄食量、饮水量、母性行为、心跳。呼吸、新陈代谢等出现相应改变的环境因素是",
+        "support": {
+          "A": 0.15,
+          "B": 1,
+          "C": 0.1,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 11,
+        "type": "single",
+        "stem": "近交系动物的遗传组成独特性是指（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "品系的所有个体均可追溯到一对共同祖先"
+          },
+          {
+            "key": "B",
+            "text": "品系内个体相互交配不会出现性状分离"
+          },
+          {
+            "key": "C",
+            "text": "人为选择不会改变品系动物的基因型"
+          },
+          {
+            "key": "D",
+            "text": "每个近交系具有独自的遗传特性"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -348,7 +386,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:33:54.200Z"
+        "seenAt": "2026-12-19T08:33:57.897Z"
       }
     ],
     "startQuestion": 2,
