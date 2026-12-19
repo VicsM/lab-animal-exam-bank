@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:03:34.738Z",
+  "exportedAt": "2026-12-19T08:03:38.195Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,13 +12,16 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:03:10.284Z",
-    "lastSeenAt": "2026-12-19T08:03:32.397Z",
+    "lastActiveAt": "2026-12-19T08:03:34.933Z",
+    "lastSeenAt": "2026-12-19T08:03:34.937Z",
     "questions": [
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": null,
+        "confidence": null,
         "num": 2,
-        "type": "single",
-        "stem": "实验动物是指对其（ ）实行控制的动物",
         "options": [
           {
             "key": "A",
@@ -37,16 +40,44 @@
             "text": "微生物和寄生虫"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:03:32.397Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "实验动物是指对其（ ）实行控制的动物",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 3,
+        "type": "single",
+        "stem": "比较医学是对实验动物与( ) 基本生命现象的异同进行比较研究的分支学科。",
+        "options": [
+          {
+            "key": "A",
+            "text": "人类"
+          },
+          {
+            "key": "B",
+            "text": "禽类"
+          },
+          {
+            "key": "C",
+            "text": "家畜类"
+          },
+          {
+            "key": "D",
+            "text": "鱼类"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:03:32.397Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:03:34.937Z"
       }
     ],
     "startQuestion": 2,
