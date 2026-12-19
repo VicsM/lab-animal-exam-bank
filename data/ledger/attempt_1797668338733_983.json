@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:22:38.718Z",
+  "exportedAt": "2026-12-19T08:22:48.015Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:22:36.364Z",
+    "lastSeenAt": "2026-12-19T08:22:45.433Z",
     "questions": [
       {
         "answer": [
@@ -571,6 +571,31 @@
           "B": 0.22
         },
         "type": "judgment"
+      },
+      {
+        "num": 64,
+        "type": "judgment",
+        "stem": "比较医学是对比研究人与实验动物，动物与实验动物，不同种的实验动物，不同品种、品系的实验动物间的基本生命现象及其相互关系的一门新兴学科。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:22:45.433Z"
       }
     ],
     "startQuestion": 48,
