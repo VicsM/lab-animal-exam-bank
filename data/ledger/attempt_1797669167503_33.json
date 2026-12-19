@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:22.373Z",
+  "exportedAt": "2026-12-19T08:41:27.140Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:41:20.507Z",
-    "lastSeenAt": "2026-12-19T08:41:20.521Z",
+    "lastActiveAt": "2026-12-19T08:41:25.358Z",
+    "lastSeenAt": "2026-12-19T08:41:25.371Z",
     "questions": [
       {
         "answer": [
@@ -2805,9 +2805,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 150,
+        "confidence": 0.95,
         "num": 80,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:41:24.606Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "给大鼠腹腔注射链霉素可制作诱发性糖尿病动物模型。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 81,
+        "type": "judgment",
+        "stem": "小鼠静脉注射给药一般选择尾静脉注射。（ ）",
         "options": [
           {
             "key": "A",
@@ -2825,7 +2853,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:41:20.521Z"
+        "seenAt": "2026-12-19T08:41:25.371Z"
       }
     ],
     "startQuestion": 2,
