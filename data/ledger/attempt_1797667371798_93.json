@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:03:50.857Z",
+  "exportedAt": "2026-12-19T08:03:56.526Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:03:49.236Z",
-    "lastSeenAt": "2026-12-19T08:03:49.238Z",
+    "lastActiveAt": "2026-12-19T08:03:54.911Z",
+    "lastSeenAt": "2026-12-19T08:03:54.916Z",
     "questions": [
       {
         "answer": [
@@ -125,9 +125,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 267,
+        "confidence": 0.98,
         "num": 5,
-        "type": "single",
-        "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
         "options": [
           {
             "key": "A",
@@ -146,6 +149,41 @@
             "text": "转基因"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:03:54.183Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "C57BL／6J-TgN（CD8Ge）23Jwg表示来源于美国杰克逊研究院(J)、以C57BL／6为背景品系、由 Jon W.Gordon(Jwg)实验室完成（ ） 小鼠。",
+        "support": {
+          "A": 0.02,
+          "B": 0.02,
+          "C": 0.2,
+          "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "num": 6,
+        "type": "single",
+        "stem": "杂交一代动物的遗传组成（ ） .",
+        "options": [
+          {
+            "key": "A",
+            "text": "来自父系和母系"
+          },
+          {
+            "key": "B",
+            "text": "均等地来自两个亲本品系"
+          },
+          {
+            "key": "C",
+            "text": "来自父系"
+          },
+          {
+            "key": "D",
+            "text": "来自母系"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -153,7 +191,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:03:49.238Z"
+        "seenAt": "2026-12-19T08:03:54.916Z"
       }
     ],
     "startQuestion": 2,
