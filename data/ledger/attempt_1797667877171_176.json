@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:17:37.033Z",
+  "exportedAt": "2026-12-19T08:18:06.302Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:17:34.685Z",
+    "lastSeenAt": "2026-12-19T08:18:03.882Z",
     "questions": [
       {
         "answer": [
@@ -1438,6 +1438,84 @@
           "D": 0.78
         },
         "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 119,
+        "confidence": 0.9,
+        "num": 44,
+        "options": [
+          {
+            "key": "A",
+            "text": "饥饿"
+          },
+          {
+            "key": "B",
+            "text": "伤冻"
+          },
+          {
+            "key": "C",
+            "text": "丢弃"
+          },
+          {
+            "key": "D",
+            "text": "伤害"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:17:49.595Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物福利伦理审查包括对项目设计、实施和操作过程是否采取了避免动物受____和虐待的措施进行审查。",
+        "support": {
+          "A": 0.1,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.9
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 122,
+        "confidence": 0.78,
+        "num": 45,
+        "options": [
+          {
+            "key": "A",
+            "text": "实验动物"
+          },
+          {
+            "key": "B",
+            "text": "野生动物"
+          },
+          {
+            "key": "C",
+            "text": "家畜（禽）"
+          },
+          {
+            "key": "D",
+            "text": "动物细胞"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:18:03.882Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验用动物包括 （ ） 等动物。",
+        "support": {
+          "A": 0.96,
+          "B": 0.78,
+          "C": 0.78,
+          "D": 0.05
+        },
+        "type": "multiple"
       }
     ],
     "startQuestion": 6,
