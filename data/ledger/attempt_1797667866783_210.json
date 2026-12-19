@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:11:09.225Z",
+  "attempt": {
+    "attempt": 7,
+    "events": [
+      {
+        "at": "2026-12-19T08:11:06.783Z",
+        "num": 5,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797667866783_210",
+    "lastActiveAt": "2026-12-19T08:11:06.787Z",
+    "questions": [
+      {
+        "num": 5,
+        "type": "single",
+        "stem": "狗常因配种而被感染布氏杆菌并，这种传播是( ).",
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:11:06.790Z"
+      }
+    ],
+    "startQuestion": 5,
+    "startStem": "狗常因配种而被感染布氏杆菌并，这种传播是( ).",
+    "startedAt": "2026-12-19T08:11:06.783Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
+    "lastSeenAt": "2026-12-19T08:11:06.790Z"
+  }
+}
