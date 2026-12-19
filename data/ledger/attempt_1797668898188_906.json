@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:28:20.567Z",
+  "attempt": {
+    "attempt": 11,
+    "events": [
+      {
+        "at": "2026-12-19T08:28:18.188Z",
+        "num": 1,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797668898188_906",
+    "lastActiveAt": "2026-12-19T08:28:18.198Z",
+    "questions": [
+      {
+        "num": 1,
+        "type": "single",
+        "stem": "实验动物种子应当 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "长期封闭保种"
+          },
+          {
+            "key": "B",
+            "text": "保持连续近交20代以上"
+          },
+          {
+            "key": "C",
+            "text": "来源于国家实验动物种子中心或者国家认可的种源单位"
+          },
+          {
+            "key": "D",
+            "text": "来源于净化后的无菌动物"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:28:18.209Z"
+      }
+    ],
+    "startQuestion": 1,
+    "startStem": "实验动物种子应当 （ ） 。",
+    "startedAt": "2026-12-19T08:28:18.188Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
+    "lastSeenAt": "2026-12-19T08:28:18.209Z"
+  }
+}
