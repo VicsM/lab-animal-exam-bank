@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:07.921Z",
+  "exportedAt": "2026-12-19T08:13:20.338Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:13:05.590Z",
+    "lastSeenAt": "2026-12-19T08:13:17.966Z",
     "questions": [
       {
         "answer": [
@@ -349,6 +349,82 @@
           "B": 0.1,
           "C": 0.15,
           "D": 0.95
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 102,
+        "confidence": 0.99,
+        "num": 15,
+        "options": [
+          {
+            "key": "A",
+            "text": "膝关节腘窝部"
+          },
+          {
+            "key": "B",
+            "text": "踝关节外侧"
+          },
+          {
+            "key": "C",
+            "text": "腹股沟部"
+          },
+          {
+            "key": "D",
+            "text": "膝关节外侧"
+          }
+        ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:13:10.528Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "兔后肢（ ） 有卵圆形淋巴结，适于作淋巴结内注射。",
+        "support": {
+          "A": 0.99,
+          "B": 0.05,
+          "C": 0.08,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 191,
+        "confidence": 0.95,
+        "num": 16,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "猫"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:13:17.966Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "表现为季节性发情，排卵排出的卵母细胞不成熟的动物是 （ ）。",
+        "support": {
+          "A": 0.2,
+          "B": 0.95,
+          "C": 0.1,
+          "D": 0.3
         },
         "type": "single"
       }
