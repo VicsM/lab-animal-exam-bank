@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:18.927Z",
+  "exportedAt": "2026-12-19T08:15:24.600Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,13 +12,16 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:15:16.372Z",
-    "lastSeenAt": "2026-12-19T08:15:16.379Z",
+    "lastActiveAt": "2026-12-19T08:15:22.795Z",
+    "lastSeenAt": "2026-12-19T08:15:22.804Z",
     "questions": [
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 188,
+        "confidence": 0.92,
         "num": 1,
-        "type": "single",
-        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ） 。",
         "options": [
           {
             "key": "A",
@@ -37,14 +40,18 @@
             "text": "重组近交系"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:15:16.379Z"
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:15:22.067Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "来自BALB／c小鼠胚胎，经冷冻并在液氮中保存10年，复苏后移植到ICR小鼠的体内，生出的小鼠是BALB／c小鼠的（ ） 。",
+        "support": {
+          "A": 0.25,
+          "B": 0.35,
+          "C": 0.92,
+          "D": 0.05
+        },
+        "type": "single"
       },
       {
         "answer": [
@@ -77,7 +84,8 @@
         "source": "llm",
         "stem": "实验动物是指对其（ ）实行控制的动物",
         "support": null,
-        "type": "single"
+        "type": "single",
+        "seenAt": "2026-12-19T08:15:22.804Z"
       },
       {
         "answer": [
