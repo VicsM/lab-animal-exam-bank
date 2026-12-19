@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:13.696Z",
+  "exportedAt": "2026-12-19T08:08:18.210Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:08:05.812Z",
-    "lastSeenAt": "2026-12-19T08:08:11.350Z",
+    "lastActiveAt": "2026-12-19T08:08:16.604Z",
+    "lastSeenAt": "2026-12-19T08:08:16.609Z",
     "questions": [
       {
         "answer": [
@@ -1293,9 +1293,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 316,
+        "confidence": null,
         "num": 36,
-        "type": "single",
-        "stem": "动物实验可用 R=（A＋B＋C）*D+E公式表示，其中R表示在动物实验中实验动物的总反应而D表示（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1314,16 +1317,44 @@
             "text": "环境因素"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:08:11.350Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "动物实验可用 R=（A＋B＋C）*D+E公式表示，其中R表示在动物实验中实验动物的总反应而D表示（ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 37,
+        "type": "single",
+        "stem": "能控制垂体中促性腺激素和肾上腺皮质激素的分泌的环境因素是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "噪音"
+          },
+          {
+            "key": "B",
+            "text": "温度"
+          },
+          {
+            "key": "C",
+            "text": "湿度"
+          },
+          {
+            "key": "D",
+            "text": "光照"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:08:11.350Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:08:16.609Z"
       }
     ],
     "startQuestion": 2,
