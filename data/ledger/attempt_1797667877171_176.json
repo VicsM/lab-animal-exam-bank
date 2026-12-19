@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:16:36.074Z",
+  "exportedAt": "2026-12-19T08:16:42.752Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:16:33.354Z",
+    "lastSeenAt": "2026-12-19T08:16:40.279Z",
     "questions": [
       {
         "answer": [
@@ -1251,6 +1251,44 @@
           "B": 0.12,
           "C": 0.08,
           "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 200,
+        "confidence": 0.92,
+        "num": 39,
+        "options": [
+          {
+            "key": "A",
+            "text": "存放于冷藏柜中，统一焚烧"
+          },
+          {
+            "key": "B",
+            "text": "存放于冷藏柜中，统一深埋"
+          },
+          {
+            "key": "C",
+            "text": "应装入专用尸体袋中存放于尸体冷藏柜或者冰柜内， 统一处理"
+          },
+          {
+            "key": "D",
+            "text": "应装入专用尸体袋中存放于尸体冷藏柜或者冰柜内， 统一深埋"
+          }
+        ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:16:40.279Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一般动物实验结束后，所产生的动物尸体及组织处理方法是：（）",
+        "support": {
+          "A": 0.25,
+          "B": 0.15,
+          "C": 0.92,
+          "D": 0.3
         },
         "type": "single"
       }
