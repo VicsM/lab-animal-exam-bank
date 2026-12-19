@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:04:59.165Z",
+  "exportedAt": "2026-12-19T08:05:03.235Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:04:57.530Z",
-    "lastSeenAt": "2026-12-19T08:04:57.535Z",
+    "lastActiveAt": "2026-12-19T08:05:01.164Z",
+    "lastSeenAt": "2026-12-19T08:05:01.169Z",
     "questions": [
       {
         "answer": [
@@ -581,9 +581,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 295,
+        "confidence": 0.96,
         "num": 17,
-        "type": "single",
-        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
         "options": [
           {
             "key": "A",
@@ -602,6 +605,41 @@
             "text": "惊厥"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:05:00.439Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
+        "support": {
+          "A": 0.96,
+          "B": 0.08,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 18,
+        "type": "single",
+        "stem": "下列动物中怀孕期最长，达二个多月，出生后即已长毛、能行走、能吃草的动物是 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "地鼠"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -609,7 +647,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:04:57.535Z"
+        "seenAt": "2026-12-19T08:05:01.169Z"
       }
     ],
     "startQuestion": 2,
