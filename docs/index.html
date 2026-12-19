@@ -38,7 +38,7 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
 <div class="qlist" id="qlist"></div>
 </main>
 <a class="backtotop" href="#">↑ 顶部</a>
-<script src="bank.js"></script>
+<script>document.write('<script src="bank.js?t='+Date.now()+'"><\/script>');</script>
 <script>
 (function(){
   const all=(window.EXAM_BANK&&window.EXAM_BANK.questions||[]).slice().sort(function(a,b){return a.number-b.number;});
