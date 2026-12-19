@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:07.434Z",
+  "exportedAt": "2026-12-19T08:08:13.696Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797667371798_93",
     "lastActiveAt": "2026-12-19T08:08:05.812Z",
-    "lastSeenAt": "2026-12-19T08:08:05.817Z",
+    "lastSeenAt": "2026-12-19T08:08:11.350Z",
     "questions": [
       {
         "answer": [
@@ -1314,14 +1314,16 @@
             "text": "环境因素"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "D"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:08:05.817Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:08:11.350Z"
       }
     ],
     "startQuestion": 2,
