@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:26.112Z",
+  "exportedAt": "2026-12-19T08:34:32.312Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:34:22.497Z",
+    "lastSeenAt": "2026-12-19T08:34:29.932Z",
     "questions": [
       {
         "answer": [
@@ -1274,6 +1274,44 @@
           "B": 0.96,
           "C": 0.18,
           "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 345,
+        "confidence": 0.95,
+        "num": 35,
+        "options": [
+          {
+            "key": "A",
+            "text": "快"
+          },
+          {
+            "key": "B",
+            "text": "猝"
+          },
+          {
+            "key": "C",
+            "text": "急"
+          },
+          {
+            "key": "D",
+            "text": "安乐"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:34:29.932Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物的处死方法很多，不论采用哪种方法都应遵循（ ） 死的原则。",
+        "support": {
+          "A": 0.2,
+          "B": 0.1,
+          "C": 0.1,
+          "D": 0.95
         },
         "type": "single"
       }
