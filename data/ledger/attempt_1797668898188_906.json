@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:43.806Z",
+  "exportedAt": "2026-12-19T08:37:48.027Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:37:41.233Z",
+    "lastSeenAt": "2026-12-19T08:37:45.653Z",
     "questions": [
       {
         "answer": [
@@ -1853,6 +1853,45 @@
           "B": 0.95,
           "C": 0.9,
           "D": 0.35
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "C"
+        ],
+        "bankNumber": 125,
+        "confidence": 0.95,
+        "num": 50,
+        "options": [
+          {
+            "key": "A",
+            "text": "喜欢磨牙"
+          },
+          {
+            "key": "B",
+            "text": "不喜欢磨牙"
+          },
+          {
+            "key": "C",
+            "text": "喜欢啃咬"
+          },
+          {
+            "key": "D",
+            "text": "不喜欢啃咬"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:37:45.653Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔具有啮齿类动物的习性，表现为 （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.05
         },
         "type": "multiple"
       }
