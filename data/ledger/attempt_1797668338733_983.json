@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:21:40.411Z",
+  "exportedAt": "2026-12-19T08:21:55.406Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:21:38.075Z",
+    "lastSeenAt": "2026-12-19T08:21:53.026Z",
     "questions": [
       {
         "answer": [
@@ -472,6 +472,47 @@
           "B": 0.25,
           "C": 0.88,
           "D": 0.8
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 60,
+        "confidence": 0.75,
+        "num": 60,
+        "options": [
+          {
+            "key": "A",
+            "text": "监护动物至苏醒后才送回动物房"
+          },
+          {
+            "key": "B",
+            "text": "给动物保温"
+          },
+          {
+            "key": "C",
+            "text": "维持呼吸道畅通"
+          },
+          {
+            "key": "D",
+            "text": "犬苏醒后若无法进食，可经口饲或静注生理盐水或葡萄糖溶液"
+          }
+        ],
+        "rawConfidence": 0.75,
+        "recordedAt": "2026-12-19T08:21:53.026Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "麻醉犬完成手术后应采取的措施包括____。",
+        "support": {
+          "A": 0.95,
+          "B": 0.95,
+          "C": 0.95,
+          "D": 0.75
         },
         "type": "multiple"
       }
