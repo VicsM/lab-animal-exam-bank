@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:51.474Z",
+  "exportedAt": "2026-12-19T08:42:02.726Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:41:48.925Z",
+    "lastSeenAt": "2026-12-19T08:42:00.370Z",
     "questions": [
       {
         "answer": [
@@ -2695,6 +2695,34 @@
         "selectedOk": true,
         "source": "bank",
         "stem": "豚鼠属于胚胎发育完善动物，在胚胎期42 -45 d就已经成熟，新生第1天的豚鼠有被毛、牙齿和视力，生后4h就能行走和进食，3-4 d后就能独立生活。（ ）",
+        "support": {
+          "A": 0.92,
+          "B": 0.08
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 143,
+        "confidence": 0.92,
+        "num": 76,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:42:00.370Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "小鼠脾脏有明显的造血功能，所含造血细胞包括巨核细胞、原始造血细胞等并组成造血灶。（ ）",
         "support": {
           "A": 0.92,
           "B": 0.08
