@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:38.955Z",
+  "exportedAt": "2026-12-19T08:37:42.983Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:36.895Z",
-    "lastSeenAt": "2026-12-19T08:37:36.906Z",
+    "lastActiveAt": "2026-12-19T08:37:41.320Z",
+    "lastSeenAt": "2026-12-19T08:37:41.331Z",
     "questions": [
       {
         "answer": [
@@ -1516,9 +1516,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 42,
+        "confidence": 0.92,
         "num": 42,
-        "type": "single",
-        "stem": "沙门氏菌在自然界分布广泛，是较常见的人畜共患传染病，主要引起（ ） 疾病。",
         "options": [
           {
             "key": "A",
@@ -1537,6 +1540,41 @@
             "text": "泌尿系统"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:37:40.583Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "沙门氏菌在自然界分布广泛，是较常见的人畜共患传染病，主要引起（ ） 疾病。",
+        "support": {
+          "A": 0.92,
+          "B": 0.08,
+          "C": 0.12,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 43,
+        "type": "single",
+        "stem": "实验动物福利伦理审查包括对项目设计、实施和操作过程是否采取了避免动物受____和虐待的措施进行审查。",
+        "options": [
+          {
+            "key": "A",
+            "text": "饥饿"
+          },
+          {
+            "key": "B",
+            "text": "伤冻"
+          },
+          {
+            "key": "C",
+            "text": "丢弃"
+          },
+          {
+            "key": "D",
+            "text": "伤害"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1544,7 +1582,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:36.906Z"
+        "seenAt": "2026-12-19T08:37:41.331Z"
       }
     ],
     "startQuestion": 2,
