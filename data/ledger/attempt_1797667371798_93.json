@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:10:46.206Z",
+  "exportedAt": "2026-12-19T08:10:53.575Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:10:44.586Z",
-    "lastSeenAt": "2026-12-19T08:10:44.591Z",
+    "lastActiveAt": "2026-12-19T08:10:51.945Z",
+    "lastSeenAt": "2026-12-19T08:10:51.951Z",
     "questions": [
       {
         "answer": [
@@ -1971,9 +1971,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 207,
+        "confidence": 0.9,
         "num": 54,
-        "type": "multiple",
-        "stem": "下列对大鼠描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1992,6 +1997,41 @@
             "text": "心脏有4个腔，即左心房、左心室、右心房和右心室"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:10:51.208Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列对大鼠描述正确的是 （ ） 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.05,
+          "C": 0.9,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 55,
+        "type": "multiple",
+        "stem": "小型猪的（） 脏器系数与人接近。",
+        "options": [
+          {
+            "key": "A",
+            "text": "肝"
+          },
+          {
+            "key": "B",
+            "text": "心"
+          },
+          {
+            "key": "C",
+            "text": "肾"
+          },
+          {
+            "key": "D",
+            "text": "肺"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1999,7 +2039,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:10:44.591Z"
+        "seenAt": "2026-12-19T08:10:51.951Z"
       }
     ],
     "startQuestion": 2,
