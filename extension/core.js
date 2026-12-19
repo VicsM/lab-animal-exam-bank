@@ -152,18 +152,27 @@ export function findKnownQuestion(bank, text) {
     const q = (bank.questions || []).find((x) => x.number === Number(prefix[1]));
     if (q) {
       const ns = normalizeText(q.stem);
-      if (ns.length >= 8 && n.includes(ns.slice(0, Math.min(ns.length, 24)))) return remapKnownByOptions(q, raw);
+      if (ns.length >= 8 && n.includes(ns.slice(0, Math.min(ns.length, 24)))) {
+        const r = remapKnownByOptions(q, raw);
+        if (r) return r;
+      }
     }
   }
 
-  let best = null;
-  let bestLen = 0;
+  // 同题干可能有多个选项版本（旧题、变体、历史重复）。不能只试第一个，
+  // 否则第一个版本选项文字对不上时 remap 返回 null，会把旧题误判成新题无限重复上报。
+  const cands = [];
   for (const q of bank.questions || []) {
     const ns = normalizeText(q.stem);
     if (ns.length < 8) continue;
-    if (n.includes(ns) && ns.length > bestLen) { best = q; bestLen = ns.length; }
+    if (n.includes(ns)) cands.push({ q, len: ns.length });
   }
-  return best ? remapKnownByOptions(best, raw) : null;
+  cands.sort((a, b) => b.len - a.len);
+  for (const c of cands) {
+    const r = remapKnownByOptions(c.q, raw);
+    if (r) return r;
+  }
+  return null;
 }
 
 export function answerLetters(value) {
