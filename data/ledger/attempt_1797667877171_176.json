@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:16:42.752Z",
+  "exportedAt": "2026-12-19T08:16:47.159Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:16:40.279Z",
+    "lastSeenAt": "2026-12-19T08:16:44.801Z",
     "questions": [
       {
         "answer": [
@@ -1289,6 +1289,44 @@
           "B": 0.15,
           "C": 0.92,
           "D": 0.3
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 116,
+        "confidence": 0.96,
+        "num": 40,
+        "options": [
+          {
+            "key": "A",
+            "text": "淋巴细胞脉络丛脑膜炎病毒"
+          },
+          {
+            "key": "B",
+            "text": "鼠痘病毒"
+          },
+          {
+            "key": "C",
+            "text": "仙台病毒"
+          },
+          {
+            "key": "D",
+            "text": "鼠肝炎"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:16:44.801Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列病原体中对人和动物均有较强致病性的人畜共患的病原体是（）",
+        "support": {
+          "A": 0.96,
+          "B": 0.15,
+          "C": 0.2,
+          "D": 0.1
         },
         "type": "single"
       }
