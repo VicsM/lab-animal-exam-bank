@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:19:40.081Z",
+  "exportedAt": "2026-12-19T08:19:58.144Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:19:39.225Z",
+    "lastSeenAt": "2026-12-19T08:19:55.768Z",
     "questions": [
       {
         "answer": [
@@ -163,6 +163,47 @@
           "B": 0.74,
           "C": 0.78,
           "D": 0.76
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 260,
+        "confidence": 0.85,
+        "num": 52,
+        "options": [
+          {
+            "key": "A",
+            "text": "胆小怕惊，昼伏夜动"
+          },
+          {
+            "key": "B",
+            "text": "喜群居，喜欢啃咬"
+          },
+          {
+            "key": "C",
+            "text": "适应性强"
+          },
+          {
+            "key": "D",
+            "text": "寿命短"
+          }
+        ],
+        "rawConfidence": 0.85,
+        "recordedAt": "2026-12-19T08:19:55.768Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列描述小鼠的习性和行为特点正确的是 （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.95,
+          "C": 0.9,
+          "D": 0.85
         },
         "type": "multiple"
       }
