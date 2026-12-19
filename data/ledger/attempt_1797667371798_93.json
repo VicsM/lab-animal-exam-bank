@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:17:35.382Z",
+  "exportedAt": "2026-12-19T08:17:55.235Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:17:20.304Z",
-    "lastSeenAt": "2026-12-19T08:17:27.722Z",
+    "lastActiveAt": "2026-12-19T08:17:52.237Z",
+    "lastSeenAt": "2026-12-19T08:17:52.244Z",
     "questions": [
       {
         "answer": [
@@ -884,7 +884,8 @@
         "source": "llm",
         "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "support": null,
-        "type": "single"
+        "type": "single",
+        "seenAt": "2026-12-19T08:17:52.244Z"
       },
       {
         "answer": [
