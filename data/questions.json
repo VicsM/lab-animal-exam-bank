@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:24:41.488Z",
+  "updatedAt": "2026-12-19T08:25:41.178Z",
   "questions": [
     {
       "id": "q001",
@@ -7446,13 +7446,13 @@
       "answer": [
         "A",
         "B",
-        "C",
         "D"
       ],
-      "answerText": "A. 代乳；B. 胚胎移植；C. 冷冻保存；D. 人工喂养",
-      "explanation": "近交系在繁育保种中，因代乳、胚胎移植、冷冻保存及人工喂养等不同技术处理，可形成不同支系。",
+      "answerText": "A. 代乳；B. 胚胎移植；D. 人工喂养",
+      "explanation": "原文明确列有奶母代乳（f）、人工喂养（h），胚胎移植亦属可形成支系的人为生殖技术处置；冷冻保存本身只是保存手段，缺乏直接依据。",
       "source": "exam-capture",
-      "createdAt": "2026-12-18T12:11:43.318Z"
+      "createdAt": "2026-12-18T12:11:43.318Z",
+      "verifiedAt": "2026-12-19T08:25:41.178Z"
     },
     {
       "id": "q259",
