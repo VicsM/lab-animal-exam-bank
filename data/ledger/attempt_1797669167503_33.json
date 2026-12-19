@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:40.490Z",
+  "exportedAt": "2026-12-19T08:41:44.692Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797669167503_33",
     "lastActiveAt": "2026-12-19T08:41:38.314Z",
-    "lastSeenAt": "2026-12-19T08:41:38.328Z",
+    "lastSeenAt": "2026-12-19T08:41:41.374Z",
     "questions": [
       {
         "answer": [
@@ -2917,9 +2917,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 153,
+        "confidence": 0.95,
         "num": 84,
-        "type": "judgment",
-        "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
         "options": [
           {
             "key": "A",
@@ -2930,14 +2933,16 @@
             "text": "错误"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:41:38.328Z"
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:41:41.374Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对实验动物进行手术、解剖或器官移植时，有选择地对动物进行麻醉。",
+        "support": {
+          "A": 0.1,
+          "B": 0.95
+        },
+        "type": "judgment"
       }
     ],
     "startQuestion": 2,
