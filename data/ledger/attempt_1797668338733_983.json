@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:24:54.528Z",
+  "exportedAt": "2026-12-19T08:25:13.958Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:24:51.982Z",
+    "lastSeenAt": "2026-12-19T08:25:11.626Z",
     "questions": [
       {
         "answer": [
@@ -955,6 +955,34 @@
         "support": {
           "A": 0.98,
           "B": 0.02
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 152,
+        "confidence": 0.95,
+        "num": 82,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:25:11.626Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "樟树刨花有一定的刺鼻气味、无粉尘、不可食，很适合做小鼠的垫料。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
         },
         "type": "judgment"
       }
