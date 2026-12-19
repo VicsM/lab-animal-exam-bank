@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:36.691Z",
+  "exportedAt": "2026-12-19T08:41:44.300Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:41:34.135Z",
+    "lastSeenAt": "2026-12-19T08:41:41.891Z",
     "questions": [
       {
         "answer": [
@@ -2642,6 +2642,34 @@
         "support": {
           "A": 0.88,
           "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 349,
+        "confidence": 0.95,
+        "num": 74,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:41:41.891Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬不是红绿色盲，可以用红绿色信号作为条件刺激来进行条件反射试验。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
         },
         "type": "judgment"
       }
