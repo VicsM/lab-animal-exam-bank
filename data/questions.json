@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:08:27.488Z",
+  "updatedAt": "2026-12-19T08:09:05.732Z",
   "questions": [
     {
       "id": "q001",
@@ -9194,6 +9194,38 @@
       "explanation": "感染性动物尸体及废弃物在移出特殊实验室前，须进行高压蒸汽灭菌等无害化处理，以杀灭病原体，防止污染扩散。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:08:27.488Z"
+    },
+    {
+      "id": "q318",
+      "number": 318,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物的“3R”原则，是指在动物实验设计中对使用实验动物遵循____原则。",
+      "options": [
+        {
+          "key": "A",
+          "text": "替代、减少、优化"
+        },
+        {
+          "key": "B",
+          "text": "替代、增加、合理"
+        },
+        {
+          "key": "C",
+          "text": "重复、增加、合理"
+        },
+        {
+          "key": "D",
+          "text": "重复、准确、优化"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 替代、减少、优化",
+      "explanation": "3R原则即替代（Replacement）、减少（Reduction）、优化（Refinement）。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:09:05.732Z"
     }
   ]
 }
