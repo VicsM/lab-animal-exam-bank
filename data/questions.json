@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:56:49.962Z",
+  "updatedAt": "2026-12-19T08:58:09.084Z",
   "questions": [
     {
       "id": "q001",
@@ -10099,6 +10099,30 @@
       "explanation": "好的疾病动物模型应具备重现性好、复制率高、专一性强、动物背景资料完整等特点，以保证实验结果可靠、可比和可重复。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:56:49.962Z"
+    },
+    {
+      "id": "q370",
+      "number": 370,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "豚鼠体内缺乏合成维生素C的酶。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "豚鼠体内缺乏古洛糖酸内酯氧化酶，不能自行合成维生素C，需从饲料中摄取，故该说法正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:58:09.084Z"
     }
   ]
 }
