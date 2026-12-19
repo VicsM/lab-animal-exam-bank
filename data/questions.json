@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:22:25.833Z",
+  "updatedAt": "2026-12-19T08:22:46.261Z",
   "questions": [
     {
       "id": "q001",
@@ -9242,6 +9242,30 @@
       "explanation": "静脉注射药物直接进入血液循环，无吸收过程，起效最快；皮下、肌肉、腹腔注射均需吸收。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:22:25.833Z"
+    },
+    {
+      "id": "q342",
+      "number": 342,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "比较医学是对比研究人与实验动物，动物与实验动物，不同种的实验动物，不同品种、品系的实验动物间的基本生命现象及其相互关系的一门新兴学科。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "题干表述符合比较医学的学科定义，正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:22:46.261Z"
     }
   ]
 }
