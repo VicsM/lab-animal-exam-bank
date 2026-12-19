@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:10:24.096Z",
+  "exportedAt": "2026-12-19T08:10:30.197Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797667371798_93",
     "lastActiveAt": "2026-12-19T08:10:22.486Z",
-    "lastSeenAt": "2026-12-19T08:10:22.493Z",
+    "lastSeenAt": "2026-12-19T08:10:27.854Z",
     "questions": [
       {
         "answer": [
@@ -1878,14 +1878,18 @@
             "text": "腭或咽部无扁桃体"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:10:22.493Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:10:27.854Z"
       }
     ],
     "startQuestion": 2,
