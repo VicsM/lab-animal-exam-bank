@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:48.364Z",
+  "exportedAt": "2026-12-19T08:40:53.387Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:40:45.066Z",
-    "lastSeenAt": "2026-12-19T08:40:45.081Z",
+    "lastActiveAt": "2026-12-19T08:40:51.385Z",
+    "lastSeenAt": "2026-12-19T08:40:51.398Z",
     "questions": [
       {
         "answer": [
@@ -2640,9 +2640,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 73,
+        "confidence": 0.8,
         "num": 74,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:40:50.639Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "家兔的习性和行为具有昼伏夜动、胆小怕惊、群居性差、食粪癖等特征。（ ）",
+        "support": {
+          "A": 0.8,
+          "B": 0.15
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 75,
+        "type": "judgment",
+        "stem": "大鼠不易呕吐，因此不能做催吐实验（ ）",
         "options": [
           {
             "key": "A",
@@ -2660,7 +2688,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:40:45.081Z"
+        "seenAt": "2026-12-19T08:40:51.398Z"
       }
     ],
     "startQuestion": 2,
