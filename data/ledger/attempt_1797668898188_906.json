@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:30:36.874Z",
+  "exportedAt": "2026-12-19T08:30:48.244Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:30:28.265Z",
+    "lastSeenAt": "2026-12-19T08:30:45.592Z",
     "questions": [
       {
         "answer": [
@@ -459,6 +459,44 @@
         "source": "llm",
         "stem": "近交系动物的缺点表现在 （ ） 。",
         "support": null,
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 100,
+        "confidence": 0.98,
+        "num": 13,
+        "options": [
+          {
+            "key": "A",
+            "text": "豚鼠"
+          },
+          {
+            "key": "B",
+            "text": "家兔"
+          },
+          {
+            "key": "C",
+            "text": "犬"
+          },
+          {
+            "key": "D",
+            "text": "猪"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:30:45.592Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "进行热原试验，首选的实验动物为 ( ) 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.98,
+          "C": 0.1,
+          "D": 0.1
+        },
         "type": "single"
       }
     ],
