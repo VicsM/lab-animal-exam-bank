@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:22.259Z",
+  "exportedAt": "2026-12-19T08:39:27.981Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:08.913Z",
-    "lastSeenAt": "2026-12-19T08:39:19.670Z",
+    "lastActiveAt": "2026-12-19T08:39:25.923Z",
+    "lastSeenAt": "2026-12-19T08:39:25.936Z",
     "questions": [
       {
         "answer": [
@@ -2025,9 +2025,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 363,
+        "confidence": 0.8,
         "num": 55,
-        "type": "multiple",
-        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2046,24 +2052,49 @@
             "text": "腭或咽部无扁桃体"
           }
         ],
-        "answer": [
-          "A",
-          "B",
-          "C",
-          "D"
-        ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:39:19.670Z",
+        "selectedOk": true,
         "source": "independent",
-        "bankNumber": 55,
+        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
         "support": {
           "A": 0.8,
           "B": 0.98,
           "C": 0.96,
           "D": 0.96
         },
-        "rawConfidence": 0.8,
-        "confidence": 0.8,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:39:19.670Z"
+        "type": "multiple"
+      },
+      {
+        "num": 56,
+        "type": "multiple",
+        "stem": "一个良好的疾病动物模型应具有以下特点: （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "重复性好"
+          },
+          {
+            "key": "B",
+            "text": "复制率高"
+          },
+          {
+            "key": "C",
+            "text": "多样性"
+          },
+          {
+            "key": "D",
+            "text": "动物背景资料完整"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:39:25.936Z"
       }
     ],
     "startQuestion": 2,
