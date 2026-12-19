@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:57.839Z",
+  "exportedAt": "2026-12-19T08:09:03.088Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:08:56.194Z",
-    "lastSeenAt": "2026-12-19T08:08:56.199Z",
+    "lastActiveAt": "2026-12-19T08:09:01.091Z",
+    "lastSeenAt": "2026-12-19T08:09:01.097Z",
     "questions": [
       {
         "answer": [
@@ -1511,9 +1511,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 257,
+        "confidence": 0.95,
         "num": 42,
-        "type": "single",
-        "stem": "三级生物安全实验室（BSL-3），适用于（ ）",
         "options": [
           {
             "key": "A",
@@ -1532,6 +1535,41 @@
             "text": "高度威胁生命，可以通过气溶胶途径传播的没有疫苗可防、没有药物可治的微生物。"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:09:00.364Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "三级生物安全实验室（BSL-3），适用于（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 43,
+        "type": "single",
+        "stem": "实验动物的“3R”原则，是指在动物实验设计中对使用实验动物遵循____原则。",
+        "options": [
+          {
+            "key": "A",
+            "text": "替代、减少、优化"
+          },
+          {
+            "key": "B",
+            "text": "替代、增加、合理"
+          },
+          {
+            "key": "C",
+            "text": "重复、增加、合理"
+          },
+          {
+            "key": "D",
+            "text": "重复、准确、优化"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1539,7 +1577,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:08:56.199Z"
+        "seenAt": "2026-12-19T08:09:01.097Z"
       }
     ],
     "startQuestion": 2,
