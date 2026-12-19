@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:05:08.067Z",
+  "exportedAt": "2026-12-19T08:05:14.360Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:05:06.377Z",
-    "lastSeenAt": "2026-12-19T08:05:06.382Z",
+    "lastActiveAt": "2026-12-19T08:05:12.719Z",
+    "lastSeenAt": "2026-12-19T08:05:12.721Z",
     "questions": [
       {
         "answer": [
@@ -657,9 +657,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 96,
+        "confidence": 0.96,
         "num": 19,
-        "type": "single",
-        "stem": "家兔颈部有（ ） 神经的独立分支。",
         "options": [
           {
             "key": "A",
@@ -678,6 +681,41 @@
             "text": "中枢"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:05:11.982Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔颈部有（ ） 神经的独立分支。",
+        "support": {
+          "A": 0.96,
+          "B": 0.35,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 20,
+        "type": "single",
+        "stem": "下列动物中胸腔纵隔将胸腔分为左右两室，且互不相通，暴露心脏时动物不需做人工呼吸，这种动物是 （ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -685,7 +723,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:05:06.382Z"
+        "seenAt": "2026-12-19T08:05:12.721Z"
       }
     ],
     "startQuestion": 2,
