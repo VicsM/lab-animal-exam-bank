@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:19:01.057Z",
+  "exportedAt": "2026-12-19T08:19:07.632Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,11 +13,17 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
+    "lastSeenAt": "2026-12-19T08:19:05.292Z",
     "questions": [
       {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 47,
+        "confidence": 0.8,
         "num": 48,
-        "type": "multiple",
-        "stem": "下列属于近交系动物的特点的是 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -36,21 +42,24 @@
             "text": "对外界因素敏感性高"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:18:58.747Z"
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:19:05.292Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列属于近交系动物的特点的是 ( ) 。",
+        "support": {
+          "A": 0.82,
+          "B": 0.8,
+          "C": 0.05,
+          "D": 0.96
+        },
+        "type": "multiple"
       }
     ],
     "startQuestion": 48,
     "startStem": "下列属于近交系动物的特点的是 ( ) 。",
     "startedAt": "2026-12-19T08:18:58.733Z",
     "status": "in_progress",
-    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
-    "lastSeenAt": "2026-12-19T08:18:58.747Z"
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84"
   }
 }
