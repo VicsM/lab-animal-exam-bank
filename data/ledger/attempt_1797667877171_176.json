@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:17:14.451Z",
+  "exportedAt": "2026-12-19T08:17:21.425Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:17:11.381Z",
+    "lastSeenAt": "2026-12-19T08:17:19.051Z",
     "questions": [
       {
         "answer": [
@@ -1331,9 +1331,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": null,
+        "confidence": null,
         "num": 41,
-        "type": "single",
-        "stem": "对动物实验室的器材进行消毒灭菌效果最好的设备是（）",
         "options": [
           {
             "key": "A",
@@ -1352,16 +1355,51 @@
             "text": "高压灭菌柜"
           }
         ],
-        "answer": [
-          "D"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:17:11.381Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:17:11.381Z"
+        "source": "llm",
+        "stem": "对动物实验室的器材进行消毒灭菌效果最好的设备是（）",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 277,
+        "confidence": 0.96,
+        "num": 42,
+        "options": [
+          {
+            "key": "A",
+            "text": "误食含弓形虫成熟卵囊的食物"
+          },
+          {
+            "key": "B",
+            "text": "伤口接触被弓形虫污染的排泄物"
+          },
+          {
+            "key": "C",
+            "text": "被感染弓形虫的动物咬伤"
+          },
+          {
+            "key": "D",
+            "text": "吸入空气中的子孢子"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:17:19.050Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物和人感染弓形虫的方式是 ：（）",
+        "support": {
+          "A": 0.96,
+          "B": 0.45,
+          "C": 0.1,
+          "D": 0.08
+        },
+        "type": "single"
       }
     ],
     "startQuestion": 6,
