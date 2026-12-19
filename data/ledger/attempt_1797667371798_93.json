@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:51.380Z",
+  "exportedAt": "2026-12-19T08:11:57.235Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:11:45.819Z",
-    "lastSeenAt": "2026-12-19T08:11:48.942Z",
+    "lastActiveAt": "2026-12-19T08:11:55.602Z",
+    "lastSeenAt": "2026-12-19T08:11:55.607Z",
     "questions": [
       {
         "answer": [
@@ -2245,9 +2245,12 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 321,
+        "confidence": null,
         "num": 61,
-        "type": "judgment",
-        "stem": "比较医学是对比研究人与实验动物，动物与实验动物，不同种的实验动物，不同品种、品系的实验动物间的基本生命现象及其相互关系的一门新兴学科。（ ）",
         "options": [
           {
             "key": "A",
@@ -2258,16 +2261,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:11:48.942Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "比较医学是对比研究人与实验动物，动物与实验动物，不同种的实验动物，不同品种、品系的实验动物间的基本生命现象及其相互关系的一门新兴学科。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 62,
+        "type": "judgment",
+        "stem": "实验用动物是指用于科学实验的所有动物，包括实验动物，也包括野生动物、经济动物和伴侣动物。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:11:48.942Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:11:55.607Z"
       }
     ],
     "startQuestion": 2,
