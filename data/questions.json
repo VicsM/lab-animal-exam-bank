@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:12:05.748Z",
+  "updatedAt": "2026-12-19T08:12:21.110Z",
   "questions": [
     {
       "id": "q001",
@@ -9373,6 +9373,38 @@
       "explanation": "符合实验动物管理相关规定，科研课题申报、成果鉴定及检定评价均须使用合格实验动物，否则结果无效、制品不得使用。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:12:05.748Z"
+    },
+    {
+      "id": "q324",
+      "number": 324,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物质量控制是指 ( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "控制实验动物携带的微生物"
+        },
+        {
+          "key": "B",
+          "text": "控制其遗传组成"
+        },
+        {
+          "key": "C",
+          "text": "控制其营养和环境"
+        },
+        {
+          "key": "D",
+          "text": "以上都是"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 以上都是",
+      "explanation": "实验动物质量控制包括微生物、遗传、营养和环境等多方面控制，故以上都是。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:12:21.110Z"
     }
   ]
 }
