@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:29:08.142Z",
+  "exportedAt": "2026-12-19T08:29:14.999Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:29:05.287Z",
+    "lastSeenAt": "2026-12-19T08:29:12.627Z",
     "questions": [
       {
         "answer": [
@@ -164,6 +164,44 @@
           "B": 0.15,
           "C": 0.05,
           "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 8,
+        "confidence": 0.98,
+        "num": 5,
+        "options": [
+          {
+            "key": "A",
+            "text": "风速"
+          },
+          {
+            "key": "B",
+            "text": "饲养密度"
+          },
+          {
+            "key": "C",
+            "text": "粉尘"
+          },
+          {
+            "key": "D",
+            "text": "氨浓度"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:29:12.627Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "与体热的发散有关的环境因素是",
+        "support": {
+          "A": 0.98,
+          "B": 0.25,
+          "C": 0.08,
+          "D": 0.08
         },
         "type": "single"
       }
