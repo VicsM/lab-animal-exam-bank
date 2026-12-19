@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:17:16.769Z",
+  "exportedAt": "2026-12-19T08:17:30.546Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:16:56.137Z",
-    "lastSeenAt": "2026-12-19T08:17:08.278Z",
+    "lastActiveAt": "2026-12-19T08:17:20.304Z",
+    "lastSeenAt": "2026-12-19T08:17:27.722Z",
     "questions": [
       {
         "answer": [
@@ -854,12 +854,9 @@
         "type": "single"
       },
       {
-        "answer": [
-          "D"
-        ],
-        "bankNumber": 333,
-        "confidence": null,
         "num": 23,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -878,13 +875,16 @@
             "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
           }
         ],
-        "rawConfidence": null,
-        "recordedAt": "2026-12-19T08:17:08.278Z",
-        "selectedOk": true,
+        "answer": [
+          "D"
+        ],
         "source": "llm",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "bankNumber": null,
         "support": null,
-        "type": "single"
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:17:27.722Z"
       },
       {
         "answer": [
