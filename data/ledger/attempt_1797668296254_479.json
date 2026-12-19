@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:18:19.276Z",
+  "exportedAt": "2026-12-19T08:18:36.216Z",
   "attempt": {
     "attempt": 9,
     "events": [
@@ -13,11 +13,16 @@
     "examId": "84",
     "id": "attempt_1797668296254_479",
     "lastActiveAt": "2026-12-19T08:18:16.261Z",
+    "lastSeenAt": "2026-12-19T08:18:33.887Z",
     "questions": [
       {
+        "answer": [
+          "A",
+          "B"
+        ],
+        "bankNumber": 203,
+        "confidence": 0.96,
         "num": 47,
-        "type": "multiple",
-        "stem": "遗传修饰动物包括( ) 。",
         "options": [
           {
             "key": "A",
@@ -36,21 +41,24 @@
             "text": "克隆动物"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:18:16.266Z"
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:18:33.887Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "遗传修饰动物包括( ) 。",
+        "support": {
+          "A": 0.98,
+          "B": 0.96,
+          "C": 0.3,
+          "D": 0.25
+        },
+        "type": "multiple"
       }
     ],
     "startQuestion": 47,
     "startStem": "遗传修饰动物包括( ) 。",
     "startedAt": "2026-12-19T08:18:16.254Z",
     "status": "in_progress",
-    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
-    "lastSeenAt": "2026-12-19T08:18:16.266Z"
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84"
   }
 }
