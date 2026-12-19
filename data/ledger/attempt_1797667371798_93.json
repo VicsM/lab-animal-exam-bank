@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:24.159Z",
+  "exportedAt": "2026-12-19T08:11:35.167Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:11:21.734Z",
-    "lastSeenAt": "2026-12-19T08:11:21.741Z",
+    "lastActiveAt": "2026-12-19T08:11:33.412Z",
+    "lastSeenAt": "2026-12-19T08:11:33.420Z",
     "questions": [
       {
         "answer": [
@@ -2125,9 +2125,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 241,
+        "confidence": 0.9,
         "num": 58,
-        "type": "multiple",
-        "stem": "进行异种器官移植，可能会导致 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -2146,6 +2151,41 @@
             "text": "急性免疫排斥反应"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:11:32.686Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "进行异种器官移植，可能会导致 ( ) 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.5,
+          "C": 0.95,
+          "D": 0.9
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 59,
+        "type": "multiple",
+        "stem": "动物应享有的“五大自由”包括____等自由。",
+        "options": [
+          {
+            "key": "A",
+            "text": "不受饥饿"
+          },
+          {
+            "key": "B",
+            "text": "不受痛苦伤害和疾病威胁"
+          },
+          {
+            "key": "C",
+            "text": "生活无恐惧和悲伤感"
+          },
+          {
+            "key": "D",
+            "text": "表达天性"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2153,7 +2193,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:11:21.741Z"
+        "seenAt": "2026-12-19T08:11:33.420Z"
       }
     ],
     "startQuestion": 2,
