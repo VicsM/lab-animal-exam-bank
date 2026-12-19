@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:56.873Z",
+  "exportedAt": "2026-12-19T08:38:13.758Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:54.959Z",
-    "lastSeenAt": "2026-12-19T08:37:54.969Z",
+    "lastActiveAt": "2026-12-19T08:38:12.043Z",
+    "lastSeenAt": "2026-12-19T08:38:12.055Z",
     "questions": [
       {
         "answer": [
@@ -1670,9 +1670,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 46,
+        "confidence": 0.8,
         "num": 46,
-        "type": "multiple",
-        "stem": "实验动物具有的三大特点是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1691,6 +1696,81 @@
             "text": "以上都错"
           }
         ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:37:59.574Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物具有的三大特点是 （ ） 。",
+        "support": {
+          "A": 0.82,
+          "B": 0.8,
+          "C": 0.86,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 258,
+        "confidence": 0.72,
+        "num": 47,
+        "options": [
+          {
+            "key": "A",
+            "text": "代乳"
+          },
+          {
+            "key": "B",
+            "text": "胚胎移植"
+          },
+          {
+            "key": "C",
+            "text": "冷冻保存"
+          },
+          {
+            "key": "D",
+            "text": "人工喂养"
+          }
+        ],
+        "rawConfidence": 0.72,
+        "recordedAt": "2026-12-19T08:38:11.299Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "形成不同支系的技术处理包括 ( ) 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.72,
+          "C": 0.18,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 48,
+        "type": "multiple",
+        "stem": "根据命名原则，下列小鼠中属于近交系的是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "C3H (F130)"
+          },
+          {
+            "key": "B",
+            "text": "B6D2F1"
+          },
+          {
+            "key": "C",
+            "text": "N: NIH"
+          },
+          {
+            "key": "D",
+            "text": "DBA/Ha"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1698,7 +1778,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:54.969Z"
+        "seenAt": "2026-12-19T08:38:12.055Z"
       }
     ],
     "startQuestion": 2,
