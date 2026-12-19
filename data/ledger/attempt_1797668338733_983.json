@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:19:35.276Z",
+  "exportedAt": "2026-12-19T08:19:40.081Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:19:32.933Z",
+    "lastSeenAt": "2026-12-19T08:19:39.225Z",
     "questions": [
       {
         "answer": [
@@ -91,9 +91,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 337,
+        "confidence": null,
         "num": 50,
-        "type": "multiple",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -112,18 +117,54 @@
             "text": "喜群居，但雄性好斗"
           }
         ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:19:32.933Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
         "answer": [
           "A",
           "B",
-          "C"
+          "C",
+          "D"
         ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
+        "bankNumber": 171,
+        "confidence": 0.74,
+        "num": 51,
+        "options": [
+          {
+            "key": "A",
+            "text": "A.牙齿形态学"
+          },
+          {
+            "key": "B",
+            "text": "口腔咬合关系"
+          },
+          {
+            "key": "C",
+            "text": "牙齿填补材料的生物安全性"
+          },
+          {
+            "key": "D",
+            "text": "龋齿"
+          }
+        ],
+        "rawConfidence": 0.74,
+        "recordedAt": "2026-12-19T08:19:39.225Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:19:32.933Z"
+        "source": "bank",
+        "stem": "可应用小型猪进行口腔学中的 ( ) 研究。",
+        "support": {
+          "A": 0.76,
+          "B": 0.74,
+          "C": 0.78,
+          "D": 0.76
+        },
+        "type": "multiple"
       }
     ],
     "startQuestion": 48,
