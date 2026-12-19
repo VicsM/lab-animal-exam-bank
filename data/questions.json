@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-18T15:12:06.542Z",
+  "updatedAt": "2026-12-19T08:03:15.302Z",
   "questions": [
     {
       "id": "q001",
@@ -8936,6 +8936,38 @@
       "explanation": "家兔是常用实验动物，可用于发热及热原试验、皮肤刺激试验、动脉粥样硬化模型、急性实验和计划生育研究等，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T15:10:09.337Z"
+    },
+    {
+      "id": "q310",
+      "number": 310,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物是指对其（ ）实行控制的动物",
+      "options": [
+        {
+          "key": "A",
+          "text": "运动"
+        },
+        {
+          "key": "B",
+          "text": "生长"
+        },
+        {
+          "key": "C",
+          "text": "活动"
+        },
+        {
+          "key": "D",
+          "text": "微生物和寄生虫"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 微生物和寄生虫",
+      "explanation": "实验动物需人工饲养，并对其携带的微生物和寄生虫实行控制。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:03:15.302Z"
     }
   ]
 }
