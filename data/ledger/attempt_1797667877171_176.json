@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:53.537Z",
+  "exportedAt": "2026-12-19T08:15:03.488Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:14:50.987Z",
+    "lastSeenAt": "2026-12-19T08:15:01.137Z",
     "questions": [
       {
         "answer": [
@@ -919,6 +919,44 @@
           "B": 0.1,
           "C": 0.05,
           "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 160,
+        "confidence": 0.96,
+        "num": 30,
+        "options": [
+          {
+            "key": "A",
+            "text": "热原"
+          },
+          {
+            "key": "B",
+            "text": "急毒"
+          },
+          {
+            "key": "C",
+            "text": "长毒"
+          },
+          {
+            "key": "D",
+            "text": "亚慢毒"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:15:01.137Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔可应用于（ ）试验。",
+        "support": {
+          "A": 0.96,
+          "B": 0.25,
+          "C": 0.15,
+          "D": 0.15
         },
         "type": "single"
       }
