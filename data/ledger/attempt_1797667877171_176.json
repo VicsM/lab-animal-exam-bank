@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:15.704Z",
+  "exportedAt": "2026-12-19T08:15:29.180Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:15:07.743Z",
+    "lastSeenAt": "2026-12-19T08:15:26.786Z",
     "questions": [
       {
         "answer": [
@@ -991,6 +991,44 @@
         "source": "llm",
         "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "support": null,
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 16,
+        "confidence": 0.93,
+        "num": 32,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": 0.93,
+        "recordedAt": "2026-12-19T08:15:26.786Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种季节发情，排卵排出的卵母细胞不成熟的动物是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.93,
+          "C": 0.25,
+          "D": 0.1
+        },
         "type": "single"
       }
     ],
