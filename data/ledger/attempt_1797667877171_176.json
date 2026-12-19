@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:31.337Z",
+  "exportedAt": "2026-12-19T08:13:38.037Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:13:28.971Z",
+    "lastSeenAt": "2026-12-19T08:13:35.691Z",
     "questions": [
       {
         "answer": [
@@ -501,6 +501,44 @@
           "B": 0.98,
           "C": 0.1,
           "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 193,
+        "confidence": 0.95,
+        "num": 19,
+        "options": [
+          {
+            "key": "A",
+            "text": "防止精液倒流"
+          },
+          {
+            "key": "B",
+            "text": "提高受孕率"
+          },
+          {
+            "key": "C",
+            "text": "具有防治小鼠阴道感染作用"
+          },
+          {
+            "key": "D",
+            "text": "可以作为判断雌雄小鼠交配的特征"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:13:35.691Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对小鼠阴道栓的作用描述不正确的是 ( ) 。",
+        "support": {
+          "A": 0.12,
+          "B": 0.12,
+          "C": 0.95,
+          "D": 0.15
         },
         "type": "single"
       }
