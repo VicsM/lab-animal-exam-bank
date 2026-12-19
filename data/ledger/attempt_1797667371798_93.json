@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:09:46.892Z",
+  "exportedAt": "2026-12-19T08:10:01.356Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:09:45.082Z",
-    "lastSeenAt": "2026-12-19T08:09:45.088Z",
+    "lastActiveAt": "2026-12-19T08:09:59.714Z",
+    "lastSeenAt": "2026-12-19T08:09:59.719Z",
     "questions": [
       {
         "answer": [
@@ -1739,9 +1739,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 280,
+        "confidence": 0.68,
         "num": 48,
-        "type": "multiple",
-        "stem": "杂交群动物在生物医学研究中可用于 （ ) 。",
         "options": [
           {
             "key": "A",
@@ -1760,6 +1765,41 @@
             "text": "单克隆抗体研究"
           }
         ],
+        "rawConfidence": 0.68,
+        "recordedAt": "2026-12-19T08:09:58.989Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "杂交群动物在生物医学研究中可用于 （ ) 。",
+        "support": {
+          "A": 0.72,
+          "B": 0.68,
+          "C": 0.2,
+          "D": 0.93
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 49,
+        "type": "multiple",
+        "stem": "家兔耳郭大，血管清晰，便于（ ） 。家兔眼球大，有利于眼科做实验。",
+        "options": [
+          {
+            "key": "A",
+            "text": "标记"
+          },
+          {
+            "key": "B",
+            "text": "编号"
+          },
+          {
+            "key": "C",
+            "text": "注射"
+          },
+          {
+            "key": "D",
+            "text": "采血"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1767,7 +1807,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:09:45.088Z"
+        "seenAt": "2026-12-19T08:09:59.719Z"
       }
     ],
     "startQuestion": 2,
