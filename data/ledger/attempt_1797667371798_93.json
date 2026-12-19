@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:10:35.193Z",
+  "exportedAt": "2026-12-19T08:10:41.697Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:10:33.541Z",
-    "lastSeenAt": "2026-12-19T08:10:33.548Z",
+    "lastActiveAt": "2026-12-19T08:10:39.699Z",
+    "lastSeenAt": "2026-12-19T08:10:39.709Z",
     "questions": [
       {
         "answer": [
@@ -1892,9 +1892,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 52,
+        "confidence": 0.82,
         "num": 52,
-        "type": "multiple",
-        "stem": "下列对豚鼠的叙述正确的是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1913,6 +1918,41 @@
             "text": "一般拒绝苦、 咸、辣和过甜的饲料"
           }
         ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-19T08:10:38.977Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列对豚鼠的叙述正确的是（ ） 。",
+        "support": {
+          "A": 0.9,
+          "B": 0.82,
+          "C": 0.15,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 53,
+        "type": "multiple",
+        "stem": "家兔具有啮齿类动物的习性，表现为 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "喜欢磨牙"
+          },
+          {
+            "key": "B",
+            "text": "不喜欢磨牙"
+          },
+          {
+            "key": "C",
+            "text": "喜欢啃咬"
+          },
+          {
+            "key": "D",
+            "text": "不喜欢啃咬"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1920,7 +1960,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:10:33.548Z"
+        "seenAt": "2026-12-19T08:10:39.709Z"
       }
     ],
     "startQuestion": 2,
