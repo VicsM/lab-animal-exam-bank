@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:51.782Z",
+  "exportedAt": "2026-12-19T08:36:00.308Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:34:49.386Z",
+    "lastSeenAt": "2026-12-19T08:35:57.944Z",
     "questions": [
       {
         "answer": [
@@ -1388,6 +1388,44 @@
           "B": 0.1,
           "C": 0.15,
           "D": 0.95
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 115,
+        "confidence": 0.95,
+        "num": 38,
+        "options": [
+          {
+            "key": "A",
+            "text": "生产许可证"
+          },
+          {
+            "key": "B",
+            "text": "法人代表"
+          },
+          {
+            "key": "C",
+            "text": "IVC"
+          },
+          {
+            "key": "D",
+            "text": "使用许可证"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:35:57.944Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "外购动物时，坚持在具有以下何种资格的单位购买动物。( )",
+        "support": {
+          "A": 0.95,
+          "B": 0.05,
+          "C": 0.1,
+          "D": 0.2
         },
         "type": "single"
       }
