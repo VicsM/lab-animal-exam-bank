@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:15.762Z",
+  "exportedAt": "2026-12-19T08:41:20.389Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:41:13.386Z",
+    "lastSeenAt": "2026-12-19T08:41:17.998Z",
     "questions": [
       {
         "answer": [
@@ -2561,6 +2561,34 @@
         "support": {
           "A": 0.85,
           "B": 0.15
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 262,
+        "confidence": 0.9,
+        "num": 71,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:41:17.998Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "地鼠对移植瘤接受性强．肿瘤易生长，被广泛应用于肿瘤增殖、致癌、抗癌、移植、药物筛选、X射线治疗等的研究。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
         },
         "type": "judgment"
       }
