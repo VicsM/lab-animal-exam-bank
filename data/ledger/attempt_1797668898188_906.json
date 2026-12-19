@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:46.309Z",
+  "exportedAt": "2026-12-19T08:39:51.677Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:39:43.076Z",
+    "lastSeenAt": "2026-12-19T08:39:49.255Z",
     "questions": [
       {
         "answer": [
@@ -2242,6 +2242,45 @@
           "B": 0.8,
           "C": 0.8,
           "D": 0.9
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 176,
+        "confidence": 0.8,
+        "num": 60,
+        "options": [
+          {
+            "key": "A",
+            "text": "项目"
+          },
+          {
+            "key": "B",
+            "text": "计划"
+          },
+          {
+            "key": "C",
+            "text": "设计"
+          },
+          {
+            "key": "D",
+            "text": "操作"
+          }
+        ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:39:49.255Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
+        "support": {
+          "A": 0.15,
+          "B": 0.25,
+          "C": 0.9,
+          "D": 0.8
         },
         "type": "multiple"
       }
