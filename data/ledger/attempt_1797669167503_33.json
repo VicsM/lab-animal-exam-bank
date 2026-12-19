@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:13.328Z",
+  "exportedAt": "2026-12-19T08:40:17.952Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:40:11.679Z",
-    "lastSeenAt": "2026-12-19T08:40:11.693Z",
+    "lastActiveAt": "2026-12-19T08:40:14.901Z",
+    "lastSeenAt": "2026-12-19T08:40:14.917Z",
     "questions": [
       {
         "answer": [
@@ -2410,9 +2410,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 140,
+        "confidence": 0.96,
         "num": 66,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:40:14.158Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "国际实验动物科学委员会规定封闭群动物每代近交系数上升不能超过1%。（ ）",
+        "support": {
+          "A": 0.96,
+          "B": 0.04
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 67,
+        "type": "judgment",
+        "stem": "杂交群动物具有杂交优势，生活力和抗病力比近交系强。（ ）",
         "options": [
           {
             "key": "A",
@@ -2430,7 +2458,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:40:11.693Z"
+        "seenAt": "2026-12-19T08:40:14.917Z"
       }
     ],
     "startQuestion": 2,
