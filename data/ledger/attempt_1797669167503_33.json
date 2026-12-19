@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:56.558Z",
+  "exportedAt": "2026-12-19T08:39:00.268Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797669167503_33",
     "lastActiveAt": "2026-12-19T08:38:54.933Z",
-    "lastSeenAt": "2026-12-19T08:38:54.945Z",
+    "lastSeenAt": "2026-12-19T08:38:57.911Z",
     "questions": [
       {
         "answer": [
@@ -1972,14 +1972,18 @@
             "text": "心血管系统药物的评价"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:38:54.945Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:38:57.911Z"
       }
     ],
     "startQuestion": 2,
