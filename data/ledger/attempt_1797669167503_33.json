@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:44.467Z",
+  "exportedAt": "2026-12-19T08:40:48.364Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:40:41.296Z",
-    "lastSeenAt": "2026-12-19T08:40:41.309Z",
+    "lastActiveAt": "2026-12-19T08:40:45.066Z",
+    "lastSeenAt": "2026-12-19T08:40:45.081Z",
     "questions": [
       {
         "answer": [
@@ -2606,9 +2606,43 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 215,
+        "confidence": 0.99,
         "num": 73,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:40:44.316Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "犬颈部的交惑神经、迷走神经和减压神经是分别存在、独立行走的，观察减压神经对心脏的作用，必须选用犬。（ ）",
+        "support": {
+          "A": 0.02,
+          "B": 0.99,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0,
+          "H": 0
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 74,
+        "type": "judgment",
+        "stem": "家兔的习性和行为具有昼伏夜动、胆小怕惊、群居性差、食粪癖等特征。（ ）",
         "options": [
           {
             "key": "A",
@@ -2626,7 +2660,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:40:41.309Z"
+        "seenAt": "2026-12-19T08:40:45.081Z"
       }
     ],
     "startQuestion": 2,
