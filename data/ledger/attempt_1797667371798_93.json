@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:05:14.360Z",
+  "exportedAt": "2026-12-19T08:05:18.443Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:05:12.719Z",
-    "lastSeenAt": "2026-12-19T08:05:12.721Z",
+    "lastActiveAt": "2026-12-19T08:05:16.801Z",
+    "lastSeenAt": "2026-12-19T08:05:16.804Z",
     "questions": [
       {
         "answer": [
@@ -695,9 +695,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 197,
+        "confidence": 0.98,
         "num": 20,
-        "type": "single",
-        "stem": "下列动物中胸腔纵隔将胸腔分为左右两室，且互不相通，暴露心脏时动物不需做人工呼吸，这种动物是 （ ）",
         "options": [
           {
             "key": "A",
@@ -716,6 +719,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:05:16.079Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中胸腔纵隔将胸腔分为左右两室，且互不相通，暴露心脏时动物不需做人工呼吸，这种动物是 （ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 21,
+        "type": "single",
+        "stem": "大鼠对( )极为敏感，长期的慢性刺激会引起大鼠肺炎和进行性肺组织坏死.",
+        "options": [
+          {
+            "key": "A",
+            "text": "噪声"
+          },
+          {
+            "key": "B",
+            "text": "高于临界的温度"
+          },
+          {
+            "key": "C",
+            "text": "粉尘、氨气"
+          },
+          {
+            "key": "D",
+            "text": "光照强度"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -723,7 +761,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:05:12.721Z"
+        "seenAt": "2026-12-19T08:05:16.804Z"
       }
     ],
     "startQuestion": 2,
