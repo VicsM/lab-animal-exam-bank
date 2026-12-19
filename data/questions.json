@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:03:15.302Z",
+  "updatedAt": "2026-12-19T08:03:33.203Z",
   "questions": [
     {
       "id": "q001",
@@ -8968,6 +8968,38 @@
       "explanation": "实验动物需人工饲养，并对其携带的微生物和寄生虫实行控制。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:03:15.302Z"
+    },
+    {
+      "id": "q311",
+      "number": 311,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物是指对其（ ）实行控制的动物",
+      "options": [
+        {
+          "key": "A",
+          "text": "运动"
+        },
+        {
+          "key": "B",
+          "text": "生长"
+        },
+        {
+          "key": "C",
+          "text": "活动"
+        },
+        {
+          "key": "D",
+          "text": "微生物和寄生虫"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 微生物和寄生虫",
+      "explanation": "实验动物是经人工饲育，对其携带的微生物和寄生虫实行控制，遗传背景明确或来源清楚的动物。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:03:33.203Z"
     }
   ]
 }
