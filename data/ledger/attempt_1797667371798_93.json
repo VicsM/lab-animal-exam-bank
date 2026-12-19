@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:06:23.821Z",
+  "exportedAt": "2026-12-19T08:06:32.212Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:06:22.059Z",
-    "lastSeenAt": "2026-12-19T08:06:22.064Z",
+    "lastActiveAt": "2026-12-19T08:06:30.561Z",
+    "lastSeenAt": "2026-12-19T08:06:30.566Z",
     "questions": [
       {
         "answer": [
@@ -880,9 +880,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 16,
+        "confidence": 0.9,
         "num": 25,
-        "type": "single",
-        "stem": "一种季节发情，排卵排出的卵母细胞不成熟的动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -901,6 +904,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:06:29.840Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种季节发情，排卵排出的卵母细胞不成熟的动物是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.9,
+          "C": 0.25,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 26,
+        "type": "single",
+        "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "小鼠"
+          },
+          {
+            "key": "D",
+            "text": "大鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -908,7 +946,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:06:22.064Z"
+        "seenAt": "2026-12-19T08:06:30.566Z"
       }
     ],
     "startQuestion": 2,
