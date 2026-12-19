@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:13:57.452Z",
+  "updatedAt": "2026-12-19T08:14:25.605Z",
   "questions": [
     {
       "id": "q001",
@@ -9509,6 +9509,30 @@
       "explanation": "SCID小鼠因基因突变导致T、B淋巴细胞发育障碍，表现为联合免疫缺陷，故说法正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:13:57.452Z"
+    },
+    {
+      "id": "q329",
+      "number": 329,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "豚鼠皮内注射给药时，首先剪去皮内注射区域的毛，然后用脱毛剂除毛，间隔1d后才能进行皮内注射，注射方法与大鼠相同。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "豚鼠皮内注射前需剪毛并用脱毛剂脱毛，间隔1d待皮肤恢复后注射，操作方法与大鼠相同。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:14:25.605Z"
     }
   ]
 }
