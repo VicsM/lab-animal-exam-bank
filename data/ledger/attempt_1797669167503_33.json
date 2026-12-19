@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:01.746Z",
+  "exportedAt": "2026-12-19T08:37:06.135Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:36:59.953Z",
-    "lastSeenAt": "2026-12-19T08:36:59.965Z",
+    "lastActiveAt": "2026-12-19T08:37:04.005Z",
+    "lastSeenAt": "2026-12-19T08:37:04.015Z",
     "questions": [
       {
         "answer": [
@@ -1250,9 +1250,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 34,
+        "confidence": 0.78,
         "num": 35,
-        "type": "single",
-        "stem": "注射麻醉法在动物实验中比较常用，麻醉药中使用频率最高的是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1271,6 +1274,41 @@
             "text": "异戊巴比妥钠"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:37:03.257Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "注射麻醉法在动物实验中比较常用，麻醉药中使用频率最高的是（ ） 。",
+        "support": {
+          "A": 0.35,
+          "B": 0.3,
+          "C": 0.78,
+          "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "num": 36,
+        "type": "single",
+        "stem": "动物实验可用 R=（A＋B＋C）*D+E公式表示，其中R表示在动物实验中实验动物的总反应而D表示（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "动物种间的共同反应"
+          },
+          {
+            "key": "B",
+            "text": "动物的品种品系特有反应"
+          },
+          {
+            "key": "C",
+            "text": "动物的个体反应"
+          },
+          {
+            "key": "D",
+            "text": "环境因素"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1278,7 +1316,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:36:59.965Z"
+        "seenAt": "2026-12-19T08:37:04.015Z"
       }
     ],
     "startQuestion": 2,
