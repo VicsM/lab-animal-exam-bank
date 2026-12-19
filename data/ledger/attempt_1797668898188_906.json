@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:07.701Z",
+  "exportedAt": "2026-12-19T08:40:18.496Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:40:05.143Z",
+    "lastSeenAt": "2026-12-19T08:40:16.099Z",
     "questions": [
       {
         "answer": [
@@ -2337,6 +2337,34 @@
         "support": {
           "A": 0.86,
           "B": 0.14
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 137,
+        "confidence": 0.9,
+        "num": 63,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:40:16.099Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病动物模型，做人与动物的类比研究，探讨人类疾病的病因、发展规律、最终战胜人类疾病。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
         },
         "type": "judgment"
       }
