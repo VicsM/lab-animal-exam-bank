@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:29.951Z",
+  "exportedAt": "2026-12-19T08:40:34.712Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:40:27.204Z",
+    "lastSeenAt": "2026-12-19T08:40:32.356Z",
     "questions": [
       {
         "answer": [
@@ -2393,6 +2393,34 @@
         "support": {
           "A": 0.05,
           "B": 0.98
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 211,
+        "confidence": 0.88,
+        "num": 65,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-19T08:40:32.356Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "杂交群动物具有杂交优势，生活力和抗病力比近交系强。（ ）",
+        "support": {
+          "A": 0.88,
+          "B": 0.12
         },
         "type": "judgment"
       }
