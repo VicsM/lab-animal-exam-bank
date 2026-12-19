@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:12.986Z",
+  "exportedAt": "2026-12-19T08:41:17.544Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:41:10.988Z",
-    "lastSeenAt": "2026-12-19T08:41:11.001Z",
+    "lastActiveAt": "2026-12-19T08:41:15.771Z",
+    "lastSeenAt": "2026-12-19T08:41:15.784Z",
     "questions": [
       {
         "answer": [
@@ -2749,9 +2749,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 304,
+        "confidence": 0.78,
         "num": 78,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:41:15.020Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "小型猪可以用于皮肤激光损伤的研究。（ ）",
+        "support": {
+          "A": 0.78,
+          "B": 0.18
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 79,
+        "type": "judgment",
+        "stem": "利用家兔刺激性排卵的特性，能够准确地掌握其排卵和怀孕的时间。（ ）",
         "options": [
           {
             "key": "A",
@@ -2769,7 +2797,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:41:11.001Z"
+        "seenAt": "2026-12-19T08:41:15.784Z"
       }
     ],
     "startQuestion": 2,
