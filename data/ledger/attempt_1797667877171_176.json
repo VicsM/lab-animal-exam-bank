@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:48.200Z",
+  "exportedAt": "2026-12-19T08:13:56.052Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:13:45.487Z",
+    "lastSeenAt": "2026-12-19T08:13:53.660Z",
     "questions": [
       {
         "answer": [
@@ -577,6 +577,44 @@
           "B": 0.95,
           "C": 0.1,
           "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 105,
+        "confidence": 0.98,
+        "num": 21,
+        "options": [
+          {
+            "key": "A",
+            "text": "牙周炎"
+          },
+          {
+            "key": "B",
+            "text": "龋齿"
+          },
+          {
+            "key": "C",
+            "text": "牙髓炎"
+          },
+          {
+            "key": "D",
+            "text": "牙本质过敏"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:13:53.660Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "猪牙齿的解剖结构与人类相似，给予高糖食物可复制出 （ ）动物模型。",
+        "support": {
+          "A": 0.05,
+          "B": 0.98,
+          "C": 0.05,
+          "D": 0.03
         },
         "type": "single"
       }
