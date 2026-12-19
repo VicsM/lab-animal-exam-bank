@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:35.453Z",
+  "exportedAt": "2026-12-19T08:08:40.424Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:08:33.382Z",
-    "lastSeenAt": "2026-12-19T08:08:33.388Z",
+    "lastActiveAt": "2026-12-19T08:08:38.341Z",
+    "lastSeenAt": "2026-12-19T08:08:38.347Z",
     "questions": [
       {
         "answer": [
@@ -1397,9 +1397,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 298,
+        "confidence": 0.9,
         "num": 39,
-        "type": "single",
-        "stem": "实验动物的隔离措施主要用于（ ）、患病和可疑感染的大动物。",
         "options": [
           {
             "key": "A",
@@ -1418,6 +1421,41 @@
             "text": "淘汰的动物"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:08:37.616Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物的隔离措施主要用于（ ）、患病和可疑感染的大动物。",
+        "support": {
+          "A": 0.1,
+          "B": 0.05,
+          "C": 0.9,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 40,
+        "type": "single",
+        "stem": "动物生物安全实验室分为（）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "BSL-1实验室、BSL-2实验室、BSL-3实验室、BSL-4实验室。"
+          },
+          {
+            "key": "B",
+            "text": "P-1实验室、P-2实验室、P-3实验室和P-4实验室。"
+          },
+          {
+            "key": "C",
+            "text": "Ⅰ级实验室、Ⅱ级实验室、Ⅲ级实验室、Ⅳ级实验室。"
+          },
+          {
+            "key": "D",
+            "text": "ABSL-1实验室、ABSL-2实验室、ABSL-3实验室、ABSL-4实验室"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1425,7 +1463,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:08:33.388Z"
+        "seenAt": "2026-12-19T08:08:38.347Z"
       }
     ],
     "startQuestion": 2,
