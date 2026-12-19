@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:18.210Z",
+  "exportedAt": "2026-12-19T08:08:23.990Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:08:16.604Z",
-    "lastSeenAt": "2026-12-19T08:08:16.609Z",
+    "lastActiveAt": "2026-12-19T08:08:22.323Z",
+    "lastSeenAt": "2026-12-19T08:08:22.329Z",
     "questions": [
       {
         "answer": [
@@ -1326,9 +1326,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 113,
+        "confidence": 0.98,
         "num": 37,
-        "type": "single",
-        "stem": "能控制垂体中促性腺激素和肾上腺皮质激素的分泌的环境因素是（ ）。",
         "options": [
           {
             "key": "A",
@@ -1347,6 +1350,41 @@
             "text": "光照"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:08:21.598Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "能控制垂体中促性腺激素和肾上腺皮质激素的分泌的环境因素是（ ）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "num": 38,
+        "type": "single",
+        "stem": "感染动物实验完成后，动物尸体及废弃物转移出特殊实验室前，应采取（ ）方法处理",
+        "options": [
+          {
+            "key": "A",
+            "text": "药水浸泡"
+          },
+          {
+            "key": "B",
+            "text": "高压灭菌"
+          },
+          {
+            "key": "C",
+            "text": "深埋"
+          },
+          {
+            "key": "D",
+            "text": "焚烧"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1354,7 +1392,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:08:16.609Z"
+        "seenAt": "2026-12-19T08:08:22.329Z"
       }
     ],
     "startQuestion": 2,
