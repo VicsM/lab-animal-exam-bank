@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:18.619Z",
+  "exportedAt": "2026-12-19T08:37:43.806Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:37:16.229Z",
+    "lastSeenAt": "2026-12-19T08:37:41.233Z",
     "questions": [
       {
         "answer": [
@@ -1774,6 +1774,85 @@
           "B": 0.1,
           "C": 0.9,
           "D": 0.82
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B"
+        ],
+        "bankNumber": 48,
+        "confidence": 0.95,
+        "num": 48,
+        "options": [
+          {
+            "key": "A",
+            "text": "至少连续20代的全同胞兄妹交配或亲子交配培育"
+          },
+          {
+            "key": "B",
+            "text": "品系内所有个体都可追溯到起源于第20代或以后代数的l对共同祖先"
+          },
+          {
+            "key": "C",
+            "text": "兄妹交配情况下，从第4代以后，每代近交系数上升15%"
+          },
+          {
+            "key": "D",
+            "text": "群体内每个位点只有1种基因型，而不会存在其他等位基因"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:37:23.000Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "近交系动物的特点是（ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.95,
+          "C": 0.15,
+          "D": 0.1
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 54,
+        "confidence": 0.9,
+        "num": 49,
+        "options": [
+          {
+            "key": "A",
+            "text": "微生物学"
+          },
+          {
+            "key": "B",
+            "text": "眼科学"
+          },
+          {
+            "key": "C",
+            "text": "口腔科学"
+          },
+          {
+            "key": "D",
+            "text": "遗传学"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:37:41.233Z",
+        "selectedOk": true,
+        "source": "independent",
+        "stem": "家兔常用于（ ） 等研究。",
+        "support": {
+          "A": 0.95,
+          "B": 0.95,
+          "C": 0.9,
+          "D": 0.35
         },
         "type": "multiple"
       }
