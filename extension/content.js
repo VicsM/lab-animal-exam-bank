@@ -61,6 +61,12 @@
     .eb-list::-webkit-scrollbar-thumb { background: #c8d4e3; border-radius: 8px; }
     .eb-auto { display: none; width: min(480px, calc(100vw - 24px)); margin-bottom: 8px; padding: 10px 12px; border: 1px solid #b7cde9; border-left: 4px solid #2e66a6; border-radius: 10px; background: #fff; box-shadow: 0 6px 20px rgba(24, 52, 84, .18); }
     .eb-auto.eb-on { display: block; }
+    .eb-auto-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 3px; }
+    .eb-auto-mini { font-size: 12px; color: #667085; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .eb-autocollapse { border: 0; border-radius: 999px; padding: 3px 10px; background: #eef4fb; color: #2f5f9e; font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+    .eb-auto.eb-collapsed { padding: 7px 10px; max-height: none; overflow: visible; }
+    .eb-auto.eb-collapsed .eb-auto-content { display: none; }
+    .eb-auto.eb-collapsed .eb-auto-mini { color: #2f5f9e; font-weight: 700; }
     .eb-auto-state { font-size: 12px; color: #667085; margin-bottom: 2px; }
     .eb-auto-answer { font-size: 21px; line-height: 1.4; font-weight: 800; color: #08733a; }
     .eb-auto-detail { font-size: 12.5px; color: #344054; line-height: 1.5; margin-top: 2px; white-space: pre-wrap; }
@@ -191,16 +197,25 @@
 
   const autoBox = mk('div', 'eb-auto');
   autoBox.setAttribute('aria-live', 'polite');
+  const autoBar = mk('div', 'eb-auto-bar');
+  const autoMini = mk('div', 'eb-auto-mini', '答题详情');
+  const autoCollapseBtn = button('eb-autocollapse', '收起');
+  autoCollapseBtn.setAttribute('aria-label', '收起答案窗口');
+  autoCollapseBtn.setAttribute('aria-expanded', 'true');
+  autoBar.appendChild(autoMini); autoBar.appendChild(autoCollapseBtn);
+  autoBox.appendChild(autoBar);
+  const autoContent = mk('div', 'eb-auto-content');
   const autoState = mk('div', 'eb-auto-state', '自动答题：正在识别当前题目…');
   const autoQuestion = mk('div', 'eb-auto-question', '');
   const autoAnswer = mk('div', 'eb-auto-answer', '');
   const autoDetail = mk('div', 'eb-auto-detail', '');
   const autoEvidence = mk('div', 'eb-evidence', '');
-  autoBox.appendChild(autoState);
-  autoBox.appendChild(autoQuestion);
-  autoBox.appendChild(autoAnswer);
-  autoBox.appendChild(autoDetail);
-  autoBox.appendChild(autoEvidence);
+  autoContent.appendChild(autoState);
+  autoContent.appendChild(autoQuestion);
+  autoContent.appendChild(autoAnswer);
+  autoContent.appendChild(autoDetail);
+  autoContent.appendChild(autoEvidence);
+  autoBox.appendChild(autoContent);
 
   // 旧的右下角「题库」浮窗不再显示；只保留「自动答题开关 + 识别并作答」控制条。
   const controls = mk('div', 'eb-controls');
@@ -226,10 +241,6 @@
   manualRunBtn.setAttribute('aria-label', '重新识别当前题目并出答案');
   const redoBtn = button('eb-redobtn', '重做');
   redoBtn.setAttribute('aria-label', '清空当前选择并重做');
-  const startTestBtn = button('eb-startbtn', '开始测试');
-  startTestBtn.setAttribute('aria-label', '开始测试并记录本场题目');
-  startTestBtn.title = '从当前题开始建立新台账（记录题号/题干/选项）';
-  startTestBtn.style.cssText = 'border:0;border-radius:999px;padding:6px 12px;background:#eef4ff;color:#1b4f9c;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;';
   const settingsBtn = button('eb-settingsbtn', '⚙ 设置');
   settingsBtn.setAttribute('aria-label', '打开 API 设置');
   settingsBtn.title = '设置 DeepSeek / OpenAI API Key';
@@ -237,7 +248,6 @@
   controls.appendChild(typeSelect);
   controls.appendChild(manualRunBtn);
   controls.appendChild(redoBtn);
-  controls.appendChild(startTestBtn);
   controls.appendChild(settingsBtn);
 
   root.appendChild(autoBox);
@@ -266,6 +276,16 @@
     autoModeSelect.classList.toggle('eb-on', autoMode !== 'off');
   }
   syncAutoControl();
+
+  let autoCollapsed = false;
+  function syncAutoCollapsed() {
+    autoBox.classList.toggle('eb-collapsed', autoCollapsed);
+    autoCollapseBtn.textContent = autoCollapsed ? '展开' : '收起';
+    autoCollapseBtn.setAttribute('aria-label', autoCollapsed ? '展开答案窗口' : '收起答案窗口');
+    autoCollapseBtn.setAttribute('aria-expanded', autoCollapsed ? 'false' : 'true');
+    autoMini.textContent = autoCollapsed ? '答案已收起 · 点击展开' : '答题详情';
+  }
+  autoCollapseBtn.addEventListener('click', function () { autoCollapsed = !autoCollapsed; syncAutoCollapsed(); });
 
   autoModeSelect.addEventListener('change', () => {
     autoMode = autoModeSelect.value;
@@ -300,15 +320,6 @@
   }
   manualRunBtn.addEventListener('click', () => runManualAgain(false));
   redoBtn.addEventListener('click', () => runManualAgain(true));
-  startTestBtn.addEventListener('click', async () => {
-    if (autoTimer) clearTimeout(autoTimer);
-    autoBox.classList.add('eb-on');
-    autoState.textContent = '正在开始测试记录…';
-    const cur = await ledgerStartNew();
-    if (!cur) { autoState.textContent = '开始测试记录失败'; return; }
-    autoState.textContent = '已开始测试：从第 ' + (cur.startQuestion || '?') + ' 题开始记录（第 ' + cur.attempt + ' 次）';
-    autoDetail.textContent = '已建立新台账 attempt #' + cur.attempt + '：从当前第 ' + cur.startQuestion + ' 题开始；之后切换的题目会自动记入本场。';
-  });
   settingsBtn.addEventListener('click', () => {
     try {
       chrome.runtime.sendMessage({ type: 'examBankOpenOptions' }, () => {
@@ -580,156 +591,6 @@
     return '题库记录失败：' + ((r && r.error) || '未知错误');
   }
 
-  function ledgerSig(x) { return 1 / (1 + Math.exp(-x)); }
-  function ledgerLogit(p) { p = Math.min(0.999, Math.max(0.001, p)); return Math.log(p / (1 - p)); }
-  async function ledgerLoad() {
-    try { const st = await chrome.storage.local.get(['examBankLedger']); const L = st.examBankLedger; if (L && Array.isArray(L.attempts)) return L; } catch (e) {}
-    return { schemaVersion: 1, updatedAt: new Date().toISOString(), attempts: [] };
-  }
-
-  let ledgerSyncTimer = null, ledgerSyncBusy = false, ledgerSyncQueued = null;
-  function ledgerQueueSync(led) {
-    try {
-      const arr = (led && led.attempts) || [];
-      if (!arr.length) return;
-      ledgerSyncQueued = JSON.parse(JSON.stringify(arr[arr.length - 1]));
-      if (!ledgerSyncTimer && !ledgerSyncBusy) ledgerSyncTimer = setTimeout(ledgerFlushSync, 2000);
-    } catch (e) {}
-  }
-  async function ledgerFlushSync() {
-    ledgerSyncTimer = null;
-    if (ledgerSyncBusy || !ledgerSyncQueued) return;
-    ledgerSyncBusy = true;
-    const attempt = ledgerSyncQueued; ledgerSyncQueued = null;
-    try {
-      const resp = await new Promise(function (resolve) {
-        try { chrome.runtime.sendMessage({ type: 'examBankLedgerSync', attempt: attempt }, function (r) { void chrome.runtime.lastError; resolve(r || { ok: false }); }); }
-        catch (e) { resolve({ ok: false, error: String(e) }); }
-      });
-      window.__examBankLastLedgerSync = resp;
-    } catch (e) {}
-    ledgerSyncBusy = false;
-    if (ledgerSyncQueued) ledgerSyncTimer = setTimeout(ledgerFlushSync, 2000);
-  }
-
-  async function ledgerEnsureStart() {
-    try {
-      const led = await ledgerLoad();
-      const examId = new URLSearchParams(location.search).get('examId') || '';
-      const cur = led.attempts.find(a => a.status === 'in_progress' && String(a.examId) === examId);
-      if (!cur) return null;
-      cur.lastActiveAt = new Date().toISOString();
-      await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
-      return cur;
-    } catch (e) { return null; }
-  }
-
-  let ledgerSeenKey = '';
-  async function ledgerStartNew() {
-    try {
-      const led = await ledgerLoad();
-      const examId = new URLSearchParams(location.search).get('examId') || '';
-      for (const a of led.attempts) if (a.status === 'in_progress') { a.status = 'superseded'; a.supersededAt = new Date().toISOString(); }
-      const q0 = extractQuestionFromText(document.body.innerText || '');
-      const now = new Date().toISOString();
-      const cur = { id: 'attempt_' + Date.now() + '_' + Math.floor(Math.random() * 1000), attempt: led.attempts.length + 1, examId: examId, url: location.href, startedAt: now, startQuestion: q0 ? q0.num : null, startStem: q0 ? q0.stem : '', status: 'in_progress', events: [{ type: 'manual_start', at: now, num: q0 ? q0.num : null }], questions: [] };
-      led.attempts.push(cur); led.updatedAt = now;
-      await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
-      ledgerSeenKey = '';
-      await ledgerCaptureCurrent();
-      return cur;
-    } catch (e) { return null; }
-  }
-
-  async function ledgerCaptureCurrent() {
-    try {
-      if (!location.pathname.startsWith('/examStart')) return;
-      const q = extractQuestionFromText(document.body.innerText || '');
-      if (!q) return;
-      const k = autoKeyOf(q); if (k === ledgerSeenKey) return; ledgerSeenKey = k;
-      const cur0 = await ledgerEnsureStart(); if (!cur0) return;
-      const led = await ledgerLoad();
-      const cur = led.attempts.find(a => a.id === cur0.id) || cur0;
-      let rec = cur.questions.find(x => x.num === q.num);
-      if (!rec) { rec = { num: q.num, type: detectQuestionType(q), stem: q.stem, options: q.options, answer: [], source: '', bankNumber: null, support: null, rawConfidence: null, confidence: null, selectedOk: false, seenAt: new Date().toISOString() }; cur.questions.push(rec); }
-      else { rec.type = detectQuestionType(q); rec.stem = q.stem; rec.options = q.options; rec.seenAt = rec.seenAt || new Date().toISOString(); }
-      cur.questions.sort(function(a,b){ return a.num - b.num; }); cur.lastSeenAt = new Date().toISOString(); led.updatedAt = new Date().toISOString();
-      await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
-    } catch (e) {}
-  }
-
-  async function ledgerRecord(q, letters, res, expectedType, msg) {
-    try {
-      const led = await ledgerLoad();
-      const examId = new URLSearchParams(location.search).get('examId') || '';
-      let cur = led.attempts.find(a => a.status === 'in_progress' && String(a.examId) === examId);
-      if (!cur) return '';
-      const support = res && res.evidence && res.evidence.independent && res.evidence.independent.support ? res.evidence.independent.support : null;
-      let conf = null;
-      if (support) { const vv = letters.map(l => Number(support[l])).filter(v => isFinite(v)); if (vv.length) conf = Math.min.apply(null, vv); }
-      const rec = { num: q.num, type: expectedType || '', stem: q.stem, options: q.options, answer: letters.slice(), source: (res && res.source) || '', bankNumber: (res && res.questionNumber) ? res.questionNumber : null, support: support, rawConfidence: conf, confidence: conf, selectedOk: typeof msg === 'string' && msg.indexOf('已自动选中') === 0, recordedAt: new Date().toISOString() };
-      const idx = cur.questions.findIndex(x => x.num === q.num); if (idx >= 0) cur.questions[idx] = rec; else cur.questions.push(rec);
-      cur.questions.sort(function(a,b){ return a.num - b.num; }); cur.lastSeenAt = new Date().toISOString(); led.updatedAt = new Date().toISOString();
-      await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
-      return '已写入本场台账：第 ' + q.num + ' 题（' + cur.questions.length + ' 题）';
-    } catch (e) { return ''; }
-  }
-  async function ledgerEnrichAll(cur, p) {
-    try {
-      const qs = cur.questions || [];
-      if (!qs.length) return;
-      let done = 0, okN = 0; const totalQ = qs.length;
-      async function one(q) {
-        try {
-          const txt = (q.stem || '') + '\n' + (q.options || []).map(function (o) { return (o.key || '') + '. ' + (o.text || ''); }).join('\n');
-          const r = await requestApi('/ask?question=' + encodeURIComponent(txt) + '&type=' + encodeURIComponent(q.type || 'single'), { timeout: 90000 });
-          if (r && r.ok) {
-            const ans = (r.answer || []).map(String);
-            if (ans.length) q.answer = ans;
-            q.source = r.source || q.source || '';
-            if (r.questionNumber) q.bankNumber = r.questionNumber;
-            if (r.evidence && r.evidence.original && r.evidence.original.number) q.bankNumber = r.evidence.original.number;
-            if (r.explanation) q.explanation = r.explanation;
-            const sp = r.evidence && r.evidence.independent && r.evidence.independent.support ? r.evidence.independent.support : null;
-            q.support = sp;
-            if (sp) { const vv = (q.answer || []).map(function (l) { return Number(sp[l]); }).filter(function (v) { return isFinite(v); }); q.rawConfidence = vv.length ? Math.min.apply(null, vv) : null; }
-            else q.rawConfidence = null;
-            q.reviewedAt = new Date().toISOString(); okN++;
-          } else { q.reviewedAt = new Date().toISOString(); }
-        } catch (e) {}
-        done++;
-        try { ebScoreBox.textContent = '成绩已识别 ' + p.score + ' / ' + p.total + ' 分，正在自动复核逐题答案/支持度：' + done + ' / ' + totalQ + ' 题…'; } catch (e) {}
-      }
-      let next = 0;
-      async function worker() { while (next < totalQ) { const q = qs[next++]; await one(q); } }
-      await Promise.all([0, 1, 2, 3].map(worker));
-      cur.reviewedAt = new Date().toISOString();
-      cur.enrichment = { total: totalQ, answered: qs.filter(function (q) { return q.answer && q.answer.length; }).length, withSupport: qs.filter(function (q) { return !!q.support; }).length, reviewer: 'auto-after-score' };
-    } catch (e) {}
-  }
-  async function ledgerFinishScore(p) {
-    try {
-      const led = await ledgerLoad(); let cur = null;
-      for (let i = led.attempts.length - 1; i >= 0; i--) if (led.attempts[i].status === 'in_progress') { cur = led.attempts[i]; break; }
-      if (!cur) return '';
-      cur.score = p.score; cur.total = p.total; cur.verdict = p.verdict || ''; cur.durationText = p.durationText || ''; cur.takenAt = p.takenAt || ''; cur.status = 'scored'; cur.scoredAt = new Date().toISOString();
-      await ledgerEnrichAll(cur, p);
-      await chrome.storage.local.set({ examBankLedger: { schemaVersion: 1, updatedAt: new Date().toISOString(), attempts: led.attempts } }); ledgerQueueSync({ schemaVersion: 1, updatedAt: new Date().toISOString(), attempts: led.attempts });
-      const qs = cur.questions || []; let totalW = 0;
-      const c0 = qs.map(q => { const w = q.type === 'multiple' ? 2 : 1; totalW += w; let cc = (q.rawConfidence === null || q.rawConfidence === undefined) ? 0.75 : Number(q.rawConfidence); if (!isFinite(cc)) cc = 0.75; return Math.min(0.999, Math.max(0.001, cc)); });
-      const actual = Math.min(1, Math.max(0, Number(p.score) / (Number(p.total) || 100)));
-      let lo = -8, hi = 8;
-      for (let it = 0; it < 60; it++) { const mid = (lo + hi) / 2; let sum = 0; for (let i = 0; i < qs.length; i++) sum += (qs[i].type === 'multiple' ? 2 : 1) * ledgerSig(ledgerLogit(c0[i]) + mid); if (sum / (totalW || 1) > actual) hi = mid; else lo = mid; }
-      const shift = (lo + hi) / 2;
-      for (let i = 0; i < qs.length; i++) qs[i].confidence = Number(ledgerSig(ledgerLogit(c0[i]) + shift).toFixed(3));
-      cur.confidenceMean = qs.length ? qs.reduce((s,q)=>s+Number(q.confidence||0),0)/qs.length : null;
-      led.updatedAt = new Date().toISOString(); await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led);
-      return '逐题台账已存：' + qs.length + ' 题（题号/答案/置信度，按最终得分 ' + p.score + ' 校准）';
-    } catch (e) { return ''; }
-  }
-  async function ledgerSetBankNumber(qnum, bn) {
-    try { const led = await ledgerLoad(); const examId = new URLSearchParams(location.search).get('examId') || ''; const cur = led.attempts.find(a => a.status === 'in_progress' && String(a.examId) === examId); if (!cur) return; const rec = cur.questions.find(x => x.num === qnum); if (!rec) return; rec.bankNumber = bn; await chrome.storage.local.set({ examBankLedger: led }); ledgerQueueSync(led); } catch (e) {}
-  }
   function renderAutoQuestion(q, chosen) {
     autoQuestion.replaceChildren();
     autoQuestion.appendChild(mk('div', 'eb-auto-qhead', '【完整题目】第 ' + q.num + ' 题'));
@@ -948,76 +809,13 @@
     const still2 = extractQuestionFromText(document.body.innerText || '');
     if (seq !== autoSeq || !still2 || autoKeyOf(still2) !== key) return;
     autoDetail.textContent = (autoDetail.textContent ? autoDetail.textContent + '\n' : '') + msg;
-    if (typeof msg === 'string' && msg.indexOf('已自动选中') === 0) {
-      const ledgerMsg = await ledgerRecord(q, letters, res, expectedType, msg);
-      if (seq !== autoSeq) return;
-      if (ledgerMsg) autoDetail.textContent += '\n' + ledgerMsg;
-    }
     let note = '';
     try { note = await recordCaptured(q, res, letters); } catch (e) { note = '题库记录失败：' + (e && e.message ? e.message : e); }
-    if (typeof note === 'string') { const mbk = note.match(/（第\s*(\d+)\s*题/); if (mbk) await ledgerSetBankNumber(q.num, Number(mbk[1])); }
     if (seq === autoSeq) autoDetail.textContent += (autoDetail.textContent ? '\n' : '') + note;
     if (typeof note === 'string' && note.indexOf('题库记录失败') === 0) return;
     if (seq !== autoSeq) return;
     try { await maybeAutoNext(key, seq, typeof msg === 'string' && msg.indexOf('已自动选中') === 0); } catch (e) {}
   }
-
-  const ebScoreBox = mk('div', 'eb-scorebox');
-  ebScoreBox.style.cssText = 'display:none; position:absolute; right:0; bottom:54px; width:min(360px, calc(100vw - 24px)); padding:10px 12px; border:1px solid #b7d9c2; border-radius:10px; background:#f7fff9; color:#173f78; font-size:12.5px; line-height:1.6; white-space:pre-line; box-shadow:0 10px 24px rgba(24,52,84,.18);';
-  root.appendChild(ebScoreBox);
-
-  let ebScoreKey = '';
-  let ebScoreTimer = null;
-  let ebScoreBusy = false;
-
-  function parseScorePage() {
-    const t = String((document.body && document.body.innerText) || '').replace(/\u00a0/g, ' ');
-    const sm = t.match(/考试得分\s*[:：]\s*(\d+(?:\.\d+)?)\s*分/);
-    if (!sm) return null;
-    const tm = t.match(/试卷总分\s*[:：]\s*(\d+(?:\.\d+)?)\s*分/);
-    const vv = t.match(/考试结果\s*[:：]\s*([^\n]+)/);
-    const dd = t.match(/考试用时\s*[:：]\s*([^\n]+)/);
-    const am = t.match(/(20\d{2}[-\/]\d{1,2}[-\/]\d{1,2}\s+\d{1,2}:\d{2}(?::\d{2})?)/);
-    const durText = dd ? dd[1].trim() : '';
-    const hm = durText.match(/(\d+)\s*小时/);
-    const mm = durText.match(/(\d+)\s*分/);
-    const ss = durText.match(/(\d+)\s*秒/);
-    const durSec = dd ? (Number(hm ? hm[1] : 0) * 3600 + Number(mm ? mm[1] : 0) * 60 + Number(ss ? ss[1] : 0)) : null;
-    const verdict = vv ? vv[1].trim() : '';
-    const passed = verdict ? (verdict.includes('通过') && !verdict.includes('未通过')) : null;
-    const score = Number(sm[1]);
-    const total = tm ? Number(tm[1]) : 100;
-    const takenAt = am ? am[1] : '';
-    return { score: score, total: total, verdict: verdict, passed: passed, durationText: durText, durationSeconds: durSec, takenAt: takenAt, url: location.href, key: location.pathname + '|' + score + '|' + total + '|' + takenAt, title: document.title || '', source: 'exam-result-page' };
-  }
-
-  async function scoreRun() {
-    if (ebScoreBusy) return;
-    const p = parseScorePage();
-    if (!p) return;
-    if (p.key === ebScoreKey) return;
-    ebScoreBusy = true;
-    ebScoreKey = p.key;
-    ebScoreBox.style.display = 'block';
-    ebScoreBox.textContent = '正在记录本场成绩：' + p.score + ' / ' + p.total + ' 分…';
-    let res;
-    try { res = await requestApi('/score?payload=' + encodeURIComponent(JSON.stringify(p)), { timeout: 30000 }); }
-    catch (e) { res = { ok: false, error: String(e && e.message ? e.message : e) }; }
-    ebScoreBusy = false;
-    if (!res || !res.ok) {
-      ebScoreKey = '';
-      ebScoreBox.textContent = '已识别本场成绩：' + p.score + ' / ' + p.total + ' 分，但记录失败：' + ((res && res.error) || '未知错误') + '（将自动重试）';
-      clearTimeout(ebScoreTimer);
-      ebScoreTimer = setTimeout(function () { scoreRun(); }, 3000);
-      return;
-    }
-    const rec = res.record || {};
-    const line1 = (res.duplicate ? '本场成绩已在记录里：' : '本场成绩已记录：') + p.score + ' / ' + p.total + ' 分';
-    const line2 = (rec.id ? '（编号 ' + rec.id + '，第 ' + rec.attempt + ' 条）' : '') + (p.durationText ? ' · 用时 ' + p.durationText : '') + (p.takenAt ? ' · ' + p.takenAt : '');
-    let ledgerLine = ''; try { ledgerLine = await ledgerFinishScore(p); } catch (e) {}
-    ebScoreBox.textContent = line1 + '\n' + line2 + '\n已保存在本机浏览器' + (ledgerLine ? '\n' + ledgerLine : '');
-  }
-
 
   function scheduleAuto(delay) {
     if (autoMode === 'off') return;
@@ -1028,19 +826,10 @@
   }
 
   if (location.pathname.startsWith('/examStart')) {
-    ledgerCaptureCurrent().catch(()=>{});
-    setInterval(() => { ledgerCaptureCurrent().catch(()=>{}); }, 1500);
-    try {
-      new MutationObserver(() => { ledgerCaptureCurrent().catch(()=>{}); scheduleAuto(); }).observe(document.body, { childList: true, subtree: true, characterData: true });
-    } catch (e) {}
+    try { new MutationObserver(() => { scheduleAuto(); }).observe(document.body, { childList: true, subtree: true, characterData: true }); } catch (e) {}
     scheduleAuto(500);
     setInterval(() => scheduleAuto(0), 1500);
   }
-
-  // 成绩页：自动识别「考试得分 / 试卷总分 / 考试用时 / 考试结果」，并保存到本机扩展存储。
-  try { new MutationObserver(() => { clearTimeout(ebScoreTimer); ebScoreTimer = setTimeout(() => { scoreRun(); }, 300); }).observe(document.body, { childList: true, subtree: true, characterData: true }); } catch (e) {}
-  scoreRun();
-  setInterval(() => { scoreRun(); }, 2000);
 
   window.addEventListener('keydown', (e) => {
     if (panel.isConnected && e.altKey && !e.ctrlKey && !e.metaKey && (e.key || '').toLowerCase() === 'q') {
