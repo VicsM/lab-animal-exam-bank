@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:19.361Z",
+  "exportedAt": "2026-12-19T08:11:24.159Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:11:17.577Z",
-    "lastSeenAt": "2026-12-19T08:11:17.584Z",
+    "lastActiveAt": "2026-12-19T08:11:21.734Z",
+    "lastSeenAt": "2026-12-19T08:11:21.741Z",
     "questions": [
       {
         "answer": [
@@ -2085,9 +2085,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 282,
+        "confidence": 0.95,
         "num": 57,
-        "type": "multiple",
-        "stem": "实验动物患病死亡的，应当及时 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2106,6 +2111,41 @@
             "text": "记录在案"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:11:21.011Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物患病死亡的，应当及时 （ ） 。",
+        "support": {
+          "A": 0.98,
+          "B": 0.2,
+          "C": 0.97,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 58,
+        "type": "multiple",
+        "stem": "进行异种器官移植，可能会导致 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "跨物种的病原菌传播"
+          },
+          {
+            "key": "B",
+            "text": "移植物抗宿主反应"
+          },
+          {
+            "key": "C",
+            "text": "宿主抗移植物反应"
+          },
+          {
+            "key": "D",
+            "text": "急性免疫排斥反应"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2113,7 +2153,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:11:17.584Z"
+        "seenAt": "2026-12-19T08:11:21.741Z"
       }
     ],
     "startQuestion": 2,
