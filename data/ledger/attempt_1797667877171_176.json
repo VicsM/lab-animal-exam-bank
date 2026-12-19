@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:39.750Z",
+  "exportedAt": "2026-12-19T08:12:49.243Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:12:37.373Z",
+    "lastSeenAt": "2026-12-19T08:12:46.906Z",
     "questions": [
       {
         "answer": [
@@ -235,6 +235,44 @@
           "B": 0.03,
           "C": 0.98,
           "D": 0.02
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 5,
+        "confidence": 0.95,
+        "num": 12,
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系"
+          },
+          {
+            "key": "B",
+            "text": "封闭群"
+          },
+          {
+            "key": "C",
+            "text": "杂交系"
+          },
+          {
+            "key": "D",
+            "text": "突变系"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:12:46.906Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "按遗传学控制分类，可将实验动物分为3大类群，以下不属于3大类群之一的是（ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.1,
+          "D": 0.95
         },
         "type": "single"
       }
