@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:35.209Z",
+  "exportedAt": "2026-12-19T08:40:39.837Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:40:32.335Z",
-    "lastSeenAt": "2026-12-19T08:40:32.348Z",
+    "lastActiveAt": "2026-12-19T08:40:36.916Z",
+    "lastSeenAt": "2026-12-19T08:40:36.928Z",
     "questions": [
       {
         "answer": [
@@ -2550,9 +2550,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 70,
+        "confidence": 0.78,
         "num": 71,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:40:36.179Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "成年大鼠的胃容量为4 -7 mL。（ ）",
+        "support": {
+          "A": 0.78,
+          "B": 0.22
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 72,
+        "type": "judgment",
+        "stem": "小型猪的皮肤对刺激物不如犬皮肤敏感，因而小型猪不适合用于局部刺激反应研究。（ ）",
         "options": [
           {
             "key": "A",
@@ -2570,7 +2598,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:40:32.348Z"
+        "seenAt": "2026-12-19T08:40:36.928Z"
       }
     ],
     "startQuestion": 2,
