@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:28:43.989Z",
+  "exportedAt": "2026-12-19T08:28:48.946Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:28:41.549Z",
+    "lastSeenAt": "2026-12-19T08:28:46.562Z",
     "questions": [
       {
         "answer": [
@@ -87,6 +87,44 @@
           "A": 0.2,
           "B": 0.05,
           "C": 0.98,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 87,
+        "confidence": 0.95,
+        "num": 3,
+        "options": [
+          {
+            "key": "A",
+            "text": "封闭群"
+          },
+          {
+            "key": "B",
+            "text": "杂交一代"
+          },
+          {
+            "key": "C",
+            "text": "近交系"
+          },
+          {
+            "key": "D",
+            "text": "远交系"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:28:46.562Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "基础群采用全同胞兄妹进行交配，基因纯合程度在99％以上的是 （ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.95,
           "D": 0.05
         },
         "type": "single"
