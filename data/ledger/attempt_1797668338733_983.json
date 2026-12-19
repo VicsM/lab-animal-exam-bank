@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:19:01.057Z",
+  "attempt": {
+    "attempt": 10,
+    "events": [
+      {
+        "at": "2026-12-19T08:18:58.733Z",
+        "num": 48,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797668338733_983",
+    "lastActiveAt": "2026-12-19T08:18:58.741Z",
+    "questions": [
+      {
+        "num": 48,
+        "type": "multiple",
+        "stem": "下列属于近交系动物的特点的是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "表现型一致"
+          },
+          {
+            "key": "B",
+            "text": "遗传组成同源"
+          },
+          {
+            "key": "C",
+            "text": "繁殖率高，重复性差"
+          },
+          {
+            "key": "D",
+            "text": "对外界因素敏感性高"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:18:58.747Z"
+      }
+    ],
+    "startQuestion": 48,
+    "startStem": "下列属于近交系动物的特点的是 ( ) 。",
+    "startedAt": "2026-12-19T08:18:58.733Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
+    "lastSeenAt": "2026-12-19T08:18:58.747Z"
+  }
+}
