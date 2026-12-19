@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:42.708Z",
+  "exportedAt": "2026-12-19T08:12:48.463Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:12:41.067Z",
-    "lastSeenAt": "2026-12-19T08:12:41.074Z",
+    "lastActiveAt": "2026-12-19T08:12:46.667Z",
+    "lastSeenAt": "2026-12-19T08:12:46.673Z",
     "questions": [
       {
         "answer": [
@@ -2463,9 +2463,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 211,
+        "confidence": 0.82,
         "num": 69,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-19T08:12:45.923Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "杂交群动物具有杂交优势，生活力和抗病力比近交系强。（ ）",
+        "support": {
+          "A": 0.82,
+          "B": 0.08
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 70,
+        "type": "judgment",
+        "stem": "家兔眼球大，便于手术和观察，可以制作角膜瘢痕模型、眼球前房内组织移植模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2483,7 +2511,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:12:41.074Z"
+        "seenAt": "2026-12-19T08:12:46.673Z"
       }
     ],
     "startQuestion": 2,
