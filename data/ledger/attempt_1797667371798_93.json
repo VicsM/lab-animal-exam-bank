@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:10:30.197Z",
+  "exportedAt": "2026-12-19T08:10:35.193Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:10:22.486Z",
-    "lastSeenAt": "2026-12-19T08:10:27.854Z",
+    "lastActiveAt": "2026-12-19T08:10:33.541Z",
+    "lastSeenAt": "2026-12-19T08:10:33.548Z",
     "questions": [
       {
         "answer": [
@@ -1857,9 +1857,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 319,
+        "confidence": null,
         "num": 51,
-        "type": "multiple",
-        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1878,18 +1883,44 @@
             "text": "腭或咽部无扁桃体"
           }
         ],
-        "answer": [
-          "A",
-          "C",
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:10:27.854Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
+        "num": 52,
+        "type": "multiple",
+        "stem": "下列对豚鼠的叙述正确的是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "体形短粗，身圆，无尾，全身被毛"
+          },
+          {
+            "key": "B",
+            "text": "耳壳薄而血管明显，上唇分裂"
+          },
+          {
+            "key": "C",
+            "text": "喜欢日夜自由采食，在两餐之间有较短的休息期"
+          },
+          {
+            "key": "D",
+            "text": "一般拒绝苦、 咸、辣和过甜的饲料"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:10:27.854Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:10:33.548Z"
       }
     ],
     "startQuestion": 2,
