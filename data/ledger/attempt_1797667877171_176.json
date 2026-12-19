@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:22.988Z",
+  "exportedAt": "2026-12-19T08:12:33.730Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:12:20.529Z",
+    "lastSeenAt": "2026-12-19T08:12:25.243Z",
     "questions": [
       {
         "answer": [
@@ -168,9 +168,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 325,
+        "confidence": null,
         "num": 10,
-        "type": "single",
-        "stem": "实验动物质量控制是指 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -189,16 +192,13 @@
             "text": "以上都是"
           }
         ],
-        "answer": [
-          "D"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:12:25.243Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:12:20.528Z"
+        "source": "llm",
+        "stem": "实验动物质量控制是指 ( ) 。",
+        "support": null,
+        "type": "single"
       }
     ],
     "startQuestion": 6,
