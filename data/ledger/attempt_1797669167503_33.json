@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:22.099Z",
+  "exportedAt": "2026-12-19T08:37:27.223Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:20.241Z",
-    "lastSeenAt": "2026-12-19T08:37:20.253Z",
+    "lastActiveAt": "2026-12-19T08:37:25.214Z",
+    "lastSeenAt": "2026-12-19T08:37:25.226Z",
     "questions": [
       {
         "answer": [
@@ -1364,9 +1364,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 38,
+        "confidence": 0.95,
         "num": 38,
-        "type": "single",
-        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
         "options": [
           {
             "key": "A",
@@ -1385,6 +1388,41 @@
             "text": "不得同时进行大型和小型动物实验 \""
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:37:24.478Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.1,
+          "C": 0.95,
+          "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "num": 39,
+        "type": "single",
+        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1392,7 +1430,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:20.253Z"
+        "seenAt": "2026-12-19T08:37:25.226Z"
       }
     ],
     "startQuestion": 2,
