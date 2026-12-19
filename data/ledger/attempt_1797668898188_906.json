@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:11.671Z",
+  "exportedAt": "2026-12-19T08:37:18.619Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:37:09.235Z",
+    "lastSeenAt": "2026-12-19T08:37:16.229Z",
     "questions": [
       {
         "answer": [
@@ -1734,6 +1734,46 @@
           "B": 0.92,
           "C": 0.18,
           "D": 0.92
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 123,
+        "confidence": 0.82,
+        "num": 47,
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系动物"
+          },
+          {
+            "key": "B",
+            "text": "封闭群动物"
+          },
+          {
+            "key": "C",
+            "text": "杂交一代动物"
+          },
+          {
+            "key": "D",
+            "text": "重组近交系动物"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-19T08:37:16.229Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "同一品种或品系中，各个体的基因型均相同的实验动物是 ( ) 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.1,
+          "C": 0.9,
+          "D": 0.82
         },
         "type": "multiple"
       }
