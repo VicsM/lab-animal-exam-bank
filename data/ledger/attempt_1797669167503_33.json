@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:36:52.595Z",
+  "exportedAt": "2026-12-19T08:37:01.746Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:36:50.209Z",
-    "lastSeenAt": "2026-12-19T08:36:50.221Z",
+    "lastActiveAt": "2026-12-19T08:36:59.953Z",
+    "lastSeenAt": "2026-12-19T08:36:59.965Z",
     "questions": [
       {
         "answer": [
@@ -1217,9 +1217,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 359,
+        "confidence": null,
         "num": 34,
-        "type": "single",
-        "stem": "动物实验中可能产生的废弃物有（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1238,6 +1241,36 @@
             "text": "以上三种都是"
           }
         ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:36:54.165Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "动物实验中可能产生的废弃物有（ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 35,
+        "type": "single",
+        "stem": "注射麻醉法在动物实验中比较常用，麻醉药中使用频率最高的是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "硫喷妥钠"
+          },
+          {
+            "key": "B",
+            "text": "氯氨酮"
+          },
+          {
+            "key": "C",
+            "text": "戊巴比妥钠"
+          },
+          {
+            "key": "D",
+            "text": "异戊巴比妥钠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1245,7 +1278,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:36:50.221Z"
+        "seenAt": "2026-12-19T08:36:59.965Z"
       }
     ],
     "startQuestion": 2,
