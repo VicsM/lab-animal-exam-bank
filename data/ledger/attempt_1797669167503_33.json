@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:33:33.391Z",
+  "exportedAt": "2026-12-19T08:33:42.102Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:33:31.012Z",
-    "lastSeenAt": "2026-12-19T08:33:31.021Z",
+    "lastActiveAt": "2026-12-19T08:33:40.475Z",
+    "lastSeenAt": "2026-12-19T08:33:40.486Z",
     "questions": [
       {
         "answer": [
@@ -168,9 +168,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 340,
+        "confidence": 0.95,
         "num": 6,
-        "type": "single",
-        "stem": "无特定病原体是指: （ ）。",
         "options": [
           {
             "key": "A",
@@ -189,6 +192,79 @@
             "text": "机体内外不带有特定的微生物和寄生虫存在，但可能带有非特定的微生物和寄生虫的动物。"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:33:35.777Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "无特定病原体是指: （ ）。",
+        "support": {
+          "A": 0.35,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.95
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 12,
+        "confidence": 0.98,
+        "num": 7,
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系"
+          },
+          {
+            "key": "B",
+            "text": "杂交群"
+          },
+          {
+            "key": "C",
+            "text": "封闭群"
+          },
+          {
+            "key": "D",
+            "text": "突变系"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:33:39.739Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "N：NIH表示由美国国立卫生研究院（N）保持的NIH （ ） 小鼠。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.98,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 8,
+        "type": "single",
+        "stem": "符合无菌动物的正确描述是：（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "用现有的检验技术在动物体内外的任何部位均检不出任何活的微生物和寄生虫的动物；生活在屏障系统内；来源于剖腹产或无菌动物的生产；是国际通用动物；"
+          },
+          {
+            "key": "B",
+            "text": "用现有的检验技术在动物体内外的任何部位均检不出任何活的微生物和寄生虫的动物；生活在隔离系统内；来源于剖腹产或无菌动物的生产；是国际通用动物；"
+          },
+          {
+            "key": "C",
+            "text": "用现有的检验技术在动物体内外的任何部位均检不出任何活生物的动物；生活在隔离系统内；来源于剖腹产或无菌动物的生产；是国际通用动物；"
+          },
+          {
+            "key": "D",
+            "text": "用现有的检验技术在动物体内外的任何部位均检不出任何活生物的动物；生活在隔离系统内；来源于剖腹产或无菌动物的生产；是我国特有动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -196,7 +272,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:33:31.021Z"
+        "seenAt": "2026-12-19T08:33:40.486Z"
       }
     ],
     "startQuestion": 2,
