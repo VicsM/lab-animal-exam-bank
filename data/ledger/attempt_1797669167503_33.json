@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:09.862Z",
+  "exportedAt": "2026-12-19T08:37:22.099Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:08.214Z",
-    "lastSeenAt": "2026-12-19T08:37:08.226Z",
+    "lastActiveAt": "2026-12-19T08:37:20.241Z",
+    "lastSeenAt": "2026-12-19T08:37:20.253Z",
     "questions": [
       {
         "answer": [
@@ -1326,9 +1326,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 36,
+        "confidence": 0.92,
         "num": 37,
-        "type": "single",
-        "stem": "环境温度对动物实验反应性的影响表现在（ ）。",
         "options": [
           {
             "key": "A",
@@ -1347,6 +1350,41 @@
             "text": "麻醉期间的心跳数和呼吸数，在低温环境下不变"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:37:19.430Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "环境温度对动物实验反应性的影响表现在（ ）。",
+        "support": {
+          "A": 0.25,
+          "B": 0.25,
+          "C": 0.92,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 38,
+        "type": "single",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "可以最多同时进行同一个课题项目中的同一级别的两种动物实验"
+          },
+          {
+            "key": "B",
+            "text": "可以同时进行多种动物实验"
+          },
+          {
+            "key": "C",
+            "text": "不得同时进行不同品种、不同等级或者互有干扰的动物实验环境"
+          },
+          {
+            "key": "D",
+            "text": "不得同时进行大型和小型动物实验 \""
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1354,7 +1392,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:08.226Z"
+        "seenAt": "2026-12-19T08:37:20.253Z"
       }
     ],
     "startQuestion": 2,
