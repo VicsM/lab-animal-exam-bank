@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:24:11.327Z",
+  "updatedAt": "2026-12-19T08:24:20.093Z",
   "questions": [
     {
       "id": "q001",
@@ -9362,6 +9362,30 @@
       "explanation": "实验动物处死应遵循安乐死原则，使动物在尽量不受痛苦、惊恐和折磨的情况下死亡。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:24:11.327Z"
+    },
+    {
+      "id": "q346",
+      "number": 346,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "鼠心电图中没有S-T段。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "鼠心肌复极迅速，心电图中S波后直接移行至T波，通常无明显S-T段。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:24:20.093Z"
     }
   ]
 }
