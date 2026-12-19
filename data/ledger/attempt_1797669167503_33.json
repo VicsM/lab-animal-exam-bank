@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:13.405Z",
+  "exportedAt": "2026-12-19T08:35:24.113Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:11.738Z",
-    "lastSeenAt": "2026-12-19T08:35:11.748Z",
+    "lastActiveAt": "2026-12-19T08:35:22.511Z",
+    "lastSeenAt": "2026-12-19T08:35:22.524Z",
     "questions": [
       {
         "answer": [
@@ -771,9 +771,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 358,
+        "confidence": null,
         "num": 22,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -792,6 +795,36 @@
             "text": "腭或咽部有扁桃体"
           }
         ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:35:15.972Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 23,
+        "type": "single",
+        "stem": "在药物安全性评价试验中，大鼠不能用于( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "亚急性毒性试验"
+          },
+          {
+            "key": "B",
+            "text": "慢性毒性试验"
+          },
+          {
+            "key": "C",
+            "text": "催吐药试验"
+          },
+          {
+            "key": "D",
+            "text": "致畸试验"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -799,7 +832,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:11.748Z"
+        "seenAt": "2026-12-19T08:35:22.524Z"
       }
     ],
     "startQuestion": 2,
