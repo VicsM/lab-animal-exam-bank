@@ -37,9 +37,6 @@
    （扩展重新加载后旧页面的 content script 会失效，报 Extension context invalidated 时刷新页面即可）
 
 
-## 测试台账（v0.4.18+）
-
-- 底栏「开始测试并记录本场题目」手动开始台账；之后每道题的题号/题干/选项记入 chrome.storage.local.examBankLedger。
-- 出分后按最终得分校准逐题置信度。
-- v0.4.22 起每个 attempt 自动上传 GitHub：data/ledger/<attemptId>.json（独立文件，多人不互相覆盖）。
-- 也可打开扩展页 ledger.html，查看台账；点「同步最近一场到 GitHub」手动同步。
+## v0.4.25
+- 已移除全部「测试台账 / 成绩识别 / 置信度回填」功能与相关后台上报。
+- 答题详情窗新增「收起 / 展开」按钮；收起后只剩一小条，不再挡住交卷按钮。
