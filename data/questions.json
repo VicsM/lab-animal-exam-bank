@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:34:14.440Z",
+  "updatedAt": "2026-12-19T08:34:25.078Z",
   "questions": [
     {
       "id": "q001",
@@ -9682,6 +9682,38 @@
       "explanation": "热原试验（家兔发热法）最常使用家兔，因其体温变化对热原较敏感，故答案为D。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:34:14.440Z"
+    },
+    {
+      "id": "q357",
+      "number": 357,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "雌鼠为双子宫型"
+        },
+        {
+          "key": "B",
+          "text": "无宫外孕"
+        },
+        {
+          "key": "C",
+          "text": "共有6对乳头"
+        },
+        {
+          "key": "D",
+          "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 共有6对乳头",
+      "explanation": "小鼠通常只有5对乳头，6对乳头是大鼠的特征；雌鼠为双子宫型、无宫外孕，雄鼠睾丸性成熟后降入阴囊。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:34:25.078Z"
     }
   ]
 }
