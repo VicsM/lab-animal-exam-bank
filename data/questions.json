@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:33:10.167Z",
+  "updatedAt": "2026-12-19T08:34:14.440Z",
   "questions": [
     {
       "id": "q001",
@@ -9650,6 +9650,38 @@
       "explanation": "小鼠胆小怕惊，饲养室内有人时活动受限制，常躲藏停止活动，并非四处活动不受限制。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:31:39.005Z"
+    },
+    {
+      "id": "q356",
+      "number": 356,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "热原试验最常使用的实验动物是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "小鼠"
+        },
+        {
+          "key": "B",
+          "text": "豚鼠"
+        },
+        {
+          "key": "C",
+          "text": "犬"
+        },
+        {
+          "key": "D",
+          "text": "家兔"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 家兔",
+      "explanation": "热原试验（家兔发热法）最常使用家兔，因其体温变化对热原较敏感，故答案为D。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:34:14.440Z"
     }
   ]
 }
