@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:23.249Z",
+  "exportedAt": "2026-12-19T08:14:34.160Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:14:20.752Z",
+    "lastSeenAt": "2026-12-19T08:14:31.566Z",
     "questions": [
       {
         "answer": [
@@ -805,6 +805,44 @@
           "B": 0.15,
           "C": 1,
           "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 94,
+        "confidence": 0.9,
+        "num": 27,
+        "options": [
+          {
+            "key": "A",
+            "text": "不耐饥饿和缺水"
+          },
+          {
+            "key": "B",
+            "text": "不耐冷热，过冷过热均会造成死亡"
+          },
+          {
+            "key": "C",
+            "text": "不耐强光和噪声"
+          },
+          {
+            "key": "D",
+            "text": "对环境适应性强"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:14:31.566Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对小鼠适应性的描述错误的是 （ ） 。",
+        "support": {
+          "A": 0.12,
+          "B": 0.15,
+          "C": 0.15,
+          "D": 0.9
         },
         "type": "single"
       }
