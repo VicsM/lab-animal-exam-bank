@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:01.427Z",
+  "exportedAt": "2026-12-19T08:14:05.190Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:13:59.048Z",
+    "lastSeenAt": "2026-12-19T08:14:02.853Z",
     "questions": [
       {
         "answer": [
@@ -653,6 +653,44 @@
           "B": 0.15,
           "C": 0.96,
           "D": 0.25
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 157,
+        "confidence": 0.98,
+        "num": 23,
+        "options": [
+          {
+            "key": "A",
+            "text": "刺激"
+          },
+          {
+            "key": "B",
+            "text": "定期"
+          },
+          {
+            "key": "C",
+            "text": "周期"
+          },
+          {
+            "key": "D",
+            "text": "超量"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:14:02.853Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.02
         },
         "type": "single"
       }
