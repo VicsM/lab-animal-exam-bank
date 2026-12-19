@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:12:26.669Z",
+  "updatedAt": "2026-12-19T08:13:13.438Z",
   "questions": [
     {
       "id": "q001",
@@ -9437,6 +9437,30 @@
       "explanation": "实验动物质量控制涵盖微生物、遗传、营养和环境等多方面，故A、B、C均属于其内容。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:12:26.669Z"
+    },
+    {
+      "id": "q326",
+      "number": 326,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "小鼠的寿命一般为2-3年。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "小鼠正常寿命一般为2—3年，该说法正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:13:13.438Z"
     }
   ]
 }
