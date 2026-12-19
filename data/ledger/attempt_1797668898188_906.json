@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:55.944Z",
+  "exportedAt": "2026-12-19T08:41:15.762Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:40:53.202Z",
+    "lastSeenAt": "2026-12-19T08:41:13.386Z",
     "questions": [
       {
         "answer": [
@@ -2477,6 +2477,90 @@
         "support": {
           "A": 0.96,
           "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 69,
+        "confidence": 0.98,
+        "num": 68,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:40:59.761Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "近交系动物所有个体可追溯起源于第20代或以后代数的l对共同祖先。（ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 140,
+        "confidence": 0.97,
+        "num": 69,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.97,
+        "recordedAt": "2026-12-19T08:41:06.002Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "国际实验动物科学委员会规定封闭群动物每代近交系数上升不能超过1%。（ ）",
+        "support": {
+          "A": 0.97,
+          "B": 0.03
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 290,
+        "confidence": 0.85,
+        "num": 70,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.85,
+        "recordedAt": "2026-12-19T08:41:13.386Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠脑垂体较松弛地附于漏斗下部，易制作去垂体模型。（ ）",
+        "support": {
+          "A": 0.85,
+          "B": 0.15
         },
         "type": "judgment"
       }
