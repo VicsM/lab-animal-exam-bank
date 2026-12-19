@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:04:30.464Z",
+  "exportedAt": "2026-12-19T08:04:35.580Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:04:28.816Z",
-    "lastSeenAt": "2026-12-19T08:04:28.819Z",
+    "lastActiveAt": "2026-12-19T08:04:33.980Z",
+    "lastSeenAt": "2026-12-19T08:04:33.985Z",
     "questions": [
       {
         "answer": [
@@ -391,9 +391,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 39,
+        "confidence": 0.96,
         "num": 12,
-        "type": "single",
-        "stem": "狗被患狂犬病的病狗咬伤，经伤口感染狂犬病，这种传播是( )。",
         "options": [
           {
             "key": "A",
@@ -412,6 +415,41 @@
             "text": "间接接触生物性媒介传播"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:04:33.258Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "狗被患狂犬病的病狗咬伤，经伤口感染狂犬病，这种传播是( )。",
+        "support": {
+          "A": 0.96,
+          "B": 0.03,
+          "C": 0.1,
+          "D": 0.08
+        },
+        "type": "single"
+      },
+      {
+        "num": 13,
+        "type": "single",
+        "stem": "下列描述错误的是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "豚鼠常用于研究化妆品和外用药品对局部皮肤的刺激反应"
+          },
+          {
+            "key": "B",
+            "text": "吸入氨气、二氧化硫、柠檬酸能引起豚鼠咳嗽，常用于对镇咳药的评价"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠常用于对局部麻醉药的药效评价"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠对结核杆菌、白喉杆菌、鼠疫杆菌、钩端螺旋体等病原体不敏感"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -419,7 +457,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:04:28.818Z"
+        "seenAt": "2026-12-19T08:04:33.985Z"
       }
     ],
     "startQuestion": 2,
