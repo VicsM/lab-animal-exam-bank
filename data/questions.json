@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:23:12.663Z",
+  "updatedAt": "2026-12-19T08:23:22.933Z",
   "questions": [
     {
       "id": "q001",
@@ -9298,6 +9298,38 @@
       "explanation": "小鼠全年多发情，发情周期短（4～5天），繁殖力强且妊娠期短，适合做计划生育研究。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:23:12.663Z"
+    },
+    {
+      "id": "q344",
+      "number": 344,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "在药物安全性评价试验中，大鼠不能用于( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "亚急性毒性试验"
+        },
+        {
+          "key": "B",
+          "text": "慢性毒性试验"
+        },
+        {
+          "key": "C",
+          "text": "催吐药试验"
+        },
+        {
+          "key": "D",
+          "text": "致畸试验"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 催吐药试验",
+      "explanation": "大鼠无呕吐反射，不能用于催吐药试验；其余亚急性、慢性毒性及致畸试验均可用大鼠。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:23:22.933Z"
     }
   ]
 }
