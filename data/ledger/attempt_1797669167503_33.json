@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:12.489Z",
+  "exportedAt": "2026-12-19T08:34:26.643Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:34:10.730Z",
-    "lastSeenAt": "2026-12-19T08:34:10.739Z",
+    "lastActiveAt": "2026-12-19T08:34:15.991Z",
+    "lastSeenAt": "2026-12-19T08:34:24.252Z",
     "questions": [
       {
         "answer": [
@@ -434,9 +434,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 101,
+        "confidence": 0.78,
         "num": 13,
-        "type": "single",
-        "stem": "实验小型猪与肉用猪的主要区别在于（ ） 。",
         "options": [
           {
             "key": "A",
@@ -455,14 +458,51 @@
             "text": "无区别"
           }
         ],
-        "answer": [],
-        "source": "",
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:34:15.260Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验小型猪与肉用猪的主要区别在于（ ） 。",
+        "support": {
+          "A": 0.78,
+          "B": 0.35,
+          "C": 0.25,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 14,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "雌鼠为双子宫型"
+          },
+          {
+            "key": "B",
+            "text": "无宫外孕"
+          },
+          {
+            "key": "C",
+            "text": "共有6对乳头"
+          },
+          {
+            "key": "D",
+            "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:34:10.739Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:34:24.252Z"
       }
     ],
     "startQuestion": 2,
