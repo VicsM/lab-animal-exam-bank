@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:19.625Z",
+  "exportedAt": "2026-12-19T08:12:25.394Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:12:17.992Z",
-    "lastSeenAt": "2026-12-19T08:12:17.999Z",
+    "lastActiveAt": "2026-12-19T08:12:23.547Z",
+    "lastSeenAt": "2026-12-19T08:12:23.555Z",
     "questions": [
       {
         "answer": [
@@ -2351,9 +2351,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 180,
+        "confidence": 0.9,
         "num": 65,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:12:22.825Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "BALB／c小鼠基础群中残留杂合基因的分离，造成BALB/c小鼠遗传上的改变称之为遗传污染。（ ）",
+        "support": {
+          "A": 0.1,
+          "B": 0.9
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 66,
+        "type": "judgment",
+        "stem": "BALB／c小鼠、ICR小鼠的基础群饲养在同一间房间内，由于饲养人员的管理失误导致BALB／c 小鼠的遗传改变，称之为遗传漂变。（ ）",
         "options": [
           {
             "key": "A",
@@ -2371,7 +2399,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:12:17.999Z"
+        "seenAt": "2026-12-19T08:12:23.555Z"
       }
     ],
     "startQuestion": 2,
