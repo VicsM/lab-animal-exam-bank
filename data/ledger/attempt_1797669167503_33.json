@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:53.387Z",
+  "exportedAt": "2026-12-19T08:41:03.130Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:40:51.385Z",
-    "lastSeenAt": "2026-12-19T08:40:51.398Z",
+    "lastActiveAt": "2026-12-19T08:41:01.071Z",
+    "lastSeenAt": "2026-12-19T08:41:01.086Z",
     "questions": [
       {
         "answer": [
@@ -2668,9 +2668,34 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 364,
+        "confidence": null,
         "num": 75,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:40:54.728Z",
+        "selectedOk": true,
+        "source": "llm",
         "stem": "大鼠不易呕吐，因此不能做催吐实验（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 76,
+        "type": "judgment",
+        "stem": "犬不是红绿色盲，可以用红绿色信号作为条件刺激来进行条件反射试验。（ ）",
         "options": [
           {
             "key": "A",
@@ -2688,7 +2713,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:40:51.398Z"
+        "seenAt": "2026-12-19T08:41:01.086Z"
       }
     ],
     "startQuestion": 2,
