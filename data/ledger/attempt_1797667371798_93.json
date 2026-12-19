@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:51.912Z",
+  "exportedAt": "2026-12-19T08:13:55.616Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:13:50.186Z",
-    "lastSeenAt": "2026-12-19T08:13:50.192Z",
+    "lastActiveAt": "2026-12-19T08:13:53.556Z",
+    "lastSeenAt": "2026-12-19T08:13:53.563Z",
     "questions": [
       {
         "answer": [
@@ -2737,9 +2737,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 215,
+        "confidence": 0.99,
         "num": 79,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:13:52.819Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "犬颈部的交惑神经、迷走神经和减压神经是分别存在、独立行走的，观察减压神经对心脏的作用，必须选用犬。（ ）",
+        "support": {
+          "A": 0.01,
+          "B": 0.99
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 80,
+        "type": "judgment",
+        "stem": "SCID小鼠是T淋巴细胞、B淋巴细胞联合免疫缺陷动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2757,7 +2785,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:13:50.192Z"
+        "seenAt": "2026-12-19T08:13:53.563Z"
       }
     ],
     "startQuestion": 2,
