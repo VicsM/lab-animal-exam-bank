@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:39.005Z",
+  "exportedAt": "2026-12-19T08:39:43.413Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:37.411Z",
-    "lastSeenAt": "2026-12-19T08:39:37.420Z",
+    "lastActiveAt": "2026-12-19T08:39:41.782Z",
+    "lastSeenAt": "2026-12-19T08:39:41.798Z",
     "questions": [
       {
         "answer": [
@@ -2147,9 +2147,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 175,
+        "confidence": 0.8,
         "num": 58,
-        "type": "multiple",
-        "stem": "犬抓取保定的要求是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -2168,6 +2174,41 @@
             "text": "保证实验顺利进行"
           }
         ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:39:41.031Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬抓取保定的要求是（ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.85,
+          "C": 0.9,
+          "D": 0.8
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 59,
+        "type": "multiple",
+        "stem": "动物应享有的“五大自由”包括____等自由。",
+        "options": [
+          {
+            "key": "A",
+            "text": "不受饥饿"
+          },
+          {
+            "key": "B",
+            "text": "不受痛苦伤害和疾病威胁"
+          },
+          {
+            "key": "C",
+            "text": "生活无恐惧和悲伤感"
+          },
+          {
+            "key": "D",
+            "text": "表达天性"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2175,7 +2216,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:39:37.420Z"
+        "seenAt": "2026-12-19T08:39:41.798Z"
       }
     ],
     "startQuestion": 2,
