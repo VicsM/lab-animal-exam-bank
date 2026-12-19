@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:46.050Z",
+  "exportedAt": "2026-12-19T08:34:49.517Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:34:43.295Z",
-    "lastSeenAt": "2026-12-19T08:34:43.304Z",
+    "lastActiveAt": "2026-12-19T08:34:47.444Z",
+    "lastSeenAt": "2026-12-19T08:34:47.453Z",
     "questions": [
       {
         "answer": [
@@ -543,9 +543,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 107,
+        "confidence": 1,
         "num": 16,
-        "type": "single",
-        "stem": "下列动物中体内缺乏葡萄糖内酯氧化酶，自身不能合成维生素C，必须从饲料中补充的动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -564,6 +567,41 @@
             "text": "地鼠"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-19T08:34:46.699Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中体内缺乏葡萄糖内酯氧化酶，自身不能合成维生素C，必须从饲料中补充的动物是 （ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 17,
+        "type": "single",
+        "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "小鼠"
+          },
+          {
+            "key": "D",
+            "text": "大鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -571,7 +609,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:34:43.304Z"
+        "seenAt": "2026-12-19T08:34:47.453Z"
       }
     ],
     "startQuestion": 2,
