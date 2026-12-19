@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:14:56.234Z",
+  "exportedAt": "2026-12-19T08:15:00.471Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:14:53.892Z",
-    "lastSeenAt": "2026-12-19T08:14:53.899Z",
+    "lastActiveAt": "2026-12-19T08:14:58.620Z",
+    "lastSeenAt": "2026-12-19T08:14:58.630Z",
     "questions": [
       {
         "answer": [
@@ -2815,9 +2815,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 152,
+        "confidence": 0.95,
         "num": 82,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:14:57.893Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "樟树刨花有一定的刺鼻气味、无粉尘、不可食，很适合做小鼠的垫料。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 83,
+        "type": "judgment",
+        "stem": "动物康乐是指动物自身感受的状态，指动物个体在某个特定时间段或整个生命周期内生理和精神与所处环境的协调状况。",
         "options": [
           {
             "key": "A",
@@ -2835,7 +2863,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:14:53.899Z"
+        "seenAt": "2026-12-19T08:14:58.630Z"
       }
     ],
     "startQuestion": 2,
