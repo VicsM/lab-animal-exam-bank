@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:05:18.443Z",
+  "exportedAt": "2026-12-19T08:05:23.545Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:05:16.801Z",
-    "lastSeenAt": "2026-12-19T08:05:16.804Z",
+    "lastActiveAt": "2026-12-19T08:05:21.909Z",
+    "lastSeenAt": "2026-12-19T08:05:21.916Z",
     "questions": [
       {
         "answer": [
@@ -733,9 +733,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 18,
+        "confidence": 0.95,
         "num": 21,
-        "type": "single",
-        "stem": "大鼠对( )极为敏感，长期的慢性刺激会引起大鼠肺炎和进行性肺组织坏死.",
         "options": [
           {
             "key": "A",
@@ -754,6 +757,41 @@
             "text": "光照强度"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:05:21.191Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠对( )极为敏感，长期的慢性刺激会引起大鼠肺炎和进行性肺组织坏死.",
+        "support": {
+          "A": 0.15,
+          "B": 0.1,
+          "C": 0.95,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 22,
+        "type": "single",
+        "stem": "对小鼠阴道栓的作用描述不正确的是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "防止精液倒流"
+          },
+          {
+            "key": "B",
+            "text": "提高受孕率"
+          },
+          {
+            "key": "C",
+            "text": "具有防治小鼠阴道感染作用"
+          },
+          {
+            "key": "D",
+            "text": "可以作为判断雌雄小鼠交配的特征"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -761,7 +799,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:05:16.804Z"
+        "seenAt": "2026-12-19T08:05:21.916Z"
       }
     ],
     "startQuestion": 2,
