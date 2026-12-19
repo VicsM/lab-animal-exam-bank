@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:14.630Z",
+  "exportedAt": "2026-12-19T08:13:20.154Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:13:09.103Z",
-    "lastSeenAt": "2026-12-19T08:13:12.293Z",
+    "lastActiveAt": "2026-12-19T08:13:18.537Z",
+    "lastSeenAt": "2026-12-19T08:13:18.544Z",
     "questions": [
       {
         "answer": [
@@ -2603,9 +2603,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 326,
+        "confidence": null,
         "num": 74,
-        "type": "judgment",
-        "stem": "小鼠的寿命一般为2-3年。（ ）",
         "options": [
           {
             "key": "A",
@@ -2616,16 +2619,36 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:13:12.293Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "小鼠的寿命一般为2-3年。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 75,
+        "type": "judgment",
+        "stem": "家兔的习性和行为具有昼伏夜动、胆小怕惊、群居性差、食粪癖等特征。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:13:12.293Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:13:18.544Z"
       }
     ],
     "startQuestion": 2,
