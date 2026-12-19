@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:34:49.517Z",
+  "exportedAt": "2026-12-19T08:35:01.074Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:34:47.444Z",
-    "lastSeenAt": "2026-12-19T08:34:47.453Z",
+    "lastActiveAt": "2026-12-19T08:34:59.365Z",
+    "lastSeenAt": "2026-12-19T08:34:59.376Z",
     "questions": [
       {
         "answer": [
@@ -581,9 +581,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 97,
+        "confidence": 0.96,
         "num": 17,
-        "type": "single",
-        "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
         "options": [
           {
             "key": "A",
@@ -602,6 +605,79 @@
             "text": "大鼠"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:34:50.340Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
+        "support": {
+          "A": 0.2,
+          "B": 0.96,
+          "C": 0.05,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 16,
+        "confidence": 0.95,
+        "num": 18,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:34:58.634Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种季节发情，排卵排出的卵母细胞不成熟的动物是 （ ） 。",
+        "support": {
+          "A": 0.2,
+          "B": 0.95,
+          "C": 0.25,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 19,
+        "type": "single",
+        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
+        "options": [
+          {
+            "key": "A",
+            "text": "刺激"
+          },
+          {
+            "key": "B",
+            "text": "定期"
+          },
+          {
+            "key": "C",
+            "text": "周期"
+          },
+          {
+            "key": "D",
+            "text": "超量"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -609,7 +685,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:34:47.453Z"
+        "seenAt": "2026-12-19T08:34:59.376Z"
       }
     ],
     "startQuestion": 2,
