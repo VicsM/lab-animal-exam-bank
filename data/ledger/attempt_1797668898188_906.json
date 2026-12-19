@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:36:22.225Z",
+  "exportedAt": "2026-12-19T08:36:27.902Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:36:19.785Z",
+    "lastSeenAt": "2026-12-19T08:36:25.504Z",
     "questions": [
       {
         "answer": [
@@ -1502,6 +1502,44 @@
           "B": 0.05,
           "C": 0.95,
           "D": 0.08
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 298,
+        "confidence": 0.93,
+        "num": 41,
+        "options": [
+          {
+            "key": "A",
+            "text": "新出生的动物"
+          },
+          {
+            "key": "B",
+            "text": "将要死亡的动物"
+          },
+          {
+            "key": "C",
+            "text": "新引入的动物"
+          },
+          {
+            "key": "D",
+            "text": "淘汰的动物"
+          }
+        ],
+        "rawConfidence": 0.93,
+        "recordedAt": "2026-12-19T08:36:25.504Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物的隔离措施主要用于（ ）、患病和可疑感染的大动物。",
+        "support": {
+          "A": 0.15,
+          "B": 0.1,
+          "C": 0.93,
+          "D": 0.1
         },
         "type": "single"
       }
