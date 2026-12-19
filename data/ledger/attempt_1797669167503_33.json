@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:47.429Z",
+  "exportedAt": "2026-12-19T08:37:51.437Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:45.563Z",
-    "lastSeenAt": "2026-12-19T08:37:45.582Z",
+    "lastActiveAt": "2026-12-19T08:37:49.059Z",
+    "lastSeenAt": "2026-12-19T08:37:49.071Z",
     "questions": [
       {
         "answer": [
@@ -1592,9 +1592,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 43,
+        "confidence": 0.98,
         "num": 44,
-        "type": "single",
-        "stem": "实验动物“3R”原则中的“替代原则”，要求尽可能采用低等实验动物或非实验动物，以替代____实验动物进行实验",
         "options": [
           {
             "key": "A",
@@ -1613,6 +1616,41 @@
             "text": "高等"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:37:48.318Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物“3R”原则中的“替代原则”，要求尽可能采用低等实验动物或非实验动物，以替代____实验动物进行实验",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "num": 45,
+        "type": "multiple",
+        "stem": "实验用动物包括 （ ） 等动物。",
+        "options": [
+          {
+            "key": "A",
+            "text": "实验动物"
+          },
+          {
+            "key": "B",
+            "text": "野生动物"
+          },
+          {
+            "key": "C",
+            "text": "家畜（禽）"
+          },
+          {
+            "key": "D",
+            "text": "动物细胞"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1620,7 +1658,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:45.582Z"
+        "seenAt": "2026-12-19T08:37:49.071Z"
       }
     ],
     "startQuestion": 2,
