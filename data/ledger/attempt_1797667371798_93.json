@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:34.229Z",
+  "exportedAt": "2026-12-19T08:13:38.272Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:13:32.240Z",
-    "lastSeenAt": "2026-12-19T08:13:32.247Z",
+    "lastActiveAt": "2026-12-19T08:13:36.096Z",
+    "lastSeenAt": "2026-12-19T08:13:36.102Z",
     "questions": [
       {
         "answer": [
@@ -2656,9 +2656,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 78,
+        "confidence": 0.98,
         "num": 76,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:13:35.370Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "豚鼠在分类学上是属于哺乳纲、啮齿目、豚鼠科、豚鼠属。（ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.02
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 77,
+        "type": "judgment",
+        "stem": "家兔耐干燥而不耐潮湿，耐寒不耐热，在潮湿环境下容易患肠道疾病。（ ）",
         "options": [
           {
             "key": "A",
@@ -2676,7 +2704,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:13:32.247Z"
+        "seenAt": "2026-12-19T08:13:36.102Z"
       }
     ],
     "startQuestion": 2,
