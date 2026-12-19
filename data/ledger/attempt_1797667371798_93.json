@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:09:12.998Z",
+  "exportedAt": "2026-12-19T08:09:19.664Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:09:11.251Z",
-    "lastSeenAt": "2026-12-19T08:09:11.257Z",
+    "lastActiveAt": "2026-12-19T08:09:18.059Z",
+    "lastSeenAt": "2026-12-19T08:09:18.065Z",
     "questions": [
       {
         "answer": [
@@ -1582,9 +1582,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 237,
+        "confidence": 0.98,
         "num": 44,
-        "type": "single",
-        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验设计和操作，以减轻动物的（） 。",
         "options": [
           {
             "key": "A",
@@ -1603,6 +1606,41 @@
             "text": "数量"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:09:17.330Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验设计和操作，以减轻动物的（） 。",
+        "support": {
+          "A": 0.3,
+          "B": 0.98,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 45,
+        "type": "multiple",
+        "stem": "实验动物具有的三大特点是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "遗传学要求"
+          },
+          {
+            "key": "B",
+            "text": "应用要求"
+          },
+          {
+            "key": "C",
+            "text": "微生物寄生虫监控要求"
+          },
+          {
+            "key": "D",
+            "text": "以上都错"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1610,7 +1648,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:09:11.257Z"
+        "seenAt": "2026-12-19T08:09:18.065Z"
       }
     ],
     "startQuestion": 2,
