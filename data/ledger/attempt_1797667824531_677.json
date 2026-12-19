@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:10:36.190Z",
+  "exportedAt": "2026-12-19T08:10:41.535Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667824531_677",
     "lastActiveAt": "2026-12-19T08:10:24.536Z",
-    "lastSeenAt": "2026-12-19T08:10:33.853Z",
+    "lastSeenAt": "2026-12-19T08:10:39.192Z",
     "questions": [
       {
         "answer": [
@@ -50,6 +50,44 @@
           "B": 0.05,
           "C": 0.05,
           "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 310,
+        "confidence": 0.98,
+        "num": 3,
+        "options": [
+          {
+            "key": "A",
+            "text": "运动"
+          },
+          {
+            "key": "B",
+            "text": "生长"
+          },
+          {
+            "key": "C",
+            "text": "活动"
+          },
+          {
+            "key": "D",
+            "text": "微生物和寄生虫"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:10:39.192Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物是指对其（ ）实行控制的动物",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.1,
+          "D": 0.98
         },
         "type": "single"
       }
