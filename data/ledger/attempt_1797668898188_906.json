@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:18.496Z",
+  "exportedAt": "2026-12-19T08:40:29.951Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:40:16.099Z",
+    "lastSeenAt": "2026-12-19T08:40:27.204Z",
     "questions": [
       {
         "answer": [
@@ -2365,6 +2365,34 @@
         "support": {
           "A": 0.9,
           "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 179,
+        "confidence": 0.98,
+        "num": 64,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:40:27.204Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验用动物与实验动物是同一概念的不同说法。",
+        "support": {
+          "A": 0.05,
+          "B": 0.98
         },
         "type": "judgment"
       }
