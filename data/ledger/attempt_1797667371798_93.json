@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:09:36.562Z",
+  "exportedAt": "2026-12-19T08:09:46.892Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:09:34.927Z",
-    "lastSeenAt": "2026-12-19T08:09:34.934Z",
+    "lastActiveAt": "2026-12-19T08:09:45.082Z",
+    "lastSeenAt": "2026-12-19T08:09:45.088Z",
     "questions": [
       {
         "answer": [
@@ -1700,9 +1700,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B"
+        ],
+        "bankNumber": 203,
+        "confidence": 0.92,
         "num": 47,
-        "type": "multiple",
-        "stem": "遗传修饰动物包括( ) 。",
         "options": [
           {
             "key": "A",
@@ -1721,6 +1725,41 @@
             "text": "克隆动物"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:09:44.356Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "遗传修饰动物包括( ) 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.92,
+          "C": 0.35,
+          "D": 0.2
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 48,
+        "type": "multiple",
+        "stem": "杂交群动物在生物医学研究中可用于 （ ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "外周血干细胞的研究"
+          },
+          {
+            "key": "B",
+            "text": "自身免疫缺陷动物模型的研究"
+          },
+          {
+            "key": "C",
+            "text": "复制先天性畸形和先天性疾病的动物模型"
+          },
+          {
+            "key": "D",
+            "text": "单克隆抗体研究"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1728,7 +1767,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:09:34.934Z"
+        "seenAt": "2026-12-19T08:09:45.088Z"
       }
     ],
     "startQuestion": 2,
