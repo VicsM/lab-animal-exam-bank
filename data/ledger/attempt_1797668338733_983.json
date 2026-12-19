@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:23:39.677Z",
+  "exportedAt": "2026-12-19T08:23:51.447Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:23:37.341Z",
+    "lastSeenAt": "2026-12-19T08:23:49.079Z",
     "questions": [
       {
         "answer": [
@@ -734,6 +734,34 @@
         "support": {
           "A": 0.05,
           "B": 0.99
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 216,
+        "confidence": 0.95,
+        "num": 74,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:23:49.079Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬是动脉粥样硬化较为理想的动物模型，给予高胆固醇、高脂肪的饲料后，在较短时间内即可产生大动脉、冠状动脉及脑血管的粥样硬化。（ ）",
+        "support": {
+          "A": 0.1,
+          "B": 0.95
         },
         "type": "judgment"
       }
