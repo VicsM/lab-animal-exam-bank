@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:54.702Z",
+  "exportedAt": "2026-12-19T08:38:01.398Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:37:52.270Z",
+    "lastSeenAt": "2026-12-19T08:37:59.014Z",
     "questions": [
       {
         "answer": [
@@ -1934,6 +1934,41 @@
           "D": 0.12
         },
         "type": "multiple"
+      },
+      {
+        "num": 52,
+        "type": "multiple",
+        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胃属单室胃"
+          },
+          {
+            "key": "B",
+            "text": "小鼠有胆囊"
+          },
+          {
+            "key": "C",
+            "text": "胰腺像脂肪组织"
+          },
+          {
+            "key": "D",
+            "text": "腭或咽部无扁桃体"
+          }
+        ],
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:37:59.014Z"
       }
     ],
     "startQuestion": 1,
