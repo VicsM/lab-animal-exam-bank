@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:07:11.256Z",
+  "exportedAt": "2026-12-19T08:07:21.351Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:07:09.633Z",
-    "lastSeenAt": "2026-12-19T08:07:09.638Z",
+    "lastActiveAt": "2026-12-19T08:07:19.728Z",
+    "lastSeenAt": "2026-12-19T08:07:19.734Z",
     "questions": [
       {
         "answer": [
@@ -1184,9 +1184,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 232,
+        "confidence": 0.8,
         "num": 33,
-        "type": "single",
-        "stem": "动物自发性肿瘤多发生于（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1205,6 +1208,41 @@
             "text": "遗传非限定动物"
           }
         ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:07:19.008Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物自发性肿瘤多发生于（ ） 。",
+        "support": {
+          "A": 0.8,
+          "B": 0.3,
+          "C": 0.25,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 34,
+        "type": "single",
+        "stem": "根据耳孔法，用打孔机在耳朵打孔后，必须用消毒过的 （ ） 抹在打孔局部，以免伤口愈合过程中将耳孔闭合",
+        "options": [
+          {
+            "key": "A",
+            "text": "滑石粉"
+          },
+          {
+            "key": "B",
+            "text": "石炭酸"
+          },
+          {
+            "key": "C",
+            "text": "碘酒"
+          },
+          {
+            "key": "D",
+            "text": "酒精"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1212,7 +1250,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:07:09.638Z"
+        "seenAt": "2026-12-19T08:07:19.734Z"
       }
     ],
     "startQuestion": 2,
