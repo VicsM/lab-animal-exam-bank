@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:28.873Z",
+  "exportedAt": "2026-12-19T08:41:36.691Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:41:25.688Z",
+    "lastSeenAt": "2026-12-19T08:41:34.135Z",
     "questions": [
       {
         "answer": [
@@ -2593,9 +2593,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": null,
+        "confidence": null,
         "num": 72,
-        "type": "judgment",
-        "stem": "小型猪汗腺发达，幼猪和成年猪都耐热。（ ）",
         "options": [
           {
             "key": "A",
@@ -2606,16 +2609,41 @@
             "text": "错误"
           }
         ],
-        "answer": [
-          "B"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:41:25.688Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:41:25.688Z"
+        "source": "llm",
+        "stem": "小型猪汗腺发达，幼猪和成年猪都耐热。（ ）",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 149,
+        "confidence": 0.88,
+        "num": 73,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-19T08:41:34.135Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠皮肤缺少汗腺，汗腺仅分布于爪垫上，主要通过尾巴散热。（ ）",
+        "support": {
+          "A": 0.88,
+          "B": 0.1
+        },
+        "type": "judgment"
       }
     ],
     "startQuestion": 1,
