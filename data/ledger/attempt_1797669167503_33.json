@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:43.413Z",
+  "exportedAt": "2026-12-19T08:39:48.404Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:41.782Z",
-    "lastSeenAt": "2026-12-19T08:39:41.798Z",
+    "lastActiveAt": "2026-12-19T08:39:46.364Z",
+    "lastSeenAt": "2026-12-19T08:39:46.377Z",
     "questions": [
       {
         "answer": [
@@ -2188,9 +2188,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 59,
+        "confidence": 0.9,
         "num": 59,
-        "type": "multiple",
-        "stem": "动物应享有的“五大自由”包括____等自由。",
         "options": [
           {
             "key": "A",
@@ -2209,6 +2215,41 @@
             "text": "表达天性"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:39:45.617Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物应享有的“五大自由”包括____等自由。",
+        "support": {
+          "A": 0.9,
+          "B": 0.92,
+          "C": 0.96,
+          "D": 0.95
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 60,
+        "type": "multiple",
+        "stem": "麻醉犬完成手术后应采取的措施包括____。",
+        "options": [
+          {
+            "key": "A",
+            "text": "监护动物至苏醒后才送回动物房"
+          },
+          {
+            "key": "B",
+            "text": "给动物保温"
+          },
+          {
+            "key": "C",
+            "text": "维持呼吸道畅通"
+          },
+          {
+            "key": "D",
+            "text": "犬苏醒后若无法进食，可经口饲或静注生理盐水或葡萄糖溶液"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2216,7 +2257,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:39:41.798Z"
+        "seenAt": "2026-12-19T08:39:46.377Z"
       }
     ],
     "startQuestion": 2,
