@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:36:07.796Z",
+  "exportedAt": "2026-12-19T08:36:22.225Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:36:05.253Z",
+    "lastSeenAt": "2026-12-19T08:36:19.785Z",
     "questions": [
       {
         "answer": [
@@ -1464,6 +1464,44 @@
           "B": 0.2,
           "C": 0.15,
           "D": 0.96
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 347,
+        "confidence": 0.95,
+        "num": 40,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔瘟病"
+          },
+          {
+            "key": "B",
+            "text": "犬瘟热"
+          },
+          {
+            "key": "C",
+            "text": "出血热病"
+          },
+          {
+            "key": "D",
+            "text": "猴B病毒病"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:36:19.785Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "目前啮齿类实验动物中，比较严重的人畜共患病是（）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.08
         },
         "type": "single"
       }
