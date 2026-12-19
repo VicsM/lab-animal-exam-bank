@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:33:22.727Z",
+  "exportedAt": "2026-12-19T08:33:26.688Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797669167503_33",
     "lastActiveAt": "2026-12-19T08:32:47.512Z",
-    "lastSeenAt": "2026-12-19T08:33:20.388Z",
+    "lastSeenAt": "2026-12-19T08:33:24.338Z",
     "questions": [
       {
         "answer": [
@@ -134,7 +134,7 @@
           "C"
         ],
         "bankNumber": 11,
-        "confidence": 0.95,
+        "confidence": 0.96,
         "num": 5,
         "options": [
           {
@@ -154,16 +154,16 @@
             "text": "间接接触生物性媒介传播"
           }
         ],
-        "rawConfidence": 0.95,
-        "recordedAt": "2026-12-19T08:33:20.388Z",
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:33:24.338Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "沙门氏菌可由被污染的饲料经消化道传播，这种传播是（ ）。",
         "support": {
-          "A": 0.1,
-          "B": 0.05,
-          "C": 0.95,
-          "D": 0.1
+          "A": 0.05,
+          "B": 0.01,
+          "C": 0.96,
+          "D": 0.12
         },
         "type": "single"
       }
