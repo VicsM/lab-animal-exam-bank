@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:55:07.431Z",
+  "updatedAt": "2026-12-19T08:56:49.962Z",
   "questions": [
     {
       "id": "q001",
@@ -10064,6 +10064,41 @@
       "explanation": "犬咬伤后应立即用肥皂水和流动清水彻底冲洗伤口，尽量不包扎，并尽快进行狂犬病预防注射。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:55:07.431Z"
+    },
+    {
+      "id": "q369",
+      "number": 369,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "一个好的疾病动物模型具有的特点有（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "重现性好"
+        },
+        {
+          "key": "B",
+          "text": "复制率高"
+        },
+        {
+          "key": "C",
+          "text": "动物背景资料完整"
+        },
+        {
+          "key": "D",
+          "text": "专一性好"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 重现性好；B. 复制率高；C. 动物背景资料完整；D. 专一性好",
+      "explanation": "好的疾病动物模型应具备重现性好、复制率高、专一性强、动物背景资料完整等特点，以保证实验结果可靠、可比和可重复。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:56:49.962Z"
     }
   ]
 }
