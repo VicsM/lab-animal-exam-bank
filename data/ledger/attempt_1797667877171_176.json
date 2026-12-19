@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:03.488Z",
+  "exportedAt": "2026-12-19T08:15:15.704Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:15:01.137Z",
+    "lastSeenAt": "2026-12-19T08:15:07.743Z",
     "questions": [
       {
         "answer": [
@@ -958,6 +958,39 @@
           "C": 0.15,
           "D": 0.15
         },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 330,
+        "confidence": null,
+        "num": 31,
+        "options": [
+          {
+            "key": "A",
+            "text": "雌鼠为双子宫型"
+          },
+          {
+            "key": "B",
+            "text": "无宫外孕"
+          },
+          {
+            "key": "C",
+            "text": "共有6对乳头"
+          },
+          {
+            "key": "D",
+            "text": "雄性幼鼠的睾丸藏于腹腔内，性成熟后则下降到阴囊"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:15:07.743Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
         "type": "single"
       }
     ],
