@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:35:17.099Z",
+  "updatedAt": "2026-12-19T08:36:54.695Z",
   "questions": [
     {
       "id": "q001",
@@ -9746,6 +9746,38 @@
       "explanation": "小鼠无扁桃体；其胃为单室胃，有胆囊，胰腺弥散且外观似脂肪组织。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:35:17.099Z"
+    },
+    {
+      "id": "q359",
+      "number": 359,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物实验中可能产生的废弃物有（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "污水"
+        },
+        {
+          "key": "B",
+          "text": "污物"
+        },
+        {
+          "key": "C",
+          "text": "动物尸体"
+        },
+        {
+          "key": "D",
+          "text": "以上三种都是"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 以上三种都是",
+      "explanation": "动物实验中会产生污水、污物和动物尸体等废弃物，因此以上三种都是，选D。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:36:54.695Z"
     }
   ]
 }
