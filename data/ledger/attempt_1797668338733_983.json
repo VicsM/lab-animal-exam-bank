@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:23:33.721Z",
+  "exportedAt": "2026-12-19T08:23:39.677Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:23:31.344Z",
+    "lastSeenAt": "2026-12-19T08:23:37.341Z",
     "questions": [
       {
         "answer": [
@@ -706,6 +706,34 @@
         "support": {
           "A": 0.99,
           "B": 0.01
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 212,
+        "confidence": 0.99,
+        "num": 72,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:23:37.341Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠胆总管粗大，但没有胆囊，不宜做胆总管的插管以收集胆汁，研究消化系统。",
+        "support": {
+          "A": 0.05,
+          "B": 0.99
         },
         "type": "judgment"
       }
