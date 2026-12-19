@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:21:26.562Z",
+  "updatedAt": "2026-12-19T08:22:25.833Z",
   "questions": [
     {
       "id": "q001",
@@ -9210,6 +9210,38 @@
       "explanation": "无特定病原体动物指机体内外不带有特定病原微生物和寄生虫，但可带有非特定的微生物和寄生虫。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:20:55.993Z"
+    },
+    {
+      "id": "q341",
+      "number": 341,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "药物发挥作用最快的给药方式是（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "静脉注射"
+        },
+        {
+          "key": "B",
+          "text": "皮下注射"
+        },
+        {
+          "key": "C",
+          "text": "肌肉注射"
+        },
+        {
+          "key": "D",
+          "text": "腹腔注射"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 静脉注射",
+      "explanation": "静脉注射药物直接进入血液循环，无吸收过程，起效最快；皮下、肌肉、腹腔注射均需吸收。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:22:25.833Z"
     }
   ]
 }
