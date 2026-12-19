@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:22.237Z",
+  "exportedAt": "2026-12-19T08:40:26.729Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:40:19.475Z",
-    "lastSeenAt": "2026-12-19T08:40:19.491Z",
+    "lastActiveAt": "2026-12-19T08:40:24.887Z",
+    "lastSeenAt": "2026-12-19T08:40:24.903Z",
     "questions": [
       {
         "answer": [
@@ -2466,9 +2466,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 182,
+        "confidence": 0.9,
         "num": 68,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:40:24.151Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "研究化学物质的毒性反应时，环境温度不同，动物对毒性的反应的LD50可能不同，急性毒性反应曲线也会不一样。",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 69,
+        "type": "judgment",
+        "stem": "清洁级小鼠是目前国际上通用的动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2486,7 +2514,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:40:19.491Z"
+        "seenAt": "2026-12-19T08:40:24.903Z"
       }
     ],
     "startQuestion": 2,
