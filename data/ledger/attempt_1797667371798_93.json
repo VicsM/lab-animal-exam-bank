@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:04:24.154Z",
+  "exportedAt": "2026-12-19T08:04:30.464Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:04:22.451Z",
-    "lastSeenAt": "2026-12-19T08:04:22.455Z",
+    "lastActiveAt": "2026-12-19T08:04:28.816Z",
+    "lastSeenAt": "2026-12-19T08:04:28.819Z",
     "questions": [
       {
         "answer": [
@@ -353,9 +353,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 190,
+        "confidence": 0.98,
         "num": 11,
-        "type": "single",
-        "stem": "实验动物可以根据对微生物控制程度进行分类，下列哪项不属于该分类（ )。",
         "options": [
           {
             "key": "A",
@@ -374,6 +377,41 @@
             "text": "普通级动物"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:04:28.101Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物可以根据对微生物控制程度进行分类，下列哪项不属于该分类（ )。",
+        "support": {
+          "A": 0.98,
+          "B": 0.08,
+          "C": 0.08,
+          "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "num": 12,
+        "type": "single",
+        "stem": "狗被患狂犬病的病狗咬伤，经伤口感染狂犬病，这种传播是( )。",
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -381,7 +419,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:04:22.455Z"
+        "seenAt": "2026-12-19T08:04:28.818Z"
       }
     ],
     "startQuestion": 2,
