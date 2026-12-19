@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:33.730Z",
+  "exportedAt": "2026-12-19T08:12:39.750Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:12:25.243Z",
+    "lastSeenAt": "2026-12-19T08:12:37.373Z",
     "questions": [
       {
         "answer": [
@@ -198,6 +198,44 @@
         "source": "llm",
         "stem": "实验动物质量控制是指 ( ) 。",
         "support": null,
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 12,
+        "confidence": 0.98,
+        "num": 11,
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系"
+          },
+          {
+            "key": "B",
+            "text": "杂交群"
+          },
+          {
+            "key": "C",
+            "text": "封闭群"
+          },
+          {
+            "key": "D",
+            "text": "突变系"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:12:37.373Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "N：NIH表示由美国国立卫生研究院（N）保持的NIH （ ） 小鼠。",
+        "support": {
+          "A": 0.05,
+          "B": 0.03,
+          "C": 0.98,
+          "D": 0.02
+        },
         "type": "single"
       }
     ],
