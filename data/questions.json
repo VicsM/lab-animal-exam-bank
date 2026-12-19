@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:11:50.076Z",
+  "updatedAt": "2026-12-19T08:11:59.519Z",
   "questions": [
     {
       "id": "q001",
@@ -9317,6 +9317,38 @@
       "explanation": "比较医学正是通过比较人与动物、不同种及品种品系实验动物的基本生命现象及相互关系，研究人类疾病与健康机制的新兴学科，表述正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:11:50.076Z"
+    },
+    {
+      "id": "q322",
+      "number": 322,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物质量控制是指 ( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "控制实验动物携带的微生物"
+        },
+        {
+          "key": "B",
+          "text": "控制其遗传组成"
+        },
+        {
+          "key": "C",
+          "text": "控制其营养和环境"
+        },
+        {
+          "key": "D",
+          "text": "以上都是"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 以上都是",
+      "explanation": "实验动物质量控制包括微生物、遗传、营养和环境等方面的控制，故以上都是。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:11:59.519Z"
     }
   ]
 }
