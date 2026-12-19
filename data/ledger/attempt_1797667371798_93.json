@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:04:35.580Z",
+  "exportedAt": "2026-12-19T08:04:42.510Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:04:33.980Z",
-    "lastSeenAt": "2026-12-19T08:04:33.985Z",
+    "lastActiveAt": "2026-12-19T08:04:40.876Z",
+    "lastSeenAt": "2026-12-19T08:04:40.880Z",
     "questions": [
       {
         "answer": [
@@ -429,9 +429,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 21,
+        "confidence": 0.98,
         "num": 13,
-        "type": "single",
-        "stem": "下列描述错误的是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -450,6 +453,41 @@
             "text": "豚鼠对结核杆菌、白喉杆菌、鼠疫杆菌、钩端螺旋体等病原体不敏感"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:04:40.150Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列描述错误的是（ ） 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.15,
+          "C": 0.05,
+          "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "num": 14,
+        "type": "single",
+        "stem": "下列动物胆小，不会攀登、一般不伤人的动物是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -457,7 +495,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:04:33.985Z"
+        "seenAt": "2026-12-19T08:04:40.880Z"
       }
     ],
     "startQuestion": 2,
