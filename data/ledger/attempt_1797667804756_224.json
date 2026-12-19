@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:10:07.476Z",
+  "attempt": {
+    "attempt": 1,
+    "events": [
+      {
+        "at": "2026-12-19T08:10:04.756Z",
+        "num": 1,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797667804756_224",
+    "lastActiveAt": "2026-12-19T08:10:04.760Z",
+    "lastSeenAt": "2026-12-19T08:10:06.471Z",
+    "questions": [
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 87,
+        "confidence": 0.95,
+        "num": 1,
+        "options": [
+          {
+            "key": "A",
+            "text": "封闭群"
+          },
+          {
+            "key": "B",
+            "text": "杂交一代"
+          },
+          {
+            "key": "C",
+            "text": "近交系"
+          },
+          {
+            "key": "D",
+            "text": "远交系"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:10:06.471Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "基础群采用全同胞兄妹进行交配，基因纯合程度在99％以上的是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.1
+        },
+        "type": "single"
+      }
+    ],
+    "startQuestion": 1,
+    "startStem": "基础群采用全同胞兄妹进行交配，基因纯合程度在99％以上的是 （ ） 。",
+    "startedAt": "2026-12-19T08:10:04.756Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84"
+  }
+}
