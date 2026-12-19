@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:38.037Z",
+  "exportedAt": "2026-12-19T08:13:48.200Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:13:35.691Z",
+    "lastSeenAt": "2026-12-19T08:13:45.487Z",
     "questions": [
       {
         "answer": [
@@ -539,6 +539,44 @@
           "B": 0.12,
           "C": 0.95,
           "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 97,
+        "confidence": 0.95,
+        "num": 20,
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "小鼠"
+          },
+          {
+            "key": "D",
+            "text": "大鼠"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:13:45.487Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "广泛用于食道瘘、肠瘘等消化道瘘管制作的动物是（ ）。",
+        "support": {
+          "A": 0.25,
+          "B": 0.95,
+          "C": 0.1,
+          "D": 0.2
         },
         "type": "single"
       }
