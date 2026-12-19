@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:04:20.159Z",
+  "exportedAt": "2026-12-19T08:04:24.154Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:04:18.553Z",
-    "lastSeenAt": "2026-12-19T08:04:18.557Z",
+    "lastActiveAt": "2026-12-19T08:04:22.451Z",
+    "lastSeenAt": "2026-12-19T08:04:22.455Z",
     "questions": [
       {
         "answer": [
@@ -315,9 +315,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 8,
+        "confidence": 0.98,
         "num": 10,
-        "type": "single",
-        "stem": "与体热的发散有关的环境因素是",
         "options": [
           {
             "key": "A",
@@ -336,6 +339,41 @@
             "text": "氨浓度"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:04:21.727Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "与体热的发散有关的环境因素是",
+        "support": {
+          "A": 0.98,
+          "B": 0.15,
+          "C": 0.1,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 11,
+        "type": "single",
+        "stem": "实验动物可以根据对微生物控制程度进行分类，下列哪项不属于该分类（ )。",
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系动物"
+          },
+          {
+            "key": "B",
+            "text": "SPF动物"
+          },
+          {
+            "key": "C",
+            "text": "无菌动物"
+          },
+          {
+            "key": "D",
+            "text": "普通级动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -343,7 +381,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:04:18.557Z"
+        "seenAt": "2026-12-19T08:04:22.455Z"
       }
     ],
     "startQuestion": 2,
