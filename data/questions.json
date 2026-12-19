@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:22:46.261Z",
+  "updatedAt": "2026-12-19T08:23:12.663Z",
   "questions": [
     {
       "id": "q001",
@@ -9266,6 +9266,38 @@
       "explanation": "题干表述符合比较医学的学科定义，正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:22:46.261Z"
+    },
+    {
+      "id": "q343",
+      "number": 343,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "小鼠适合于做计划生育研究，这是因为小鼠繁殖力强、妊娠期短，且（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "全年多发情、发情周期4-5天"
+        },
+        {
+          "key": "B",
+          "text": "全年多发情、发情周期7-8天"
+        },
+        {
+          "key": "C",
+          "text": "小鼠是季节发情动物"
+        },
+        {
+          "key": "D",
+          "text": "有月经"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 全年多发情、发情周期4-5天",
+      "explanation": "小鼠全年多发情，发情周期短（4～5天），繁殖力强且妊娠期短，适合做计划生育研究。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:23:12.663Z"
     }
   ]
 }
