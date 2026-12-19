@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:27.981Z",
+  "exportedAt": "2026-12-19T08:39:34.230Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:25.923Z",
-    "lastSeenAt": "2026-12-19T08:39:25.936Z",
+    "lastActiveAt": "2026-12-19T08:39:32.385Z",
+    "lastSeenAt": "2026-12-19T08:39:32.398Z",
     "questions": [
       {
         "answer": [
@@ -2066,9 +2066,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 338,
+        "confidence": 0.68,
         "num": 56,
-        "type": "multiple",
-        "stem": "一个良好的疾病动物模型应具有以下特点: （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2087,6 +2092,41 @@
             "text": "动物背景资料完整"
           }
         ],
+        "rawConfidence": 0.68,
+        "recordedAt": "2026-12-19T08:39:31.644Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一个良好的疾病动物模型应具有以下特点: （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.72,
+          "C": 0.15,
+          "D": 0.68
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 57,
+        "type": "multiple",
+        "stem": "实验动物常用的给药方法有 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "灌胃"
+          },
+          {
+            "key": "B",
+            "text": "静脉注射"
+          },
+          {
+            "key": "C",
+            "text": "腹腔注射"
+          },
+          {
+            "key": "D",
+            "text": "滴鼻"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2094,7 +2134,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:39:25.936Z"
+        "seenAt": "2026-12-19T08:39:32.398Z"
       }
     ],
     "startQuestion": 2,
