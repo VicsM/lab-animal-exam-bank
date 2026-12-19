@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:34.688Z",
+  "exportedAt": "2026-12-19T08:37:38.955Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:37:33.043Z",
-    "lastSeenAt": "2026-12-19T08:37:33.055Z",
+    "lastActiveAt": "2026-12-19T08:37:36.895Z",
+    "lastSeenAt": "2026-12-19T08:37:36.906Z",
     "questions": [
       {
         "answer": [
@@ -1478,9 +1478,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 347,
+        "confidence": 0.95,
         "num": 41,
-        "type": "single",
-        "stem": "目前啮齿类实验动物中，比较严重的人畜共患病是（）。",
         "options": [
           {
             "key": "A",
@@ -1499,6 +1502,41 @@
             "text": "猴B病毒病"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:37:36.158Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "目前啮齿类实验动物中，比较严重的人畜共患病是（）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.03,
+          "C": 0.95,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 42,
+        "type": "single",
+        "stem": "沙门氏菌在自然界分布广泛，是较常见的人畜共患传染病，主要引起（ ） 疾病。",
+        "options": [
+          {
+            "key": "A",
+            "text": "消化系统"
+          },
+          {
+            "key": "B",
+            "text": "呼吸系统"
+          },
+          {
+            "key": "C",
+            "text": "循环系统"
+          },
+          {
+            "key": "D",
+            "text": "泌尿系统"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1506,7 +1544,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:37:33.055Z"
+        "seenAt": "2026-12-19T08:37:36.906Z"
       }
     ],
     "startQuestion": 2,
