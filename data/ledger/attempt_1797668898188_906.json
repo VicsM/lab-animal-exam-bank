@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:30:48.244Z",
+  "exportedAt": "2026-12-19T08:30:52.889Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:30:45.592Z",
+    "lastSeenAt": "2026-12-19T08:30:50.306Z",
     "questions": [
       {
         "answer": [
@@ -496,6 +496,44 @@
           "B": 0.98,
           "C": 0.1,
           "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 293,
+        "confidence": 1,
+        "num": 14,
+        "options": [
+          {
+            "key": "A",
+            "text": "光照"
+          },
+          {
+            "key": "B",
+            "text": "紫外线"
+          },
+          {
+            "key": "C",
+            "text": "射线"
+          },
+          {
+            "key": "D",
+            "text": "以上都不是"
+          }
+        ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-19T08:30:50.306Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对 （ ） 敏感，照射后常发生特有的休克样反应或死亡。",
+        "support": {
+          "A": 0.05,
+          "B": 0.1,
+          "C": 1,
+          "D": 0
         },
         "type": "single"
       }
