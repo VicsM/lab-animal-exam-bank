@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:19:24.504Z",
+  "updatedAt": "2026-12-19T08:19:33.344Z",
   "questions": [
     {
       "id": "q001",
@@ -9075,6 +9075,40 @@
       "explanation": "小鼠为单室胃；无胆囊；胰腺呈弥散分叶状，色泽似脂肪；腭部及咽部无扁桃体。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:19:24.504Z"
+    },
+    {
+      "id": "q337",
+      "number": 337,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "小鼠习于昼行性"
+        },
+        {
+          "key": "B",
+          "text": "白天较夜间更为活跃"
+        },
+        {
+          "key": "C",
+          "text": "夜间喜居于安静环境，固定一处营巢睡眠"
+        },
+        {
+          "key": "D",
+          "text": "喜群居，但雄性好斗"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerText": "A. 小鼠习于昼行性；B. 白天较夜间更为活跃；C. 夜间喜居于安静环境，固定一处营巢睡眠",
+      "explanation": "小鼠为夜行性，夜间活跃，白天多睡眠；C将睡眠习性误为夜间。喜群居且雄性好斗描述正确。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:19:33.344Z"
     }
   ]
 }
