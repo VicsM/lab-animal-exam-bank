@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:31:26.666Z",
+  "exportedAt": "2026-12-19T08:31:32.224Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:31:24.063Z",
+    "lastSeenAt": "2026-12-19T08:31:29.597Z",
     "questions": [
       {
         "answer": [
@@ -638,6 +638,44 @@
           "B": 0.1,
           "C": 0.1,
           "D": 0.9
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 194,
+        "confidence": 0.98,
+        "num": 18,
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:31:29.597Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中被抗原致敏后，再次接触这种抗原即可引起强烈的过敏反应，药品生产中用于探测注射液中过敏物质的动物是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.25,
+          "C": 0.98,
+          "D": 0.1
         },
         "type": "single"
       }
