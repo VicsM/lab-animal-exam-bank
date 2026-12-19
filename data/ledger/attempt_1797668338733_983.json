@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:24:04.561Z",
+  "exportedAt": "2026-12-19T08:24:08.543Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:24:02.229Z",
+    "lastSeenAt": "2026-12-19T08:24:06.161Z",
     "questions": [
       {
         "answer": [
@@ -818,6 +818,34 @@
         "support": {
           "A": 0.95,
           "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 77,
+        "confidence": 0.96,
+        "num": 77,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-19T08:24:06.161Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠性周期为4-5 d，根据阴道黏膜上皮细胞的变化分为动情前期、动情期、动情后期、动情间期四个期。（ ）",
+        "support": {
+          "A": 0.96,
+          "B": 0.04
         },
         "type": "judgment"
       }
