@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:40.458Z",
+  "exportedAt": "2026-12-19T08:35:45.253Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:38.830Z",
-    "lastSeenAt": "2026-12-19T08:35:38.839Z",
+    "lastActiveAt": "2026-12-19T08:35:43.460Z",
+    "lastSeenAt": "2026-12-19T08:35:43.470Z",
     "questions": [
       {
         "answer": [
@@ -956,9 +956,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 341,
+        "confidence": 0.99,
         "num": 27,
-        "type": "single",
-        "stem": "药物发挥作用最快的给药方式是（ ） 。",
         "options": [
           {
             "key": "A",
@@ -977,6 +980,41 @@
             "text": "腹腔注射"
           }
         ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:35:42.724Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "药物发挥作用最快的给药方式是（ ） 。",
+        "support": {
+          "A": 0.99,
+          "B": 0.15,
+          "C": 0.15,
+          "D": 0.25
+        },
+        "type": "single"
+      },
+      {
+        "num": 28,
+        "type": "single",
+        "stem": "下列关于地鼠在医学研究中的应用的描述错误的是 （ ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "研究地鼠冬眠时的代谢特点，适宜做冬眠生理研究"
+          },
+          {
+            "key": "B",
+            "text": "可用于内分泌如肾上腺、脑垂体、甲状腺等功能的研究"
+          },
+          {
+            "key": "C",
+            "text": "中国地鼠易发生自发性遗传性糖尿病，是研究真性糖尿病的良好动物模型"
+          },
+          {
+            "key": "D",
+            "text": "对维生素A、B2及E缺乏不敏感，适宜用于营养学研究"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -984,7 +1022,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:38.839Z"
+        "seenAt": "2026-12-19T08:35:43.470Z"
       }
     ],
     "startQuestion": 2,
