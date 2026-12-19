@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:34.230Z",
+  "exportedAt": "2026-12-19T08:39:39.005Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:32.385Z",
-    "lastSeenAt": "2026-12-19T08:39:32.398Z",
+    "lastActiveAt": "2026-12-19T08:39:37.411Z",
+    "lastSeenAt": "2026-12-19T08:39:37.420Z",
     "questions": [
       {
         "answer": [
@@ -2106,9 +2106,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 132,
+        "confidence": 0.7,
         "num": 57,
-        "type": "multiple",
-        "stem": "实验动物常用的给药方法有 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2127,6 +2133,41 @@
             "text": "滴鼻"
           }
         ],
+        "rawConfidence": 0.7,
+        "recordedAt": "2026-12-19T08:39:36.670Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物常用的给药方法有 （ ） 。",
+        "support": {
+          "A": 0.85,
+          "B": 0.95,
+          "C": 0.95,
+          "D": 0.7
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 58,
+        "type": "multiple",
+        "stem": "犬抓取保定的要求是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "不损伤实验动物"
+          },
+          {
+            "key": "B",
+            "text": "不影响观察指标"
+          },
+          {
+            "key": "C",
+            "text": "实验者不被动物咬伤"
+          },
+          {
+            "key": "D",
+            "text": "保证实验顺利进行"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2134,7 +2175,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:39:32.398Z"
+        "seenAt": "2026-12-19T08:39:37.420Z"
       }
     ],
     "startQuestion": 2,
