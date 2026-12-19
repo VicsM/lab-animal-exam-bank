@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:27.140Z",
+  "exportedAt": "2026-12-19T08:41:31.725Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:41:25.358Z",
-    "lastSeenAt": "2026-12-19T08:41:25.371Z",
+    "lastActiveAt": "2026-12-19T08:41:29.142Z",
+    "lastSeenAt": "2026-12-19T08:41:29.156Z",
     "questions": [
       {
         "answer": [
@@ -2833,9 +2833,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 246,
+        "confidence": 0.98,
         "num": 81,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:41:28.404Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "小鼠静脉注射给药一般选择尾静脉注射。（ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.02
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 82,
+        "type": "judgment",
+        "stem": "樟树刨花有一定的刺鼻气味、无粉尘、不可食，很适合做小鼠的垫料。（ ）",
         "options": [
           {
             "key": "A",
@@ -2853,7 +2881,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:41:25.371Z"
+        "seenAt": "2026-12-19T08:41:29.156Z"
       }
     ],
     "startQuestion": 2,
