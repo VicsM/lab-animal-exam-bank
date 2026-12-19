@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:31.923Z",
+  "exportedAt": "2026-12-19T08:39:15.156Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:38:28.924Z",
+    "lastSeenAt": "2026-12-19T08:39:12.296Z",
     "questions": [
       {
         "answer": [
@@ -2121,6 +2121,45 @@
           "B": 0.72,
           "C": 0.2,
           "D": 0.68
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "B",
+          "D"
+        ],
+        "bankNumber": 339,
+        "confidence": 0.64,
+        "num": 57,
+        "options": [
+          {
+            "key": "A",
+            "text": "头部"
+          },
+          {
+            "key": "B",
+            "text": "被毛"
+          },
+          {
+            "key": "C",
+            "text": "肢体"
+          },
+          {
+            "key": "D",
+            "text": "耳朵"
+          }
+        ],
+        "rawConfidence": 0.64,
+        "recordedAt": "2026-12-19T08:39:12.296Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "直接标号法是使用染色剂直接在实验动物的（ ） 上编写号码的方法。",
+        "support": {
+          "A": 0.25,
+          "B": 0.93,
+          "C": 0.22,
+          "D": 0.64
         },
         "type": "multiple"
       }
