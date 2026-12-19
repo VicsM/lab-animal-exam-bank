@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:37:03.838Z",
+  "exportedAt": "2026-12-19T08:37:11.671Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:37:01.425Z",
+    "lastSeenAt": "2026-12-19T08:37:09.235Z",
     "questions": [
       {
         "answer": [
@@ -1694,6 +1694,46 @@
           "B": 0.78,
           "C": 0.75,
           "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 45,
+        "confidence": 0.92,
+        "num": 46,
+        "options": [
+          {
+            "key": "A",
+            "text": "科研立项"
+          },
+          {
+            "key": "B",
+            "text": "成果鉴定"
+          },
+          {
+            "key": "C",
+            "text": "药品检定"
+          },
+          {
+            "key": "D",
+            "text": "成果评奖"
+          }
+        ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:37:09.235Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "1995年，广东省率先在制度上对 （ ）实行实验动物一票否决。",
+        "support": {
+          "A": 0.92,
+          "B": 0.92,
+          "C": 0.18,
+          "D": 0.92
         },
         "type": "multiple"
       }
