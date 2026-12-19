@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:39:20.051Z",
+  "updatedAt": "2026-12-19T08:40:55.866Z",
   "questions": [
     {
       "id": "q001",
@@ -9919,6 +9919,30 @@
       "explanation": "小鼠为单室胃且有胆囊；胰脏色淡红、不规则、似脂肪组织；无腭或咽扁桃体。B项有课程原文直接支持。\n边界加选：A（80%）",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:39:20.051Z"
+    },
+    {
+      "id": "q364",
+      "number": 364,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "大鼠不易呕吐，因此不能做催吐实验（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "大鼠等啮齿类动物不易发生呕吐，故不宜用于催吐实验；催吐实验常选用犬、猫等动物。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:40:55.866Z"
     }
   ]
 }
