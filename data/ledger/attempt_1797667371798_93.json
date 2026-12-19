@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:57.235Z",
+  "exportedAt": "2026-12-19T08:12:13.315Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:11:55.602Z",
-    "lastSeenAt": "2026-12-19T08:11:55.607Z",
+    "lastActiveAt": "2026-12-19T08:12:11.760Z",
+    "lastSeenAt": "2026-12-19T08:12:11.766Z",
     "questions": [
       {
         "answer": [
@@ -2270,9 +2270,62 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 283,
+        "confidence": 0.9,
         "num": 62,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:12:00.398Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "实验用动物是指用于科学实验的所有动物，包括实验动物，也包括野生动物、经济动物和伴侣动物。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 323,
+        "confidence": null,
+        "num": 63,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:12:04.491Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "申报科研课题和鉴定科研成果，应当把应用合格实验动物作为基本条件。应用不合格实验动物取得的检定或者安全评价结果无效，所生产的制品不得使用。",
+        "support": null,
+        "type": "judgment"
+      },
+      {
+        "num": 64,
+        "type": "judgment",
+        "stem": "实验动物具有对遗传学、应用、微生物学监控、生长速度控制方面要求的四大特点。",
         "options": [
           {
             "key": "A",
@@ -2290,7 +2343,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:11:55.607Z"
+        "seenAt": "2026-12-19T08:12:11.766Z"
       }
     ],
     "startQuestion": 2,
