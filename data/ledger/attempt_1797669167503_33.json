@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:48.404Z",
+  "exportedAt": "2026-12-19T08:39:57.248Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:39:46.364Z",
-    "lastSeenAt": "2026-12-19T08:39:46.377Z",
+    "lastActiveAt": "2026-12-19T08:39:55.455Z",
+    "lastSeenAt": "2026-12-19T08:39:55.467Z",
     "questions": [
       {
         "answer": [
@@ -2229,9 +2229,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 60,
+        "confidence": 0.88,
         "num": 60,
-        "type": "multiple",
-        "stem": "麻醉犬完成手术后应采取的措施包括____。",
         "options": [
           {
             "key": "A",
@@ -2250,6 +2256,61 @@
             "text": "犬苏醒后若无法进食，可经口饲或静注生理盐水或葡萄糖溶液"
           }
         ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-19T08:39:51.025Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "麻醉犬完成手术后应采取的措施包括____。",
+        "support": {
+          "A": 0.9,
+          "B": 0.92,
+          "C": 0.92,
+          "D": 0.88
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 62,
+        "confidence": 0.98,
+        "num": 61,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:39:54.717Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验用动物是指一切可用于实验的动物，但不包括实验动物。",
+        "support": {
+          "A": 0.05,
+          "B": 0.98
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 62,
+        "type": "judgment",
+        "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病动物模型，做人与动物的类比研究，探讨人类疾病的病因、发展规律、最终战胜人类疾病。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2257,7 +2318,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:39:46.377Z"
+        "seenAt": "2026-12-19T08:39:55.467Z"
       }
     ],
     "startQuestion": 2,
