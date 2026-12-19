@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:29:50.098Z",
+  "exportedAt": "2026-12-19T08:29:54.980Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:29:41.280Z",
+    "lastSeenAt": "2026-12-19T08:29:52.638Z",
     "questions": [
       {
         "answer": [
@@ -350,6 +350,44 @@
         "source": "llm",
         "stem": "普通动物的概念应该包括（ ） 。",
         "support": null,
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 89,
+        "confidence": 0.9,
+        "num": 10,
+        "options": [
+          {
+            "key": "A",
+            "text": "品系的所有个体均可追溯到一对共同祖先"
+          },
+          {
+            "key": "B",
+            "text": "品系内个体相互交配不会出现性状分离"
+          },
+          {
+            "key": "C",
+            "text": "人为选择不会改变品系动物的基因型"
+          },
+          {
+            "key": "D",
+            "text": "每个近交系具有独自的遗传特性"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:29:52.638Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "近交系动物的遗传组成独特性是指（ ）。",
+        "support": {
+          "A": 0.25,
+          "B": 0.25,
+          "C": 0.2,
+          "D": 0.9
+        },
         "type": "single"
       }
     ],
