@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:24:20.093Z",
+  "updatedAt": "2026-12-19T08:24:41.488Z",
   "questions": [
     {
       "id": "q001",
@@ -9386,6 +9386,38 @@
       "explanation": "鼠心肌复极迅速，心电图中S波后直接移行至T波，通常无明显S-T段。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:24:20.093Z"
+    },
+    {
+      "id": "q347",
+      "number": 347,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "目前啮齿类实验动物中，比较严重的人畜共患病是（）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "兔瘟病"
+        },
+        {
+          "key": "B",
+          "text": "犬瘟热"
+        },
+        {
+          "key": "C",
+          "text": "出血热病"
+        },
+        {
+          "key": "D",
+          "text": "猴B病毒病"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 出血热病",
+      "explanation": "啮齿类实验动物可携带汉坦病毒等引起流行性出血热，属较严重的人畜共患病；其他选项主要对应兔、犬、猴等。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:24:41.488Z"
     }
   ]
 }
