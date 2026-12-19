@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:08:23.990Z",
+  "exportedAt": "2026-12-19T08:08:35.453Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:08:22.323Z",
-    "lastSeenAt": "2026-12-19T08:08:22.329Z",
+    "lastActiveAt": "2026-12-19T08:08:33.382Z",
+    "lastSeenAt": "2026-12-19T08:08:33.388Z",
     "questions": [
       {
         "answer": [
@@ -1364,9 +1364,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 317,
+        "confidence": null,
         "num": 38,
-        "type": "single",
-        "stem": "感染动物实验完成后，动物尸体及废弃物转移出特殊实验室前，应采取（ ）方法处理",
         "options": [
           {
             "key": "A",
@@ -1385,6 +1388,36 @@
             "text": "焚烧"
           }
         ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:08:26.356Z",
+        "selectedOk": true,
+        "source": "llm",
+        "stem": "感染动物实验完成后，动物尸体及废弃物转移出特殊实验室前，应采取（ ）方法处理",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 39,
+        "type": "single",
+        "stem": "实验动物的隔离措施主要用于（ ）、患病和可疑感染的大动物。",
+        "options": [
+          {
+            "key": "A",
+            "text": "新出生的动物"
+          },
+          {
+            "key": "B",
+            "text": "将要死亡的动物"
+          },
+          {
+            "key": "C",
+            "text": "新引入的动物"
+          },
+          {
+            "key": "D",
+            "text": "淘汰的动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1392,7 +1425,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:08:22.329Z"
+        "seenAt": "2026-12-19T08:08:33.388Z"
       }
     ],
     "startQuestion": 2,
