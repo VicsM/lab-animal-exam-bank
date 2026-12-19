@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:20:34.746Z",
+  "updatedAt": "2026-12-19T08:20:43.459Z",
   "questions": [
     {
       "id": "q001",
@@ -9143,6 +9143,39 @@
       "explanation": "良好疾病动物模型应重复性好、复制率高，动物背景资料完整；多样性并非基本要求。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:20:34.746Z"
+    },
+    {
+      "id": "q339",
+      "number": 339,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "直接标号法是使用染色剂直接在实验动物的（ ） 上编写号码的方法。",
+      "options": [
+        {
+          "key": "A",
+          "text": "头部"
+        },
+        {
+          "key": "B",
+          "text": "被毛"
+        },
+        {
+          "key": "C",
+          "text": "肢体"
+        },
+        {
+          "key": "D",
+          "text": "耳朵"
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "answerText": "B. 被毛；D. 耳朵",
+      "explanation": "直接标号法是用染色剂在动物体表编写号码，常选被毛和耳廓等便于观察、不易脱落的部位。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:20:43.459Z"
     }
   ]
 }
