@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:36:03.702Z",
+  "exportedAt": "2026-12-19T08:36:07.296Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:36:01.321Z",
-    "lastSeenAt": "2026-12-19T08:36:01.332Z",
+    "lastActiveAt": "2026-12-19T08:36:05.395Z",
+    "lastSeenAt": "2026-12-19T08:36:05.407Z",
     "questions": [
       {
         "answer": [
@@ -1070,9 +1070,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 19,
+        "confidence": 0.95,
         "num": 30,
-        "type": "single",
-        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
         "options": [
           {
             "key": "A",
@@ -1091,6 +1094,41 @@
             "text": "寿命短，只有2.5 -3年"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:36:04.657Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于大鼠的习性和行为的描述错误的是( ) 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.15,
+          "C": 0.95,
+          "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "num": 31,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠性情温顺，容易捕捉，一般不会主动伤人"
+          },
+          {
+            "key": "B",
+            "text": "一旦逃出笼外过夜则恢复野性，行动敏捷难以捕捉"
+          },
+          {
+            "key": "C",
+            "text": "当饲养室内有人时，小鼠活动不受限制，甚至四处活动"
+          },
+          {
+            "key": "D",
+            "text": "受到惊吓时，小鼠尾巴会挺直并猛力甩动"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1098,7 +1136,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:36:01.332Z"
+        "seenAt": "2026-12-19T08:36:05.407Z"
       }
     ],
     "startQuestion": 2,
