@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:56.255Z",
+  "exportedAt": "2026-12-19T08:13:07.921Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:12:53.934Z",
+    "lastSeenAt": "2026-12-19T08:13:05.590Z",
     "questions": [
       {
         "answer": [
@@ -311,6 +311,44 @@
           "B": 0.15,
           "C": 0.1,
           "D": 0.9
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 109,
+        "confidence": 0.95,
+        "num": 14,
+        "options": [
+          {
+            "key": "A",
+            "text": "交配后10 -12 h在雌鼠阴道口形成"
+          },
+          {
+            "key": "B",
+            "text": "有防止精液倒流作用"
+          },
+          {
+            "key": "C",
+            "text": "有提高受孕率的作用"
+          },
+          {
+            "key": "D",
+            "text": "其成分全部是雌鼠阴道分泌物"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:13:05.590Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于小鼠阴道栓描述错误的是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.1,
+          "C": 0.15,
+          "D": 0.95
         },
         "type": "single"
       }
