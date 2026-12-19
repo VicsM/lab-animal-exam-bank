@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:31:38.023Z",
+  "exportedAt": "2026-12-19T08:31:45.321Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:31:35.684Z",
+    "lastSeenAt": "2026-12-19T08:31:42.915Z",
     "questions": [
       {
         "answer": [
@@ -680,9 +680,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 355,
+        "confidence": null,
         "num": 19,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -701,16 +704,51 @@
             "text": "受到惊吓时，小鼠尾巴会挺直并猛力甩动"
           }
         ],
-        "answer": [
-          "C"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:31:35.684Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:31:35.684Z"
+        "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 96,
+        "confidence": 0.95,
+        "num": 20,
+        "options": [
+          {
+            "key": "A",
+            "text": "减压"
+          },
+          {
+            "key": "B",
+            "text": "迷走"
+          },
+          {
+            "key": "C",
+            "text": "植物"
+          },
+          {
+            "key": "D",
+            "text": "中枢"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:31:42.915Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔颈部有（ ） 神经的独立分支。",
+        "support": {
+          "A": 0.95,
+          "B": 0.25,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
       }
     ],
     "startQuestion": 1,
