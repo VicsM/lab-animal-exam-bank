@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:10:28.393Z",
+  "updatedAt": "2026-12-19T08:11:11.983Z",
   "questions": [
     {
       "id": "q001",
@@ -9260,6 +9260,39 @@
       "explanation": "小鼠为单室胃；无胆囊；胰腺弥散、色淡似脂肪组织；腭及咽部无扁桃体。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:10:28.393Z"
+    },
+    {
+      "id": "q320",
+      "number": 320,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "诱发性疾病动物模型的生物性致病因素有（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "细菌"
+        },
+        {
+          "key": "B",
+          "text": "强酸强碱"
+        },
+        {
+          "key": "C",
+          "text": "病毒"
+        },
+        {
+          "key": "D",
+          "text": "激素"
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "answerText": "A. 细菌；C. 病毒",
+      "explanation": "细菌、病毒属于生物性致病因素；强酸强碱为化学因素，激素多归为化学性或内分泌诱导因素。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:11:11.983Z"
     }
   ]
 }
