@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:28.034Z",
+  "exportedAt": "2026-12-19T08:38:31.923Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:38:22.366Z",
+    "lastSeenAt": "2026-12-19T08:38:28.924Z",
     "questions": [
       {
         "answer": [
@@ -2081,6 +2081,46 @@
           "B": 0.78,
           "C": 0.95,
           "D": 0.15
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "bankNumber": 338,
+        "confidence": 0.68,
+        "num": 56,
+        "options": [
+          {
+            "key": "A",
+            "text": "重复性好"
+          },
+          {
+            "key": "B",
+            "text": "复制率高"
+          },
+          {
+            "key": "C",
+            "text": "多样性"
+          },
+          {
+            "key": "D",
+            "text": "动物背景资料完整"
+          }
+        ],
+        "rawConfidence": 0.68,
+        "recordedAt": "2026-12-19T08:38:28.924Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一个良好的疾病动物模型应具有以下特点: （ ） 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.72,
+          "C": 0.2,
+          "D": 0.68
         },
         "type": "multiple"
       }
