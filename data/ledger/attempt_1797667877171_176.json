@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:54.683Z",
+  "exportedAt": "2026-12-19T08:12:01.347Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:11:52.175Z",
+    "lastSeenAt": "2026-12-19T08:11:58.974Z",
     "questions": [
       {
         "answer": [
@@ -166,6 +166,39 @@
           "D": 0.95
         },
         "type": "single"
+      },
+      {
+        "num": 10,
+        "type": "single",
+        "stem": "实验动物质量控制是指 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "控制实验动物携带的微生物"
+          },
+          {
+            "key": "B",
+            "text": "控制其遗传组成"
+          },
+          {
+            "key": "C",
+            "text": "控制其营养和环境"
+          },
+          {
+            "key": "D",
+            "text": "以上都是"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:11:58.974Z"
       }
     ],
     "startQuestion": 6,
