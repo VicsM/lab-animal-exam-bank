@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:19:58.144Z",
+  "exportedAt": "2026-12-19T08:20:07.969Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:19:55.768Z",
+    "lastSeenAt": "2026-12-19T08:20:05.639Z",
     "questions": [
       {
         "answer": [
@@ -204,6 +204,45 @@
           "B": 0.95,
           "C": 0.9,
           "D": 0.85
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 53,
+        "confidence": 0.95,
+        "num": 53,
+        "options": [
+          {
+            "key": "A",
+            "text": "标记"
+          },
+          {
+            "key": "B",
+            "text": "编号"
+          },
+          {
+            "key": "C",
+            "text": "注射"
+          },
+          {
+            "key": "D",
+            "text": "采血"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:20:05.639Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔耳郭大，血管清晰，便于（ ） 。家兔眼球大，有利于眼科做实验。",
+        "support": {
+          "A": 0.15,
+          "B": 0.15,
+          "C": 0.95,
+          "D": 0.95
         },
         "type": "multiple"
       }
