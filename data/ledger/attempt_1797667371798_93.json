@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:24.600Z",
+  "exportedAt": "2026-12-19T08:15:28.671Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:15:22.795Z",
-    "lastSeenAt": "2026-12-19T08:15:22.804Z",
+    "lastActiveAt": "2026-12-19T08:15:27.209Z",
+    "lastSeenAt": "2026-12-19T08:15:27.217Z",
     "questions": [
       {
         "answer": [
@@ -57,8 +57,8 @@
         "answer": [
           "D"
         ],
-        "bankNumber": 311,
-        "confidence": null,
+        "bankNumber": 310,
+        "confidence": 0.98,
         "num": 2,
         "options": [
           {
@@ -78,14 +78,18 @@
             "text": "微生物和寄生虫"
           }
         ],
-        "rawConfidence": null,
-        "recordedAt": "2026-12-19T08:03:32.397Z",
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:15:24.403Z",
         "selectedOk": true,
-        "source": "llm",
+        "source": "bank",
         "stem": "实验动物是指对其（ ）实行控制的动物",
-        "support": null,
-        "type": "single",
-        "seenAt": "2026-12-19T08:15:22.804Z"
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.98
+        },
+        "type": "single"
       },
       {
         "answer": [
@@ -114,6 +118,7 @@
         ],
         "rawConfidence": 0.99,
         "recordedAt": "2026-12-19T08:03:43.483Z",
+        "seenAt": "2026-12-19T08:15:25.152Z",
         "selectedOk": true,
         "source": "bank",
         "stem": "比较医学是对实验动物与( ) 基本生命现象的异同进行比较研究的分支学科。",
@@ -161,7 +166,8 @@
           "C": 0.08,
           "D": 0.08
         },
-        "type": "single"
+        "type": "single",
+        "seenAt": "2026-12-19T08:15:27.217Z"
       },
       {
         "answer": [
