@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:04.913Z",
+  "exportedAt": "2026-12-19T08:35:08.977Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:02.816Z",
-    "lastSeenAt": "2026-12-19T08:35:02.826Z",
+    "lastActiveAt": "2026-12-19T08:35:07.179Z",
+    "lastSeenAt": "2026-12-19T08:35:07.188Z",
     "questions": [
       {
         "answer": [
@@ -695,9 +695,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 196,
+        "confidence": 0.98,
         "num": 20,
-        "type": "single",
-        "stem": "继人类之后第二个完成基因组测序工程的哺乳类动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -716,6 +719,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:35:06.443Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "继人类之后第二个完成基因组测序工程的哺乳类动物是 （ ） 。",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.03,
+          "D": 0.03
+        },
+        "type": "single"
+      },
+      {
+        "num": 21,
+        "type": "single",
+        "stem": "下列动物中垂体一肾上腺系统发达垂体摘除容易的动物是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "地鼠"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -723,7 +761,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:02.826Z"
+        "seenAt": "2026-12-19T08:35:07.188Z"
       }
     ],
     "startQuestion": 2,
