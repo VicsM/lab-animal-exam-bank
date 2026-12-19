@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:16:26.199Z",
+  "exportedAt": "2026-12-19T08:16:36.074Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:16:23.824Z",
+    "lastSeenAt": "2026-12-19T08:16:33.354Z",
     "questions": [
       {
         "answer": [
@@ -1213,6 +1213,44 @@
           "B": 0.05,
           "C": 0.08,
           "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 118,
+        "confidence": 0.98,
+        "num": 38,
+        "options": [
+          {
+            "key": "A",
+            "text": "结核分枝杆菌"
+          },
+          {
+            "key": "B",
+            "text": "多杀性巳氏杆菌"
+          },
+          {
+            "key": "C",
+            "text": "鼠支原体"
+          },
+          {
+            "key": "D",
+            "text": "流行性出血热病毒"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:16:33.354Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对自然宿主无明显的致病性，但可传染给人引起致死性感染的病原体是（ ）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.12,
+          "C": 0.08,
+          "D": 0.98
         },
         "type": "single"
       }
