@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:42:55.615Z",
+  "exportedAt": "2026-12-19T08:43:01.712Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:42:53.242Z",
+    "lastSeenAt": "2026-12-19T08:42:59.294Z",
     "questions": [
       {
         "answer": [
@@ -2919,6 +2919,34 @@
         "support": {
           "A": 0.1,
           "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 186,
+        "confidence": 0.93,
+        "num": 84,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.93,
+        "recordedAt": "2026-12-19T08:42:59.294Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "保定实验动物时，应遵循“温和保定，善良抚慰，减少痛苦和应激反应”原则。",
+        "support": {
+          "A": 0.93,
+          "B": 0.07
         },
         "type": "judgment"
       }
