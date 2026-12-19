@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:08:06.326Z",
+  "updatedAt": "2026-12-19T08:08:11.747Z",
   "questions": [
     {
       "id": "q001",
@@ -9130,6 +9130,38 @@
       "explanation": "打孔后涂抹消毒滑石粉，可防止创面粘连闭合，保持耳孔通畅。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:07:23.836Z"
+    },
+    {
+      "id": "q316",
+      "number": 316,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物实验可用 R=（A＋B＋C）*D+E公式表示，其中R表示在动物实验中实验动物的总反应而D表示（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "动物种间的共同反应"
+        },
+        {
+          "key": "B",
+          "text": "动物的品种品系特有反应"
+        },
+        {
+          "key": "C",
+          "text": "动物的个体反应"
+        },
+        {
+          "key": "D",
+          "text": "环境因素"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 环境因素",
+      "explanation": "该公式中A、B、C分别代表动物种间共同反应、品种品系特有反应和个体反应，D为环境因素，起调节放大作用，E为实验误差。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:08:11.747Z"
     }
   ]
 }
