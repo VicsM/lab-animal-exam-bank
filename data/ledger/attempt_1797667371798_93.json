@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:10:53.575Z",
+  "exportedAt": "2026-12-19T08:11:06.714Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:10:51.945Z",
-    "lastSeenAt": "2026-12-19T08:10:51.951Z",
+    "lastActiveAt": "2026-12-19T08:11:05.055Z",
+    "lastSeenAt": "2026-12-19T08:11:05.063Z",
     "questions": [
       {
         "answer": [
@@ -2011,9 +2011,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 51,
+        "confidence": 0.75,
         "num": 55,
-        "type": "multiple",
-        "stem": "小型猪的（） 脏器系数与人接近。",
         "options": [
           {
             "key": "A",
@@ -2032,6 +2037,41 @@
             "text": "肺"
           }
         ],
+        "rawConfidence": 0.75,
+        "recordedAt": "2026-12-19T08:11:04.331Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "小型猪的（） 脏器系数与人接近。",
+        "support": {
+          "A": 0.8,
+          "B": 0.8,
+          "C": 0.75,
+          "D": 0.45
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 56,
+        "type": "multiple",
+        "stem": "诱发性疾病动物模型的生物性致病因素有（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "细菌"
+          },
+          {
+            "key": "B",
+            "text": "强酸强碱"
+          },
+          {
+            "key": "C",
+            "text": "病毒"
+          },
+          {
+            "key": "D",
+            "text": "激素"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2039,7 +2079,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:10:51.951Z"
+        "seenAt": "2026-12-19T08:11:05.063Z"
       }
     ],
     "startQuestion": 2,
