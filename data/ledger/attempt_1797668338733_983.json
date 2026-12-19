@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:23:07.591Z",
+  "exportedAt": "2026-12-19T08:23:33.721Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:23:05.201Z",
+    "lastSeenAt": "2026-12-19T08:23:31.344Z",
     "questions": [
       {
         "answer": [
@@ -650,6 +650,62 @@
         "support": {
           "A": 0.1,
           "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 138,
+        "confidence": 0.78,
+        "num": 69,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:23:20.337Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物最有效的近交方式是亲子和全同胞兄妹交配。（ ）",
+        "support": {
+          "A": 0.78,
+          "B": 0.22
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 146,
+        "confidence": 0.99,
+        "num": 71,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-19T08:23:31.344Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠对营养缺乏比较敏感是研究营养学的首选动物。（ ）",
+        "support": {
+          "A": 0.99,
+          "B": 0.01
         },
         "type": "judgment"
       }
