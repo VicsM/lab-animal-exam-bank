@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:38:14.714Z",
+  "updatedAt": "2026-12-19T08:38:58.483Z",
   "questions": [
     {
       "id": "q001",
@@ -9847,6 +9847,40 @@
       "explanation": "裸大鼠先天无胸腺，T细胞分化缺陷，B细胞正常；开放环境易感染但不会立刻死亡。对乙脑弱毒株并非完全没有细胞免疫反应，故C错。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:38:14.714Z"
+    },
+    {
+      "id": "q362",
+      "number": 362,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "大鼠常用于（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "神经系统药物的评价"
+        },
+        {
+          "key": "B",
+          "text": "抗呕吐药的筛选和评价"
+        },
+        {
+          "key": "C",
+          "text": "抗炎药物的筛选和评价"
+        },
+        {
+          "key": "D",
+          "text": "心血管系统药物的评价"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 神经系统药物的评价；C. 抗炎药物的筛选和评价；D. 心血管系统药物的评价",
+      "explanation": "大鼠常用于神经系统、抗炎及心血管系统药物的评价；大鼠无呕吐反射，不宜用于抗呕吐药筛选评价。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:38:58.483Z"
     }
   ]
 }
