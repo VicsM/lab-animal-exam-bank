@@ -237,10 +237,10 @@
     op.textContent = label;
     typeSelect.appendChild(op);
   }
-  const manualRunBtn = button('eb-nowbtn', '重新识别并出答案');
-  manualRunBtn.setAttribute('aria-label', '重新识别当前题目并出答案');
-  const redoBtn = button('eb-redobtn', '重做');
-  redoBtn.setAttribute('aria-label', '清空当前选择并重做');
+  const manualRunBtn = button('eb-nowbtn', '重新做题');
+  manualRunBtn.setAttribute('aria-label', '重新做题：重新识别当前题目并出答案');
+  const redoBtn = button('eb-redobtn', '清空答案');
+  redoBtn.setAttribute('aria-label', '清空当前题已选答案');
   const settingsBtn = button('eb-settingsbtn', '⚙ 设置');
   settingsBtn.setAttribute('aria-label', '打开 API 设置');
   settingsBtn.title = '设置 DeepSeek / OpenAI API Key';
@@ -318,8 +318,20 @@
       autoState.textContent = '识别并作答失败：' + (e && e.message ? e.message : e);
     });
   }
+  function clearCurrentAnswers() {
+    if (autoTimer) clearTimeout(autoTimer);
+    autoTimer = null;
+    autoSeq++;
+    let nclear = 0;
+    for (const o of getPageOptions()) if (o.input.checked) { o.input.click(); nclear++; }
+    if (autoMode !== 'off') { /* keep autoKey = current key so observer-triggered scheduleAuto does not instantly refill */ }
+    autoState.textContent = '已清空当前题答案';
+    autoAnswer.textContent = '';
+    autoDetail.textContent = nclear ? '已清空本题已选答案；点「重新做题」可重新解析。' : '本题当前没有已选答案；点「重新做题」可重新解析。';
+    autoEvidence.replaceChildren();
+  }
   manualRunBtn.addEventListener('click', () => runManualAgain(false));
-  redoBtn.addEventListener('click', () => runManualAgain(true));
+  redoBtn.addEventListener('click', clearCurrentAnswers);
   settingsBtn.addEventListener('click', () => {
     try {
       chrome.runtime.sendMessage({ type: 'examBankOpenOptions' }, () => {
