@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:01.398Z",
+  "exportedAt": "2026-12-19T08:38:07.261Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -1936,9 +1936,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 360,
+        "confidence": null,
         "num": 52,
-        "type": "multiple",
-        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1957,18 +1962,13 @@
             "text": "腭或咽部无扁桃体"
           }
         ],
-        "answer": [
-          "A",
-          "C",
-          "D"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:37:59.014Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:37:59.014Z"
+        "source": "llm",
+        "stem": "下列关于小鼠的描述正确的是 （ ） 。",
+        "support": null,
+        "type": "multiple"
       }
     ],
     "startQuestion": 1,
