@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:33:59.516Z",
+  "exportedAt": "2026-12-19T08:34:08.379Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:33:57.887Z",
-    "lastSeenAt": "2026-12-19T08:33:57.897Z",
+    "lastActiveAt": "2026-12-19T08:34:06.771Z",
+    "lastSeenAt": "2026-12-19T08:34:06.781Z",
     "questions": [
       {
         "answer": [
@@ -358,9 +358,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 89,
+        "confidence": 0.92,
         "num": 11,
-        "type": "single",
-        "stem": "近交系动物的遗传组成独特性是指（ ）。",
         "options": [
           {
             "key": "A",
@@ -379,6 +382,41 @@
             "text": "每个近交系具有独自的遗传特性"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-19T08:34:06.035Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "近交系动物的遗传组成独特性是指（ ）。",
+        "support": {
+          "A": 0.25,
+          "B": 0.35,
+          "C": 0.3,
+          "D": 0.92
+        },
+        "type": "single"
+      },
+      {
+        "num": 12,
+        "type": "single",
+        "stem": "狗被患狂犬病的病狗咬伤，经伤口感染狂犬病，这种传播是( )。",
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -386,7 +424,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:33:57.897Z"
+        "seenAt": "2026-12-19T08:34:06.781Z"
       }
     ],
     "startQuestion": 2,
