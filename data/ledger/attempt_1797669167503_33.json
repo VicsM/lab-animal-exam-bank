@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:32.537Z",
+  "exportedAt": "2026-12-19T08:35:36.810Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:30.880Z",
-    "lastSeenAt": "2026-12-19T08:35:30.889Z",
+    "lastActiveAt": "2026-12-19T08:35:34.597Z",
+    "lastSeenAt": "2026-12-19T08:35:34.608Z",
     "questions": [
       {
         "answer": [
@@ -880,9 +880,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 295,
+        "confidence": 0.9,
         "num": 25,
-        "type": "single",
-        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
         "options": [
           {
             "key": "A",
@@ -901,6 +904,41 @@
             "text": "惊厥"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:35:33.856Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
+        "support": {
+          "A": 0.9,
+          "B": 0.1,
+          "C": 0.1,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 26,
+        "type": "single",
+        "stem": "猕猴如果缺乏维生素C则发生内脏肿大、（ ） 和功能不全。",
+        "options": [
+          {
+            "key": "A",
+            "text": "出血"
+          },
+          {
+            "key": "B",
+            "text": "炎症"
+          },
+          {
+            "key": "C",
+            "text": "硬化"
+          },
+          {
+            "key": "D",
+            "text": "萎缩"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -908,7 +946,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:30.889Z"
+        "seenAt": "2026-12-19T08:35:34.608Z"
       }
     ],
     "startQuestion": 2,
