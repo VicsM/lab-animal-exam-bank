@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:00.268Z",
+  "exportedAt": "2026-12-19T08:39:05.739Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:38:54.933Z",
-    "lastSeenAt": "2026-12-19T08:38:57.911Z",
+    "lastActiveAt": "2026-12-19T08:39:04.082Z",
+    "lastSeenAt": "2026-12-19T08:39:04.093Z",
     "questions": [
       {
         "answer": [
@@ -1951,9 +1951,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 362,
+        "confidence": null,
         "num": 53,
-        "type": "multiple",
-        "stem": "大鼠常用于（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1972,18 +1977,44 @@
             "text": "心血管系统药物的评价"
           }
         ],
-        "answer": [
-          "A",
-          "C",
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:38:57.911Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "大鼠常用于（ ） 。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
+        "num": 54,
+        "type": "multiple",
+        "stem": "豚鼠有（ ） 超敏反应，是研究超敏反应的良好模型。",
+        "options": [
+          {
+            "key": "A",
+            "text": "亚慢型"
+          },
+          {
+            "key": "B",
+            "text": "速发型"
+          },
+          {
+            "key": "C",
+            "text": "迟发型"
+          },
+          {
+            "key": "D",
+            "text": "超速发型"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:38:57.911Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:39:04.093Z"
       }
     ],
     "startQuestion": 2,
