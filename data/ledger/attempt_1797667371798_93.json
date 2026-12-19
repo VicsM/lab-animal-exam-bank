@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:07:05.827Z",
+  "exportedAt": "2026-12-19T08:07:11.256Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:07:04.225Z",
-    "lastSeenAt": "2026-12-19T08:07:04.231Z",
+    "lastActiveAt": "2026-12-19T08:07:09.633Z",
+    "lastSeenAt": "2026-12-19T08:07:09.638Z",
     "questions": [
       {
         "answer": [
@@ -1146,9 +1146,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 230,
+        "confidence": 1,
         "num": 32,
-        "type": "single",
-        "stem": "在皮肤烧伤研究中，一种动物的皮肤与人的皮肤非常相似，如毛发疏密、表皮厚度、表皮形态和增生动力学，烧伤皮肤体液和代谢变化等。这种动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1167,6 +1170,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-19T08:07:08.901Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "在皮肤烧伤研究中，一种动物的皮肤与人的皮肤非常相似，如毛发疏密、表皮厚度、表皮形态和增生动力学，烧伤皮肤体液和代谢变化等。这种动物是 （ ） 。",
+        "support": {
+          "A": 1,
+          "B": 0.1,
+          "C": 0.1,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 33,
+        "type": "single",
+        "stem": "动物自发性肿瘤多发生于（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系动物"
+          },
+          {
+            "key": "B",
+            "text": "封闭群动物"
+          },
+          {
+            "key": "C",
+            "text": "系统杂交动物"
+          },
+          {
+            "key": "D",
+            "text": "遗传非限定动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1174,7 +1212,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:07:04.231Z"
+        "seenAt": "2026-12-19T08:07:09.638Z"
       }
     ],
     "startQuestion": 2,
