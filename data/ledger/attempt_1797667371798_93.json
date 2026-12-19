@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:13.763Z",
+  "exportedAt": "2026-12-19T08:11:19.361Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:11:05.055Z",
-    "lastSeenAt": "2026-12-19T08:11:10.640Z",
+    "lastActiveAt": "2026-12-19T08:11:17.577Z",
+    "lastSeenAt": "2026-12-19T08:11:17.584Z",
     "questions": [
       {
         "answer": [
@@ -2051,9 +2051,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C"
+        ],
+        "bankNumber": 320,
+        "confidence": null,
         "num": 56,
-        "type": "multiple",
-        "stem": "诱发性疾病动物模型的生物性致病因素有（ ） 。",
         "options": [
           {
             "key": "A",
@@ -2072,17 +2076,44 @@
             "text": "激素"
           }
         ],
-        "answer": [
-          "A",
-          "C"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:11:10.640Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "诱发性疾病动物模型的生物性致病因素有（ ） 。",
+        "support": null,
+        "type": "multiple"
+      },
+      {
+        "num": 57,
+        "type": "multiple",
+        "stem": "实验动物患病死亡的，应当及时 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "查明原因"
+          },
+          {
+            "key": "B",
+            "text": "掩埋"
+          },
+          {
+            "key": "C",
+            "text": "妥善处理"
+          },
+          {
+            "key": "D",
+            "text": "记录在案"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:11:10.640Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:11:17.584Z"
       }
     ],
     "startQuestion": 2,
