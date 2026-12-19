@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:12:48.463Z",
+  "exportedAt": "2026-12-19T08:12:54.311Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:12:46.667Z",
-    "lastSeenAt": "2026-12-19T08:12:46.673Z",
+    "lastActiveAt": "2026-12-19T08:12:52.510Z",
+    "lastSeenAt": "2026-12-19T08:12:52.517Z",
     "questions": [
       {
         "answer": [
@@ -2491,9 +2491,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 185,
+        "confidence": 0.82,
         "num": 70,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-19T08:12:51.785Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "家兔眼球大，便于手术和观察，可以制作角膜瘢痕模型、眼球前房内组织移植模型。（ ）",
+        "support": {
+          "A": 0.82,
+          "B": 0.18
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 71,
+        "type": "judgment",
+        "stem": "小型猪皮肤的毛发疏密，皮肤各层厚度、皮下脂肪、表皮形态等组织学结构与人相似。（ ）",
         "options": [
           {
             "key": "A",
@@ -2511,7 +2539,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:12:46.673Z"
+        "seenAt": "2026-12-19T08:12:52.517Z"
       }
     ],
     "startQuestion": 2,
