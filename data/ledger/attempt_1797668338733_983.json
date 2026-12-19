@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:25:18.778Z",
+  "exportedAt": "2026-12-19T08:25:31.577Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:25:16.220Z",
+    "lastSeenAt": "2026-12-19T08:25:29.170Z",
     "questions": [
       {
         "answer": [
@@ -1011,6 +1011,34 @@
         "support": {
           "A": 0.95,
           "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 83,
+        "confidence": 0.8,
+        "num": 84,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:25:29.170Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物康乐是指动物自身感受的状态，指动物个体在某个特定时间段或整个生命周期内生理和精神与所处环境的协调状况。",
+        "support": {
+          "A": 0.8,
+          "B": 0.2
         },
         "type": "judgment"
       }
