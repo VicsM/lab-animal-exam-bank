@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:06:57.565Z",
+  "updatedAt": "2026-12-19T08:07:23.836Z",
   "questions": [
     {
       "id": "q001",
@@ -9096,6 +9096,38 @@
       "explanation": "课程文本列出遗传学、微生物及寄生虫学、环境、营养等质量控制；A、B、C均为其组成部分，综合应为D。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:06:57.565Z"
+    },
+    {
+      "id": "q315",
+      "number": 315,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "根据耳孔法，用打孔机在耳朵打孔后，必须用消毒过的 （ ） 抹在打孔局部，以免伤口愈合过程中将耳孔闭合",
+      "options": [
+        {
+          "key": "A",
+          "text": "滑石粉"
+        },
+        {
+          "key": "B",
+          "text": "石炭酸"
+        },
+        {
+          "key": "C",
+          "text": "碘酒"
+        },
+        {
+          "key": "D",
+          "text": "酒精"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 滑石粉",
+      "explanation": "打孔后涂抹消毒滑石粉，可防止创面粘连闭合，保持耳孔通畅。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:07:23.836Z"
     }
   ]
 }
