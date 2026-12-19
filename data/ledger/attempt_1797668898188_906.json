@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:31:10.706Z",
+  "exportedAt": "2026-12-19T08:31:26.666Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:31:02.893Z",
+    "lastSeenAt": "2026-12-19T08:31:24.063Z",
     "questions": [
       {
         "answer": [
@@ -601,6 +601,44 @@
         "source": "llm",
         "stem": "下列关于地鼠在医学研究中的应用的描述错误的是 （ ) 。",
         "support": null,
+        "type": "single"
+      },
+      {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 231,
+        "confidence": 0.9,
+        "num": 17,
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:31:24.063Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中具有冬眠习性，9℃以下即会出现冬眠的动物是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.1,
+          "C": 0.1,
+          "D": 0.9
+        },
         "type": "single"
       }
     ],
