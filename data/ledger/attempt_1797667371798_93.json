@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:04:42.510Z",
+  "exportedAt": "2026-12-19T08:04:49.364Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:04:40.876Z",
-    "lastSeenAt": "2026-12-19T08:04:40.880Z",
+    "lastActiveAt": "2026-12-19T08:04:47.750Z",
+    "lastSeenAt": "2026-12-19T08:04:47.755Z",
     "questions": [
       {
         "answer": [
@@ -467,9 +467,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 23,
+        "confidence": 0.95,
         "num": 14,
-        "type": "single",
-        "stem": "下列动物胆小，不会攀登、一般不伤人的动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -488,6 +491,41 @@
             "text": "地鼠"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:04:47.028Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物胆小，不会攀登、一般不伤人的动物是 （ ） 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 15,
+        "type": "single",
+        "stem": "犬常用的实验与研究是（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "热原试验"
+          },
+          {
+            "key": "B",
+            "text": "新药临床前毒性试验"
+          },
+          {
+            "key": "C",
+            "text": "避孕药研究"
+          },
+          {
+            "key": "D",
+            "text": "抗艾滋病研究"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -495,7 +533,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:04:40.880Z"
+        "seenAt": "2026-12-19T08:04:47.755Z"
       }
     ],
     "startQuestion": 2,
