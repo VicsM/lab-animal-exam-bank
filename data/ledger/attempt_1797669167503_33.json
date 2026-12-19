@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:08.865Z",
+  "exportedAt": "2026-12-19T08:41:12.986Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:41:06.260Z",
-    "lastSeenAt": "2026-12-19T08:41:06.274Z",
+    "lastActiveAt": "2026-12-19T08:41:10.988Z",
+    "lastSeenAt": "2026-12-19T08:41:11.001Z",
     "questions": [
       {
         "answer": [
@@ -2721,9 +2721,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 148,
+        "confidence": 0.82,
         "num": 77,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-19T08:41:10.248Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "小型猪皮肤的毛发疏密，皮肤各层厚度、皮下脂肪、表皮形态等组织学结构与人相似。（ ）",
+        "support": {
+          "A": 0.82,
+          "B": 0.12
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 78,
+        "type": "judgment",
+        "stem": "小型猪可以用于皮肤激光损伤的研究。（ ）",
         "options": [
           {
             "key": "A",
@@ -2741,7 +2769,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:41:06.274Z"
+        "seenAt": "2026-12-19T08:41:11.001Z"
       }
     ],
     "startQuestion": 2,
