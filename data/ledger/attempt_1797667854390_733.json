@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-19T08:10:54.910Z",
+  "attempt": {
+    "attempt": 6,
+    "events": [
+      {
+        "at": "2026-12-19T08:10:54.390Z",
+        "num": 4,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "84",
+    "id": "attempt_1797667854390_733",
+    "lastActiveAt": "2026-12-19T08:10:54.394Z",
+    "questions": [
+      {
+        "num": 4,
+        "type": "single",
+        "stem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
+        "options": [
+          {
+            "key": "A",
+            "text": "实验动物管理条例"
+          },
+          {
+            "key": "B",
+            "text": "实验动物管理办法"
+          },
+          {
+            "key": "C",
+            "text": "实验动物质量管理办法"
+          },
+          {
+            "key": "D",
+            "text": "实验动物许可证管理办法"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:10:54.396Z"
+      }
+    ],
+    "startQuestion": 4,
+    "startStem": "1988年，由国家科学技术委员会颁布的实验动物管理法规是( )。",
+    "startedAt": "2026-12-19T08:10:54.390Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
+    "lastSeenAt": "2026-12-19T08:10:54.396Z"
+  }
+}
