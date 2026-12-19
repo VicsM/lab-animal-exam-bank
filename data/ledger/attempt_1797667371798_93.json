@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:42.042Z",
+  "exportedAt": "2026-12-19T08:11:47.509Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:11:40.396Z",
-    "lastSeenAt": "2026-12-19T08:11:40.402Z",
+    "lastActiveAt": "2026-12-19T08:11:45.819Z",
+    "lastSeenAt": "2026-12-19T08:11:45.825Z",
     "questions": [
       {
         "answer": [
@@ -2206,9 +2206,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 176,
+        "confidence": 0.82,
         "num": 60,
-        "type": "multiple",
-        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
         "options": [
           {
             "key": "A",
@@ -2227,6 +2231,33 @@
             "text": "操作"
           }
         ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-19T08:11:45.096Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
+        "support": {
+          "A": 0.15,
+          "B": 0.35,
+          "C": 0.82,
+          "D": 0.86
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 61,
+        "type": "judgment",
+        "stem": "比较医学是对比研究人与实验动物，动物与实验动物，不同种的实验动物，不同品种、品系的实验动物间的基本生命现象及其相互关系的一门新兴学科。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2234,7 +2265,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:11:40.402Z"
+        "seenAt": "2026-12-19T08:11:45.825Z"
       }
     ],
     "startQuestion": 2,
