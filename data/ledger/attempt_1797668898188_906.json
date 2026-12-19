@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:51.677Z",
+  "exportedAt": "2026-12-19T08:40:02.656Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:39:49.255Z",
+    "lastSeenAt": "2026-12-19T08:39:59.827Z",
     "questions": [
       {
         "answer": [
@@ -2283,6 +2283,34 @@
           "D": 0.8
         },
         "type": "multiple"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 135,
+        "confidence": 0.9,
+        "num": 61,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:39:59.827Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物具有对遗传学、应用、微生物学监控、生长速度控制方面要求的四大特点。",
+        "support": {
+          "A": 0.1,
+          "B": 0.9
+        },
+        "type": "judgment"
       }
     ],
     "startQuestion": 1,
