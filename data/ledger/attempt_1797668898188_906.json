@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:39:34.980Z",
+  "exportedAt": "2026-12-19T08:39:46.309Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:39:32.228Z",
+    "lastSeenAt": "2026-12-19T08:39:43.076Z",
     "questions": [
       {
         "answer": [
@@ -2201,6 +2201,47 @@
           "B": 0.95,
           "C": 0.72,
           "D": 0.68
+        },
+        "type": "multiple"
+      },
+      {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 133,
+        "confidence": 0.8,
+        "num": 59,
+        "options": [
+          {
+            "key": "A",
+            "text": "生理福利和心理福利"
+          },
+          {
+            "key": "B",
+            "text": "环境福利"
+          },
+          {
+            "key": "C",
+            "text": "卫生福利"
+          },
+          {
+            "key": "D",
+            "text": "行为福利"
+          }
+        ],
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-19T08:39:43.076Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物福利概念的基本要素包括____。",
+        "support": {
+          "A": 0.85,
+          "B": 0.8,
+          "C": 0.8,
+          "D": 0.9
         },
         "type": "multiple"
       }
