@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:47.527Z",
+  "exportedAt": "2026-12-19T08:15:56.688Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:15:45.160Z",
+    "lastSeenAt": "2026-12-19T08:15:54.294Z",
     "questions": [
       {
         "answer": [
@@ -1097,6 +1097,44 @@
         "support": {
           "A": 0.93,
           "B": 0.15,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 233,
+        "confidence": 0.95,
+        "num": 35,
+        "options": [
+          {
+            "key": "A",
+            "text": "0.2 -0.8"
+          },
+          {
+            "key": "B",
+            "text": "1-4"
+          },
+          {
+            "key": "C",
+            "text": "5-6"
+          },
+          {
+            "key": "D",
+            "text": "6-7"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:15:54.294Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠灌胃容量通常为（ ） mL。",
+        "support": {
+          "A": 0.15,
+          "B": 0.95,
           "C": 0.1,
           "D": 0.05
         },
