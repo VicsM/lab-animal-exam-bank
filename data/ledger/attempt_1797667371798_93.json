@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:47.991Z",
+  "exportedAt": "2026-12-19T08:13:51.912Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:13:46.332Z",
-    "lastSeenAt": "2026-12-19T08:13:46.340Z",
+    "lastActiveAt": "2026-12-19T08:13:50.186Z",
+    "lastSeenAt": "2026-12-19T08:13:50.192Z",
     "questions": [
       {
         "answer": [
@@ -2709,9 +2709,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 289,
+        "confidence": 0.9,
         "num": 78,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:13:49.463Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "雌性豚鼠具有无孔的阴道闭合膜，发情时张开，非发情期闭合。（ ）",
+        "support": {
+          "A": 0.9,
+          "B": 0.1
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 79,
+        "type": "judgment",
+        "stem": "犬颈部的交惑神经、迷走神经和减压神经是分别存在、独立行走的，观察减压神经对心脏的作用，必须选用犬。（ ）",
         "options": [
           {
             "key": "A",
@@ -2729,7 +2757,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:13:46.340Z"
+        "seenAt": "2026-12-19T08:13:50.192Z"
       }
     ],
     "startQuestion": 2,
