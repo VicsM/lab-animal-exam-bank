@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:07:26.407Z",
+  "exportedAt": "2026-12-19T08:08:00.544Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:07:19.728Z",
-    "lastSeenAt": "2026-12-19T08:07:23.372Z",
+    "lastActiveAt": "2026-12-19T08:07:58.185Z",
+    "lastSeenAt": "2026-12-19T08:07:58.189Z",
     "questions": [
       {
         "answer": [
@@ -1222,9 +1222,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": null,
+        "confidence": null,
         "num": 34,
-        "type": "single",
-        "stem": "根据耳孔法，用打孔机在耳朵打孔后，必须用消毒过的 （ ） 抹在打孔局部，以免伤口愈合过程中将耳孔闭合",
         "options": [
           {
             "key": "A",
@@ -1243,16 +1246,44 @@
             "text": "酒精"
           }
         ],
-        "answer": [
-          "A"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-19T08:07:23.372Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "根据耳孔法，用打孔机在耳朵打孔后，必须用消毒过的 （ ） 抹在打孔局部，以免伤口愈合过程中将耳孔闭合",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 35,
+        "type": "single",
+        "stem": "一种动物冠状动脉循环的解剖与血液动力学上均与人相似，高胆固醇食物极易出现典型的动脉粥样硬化病灶，其是研究人动脉粥样硬化的极好动物模型。这种动物是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "猪"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猴"
+          },
+          {
+            "key": "D",
+            "text": "猫"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-19T08:07:23.372Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-19T08:07:58.189Z"
       }
     ],
     "startQuestion": 2,
