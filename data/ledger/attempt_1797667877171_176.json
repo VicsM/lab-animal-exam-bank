@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:11:26.759Z",
+  "exportedAt": "2026-12-19T08:11:32.844Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:11:24.014Z",
+    "lastSeenAt": "2026-12-19T08:11:30.381Z",
     "questions": [
       {
         "answer": [
@@ -50,6 +50,44 @@
           "B": 0.05,
           "C": 0.08,
           "D": 0.03
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 39,
+        "confidence": 0.97,
+        "num": 7,
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
+        "rawConfidence": 0.97,
+        "recordedAt": "2026-12-19T08:11:30.381Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "狗被患狂犬病的病狗咬伤，经伤口感染狂犬病，这种传播是( )。",
+        "support": {
+          "A": 0.97,
+          "B": 0.03,
+          "C": 0.08,
+          "D": 0.05
         },
         "type": "single"
       }
