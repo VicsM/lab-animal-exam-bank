@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:38:11.198Z",
+  "exportedAt": "2026-12-19T08:38:16.651Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:38:07.045Z",
+    "lastSeenAt": "2026-12-19T08:38:14.260Z",
     "questions": [
       {
         "answer": [
@@ -2008,6 +2008,41 @@
           "D": 0.96
         },
         "type": "multiple"
+      },
+      {
+        "num": 54,
+        "type": "multiple",
+        "stem": "下面关于裸大鼠的描述正确的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "无胸腺，仅有胸腺残迹或异常的胸腺上皮"
+          },
+          {
+            "key": "B",
+            "text": "缺乏正常分化的T淋巴细胞"
+          },
+          {
+            "key": "C",
+            "text": "对乙脑弱毒株完全没有细胞免疫反应"
+          },
+          {
+            "key": "D",
+            "text": "B淋巴细胞正常，在开放环境中饲养不会立刻死亡"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:38:14.260Z"
       }
     ],
     "startQuestion": 1,
