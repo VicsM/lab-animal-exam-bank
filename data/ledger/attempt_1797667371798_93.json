@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:09:29.757Z",
+  "exportedAt": "2026-12-19T08:09:36.562Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:09:28.083Z",
-    "lastSeenAt": "2026-12-19T08:09:28.089Z",
+    "lastActiveAt": "2026-12-19T08:09:34.927Z",
+    "lastSeenAt": "2026-12-19T08:09:34.934Z",
     "questions": [
       {
         "answer": [
@@ -1660,9 +1660,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 122,
+        "confidence": 0.78,
         "num": 46,
-        "type": "multiple",
-        "stem": "实验用动物包括 （ ） 等动物。",
         "options": [
           {
             "key": "A",
@@ -1681,6 +1686,41 @@
             "text": "动物细胞"
           }
         ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-19T08:09:34.201Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验用动物包括 （ ） 等动物。",
+        "support": {
+          "A": 0.95,
+          "B": 0.78,
+          "C": 0.78,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 47,
+        "type": "multiple",
+        "stem": "遗传修饰动物包括( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "转基因动物"
+          },
+          {
+            "key": "B",
+            "text": "基因定位突变动物"
+          },
+          {
+            "key": "C",
+            "text": "诱变突变动物"
+          },
+          {
+            "key": "D",
+            "text": "克隆动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1688,7 +1728,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:09:28.089Z"
+        "seenAt": "2026-12-19T08:09:34.934Z"
       }
     ],
     "startQuestion": 2,
