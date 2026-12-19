@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:40:39.837Z",
+  "exportedAt": "2026-12-19T08:40:44.467Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:40:36.916Z",
-    "lastSeenAt": "2026-12-19T08:40:36.928Z",
+    "lastActiveAt": "2026-12-19T08:40:41.296Z",
+    "lastSeenAt": "2026-12-19T08:40:41.309Z",
     "questions": [
       {
         "answer": [
@@ -2578,9 +2578,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 74,
+        "confidence": 0.9,
         "num": 72,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-19T08:40:40.548Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "小型猪的皮肤对刺激物不如犬皮肤敏感，因而小型猪不适合用于局部刺激反应研究。（ ）",
+        "support": {
+          "A": 0.1,
+          "B": 0.9
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 73,
+        "type": "judgment",
+        "stem": "犬颈部的交惑神经、迷走神经和减压神经是分别存在、独立行走的，观察减压神经对心脏的作用，必须选用犬。（ ）",
         "options": [
           {
             "key": "A",
@@ -2598,7 +2626,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:40:36.928Z"
+        "seenAt": "2026-12-19T08:40:41.309Z"
       }
     ],
     "startQuestion": 2,
