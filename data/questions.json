@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:25:41.178Z",
+  "updatedAt": "2026-12-19T08:27:36.306Z",
   "questions": [
     {
       "id": "q001",
@@ -9418,6 +9418,30 @@
       "explanation": "啮齿类实验动物可携带汉坦病毒等引起流行性出血热，属较严重的人畜共患病；其他选项主要对应兔、犬、猴等。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:24:41.488Z"
+    },
+    {
+      "id": "q348",
+      "number": 348,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "豚鼠听力特别迟钝，不能用于噪声对听力影响的研究。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "豚鼠听觉较灵敏，常作为噪声性听力损伤研究的实验动物，题干说法错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:27:36.306Z"
     }
   ]
 }
