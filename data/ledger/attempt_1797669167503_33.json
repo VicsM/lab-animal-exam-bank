@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:41:03.130Z",
+  "exportedAt": "2026-12-19T08:41:08.865Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:41:01.071Z",
-    "lastSeenAt": "2026-12-19T08:41:01.086Z",
+    "lastActiveAt": "2026-12-19T08:41:06.260Z",
+    "lastSeenAt": "2026-12-19T08:41:06.274Z",
     "questions": [
       {
         "answer": [
@@ -2693,9 +2693,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 349,
+        "confidence": 0.95,
         "num": 76,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:41:05.521Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "犬不是红绿色盲，可以用红绿色信号作为条件刺激来进行条件反射试验。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 77,
+        "type": "judgment",
+        "stem": "小型猪皮肤的毛发疏密，皮肤各层厚度、皮下脂肪、表皮形态等组织学结构与人相似。（ ）",
         "options": [
           {
             "key": "A",
@@ -2713,7 +2741,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:41:01.086Z"
+        "seenAt": "2026-12-19T08:41:06.274Z"
       }
     ],
     "startQuestion": 2,
