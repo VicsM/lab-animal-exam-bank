@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:33.139Z",
+  "exportedAt": "2026-12-19T08:15:38.206Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -1032,9 +1032,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 331,
+        "confidence": null,
         "num": 33,
-        "type": "single",
-        "stem": "用外科手术方法复制大鼠肺水肿动物模型，应属于（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1053,16 +1056,13 @@
             "text": "免疫缺陷动物模型"
           }
         ],
-        "answer": [
-          "A"
-        ],
-        "source": "llm",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "recordedAt": "2026-12-19T08:15:30.540Z",
         "selectedOk": true,
-        "recordedAt": "2026-12-19T08:15:30.540Z"
+        "source": "llm",
+        "stem": "用外科手术方法复制大鼠肺水肿动物模型，应属于（ ） 。",
+        "support": null,
+        "type": "single"
       }
     ],
     "startQuestion": 6,
