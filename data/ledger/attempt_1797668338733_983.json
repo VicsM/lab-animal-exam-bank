@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:20:41.387Z",
+  "exportedAt": "2026-12-19T08:20:45.363Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:20:33.713Z",
+    "lastSeenAt": "2026-12-19T08:20:42.859Z",
     "questions": [
       {
         "answer": [
@@ -360,6 +360,40 @@
         "stem": "一个良好的疾病动物模型应具有以下特点: （ ） 。",
         "support": null,
         "type": "multiple"
+      },
+      {
+        "num": 57,
+        "type": "multiple",
+        "stem": "直接标号法是使用染色剂直接在实验动物的（ ） 上编写号码的方法。",
+        "options": [
+          {
+            "key": "A",
+            "text": "头部"
+          },
+          {
+            "key": "B",
+            "text": "被毛"
+          },
+          {
+            "key": "C",
+            "text": "肢体"
+          },
+          {
+            "key": "D",
+            "text": "耳朵"
+          }
+        ],
+        "answer": [
+          "B",
+          "D"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:20:42.859Z"
       }
     ],
     "startQuestion": 48,
