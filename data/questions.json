@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:07:23.836Z",
+  "updatedAt": "2026-12-19T08:08:06.326Z",
   "questions": [
     {
       "id": "q001",
@@ -379,9 +379,11 @@
         }
       ],
       "answer": [
-        "B"
+        "D"
       ],
-      "answerText": "B. 犬"
+      "answerText": "D. 大鼠",
+      "explanation": "大鼠视力很差且为红绿色盲，双眼侧置、双眼重合视角小，难以看清正前方景物；其余选项不符。",
+      "verifiedAt": "2026-12-19T08:08:06.326Z"
     },
     {
       "id": "q014",
