@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:31:32.224Z",
+  "exportedAt": "2026-12-19T08:31:38.023Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:31:29.597Z",
+    "lastSeenAt": "2026-12-19T08:31:35.684Z",
     "questions": [
       {
         "answer": [
@@ -678,6 +678,39 @@
           "D": 0.1
         },
         "type": "single"
+      },
+      {
+        "num": 19,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠性情温顺，容易捕捉，一般不会主动伤人"
+          },
+          {
+            "key": "B",
+            "text": "一旦逃出笼外过夜则恢复野性，行动敏捷难以捕捉"
+          },
+          {
+            "key": "C",
+            "text": "当饲养室内有人时，小鼠活动不受限制，甚至四处活动"
+          },
+          {
+            "key": "D",
+            "text": "受到惊吓时，小鼠尾巴会挺直并猛力甩动"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:31:35.684Z"
       }
     ],
     "startQuestion": 1,
