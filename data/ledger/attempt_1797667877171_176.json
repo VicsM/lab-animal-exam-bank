@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:13:24.737Z",
+  "exportedAt": "2026-12-19T08:13:31.337Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:13:22.394Z",
+    "lastSeenAt": "2026-12-19T08:13:28.971Z",
     "questions": [
       {
         "answer": [
@@ -463,6 +463,44 @@
           "B": 0.1,
           "C": 0.05,
           "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 17,
+        "confidence": 0.98,
+        "num": 18,
+        "options": [
+          {
+            "key": "A",
+            "text": "腭或咽部无扁桃体"
+          },
+          {
+            "key": "B",
+            "text": "骨髓为红骨髓和黄骨髓，终生造血"
+          },
+          {
+            "key": "C",
+            "text": "皮肤无汗腺"
+          },
+          {
+            "key": "D",
+            "text": "巨核细胞的核较大"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:13:28.971Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于小鼠的描述错误的是（ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.98,
+          "C": 0.1,
+          "D": 0.05
         },
         "type": "single"
       }
