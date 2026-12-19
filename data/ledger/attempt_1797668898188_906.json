@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:28:20.567Z",
+  "exportedAt": "2026-12-19T08:28:26.522Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,11 +13,15 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
+    "lastSeenAt": "2026-12-19T08:28:24.135Z",
     "questions": [
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 86,
+        "confidence": 0.95,
         "num": 1,
-        "type": "single",
-        "stem": "实验动物种子应当 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -36,21 +40,24 @@
             "text": "来源于净化后的无菌动物"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:28:18.209Z"
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:28:24.135Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物种子应当 （ ） 。",
+        "support": {
+          "A": 0.15,
+          "B": 0.2,
+          "C": 0.95,
+          "D": 0.1
+        },
+        "type": "single"
       }
     ],
     "startQuestion": 1,
     "startStem": "实验动物种子应当 （ ） 。",
     "startedAt": "2026-12-19T08:28:18.188Z",
     "status": "in_progress",
-    "url": "https://lac1.jnu.edu.cn/examStart?examId=84",
-    "lastSeenAt": "2026-12-19T08:28:18.209Z"
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=84"
   }
 }
