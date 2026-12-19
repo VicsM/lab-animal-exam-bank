@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:35:08.977Z",
+  "exportedAt": "2026-12-19T08:35:13.405Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797669167503_33",
-    "lastActiveAt": "2026-12-19T08:35:07.179Z",
-    "lastSeenAt": "2026-12-19T08:35:07.188Z",
+    "lastActiveAt": "2026-12-19T08:35:11.738Z",
+    "lastSeenAt": "2026-12-19T08:35:11.748Z",
     "questions": [
       {
         "answer": [
@@ -733,9 +733,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 20,
+        "confidence": 0.98,
         "num": 21,
-        "type": "single",
-        "stem": "下列动物中垂体一肾上腺系统发达垂体摘除容易的动物是（ ）。",
         "options": [
           {
             "key": "A",
@@ -754,6 +757,41 @@
             "text": "豚鼠"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:35:11.003Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中垂体一肾上腺系统发达垂体摘除容易的动物是（ ）。",
+        "support": {
+          "A": 0.15,
+          "B": 0.98,
+          "C": 0.15,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 22,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胃属单室胃"
+          },
+          {
+            "key": "B",
+            "text": "小鼠有胆囊"
+          },
+          {
+            "key": "C",
+            "text": "胰腺像脂肪组织"
+          },
+          {
+            "key": "D",
+            "text": "腭或咽部有扁桃体"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -761,7 +799,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:35:07.188Z"
+        "seenAt": "2026-12-19T08:35:11.748Z"
       }
     ],
     "startQuestion": 2,
