@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:05:30.795Z",
+  "exportedAt": "2026-12-19T08:05:36.442Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797667371798_93",
     "lastActiveAt": "2026-12-19T08:05:28.985Z",
-    "lastSeenAt": "2026-12-19T08:05:28.990Z",
+    "lastSeenAt": "2026-12-19T08:05:33.926Z",
     "questions": [
       {
         "answer": [
@@ -830,14 +830,16 @@
             "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
           }
         ],
-        "answer": [],
-        "source": "",
+        "answer": [
+          "D"
+        ],
+        "source": "llm",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-19T08:05:28.990Z"
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:05:33.926Z"
       }
     ],
     "startQuestion": 2,
