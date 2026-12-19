@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:32:57.344Z",
+  "exportedAt": "2026-12-19T08:33:06.027Z",
   "attempt": {
     "attempt": 4,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "85",
     "id": "attempt_1797669167503_33",
     "lastActiveAt": "2026-12-19T08:32:47.512Z",
-    "lastSeenAt": "2026-12-19T08:32:55.022Z",
+    "lastSeenAt": "2026-12-19T08:33:03.639Z",
     "questions": [
       {
         "answer": [
@@ -50,6 +50,44 @@
           "B": 0.05,
           "C": 0.02,
           "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 229,
+        "confidence": 0.98,
+        "num": 3,
+        "options": [
+          {
+            "key": "A",
+            "text": "人类"
+          },
+          {
+            "key": "B",
+            "text": "禽类"
+          },
+          {
+            "key": "C",
+            "text": "家畜类"
+          },
+          {
+            "key": "D",
+            "text": "鱼类"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-19T08:33:03.639Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "比较医学是对实验动物与( ) 基本生命现象的异同进行比较研究的分支学科。",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.12,
+          "D": 0.05
         },
         "type": "single"
       }
