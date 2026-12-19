@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:09:19.664Z",
+  "exportedAt": "2026-12-19T08:09:29.757Z",
   "attempt": {
     "attempt": 2,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797667371798_93",
-    "lastActiveAt": "2026-12-19T08:09:18.059Z",
-    "lastSeenAt": "2026-12-19T08:09:18.065Z",
+    "lastActiveAt": "2026-12-19T08:09:28.083Z",
+    "lastSeenAt": "2026-12-19T08:09:28.089Z",
     "questions": [
       {
         "answer": [
@@ -1620,9 +1620,14 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 46,
+        "confidence": 0.72,
         "num": 45,
-        "type": "multiple",
-        "stem": "实验动物具有的三大特点是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1641,6 +1646,41 @@
             "text": "以上都错"
           }
         ],
+        "rawConfidence": 0.72,
+        "recordedAt": "2026-12-19T08:09:27.356Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物具有的三大特点是 （ ） 。",
+        "support": {
+          "A": 0.78,
+          "B": 0.72,
+          "C": 0.9,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 46,
+        "type": "multiple",
+        "stem": "实验用动物包括 （ ） 等动物。",
+        "options": [
+          {
+            "key": "A",
+            "text": "实验动物"
+          },
+          {
+            "key": "B",
+            "text": "野生动物"
+          },
+          {
+            "key": "C",
+            "text": "家畜（禽）"
+          },
+          {
+            "key": "D",
+            "text": "动物细胞"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1648,7 +1688,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-19T08:09:18.065Z"
+        "seenAt": "2026-12-19T08:09:28.089Z"
       }
     ],
     "startQuestion": 2,
