@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:23:59.723Z",
+  "exportedAt": "2026-12-19T08:24:04.561Z",
   "attempt": {
     "attempt": 10,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668338733_983",
     "lastActiveAt": "2026-12-19T08:18:58.741Z",
-    "lastSeenAt": "2026-12-19T08:23:57.382Z",
+    "lastSeenAt": "2026-12-19T08:24:02.229Z",
     "questions": [
       {
         "answer": [
@@ -790,6 +790,34 @@
         "support": {
           "A": 0.1,
           "B": 0.9
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 264,
+        "confidence": 0.95,
+        "num": 76,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-19T08:24:02.229Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠对环境中的粉尘、氨气和硫化氢较为敏感。（ ）",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
         },
         "type": "judgment"
       }
