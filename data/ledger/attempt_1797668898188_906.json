@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:30:24.705Z",
+  "exportedAt": "2026-12-19T08:30:30.731Z",
   "attempt": {
     "attempt": 11,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797668898188_906",
     "lastActiveAt": "2026-12-19T08:28:18.198Z",
-    "lastSeenAt": "2026-12-19T08:30:22.151Z",
+    "lastSeenAt": "2026-12-19T08:30:28.265Z",
     "questions": [
       {
         "answer": [
@@ -427,6 +427,39 @@
           "D": 0.02
         },
         "type": "single"
+      },
+      {
+        "num": 12,
+        "type": "single",
+        "stem": "近交系动物的缺点表现在 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "遗传组成的局限性，导致各品系间具有不同的基因型和表型"
+          },
+          {
+            "key": "B",
+            "text": "近交衰退导致生活力和生育力的下降"
+          },
+          {
+            "key": "C",
+            "text": "易于发生遗传漂变，产生性状分离"
+          },
+          {
+            "key": "D",
+            "text": "易于产生突变基因，产生自发性疾病"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:30:28.265Z"
       }
     ],
     "startQuestion": 1,
