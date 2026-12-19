@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-19T08:15:29.180Z",
+  "exportedAt": "2026-12-19T08:15:33.139Z",
   "attempt": {
     "attempt": 8,
     "events": [
@@ -13,7 +13,7 @@
     "examId": "84",
     "id": "attempt_1797667877171_176",
     "lastActiveAt": "2026-12-19T08:11:17.175Z",
-    "lastSeenAt": "2026-12-19T08:15:26.786Z",
+    "lastSeenAt": "2026-12-19T08:15:30.540Z",
     "questions": [
       {
         "answer": [
@@ -1030,6 +1030,39 @@
           "D": 0.1
         },
         "type": "single"
+      },
+      {
+        "num": 33,
+        "type": "single",
+        "stem": "用外科手术方法复制大鼠肺水肿动物模型，应属于（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "诱发性疾病动物模型"
+          },
+          {
+            "key": "B",
+            "text": "自发性疾病动物模型"
+          },
+          {
+            "key": "C",
+            "text": "抗疾病动物模型"
+          },
+          {
+            "key": "D",
+            "text": "免疫缺陷动物模型"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "source": "llm",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": true,
+        "recordedAt": "2026-12-19T08:15:30.540Z"
       }
     ],
     "startQuestion": 6,
