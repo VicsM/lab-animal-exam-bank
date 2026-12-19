@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:17:09.085Z",
+  "updatedAt": "2026-12-19T08:17:12.593Z",
   "questions": [
     {
       "id": "q001",
@@ -9661,6 +9661,38 @@
       "explanation": "小鼠出生时体重约1～1.5 g，并非5 g；其余描述符合小鼠特征。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:17:09.085Z"
+    },
+    {
+      "id": "q334",
+      "number": 334,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "对动物实验室的器材进行消毒灭菌效果最好的设备是（）",
+      "options": [
+        {
+          "key": "A",
+          "text": "热水器"
+        },
+        {
+          "key": "B",
+          "text": "紫外线灯"
+        },
+        {
+          "key": "C",
+          "text": "臭氧发生器"
+        },
+        {
+          "key": "D",
+          "text": "高压灭菌柜"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 高压灭菌柜",
+      "explanation": "高压灭菌柜利用高压蒸汽可有效杀灭细菌、芽孢等，灭菌彻底，适用于耐高温高压的实验器材。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-19T08:17:12.593Z"
     }
   ]
 }
