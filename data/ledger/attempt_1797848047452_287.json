@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:24:42.564Z",
+  "exportedAt": "2026-12-21T10:24:46.653Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:24:40.935Z",
-    "lastSeenAt": "2026-12-21T10:24:40.950Z",
+    "lastActiveAt": "2026-12-21T10:24:44.032Z",
+    "lastSeenAt": "2026-12-21T10:24:44.047Z",
     "questions": [
       {
         "answer": [
@@ -2334,9 +2334,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 62,
+        "confidence": 0.98,
         "num": 62,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:24:43.298Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "实验用动物是指一切可用于实验的动物，但不包括实验动物。",
+        "support": {
+          "A": 0.02,
+          "B": 0.98
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 63,
+        "type": "judgment",
+        "stem": "比较医学是对比研究人与实验动物，动物与实验动物，不同种的实验动物，不同品种、品系的实验动物间的基本生命现象及其相互关系的一门新兴学科。（ ）",
         "options": [
           {
             "key": "A",
@@ -2354,7 +2382,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:24:40.950Z"
+        "seenAt": "2026-12-21T10:24:44.047Z"
       }
     ],
     "startQuestion": 1,
