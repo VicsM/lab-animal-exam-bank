@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:20:04.933Z",
+  "exportedAt": "2026-12-21T10:20:10.566Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:19:58.264Z",
-    "lastSeenAt": "2026-12-21T10:20:02.388Z",
+    "lastActiveAt": "2026-12-21T10:20:08.930Z",
+    "lastSeenAt": "2026-12-21T10:20:08.944Z",
     "questions": [
       {
         "answer": [
@@ -875,9 +875,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 389,
+        "confidence": null,
         "num": 24,
-        "type": "single",
-        "stem": "下列对大鼠描述正确的是 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -896,16 +899,44 @@
             "text": "肝再生能力极强，被切除95%后仍可再生"
           }
         ],
-        "answer": [
-          "C"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-21T10:20:02.388Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列对大鼠描述正确的是 ( ) 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 25,
+        "type": "single",
+        "stem": "下列动物中怀孕期最长，达二个多月，出生后即已长毛、能行走、能吃草的动物是 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "地鼠"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-21T10:20:02.388Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-21T10:20:08.944Z"
       }
     ],
     "startQuestion": 1,
