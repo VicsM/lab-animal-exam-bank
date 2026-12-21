@@ -844,24 +844,40 @@
   }
 
 
-  window.addEventListener('message', (ev) => {
+  window.addEventListener('message', async (ev) => {
     if (ev.source !== window) return;
     const d = ev.data;
     if (!d || d.type !== 'exam-bank-lookup' || !d.item) return;
     const it = d.item;
     const q = { num: Number(it.number), stem: String(it.stem || ''), options: Array.isArray(it.options) ? it.options : [], type: it.type || 'single' };
-    autoSeq++;
+    q.text = q.stem + '\n' + q.options.map(function(o){ return (o.key || '') + '. ' + (o.text || ''); }).join('\n');
+    const seq = ++autoSeq;
     if (autoTimer) clearTimeout(autoTimer);
     autoCollapsed = false; syncAutoCollapsed();
     autoBox.classList.add('eb-on');
-    autoState.textContent = '题号速查 · 第 ' + q.num + ' 题 · 由插件从题库调出';
-    renderAutoQuestion(q, it.answer || []);
-    const ans = it.answerText || ((it.answer || []).join(''));
-    autoAnswer.textContent = '答案：' + ans;
-    autoDetail.textContent = it.explanation || '';
+    autoState.textContent = '题号审阅 · 第 ' + q.num + ' 题 · 正在重新审阅（独立复核）…';
+    renderAutoQuestion(q);
+    autoAnswer.textContent = '…';
+    autoDetail.textContent = '';
     autoEvidence.replaceChildren();
-    autoEvidence.appendChild(mk('div', 'eb-auto-detail', '来源：题库第 ' + q.num + ' 题，按题号直查，不是模型生成。'));
-    try { window.postMessage({ type: 'exam-bank-lookup-done', number: q.num }, '*'); } catch (e) {}
+    let res;
+    try { res = await requestApi('/ask?question=' + encodeURIComponent(q.text) + '&type=' + encodeURIComponent(q.type), { timeout: 90000 }); }
+    catch (e) { res = { ok: false, error: e && e.message ? e.message : String(e) }; }
+    if (seq !== autoSeq) return;
+    if (!res || !res.ok) {
+      autoState.textContent = '题号审阅 · 第 ' + q.num + ' 题 · 失败';
+      autoAnswer.textContent = '';
+      autoDetail.textContent = (res && res.error) ? res.error : '未知错误';
+      try { window.postMessage({ type: 'exam-bank-lookup-failed', number: q.num }, '*'); } catch (e) {}
+      return;
+    }
+    let letters = Array.isArray(res.answer) ? res.answer.map(String) : (String(res.answer || '').toUpperCase().match(/[A-H]/g) || []);
+    autoState.textContent = '题号审阅 · 第 ' + q.num + ' 题 · 已重新审阅';
+    autoAnswer.textContent = '答案：' + letters.join('');
+    renderAutoQuestion(q, letters);
+    autoDetail.textContent = (res.answerText || '') + (res.explanation ? (res.answerText ? '\n' : '') + res.explanation : '');
+    try { renderEvidence(autoEvidence, res.evidence); } catch (e) {}
+    try { window.postMessage({ type: 'exam-bank-lookup-done', number: q.num, answer: letters.join('') }, '*'); } catch (e) {}
   });
 
   window.addEventListener('keydown', (e) => {
