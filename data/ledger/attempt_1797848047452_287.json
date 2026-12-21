@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:29.991Z",
+  "exportedAt": "2026-12-21T10:21:34.799Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:28.375Z",
-    "lastSeenAt": "2026-12-21T10:21:28.389Z",
+    "lastActiveAt": "2026-12-21T10:21:33.173Z",
+    "lastSeenAt": "2026-12-21T10:21:33.186Z",
     "questions": [
       {
         "answer": [
@@ -1330,9 +1330,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 8,
+        "confidence": 1,
         "num": 36,
-        "type": "single",
-        "stem": "与体热的发散有关的环境因素是（ ）。",
         "options": [
           {
             "key": "A",
@@ -1351,6 +1354,41 @@
             "text": "粉尘"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-21T10:21:32.437Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "与体热的发散有关的环境因素是（ ）。",
+        "support": {
+          "A": 1,
+          "B": 0.05,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 37,
+        "type": "single",
+        "stem": "动物实验可用 R=（A＋B＋C）*D+E公式表示，其中R表示在动物实验中实验动物的总反应而D表示（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "动物种间的共同反应"
+          },
+          {
+            "key": "B",
+            "text": "动物的品种品系特有反应"
+          },
+          {
+            "key": "C",
+            "text": "动物的个体反应"
+          },
+          {
+            "key": "D",
+            "text": "环境因素"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1358,7 +1396,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:28.389Z"
+        "seenAt": "2026-12-21T10:21:33.186Z"
       }
     ],
     "startQuestion": 1,
