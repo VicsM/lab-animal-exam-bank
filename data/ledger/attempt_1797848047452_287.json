@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:12.282Z",
+  "exportedAt": "2026-12-21T10:25:16.245Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:10.509Z",
-    "lastSeenAt": "2026-12-21T10:25:10.525Z",
+    "lastActiveAt": "2026-12-21T10:25:13.930Z",
+    "lastSeenAt": "2026-12-21T10:25:13.947Z",
     "questions": [
       {
         "answer": [
@@ -2474,9 +2474,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 65,
+        "confidence": 0.95,
         "num": 67,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:25:13.194Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "动物有适应环境变化并做出反应的能力如改变体温、新陈代谢，增强或减弱饲料消耗量、活动量等，当这种适应属行为性的或生理性时，不会影响动物实验的结果。",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 68,
+        "type": "judgment",
+        "stem": "实验动物最有效的近交方式是亲子和全同胞兄妹交配。（ ）",
         "options": [
           {
             "key": "A",
@@ -2494,7 +2522,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:10.525Z"
+        "seenAt": "2026-12-21T10:25:13.947Z"
       }
     ],
     "startQuestion": 1,
