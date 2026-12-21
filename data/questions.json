@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-19T08:59:05.595Z",
+  "updatedAt": "2026-12-21T04:20:05.934Z",
   "questions": [
     {
       "id": "q001",
@@ -10148,6 +10148,38 @@
       "explanation": "减少原则要求在保证实验科学性和统计学有效性的前提下尽可能少用动物，不能以降低统计学要求为代价。",
       "source": "exam-capture",
       "createdAt": "2026-12-19T08:59:05.595Z"
+    },
+    {
+      "id": "q372",
+      "number": 372,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "以下不属于复制诱发性疾病动物模型的物理诱发因素是（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "机械损伤"
+        },
+        {
+          "key": "B",
+          "text": "噪声"
+        },
+        {
+          "key": "C",
+          "text": "气压"
+        },
+        {
+          "key": "D",
+          "text": "病毒"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 病毒",
+      "explanation": "病毒属于生物性诱发因素；机械损伤、噪声、气压均属于物理性诱发因素。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T04:20:05.934Z"
     }
   ]
 }
