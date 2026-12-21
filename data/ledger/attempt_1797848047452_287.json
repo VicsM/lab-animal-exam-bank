@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:38.497Z",
+  "exportedAt": "2026-12-21T10:25:42.335Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:34.870Z",
-    "lastSeenAt": "2026-12-21T10:25:34.886Z",
+    "lastActiveAt": "2026-12-21T10:25:38.981Z",
+    "lastSeenAt": "2026-12-21T10:25:41.957Z",
     "questions": [
       {
         "answer": [
@@ -2642,9 +2642,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 350,
+        "confidence": 0.8,
         "num": 73,
-        "type": "judgment",
-        "stem": "气温小于9℃时地鼠出现冬眠，此时体温、心率、呼吸频率、基础代谢率均降低。（ ）",
         "options": [
           {
             "key": "A",
@@ -2655,14 +2658,44 @@
             "text": "错误"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:34.886Z"
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-21T10:25:38.241Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "气温小于9℃时地鼠出现冬眠，此时体温、心率、呼吸频率、基础代谢率均降低。（ ）",
+        "support": {
+          "A": 0.8,
+          "B": 0.2
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 74,
+        "type": "judgment",
+        "stem": "小型猪汗腺发达，幼猪和成年猪都耐热。（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "source": "bank",
+        "bankNumber": 376,
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "rawConfidence": 0.95,
+        "confidence": 0.95,
+        "selectedOk": true,
+        "recordedAt": "2026-12-21T10:25:41.957Z"
       }
     ],
     "startQuestion": 1,
