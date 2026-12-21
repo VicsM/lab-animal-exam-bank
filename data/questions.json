@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T11:32:49.498Z",
+  "updatedAt": "2026-12-21T11:34:58.646Z",
   "questions": [
     {
       "id": "q001",
@@ -10770,6 +10770,40 @@
       "explanation": "粉尘可形成气溶胶，刺激动物机体，并作为病原微生物载体和人类变态反应变应原，属于环境因素。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T11:32:49.498Z"
+    },
+    {
+      "id": "q392",
+      "number": 392,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "大鼠常用于（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "神经系统药物的评价"
+        },
+        {
+          "key": "B",
+          "text": "抗呕吐药的筛选和评价"
+        },
+        {
+          "key": "C",
+          "text": "抗炎药物的筛选和评价"
+        },
+        {
+          "key": "D",
+          "text": "心血管系统药物的评价"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 神经系统药物的评价；C. 抗炎药物的筛选和评价；D. 心血管系统药物的评价",
+      "explanation": "大鼠常用于神经系统、抗炎及心血管系统药物评价；大鼠无呕吐反射，不适合抗呕吐药筛选评价。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T11:34:58.646Z"
     }
   ]
 }
