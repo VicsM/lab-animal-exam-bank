@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:22:24.826Z",
+  "exportedAt": "2026-12-21T10:22:30.143Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:22:23.236Z",
-    "lastSeenAt": "2026-12-21T10:22:23.253Z",
+    "lastActiveAt": "2026-12-21T10:22:28.335Z",
+    "lastSeenAt": "2026-12-21T10:22:28.350Z",
     "questions": [
       {
         "answer": [
@@ -1712,9 +1712,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 202,
+        "confidence": 0.72,
         "num": 46,
-        "type": "multiple",
-        "stem": "购买实验动物的注意事项有（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1733,6 +1738,41 @@
             "text": "应对动物进行标记或特殊编号"
           }
         ],
+        "rawConfidence": 0.72,
+        "recordedAt": "2026-12-21T10:22:27.601Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "购买实验动物的注意事项有（ ） 。",
+        "support": {
+          "A": 0.98,
+          "B": 0.95,
+          "C": 0.72,
+          "D": 0.2
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 47,
+        "type": "multiple",
+        "stem": "实验动物病原体分为哪几大类 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "细菌"
+          },
+          {
+            "key": "B",
+            "text": "病毒"
+          },
+          {
+            "key": "C",
+            "text": "寄生虫"
+          },
+          {
+            "key": "D",
+            "text": "微生物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1740,7 +1780,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:22:23.253Z"
+        "seenAt": "2026-12-21T10:22:28.350Z"
       }
     ],
     "startQuestion": 1,
