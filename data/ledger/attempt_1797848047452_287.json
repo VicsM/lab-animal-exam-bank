@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:15:05.761Z",
+  "exportedAt": "2026-12-21T10:15:12.321Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:15:03.976Z",
-    "lastSeenAt": "2026-12-21T10:15:03.989Z",
+    "lastActiveAt": "2026-12-21T10:15:10.703Z",
+    "lastSeenAt": "2026-12-21T10:15:10.715Z",
     "questions": [
       {
         "answer": [
@@ -391,9 +391,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 90,
+        "confidence": 0.96,
         "num": 11,
-        "type": "single",
-        "stem": "符合无菌动物的正确描述是：（ ）",
         "options": [
           {
             "key": "A",
@@ -412,6 +415,41 @@
             "text": "用现有的检验技术在动物体内外的任何部位均检不出任何活生物的动物；生活在隔离系统内；来源于剖腹产或无菌动物的生产；是我国特有动物"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-21T10:15:09.969Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "符合无菌动物的正确描述是：（ ）",
+        "support": {
+          "A": 0.2,
+          "B": 0.96,
+          "C": 0.2,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 12,
+        "type": "single",
+        "stem": "按国标(GB14922-2022)实验动物分普通级动物、______、无菌动物。",
+        "options": [
+          {
+            "key": "A",
+            "text": "无特定病原体级动物"
+          },
+          {
+            "key": "B",
+            "text": "清洁级动物"
+          },
+          {
+            "key": "C",
+            "text": "洁净级动物"
+          },
+          {
+            "key": "D",
+            "text": "悉生动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -419,7 +457,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:15:03.989Z"
+        "seenAt": "2026-12-21T10:15:10.715Z"
       }
     ],
     "startQuestion": 1,
