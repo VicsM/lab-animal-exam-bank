@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:14:36.403Z",
+  "exportedAt": "2026-12-21T10:14:41.222Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:14:34.786Z",
-    "lastSeenAt": "2026-12-21T10:14:34.799Z",
+    "lastActiveAt": "2026-12-21T10:14:39.617Z",
+    "lastSeenAt": "2026-12-21T10:14:39.630Z",
     "questions": [
       {
         "answer": [
@@ -206,9 +206,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 248,
+        "confidence": 0.92,
         "num": 6,
-        "type": "single",
-        "stem": "动物进入屏障环境设施须经( ) 途径传入。",
         "options": [
           {
             "key": "A",
@@ -227,6 +230,41 @@
             "text": "双门高压灭菌器"
           }
         ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-21T10:14:38.884Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物进入屏障环境设施须经( ) 途径传入。",
+        "support": {
+          "A": 0.15,
+          "B": 0.92,
+          "C": 0.2,
+          "D": 0.25
+        },
+        "type": "single"
+      },
+      {
+        "num": 7,
+        "type": "single",
+        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
+        "options": [
+          {
+            "key": "A",
+            "text": "突变系"
+          },
+          {
+            "key": "B",
+            "text": "亚系"
+          },
+          {
+            "key": "C",
+            "text": "直系"
+          },
+          {
+            "key": "D",
+            "text": "重组"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -234,7 +272,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:14:34.799Z"
+        "seenAt": "2026-12-21T10:14:39.630Z"
       }
     ],
     "startQuestion": 1,
