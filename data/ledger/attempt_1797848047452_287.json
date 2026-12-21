@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:14:51.946Z",
+  "exportedAt": "2026-12-21T10:14:57.916Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:14:45.887Z",
-    "lastSeenAt": "2026-12-21T10:14:49.628Z",
+    "lastActiveAt": "2026-12-21T10:14:55.801Z",
+    "lastSeenAt": "2026-12-21T10:14:55.814Z",
     "questions": [
       {
         "answer": [
@@ -282,9 +282,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 385,
+        "confidence": null,
         "num": 8,
-        "type": "single",
-        "stem": "实验动物质量控制是指 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -303,16 +306,44 @@
             "text": "以上都是"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-21T10:14:49.628Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "实验动物质量控制是指 ( ) 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 9,
+        "type": "single",
+        "stem": "狗被患狂犬病的病狗咬伤，经伤口感染狂犬病，这种传播是( )。",
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-21T10:14:49.628Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-21T10:14:55.814Z"
       }
     ],
     "startQuestion": 1,
