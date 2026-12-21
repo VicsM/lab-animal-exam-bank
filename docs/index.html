@@ -83,11 +83,11 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
     const it=all.find(function(x){return x.number===n;});
     if(!it){numres.innerHTML='<span class="nummiss">没有第 '+n+' 题（共 '+all.length+' 题）</span>';return;}
     window.postMessage({type:'exam-bank-lookup', number:it.number, item:it}, '*');
-    numres.innerHTML='已发给插件，看右下角「答题详情」答案窗。';
+    numres.innerHTML='已发给插件，正在重新审阅第 '+it.number+' 题…';
   }
   window.addEventListener('message',function(ev){
     if(ev.source!==window||!ev.data||ev.data.type!=='exam-bank-lookup-done')return;
-    numres.innerHTML='✅ 插件已给出第 '+ev.data.number+' 题答案 → 右下角「答题详情」';
+    numres.innerHTML='✅ 插件已重新审阅第 '+ev.data.number+' 题 → 右下角「答题详情」';
   });
   numq.addEventListener('input',numLookup);
   numBtn.addEventListener('click',numLookup);
