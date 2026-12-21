@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:14:57.916Z",
+  "exportedAt": "2026-12-21T10:15:01.907Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:14:55.801Z",
-    "lastSeenAt": "2026-12-21T10:14:55.814Z",
+    "lastActiveAt": "2026-12-21T10:15:00.076Z",
+    "lastSeenAt": "2026-12-21T10:15:00.089Z",
     "questions": [
       {
         "answer": [
@@ -315,9 +315,47 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 39,
+        "confidence": 0.96,
         "num": 9,
-        "type": "single",
+        "options": [
+          {
+            "key": "A",
+            "text": "直接接触水平传播"
+          },
+          {
+            "key": "B",
+            "text": "直接接触垂直传播"
+          },
+          {
+            "key": "C",
+            "text": "间接接触非生物性媒介传播"
+          },
+          {
+            "key": "D",
+            "text": "间接接触生物性媒介传播"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-21T10:14:59.345Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "狗被患狂犬病的病狗咬伤，经伤口感染狂犬病，这种传播是( )。",
+        "support": {
+          "A": 0.96,
+          "B": 0.02,
+          "C": 0.08,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 10,
+        "type": "single",
+        "stem": "出血热病毒可由吸血昆虫螨虫的传播是______。",
         "options": [
           {
             "key": "A",
@@ -343,7 +381,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:14:55.814Z"
+        "seenAt": "2026-12-21T10:15:00.089Z"
       }
     ],
     "startQuestion": 1,
