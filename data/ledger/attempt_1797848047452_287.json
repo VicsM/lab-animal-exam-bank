@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:15:37.292Z",
+  "exportedAt": "2026-12-21T10:15:42.888Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:15:35.647Z",
-    "lastSeenAt": "2026-12-21T10:15:35.659Z",
+    "lastActiveAt": "2026-12-21T10:15:41.241Z",
+    "lastSeenAt": "2026-12-21T10:15:41.254Z",
     "questions": [
       {
         "answer": [
@@ -543,9 +543,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 32,
+        "confidence": 0.96,
         "num": 15,
-        "type": "single",
-        "stem": "家兔的采血方法有 （ ） 等。",
         "options": [
           {
             "key": "A",
@@ -564,6 +567,41 @@
             "text": "以上都是"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-21T10:15:40.509Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔的采血方法有 （ ） 等。",
+        "support": {
+          "A": 0.5,
+          "B": 0.5,
+          "C": 0.5,
+          "D": 0.96
+        },
+        "type": "single"
+      },
+      {
+        "num": 16,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "胃属单室胃"
+          },
+          {
+            "key": "B",
+            "text": "小鼠有胆囊"
+          },
+          {
+            "key": "C",
+            "text": "胰腺像脂肪组织"
+          },
+          {
+            "key": "D",
+            "text": "腭或咽部有扁桃体"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -571,7 +609,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:15:35.659Z"
+        "seenAt": "2026-12-21T10:15:41.254Z"
       }
     ],
     "startQuestion": 1,
