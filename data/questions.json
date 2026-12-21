@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T10:15:50.262Z",
+  "updatedAt": "2026-12-21T10:16:17.356Z",
   "questions": [
     {
       "id": "q001",
@@ -10638,6 +10638,38 @@
       "explanation": "小鼠无胆囊；也无腭扁桃体或咽扁桃体。小鼠为单室胃，胰腺弥散且外观似脂肪组织。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T10:15:50.262Z"
+    },
+    {
+      "id": "q388",
+      "number": 388,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "面部尖突，嘴脸前部有19根触须"
+        },
+        {
+          "key": "B",
+          "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
+        },
+        {
+          "key": "C",
+          "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
+        },
+        {
+          "key": "D",
+          "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g",
+      "explanation": "小鼠初生体重仅约1～1.5 g，并非5 g；其余描述符合小鼠特征。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T10:16:17.356Z"
     }
   ]
 }
