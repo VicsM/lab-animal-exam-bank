@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:19:53.818Z",
+  "exportedAt": "2026-12-21T10:19:59.897Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:19:52.191Z",
-    "lastSeenAt": "2026-12-21T10:19:52.203Z",
+    "lastActiveAt": "2026-12-21T10:19:58.264Z",
+    "lastSeenAt": "2026-12-21T10:19:58.278Z",
     "questions": [
       {
         "answer": [
@@ -837,9 +837,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 18,
+        "confidence": 0.96,
         "num": 23,
-        "type": "single",
-        "stem": "大鼠对( )极为敏感，长期的慢性刺激会引起大鼠肺炎和进行性肺组织坏死.",
         "options": [
           {
             "key": "A",
@@ -858,6 +861,41 @@
             "text": "光照强度"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-21T10:19:57.530Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "大鼠对( )极为敏感，长期的慢性刺激会引起大鼠肺炎和进行性肺组织坏死.",
+        "support": {
+          "A": 0.1,
+          "B": 0.05,
+          "C": 0.96,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 24,
+        "type": "single",
+        "stem": "下列对大鼠描述正确的是 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "肝再生能力极强，被切除90%后仍可再生"
+          },
+          {
+            "key": "B",
+            "text": "肝再生能力差，被切除60% - 70% 后不可再生"
+          },
+          {
+            "key": "C",
+            "text": "肝再生能力极强，被切除60% -70%后仍可再生"
+          },
+          {
+            "key": "D",
+            "text": "肝再生能力极强，被切除95%后仍可再生"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -865,7 +903,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:19:52.203Z"
+        "seenAt": "2026-12-21T10:19:58.278Z"
       }
     ],
     "startQuestion": 1,
