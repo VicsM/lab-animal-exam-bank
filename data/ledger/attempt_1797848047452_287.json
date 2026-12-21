@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:14:09.784Z",
+  "exportedAt": "2026-12-21T10:14:12.867Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,12 +12,14 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:14:07.477Z",
+    "lastActiveAt": "2026-12-21T10:14:10.016Z",
+    "lastSeenAt": "2026-12-21T10:14:10.028Z",
     "questions": [
       {
+        "answer": [],
+        "bankNumber": null,
+        "confidence": null,
         "num": 1,
-        "type": "single",
-        "stem": "实验动物质量控制是指 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -36,21 +38,19 @@
             "text": "包括ABC"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
         "rawConfidence": null,
-        "confidence": null,
+        "seenAt": "2026-12-21T10:14:07.487Z",
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:14:07.487Z"
+        "source": "",
+        "stem": "实验动物质量控制是指 （ ） 。",
+        "support": null,
+        "type": "single"
       }
     ],
     "startQuestion": 1,
     "startStem": "实验动物质量控制是指 （ ） 。",
     "startedAt": "2026-12-21T10:14:07.452Z",
     "status": "in_progress",
-    "url": "https://lac1.jnu.edu.cn/examStart?examId=85",
-    "lastSeenAt": "2026-12-21T10:14:07.487Z"
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=85"
   }
 }
