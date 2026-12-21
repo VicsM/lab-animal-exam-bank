@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:22:19.864Z",
+  "exportedAt": "2026-12-21T10:22:24.826Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:22:18.244Z",
-    "lastSeenAt": "2026-12-21T10:22:18.259Z",
+    "lastActiveAt": "2026-12-21T10:22:23.236Z",
+    "lastSeenAt": "2026-12-21T10:22:23.253Z",
     "questions": [
       {
         "answer": [
@@ -1672,9 +1672,14 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 122,
+        "confidence": 0.75,
         "num": 45,
-        "type": "multiple",
-        "stem": "实验用动物包括 （ ） 等动物。",
         "options": [
           {
             "key": "A",
@@ -1693,6 +1698,41 @@
             "text": "动物细胞"
           }
         ],
+        "rawConfidence": 0.75,
+        "recordedAt": "2026-12-21T10:22:22.497Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验用动物包括 （ ） 等动物。",
+        "support": {
+          "A": 0.95,
+          "B": 0.75,
+          "C": 0.8,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 46,
+        "type": "multiple",
+        "stem": "购买实验动物的注意事项有（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "应购买有生产许可证单位生产繁育的实验动物"
+          },
+          {
+            "key": "B",
+            "text": "应索取实验动物的质量合格证明"
+          },
+          {
+            "key": "C",
+            "text": "若从外地购买动物，应查阅运输的检疫证明"
+          },
+          {
+            "key": "D",
+            "text": "应对动物进行标记或特殊编号"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1700,7 +1740,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:22:18.259Z"
+        "seenAt": "2026-12-21T10:22:23.253Z"
       }
     ],
     "startQuestion": 1,
