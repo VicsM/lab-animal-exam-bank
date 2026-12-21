@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:59.601Z",
+  "exportedAt": "2026-12-21T10:26:04.605Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:57.043Z",
-    "lastSeenAt": "2026-12-21T10:25:57.060Z",
+    "lastActiveAt": "2026-12-21T10:26:01.056Z",
+    "lastSeenAt": "2026-12-21T10:26:01.072Z",
     "questions": [
       {
         "answer": [
@@ -2810,9 +2810,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 308,
+        "confidence": 0.95,
         "num": 79,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:26:00.321Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "家兔可应用于发热及热原实验、皮肤刺激试验、制作动脉粥样硬化症模型、急性实验、计划生育研究等。（ ）",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 80,
+        "type": "judgment",
+        "stem": "SCID小鼠是T淋巴细胞、B淋巴细胞联合免疫缺陷动物。（ ）",
         "options": [
           {
             "key": "A",
@@ -2830,7 +2858,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:57.060Z"
+        "seenAt": "2026-12-21T10:26:01.072Z"
       }
     ],
     "startQuestion": 1,
