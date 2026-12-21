@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:19.272Z",
+  "exportedAt": "2026-12-21T10:21:24.699Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:17.644Z",
-    "lastSeenAt": "2026-12-21T10:21:17.658Z",
+    "lastActiveAt": "2026-12-21T10:21:23.104Z",
+    "lastSeenAt": "2026-12-21T10:21:23.121Z",
     "questions": [
       {
         "answer": [
@@ -1250,9 +1250,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 35,
+        "confidence": 0.96,
         "num": 34,
-        "type": "single",
-        "stem": "一种动物的心瓣膜能提供给人，供人的心瓣膜修补。这种动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1271,6 +1274,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-21T10:21:22.367Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "一种动物的心瓣膜能提供给人，供人的心瓣膜修补。这种动物是 （ ） 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 35,
+        "type": "single",
+        "stem": "根据耳孔法，用打孔机在耳朵打孔后，必须用消毒过的 （ ） 抹在打孔局部，以免伤口愈合过程中将耳孔闭合",
+        "options": [
+          {
+            "key": "A",
+            "text": "滑石粉"
+          },
+          {
+            "key": "B",
+            "text": "石炭酸"
+          },
+          {
+            "key": "C",
+            "text": "碘酒"
+          },
+          {
+            "key": "D",
+            "text": "酒精"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1278,7 +1316,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:17.658Z"
+        "seenAt": "2026-12-21T10:21:23.121Z"
       }
     ],
     "startQuestion": 1,
