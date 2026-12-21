@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:34.170Z",
+  "exportedAt": "2026-12-21T10:25:38.497Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:29.897Z",
-    "lastSeenAt": "2026-12-21T10:25:29.913Z",
+    "lastActiveAt": "2026-12-21T10:25:34.870Z",
+    "lastSeenAt": "2026-12-21T10:25:34.886Z",
     "questions": [
       {
         "answer": [
@@ -2614,9 +2614,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 76,
+        "confidence": 0.95,
         "num": 72,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:25:34.133Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "夏天天气炎热，小鼠可用出汗来调节体温。",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 73,
+        "type": "judgment",
+        "stem": "气温小于9℃时地鼠出现冬眠，此时体温、心率、呼吸频率、基础代谢率均降低。（ ）",
         "options": [
           {
             "key": "A",
@@ -2634,7 +2662,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:29.913Z"
+        "seenAt": "2026-12-21T10:25:34.886Z"
       }
     ],
     "startQuestion": 1,
