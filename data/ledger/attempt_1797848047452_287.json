@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:24:51.005Z",
+  "exportedAt": "2026-12-21T10:25:02.509Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:24:48.255Z",
-    "lastSeenAt": "2026-12-21T10:24:48.270Z",
+    "lastActiveAt": "2026-12-21T10:25:00.888Z",
+    "lastSeenAt": "2026-12-21T10:25:00.904Z",
     "questions": [
       {
         "answer": [
@@ -2390,9 +2390,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 137,
+        "confidence": 0.92,
         "num": 64,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.92,
+        "recordedAt": "2026-12-21T10:25:00.154Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "比较医学是以实验动物为替身研究人类，通过建立人类疾病动物模型，做人与动物的类比研究，探讨人类疾病的病因、发展规律、最终战胜人类疾病。（ ）",
+        "support": {
+          "A": 0.92,
+          "B": 0.12
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 65,
+        "type": "judgment",
+        "stem": "封闭群动物群体的遗传特性因基因频率改变而无法保持相对稳定。（ ）",
         "options": [
           {
             "key": "A",
@@ -2410,7 +2438,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:24:48.270Z"
+        "seenAt": "2026-12-21T10:25:00.904Z"
       }
     ],
     "startQuestion": 1,
