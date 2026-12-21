@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T04:20:36.440Z",
+  "updatedAt": "2026-12-21T04:20:46.645Z",
   "questions": [
     {
       "id": "q001",
@@ -10244,6 +10244,38 @@
       "explanation": "小鼠肝炎病毒可感染实验小鼠，对自然宿主有一定致病性，能引起流行并严重干扰研究工作。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T04:20:36.440Z"
+    },
+    {
+      "id": "q375",
+      "number": 375,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "引起呼吸器官黏膜异常，发生咳嗽、黏膜发炎，肺水肿和肺炎，并且是动物室中臭气物质主要来源的环境因素是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "风速"
+        },
+        {
+          "key": "B",
+          "text": "氨浓度"
+        },
+        {
+          "key": "C",
+          "text": "饲养密度"
+        },
+        {
+          "key": "D",
+          "text": "粉尘"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 氨浓度",
+      "explanation": "氨浓度过高会刺激呼吸器官黏膜，引起咳嗽、黏膜发炎，严重时导致肺水肿和肺炎；氨也是动物室臭气的主要来源。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T04:20:46.645Z"
     }
   ]
 }
