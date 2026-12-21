@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:15:58.341Z",
+  "exportedAt": "2026-12-21T10:16:02.708Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:15:56.731Z",
-    "lastSeenAt": "2026-12-21T10:15:56.746Z",
+    "lastActiveAt": "2026-12-21T10:16:00.888Z",
+    "lastSeenAt": "2026-12-21T10:16:00.902Z",
     "questions": [
       {
         "answer": [
@@ -614,9 +614,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 157,
+        "confidence": 1,
         "num": 17,
-        "type": "single",
-        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
         "options": [
           {
             "key": "A",
@@ -635,6 +638,41 @@
             "text": "超量"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-21T10:16:00.154Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔属于 （ ） 性排卵的多胎动物，必须通过雄兔的交配动作才能排卵。",
+        "support": {
+          "A": 1,
+          "B": 0.1,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 18,
+        "type": "single",
+        "stem": "下列动物中垂体一肾上腺系统发达垂体摘除容易的动物是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "地鼠"
+          },
+          {
+            "key": "D",
+            "text": "豚鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -642,7 +680,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:15:56.746Z"
+        "seenAt": "2026-12-21T10:16:00.902Z"
       }
     ],
     "startQuestion": 1,
