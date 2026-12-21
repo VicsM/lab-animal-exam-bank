@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:24:05.769Z",
+  "exportedAt": "2026-12-21T10:24:14.729Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:24:04.146Z",
-    "lastSeenAt": "2026-12-21T10:24:04.160Z",
+    "lastActiveAt": "2026-12-21T10:24:12.923Z",
+    "lastSeenAt": "2026-12-21T10:24:12.939Z",
     "questions": [
       {
         "answer": [
@@ -2105,9 +2105,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "bankNumber": 383,
+        "confidence": 0.68,
         "num": 56,
-        "type": "multiple",
-        "stem": "诱发性疾病动物模型的特点有 （ ）。",
         "options": [
           {
             "key": "A",
@@ -2126,6 +2131,41 @@
             "text": "疾病范围广泛"
           }
         ],
+        "rawConfidence": 0.68,
+        "recordedAt": "2026-12-21T10:24:12.186Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "诱发性疾病动物模型的特点有 （ ）。",
+        "support": {
+          "A": 0.96,
+          "B": 0.15,
+          "C": 0.8,
+          "D": 0.68
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 57,
+        "type": "multiple",
+        "stem": "实验动物常用的给药方法有 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "灌胃"
+          },
+          {
+            "key": "B",
+            "text": "静脉注射"
+          },
+          {
+            "key": "C",
+            "text": "腹腔注射"
+          },
+          {
+            "key": "D",
+            "text": "滴鼻"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2133,7 +2173,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:24:04.160Z"
+        "seenAt": "2026-12-21T10:24:12.939Z"
       }
     ],
     "startQuestion": 1,
