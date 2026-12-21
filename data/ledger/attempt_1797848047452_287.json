@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:23:32.126Z",
+  "exportedAt": "2026-12-21T10:23:41.039Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:23:30.498Z",
-    "lastSeenAt": "2026-12-21T10:23:30.513Z",
+    "lastActiveAt": "2026-12-21T10:23:39.042Z",
+    "lastSeenAt": "2026-12-21T10:23:39.057Z",
     "questions": [
       {
         "answer": [
@@ -1950,9 +1950,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 54,
+        "confidence": 0.74,
         "num": 52,
-        "type": "multiple",
-        "stem": "家兔常用于（ ） 等研究。",
         "options": [
           {
             "key": "A",
@@ -1971,6 +1976,41 @@
             "text": "遗传学"
           }
         ],
+        "rawConfidence": 0.74,
+        "recordedAt": "2026-12-21T10:23:38.307Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔常用于（ ） 等研究。",
+        "support": {
+          "A": 0.84,
+          "B": 0.92,
+          "C": 0.74,
+          "D": 0.36
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 53,
+        "type": "multiple",
+        "stem": "必须通过食物补充维生素C的实验动物是 （） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "豚鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "犬"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1978,7 +2018,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:23:30.513Z"
+        "seenAt": "2026-12-21T10:23:39.057Z"
       }
     ],
     "startQuestion": 1,
