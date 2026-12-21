@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:53.063Z",
+  "exportedAt": "2026-12-21T10:21:58.404Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:51.431Z",
-    "lastSeenAt": "2026-12-21T10:21:51.445Z",
+    "lastActiveAt": "2026-12-21T10:21:56.774Z",
+    "lastSeenAt": "2026-12-21T10:21:56.788Z",
     "questions": [
       {
         "answer": [
@@ -1482,9 +1482,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 118,
+        "confidence": 0.98,
         "num": 40,
-        "type": "single",
-        "stem": "对自然宿主无明显的致病性，但可传染给人引起致死性感染的病原体是（ ）。",
         "options": [
           {
             "key": "A",
@@ -1503,6 +1506,41 @@
             "text": "流行性出血热病毒"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:21:56.038Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对自然宿主无明显的致病性，但可传染给人引起致死性感染的病原体是（ ）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.08,
+          "C": 0.05,
+          "D": 0.98
+        },
+        "type": "single"
+      },
+      {
+        "num": 41,
+        "type": "single",
+        "stem": "人被犬类咬伤后，伤口应 （ ），并立即进行预防注射。",
+        "options": [
+          {
+            "key": "A",
+            "text": "不做任何处理，保持开放状态。"
+          },
+          {
+            "key": "B",
+            "text": "用碘酒进行处理后，进行包扎。"
+          },
+          {
+            "key": "C",
+            "text": "立即彻底清洗，不用包扎。"
+          },
+          {
+            "key": "D",
+            "text": "用酒精处理后，包扎防止再度感染。"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1510,7 +1548,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:51.445Z"
+        "seenAt": "2026-12-21T10:21:56.788Z"
       }
     ],
     "startQuestion": 1,
