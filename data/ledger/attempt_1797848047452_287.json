@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:51.477Z",
+  "exportedAt": "2026-12-21T10:25:55.475Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:49.408Z",
-    "lastSeenAt": "2026-12-21T10:25:49.423Z",
+    "lastActiveAt": "2026-12-21T10:25:52.846Z",
+    "lastSeenAt": "2026-12-21T10:25:52.862Z",
     "questions": [
       {
         "answer": [
@@ -2754,9 +2754,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 364,
+        "confidence": 0.98,
         "num": 77,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:25:52.108Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "大鼠不易呕吐，因此不能做催吐实验（ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.02
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 78,
+        "type": "judgment",
+        "stem": "成年大鼠的胃容量为4 -7 mL。（ ）",
         "options": [
           {
             "key": "A",
@@ -2774,7 +2802,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:49.423Z"
+        "seenAt": "2026-12-21T10:25:52.862Z"
       }
     ],
     "startQuestion": 1,
