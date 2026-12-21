@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:15:27.236Z",
+  "exportedAt": "2026-12-21T10:15:37.292Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:15:25.608Z",
-    "lastSeenAt": "2026-12-21T10:15:25.622Z",
+    "lastActiveAt": "2026-12-21T10:15:35.647Z",
+    "lastSeenAt": "2026-12-21T10:15:35.659Z",
     "questions": [
       {
         "answer": [
@@ -505,9 +505,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 30,
+        "confidence": 0.95,
         "num": 14,
-        "type": "single",
-        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
         "options": [
           {
             "key": "A",
@@ -526,6 +529,41 @@
             "text": "胃管插入后，出现咳嗽情况"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:15:34.915Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
+        "support": {
+          "A": 0.05,
+          "B": 0.25,
+          "C": 0.05,
+          "D": 0.95
+        },
+        "type": "single"
+      },
+      {
+        "num": 15,
+        "type": "single",
+        "stem": "家兔的采血方法有 （ ） 等。",
+        "options": [
+          {
+            "key": "A",
+            "text": "耳缘静脉采血"
+          },
+          {
+            "key": "B",
+            "text": "耳中央动脉采血"
+          },
+          {
+            "key": "C",
+            "text": "心脏采血"
+          },
+          {
+            "key": "D",
+            "text": "以上都是"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -533,7 +571,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:15:25.622Z"
+        "seenAt": "2026-12-21T10:15:35.659Z"
       }
     ],
     "startQuestion": 1,
