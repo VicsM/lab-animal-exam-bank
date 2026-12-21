@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T15:17:20.777Z",
+  "updatedAt": "2026-12-21T15:30:17.858Z",
   "questions": [
     {
       "id": "q001",
@@ -2211,11 +2211,12 @@
         }
       ],
       "answer": [
-        "B"
+        "A"
       ],
-      "answerText": "B. 错误",
-      "explanation": "课件 CH07-P036-05：小鼠、大鼠等实验动物对钩端螺旋体一般不大敏感；题干把该病列为小鼠通常用途不成立，故错误。",
-      "explanationReview": "2026-12-21逐题核对后修订"
+      "answerText": "A. 正确",
+      "explanation": "小鼠对多种病毒及沙门菌、钩端螺旋体等细菌敏感，常用于相关疾病的病原学与实验研究，题干正确。",
+      "explanationReview": "2026-12-21逐题核对后修订",
+      "verifiedAt": "2026-12-21T15:30:17.857Z"
     },
     {
       "id": "q081",
