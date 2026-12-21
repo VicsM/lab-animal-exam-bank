@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T05:09:22.708Z",
+  "updatedAt": "2026-12-21T05:09:37.694Z",
   "questions": [
     {
       "id": "q001",
@@ -10425,6 +10425,30 @@
       "explanation": "地鼠妊娠期短而非长，其余性成熟早、繁殖传代快等较符合，故陈述错误。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T05:09:22.708Z"
+    },
+    {
+      "id": "q381",
+      "number": 381,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "大鼠无呕吐反射。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "大鼠缺乏呕吐反射，不能呕吐，这是其解剖生理特点之一。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T05:09:37.694Z"
     }
   ]
 }
