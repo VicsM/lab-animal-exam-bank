@@ -16,6 +16,7 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
 .optlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:16px}.opt .k{font-weight:800;min-width:22px;color:var(--muted)}.opt.correct{background:var(--ok-bg);border-color:#86efac}.opt.correct .k{color:var(--ok)}.tick{margin-left:auto;color:var(--ok);font-weight:800;white-space:nowrap;font-size:13px}
 .answerline{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:17px}.answerline b{color:var(--ok);font-size:20px}.explain{margin-top:8px;color:#334155;font-size:15px}.explain .lbl{font-weight:800;color:var(--muted);font-size:12px;display:block;margin-bottom:1px}
 .empty{padding:40px 20px;text-align:center;color:var(--muted);background:#fff;border-radius:16px;border:1px solid var(--line)}.backtotop{position:fixed;right:18px;bottom:22px;border-radius:999px;padding:9px 15px;text-decoration:none;background:var(--brand);color:#fff;font-weight:700;box-shadow:0 5px 20px rgba(29,78,216,.3)}
+.numlookup{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px}.numlookup label{font-weight:700;color:var(--brand);font-size:15px}.numlookup input{width:110px;font:inherit;font-size:18px;padding:7px 10px;border:2px solid var(--line);border-radius:10px;outline:none}.numlookup input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}.numlookup button{cursor:pointer;border:0;background:var(--brand);color:#fff;border-radius:10px;padding:9px 16px;font:inherit;font-weight:700}.numres{font-size:17px}.numans{color:var(--ok);font-weight:800;font-size:22px}.nummiss{color:#b91c1c}
 @media(max-width:640px){.wrap{padding:16px 12px 60px}.hero h1{font-size:28px}.qcard{padding:16px 14px}.stem{font-size:17px}.opt{font-size:15px}.qid{display:none}}
 </style>
 </head>
@@ -27,6 +28,7 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
 <h1>全部题库</h1>
 <p class="lead">共 <b id="totalCount">…</b> 道已记录题。这里不再只显示前几条：可以搜题干/选项/答案/解析，或按题型筛选，所有命中题都会直接列出选项、答案和解析。</p>
 <div class="searchrow"><input id="q" type="search" placeholder="搜索：血压、小鼠、麻醉、第55题…（空格分词）" autofocus><button id="clearBtn" type="button">清空</button></div>
+<div class="numlookup"><label for="numq">输入题号 → 直接给答案</label><input id="numq" type="number" inputmode="numeric" min="1" placeholder="例如 324"><button id="numBtn" type="button">给答案</button><span id="numres" aria-live="polite"></span></div>
 <div class="filters" id="filters">
 <button class="chip active" type="button" data-type="all">全部</button>
 <button class="chip" type="button" data-type="single">单选题</button>
@@ -59,11 +61,11 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
   }
   function render(){
     const raw=qinput.value.trim().toLowerCase();
-    let tokens=raw.split(/s+/).filter(Boolean);
-    if(tokens.length===1){const m=tokens[0].match(/^(?:第)?(d{1,3})(?:题)?$/);if(m)tokens=[' '+parseInt(m[1],10)+' '];}
+    let tokens=raw.split(/\s+/).filter(Boolean);
+    if(tokens.length===1){const m=tokens[0].match(/^(?:第)?(\d{1,3})(?:题)?$/);if(m)tokens=[' '+parseInt(m[1],10)+' '];}
     let items=all.filter(function(it){return (type==='all'||it.type===type);});
     if(raw){
-      const m=raw.match(/^(?:第)?(d{1,3})(?:题)?$/);
+      const m=raw.match(/^(?:第)?(\d{1,3})(?:题)?$/);
       if(m){const num=parseInt(m[1],10);items=items.filter(function(it){return it.number===num;});}
       else items=items.filter(function(it){return match(it,tokens);});
     }
@@ -74,8 +76,22 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
   qinput.addEventListener('input',render);
   document.getElementById('clearBtn').addEventListener('click',function(){qinput.value='';qinput.focus();render();});
   document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('active');});b.classList.add('active');type=b.getAttribute('data-type');render();});});
+  const numq=document.getElementById('numq'), numres=document.getElementById('numres'), numBtn=document.getElementById('numBtn');
+  function numLookup(){
+    const n=parseInt(String(numq.value).replace(/[^0-9]/g,''),10);
+    if(!n){numres.innerHTML='<span class="nummiss">请输入题号</span>';return;}
+    const it=all.find(function(x){return x.number===n;});
+    if(!it){numres.innerHTML='<span class="nummiss">没有第 '+n+' 题（共 '+all.length+' 题）</span>';return;}
+    const ans=it.answerText||((it.answer||[]).join(''));
+    numres.innerHTML='第 '+it.number+' 题答案：<b class="numans">'+esc(ans)+'</b>';
+    type='all'; document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',x.getAttribute('data-type')==='all');});
+    qinput.value='第 '+it.number+' 题'; render();
+    const el=document.getElementById('q'+it.number); if(el)el.scrollIntoView({block:'start'});
+  }
+  numq.addEventListener('input',numLookup);
+  numBtn.addEventListener('click',numLookup);
   render();
-  if(location.hash&&/^#qd+$/.test(location.hash)){setTimeout(function(){const el=document.querySelector(location.hash);if(el)el.scrollIntoView({block:'start'});},200);}
+  if(location.hash&&/^#q\d+$/.test(location.hash)){setTimeout(function(){const el=document.querySelector(location.hash);if(el)el.scrollIntoView({block:'start'});},200);}
 })();
 </script>
 </body>
