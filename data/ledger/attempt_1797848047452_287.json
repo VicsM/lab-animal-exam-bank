@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:15:22.504Z",
+  "exportedAt": "2026-12-21T10:15:27.236Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:15:20.912Z",
-    "lastSeenAt": "2026-12-21T10:15:20.924Z",
+    "lastActiveAt": "2026-12-21T10:15:25.608Z",
+    "lastSeenAt": "2026-12-21T10:15:25.622Z",
     "questions": [
       {
         "answer": [
@@ -467,9 +467,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 98,
+        "confidence": 0.95,
         "num": 13,
-        "type": "single",
-        "stem": "下列关于小鼠生殖生理描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -488,6 +491,41 @@
             "text": "有产后24 h内发情的特点"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:15:24.875Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列关于小鼠生殖生理描述错误的是 （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.15,
+          "C": 0.15,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 14,
+        "type": "single",
+        "stem": "犬灌胃给药过程中出现以下（ ） 情况，应禁止注入药液。",
+        "options": [
+          {
+            "key": "A",
+            "text": "回抽胃管时有食糜抽出"
+          },
+          {
+            "key": "B",
+            "text": "回抽胃管时感觉有阻力，注射器活塞被吸回"
+          },
+          {
+            "key": "C",
+            "text": "胃管置于水中无气泡出现"
+          },
+          {
+            "key": "D",
+            "text": "胃管插入后，出现咳嗽情况"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -495,7 +533,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:15:20.924Z"
+        "seenAt": "2026-12-21T10:15:25.622Z"
       }
     ],
     "startQuestion": 1,
