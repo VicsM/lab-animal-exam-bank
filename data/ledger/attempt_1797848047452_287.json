@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:24:38.348Z",
+  "exportedAt": "2026-12-21T10:24:42.564Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:24:36.357Z",
-    "lastSeenAt": "2026-12-21T10:24:36.371Z",
+    "lastActiveAt": "2026-12-21T10:24:40.935Z",
+    "lastSeenAt": "2026-12-21T10:24:40.950Z",
     "questions": [
       {
         "answer": [
@@ -2306,9 +2306,37 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 134,
+        "confidence": 0.82,
         "num": 61,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-21T10:24:40.201Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "在科学研究中，往往不能直接用人做实验，实验动物是人类最好的“替身”。",
+        "support": {
+          "A": 0.82,
+          "B": 0.12
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 62,
+        "type": "judgment",
+        "stem": "实验用动物是指一切可用于实验的动物，但不包括实验动物。",
         "options": [
           {
             "key": "A",
@@ -2326,7 +2354,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:24:36.371Z"
+        "seenAt": "2026-12-21T10:24:40.950Z"
       }
     ],
     "startQuestion": 1,
