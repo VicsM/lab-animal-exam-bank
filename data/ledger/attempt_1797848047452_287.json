@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:23:20.111Z",
+  "exportedAt": "2026-12-21T10:23:24.516Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:23:18.261Z",
-    "lastSeenAt": "2026-12-21T10:23:18.276Z",
+    "lastActiveAt": "2026-12-21T10:23:21.353Z",
+    "lastSeenAt": "2026-12-21T10:23:21.367Z",
     "questions": [
       {
         "answer": [
@@ -1872,9 +1872,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 129,
+        "confidence": 0.98,
         "num": 50,
-        "type": "multiple",
-        "stem": "家兔对射线敏感，照射后常发生 （ ） 等特有表现。",
         "options": [
           {
             "key": "A",
@@ -1893,6 +1897,41 @@
             "text": "死亡"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:23:20.619Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对射线敏感，照射后常发生 （ ） 等特有表现。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.99,
+          "D": 0.98
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 51,
+        "type": "multiple",
+        "stem": "豚鼠有（ ） 超敏反应，是研究超敏反应的良好模型。",
+        "options": [
+          {
+            "key": "A",
+            "text": "亚慢型"
+          },
+          {
+            "key": "B",
+            "text": "速发型"
+          },
+          {
+            "key": "C",
+            "text": "迟发型"
+          },
+          {
+            "key": "D",
+            "text": "超速发型"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1900,7 +1939,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:23:18.276Z"
+        "seenAt": "2026-12-21T10:23:21.367Z"
       }
     ],
     "startQuestion": 1,
