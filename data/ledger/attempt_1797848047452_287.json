@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:58.404Z",
+  "exportedAt": "2026-12-21T10:22:04.364Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:56.774Z",
-    "lastSeenAt": "2026-12-21T10:21:56.788Z",
+    "lastActiveAt": "2026-12-21T10:22:02.723Z",
+    "lastSeenAt": "2026-12-21T10:22:02.739Z",
     "questions": [
       {
         "answer": [
@@ -1520,9 +1520,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 368,
+        "confidence": 0.96,
         "num": 41,
-        "type": "single",
-        "stem": "人被犬类咬伤后，伤口应 （ ），并立即进行预防注射。",
         "options": [
           {
             "key": "A",
@@ -1541,6 +1544,41 @@
             "text": "用酒精处理后，包扎防止再度感染。"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-21T10:22:01.986Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "人被犬类咬伤后，伤口应 （ ），并立即进行预防注射。",
+        "support": {
+          "A": 0.02,
+          "B": 0.15,
+          "C": 0.96,
+          "D": 0.12
+        },
+        "type": "single"
+      },
+      {
+        "num": 42,
+        "type": "single",
+        "stem": "动物实验中的安全防护包括防火、防毒、防触电、防辐射、防外伤等，还包括防动物的咬伤、防动物传染，特别要预防来自动物的（）",
+        "options": [
+          {
+            "key": "A",
+            "text": "抓伤"
+          },
+          {
+            "key": "B",
+            "text": "踢伤"
+          },
+          {
+            "key": "C",
+            "text": "气溶胶吸入感染"
+          },
+          {
+            "key": "D",
+            "text": "惊吓"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1548,7 +1586,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:56.788Z"
+        "seenAt": "2026-12-21T10:22:02.739Z"
       }
     ],
     "startQuestion": 1,
