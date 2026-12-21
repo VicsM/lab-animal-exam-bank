@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:20:10.566Z",
+  "exportedAt": "2026-12-21T10:20:14.915Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:20:08.930Z",
-    "lastSeenAt": "2026-12-21T10:20:08.944Z",
+    "lastActiveAt": "2026-12-21T10:20:13.310Z",
+    "lastSeenAt": "2026-12-21T10:20:13.322Z",
     "questions": [
       {
         "answer": [
@@ -908,9 +908,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 164,
+        "confidence": 0.96,
         "num": 25,
-        "type": "single",
-        "stem": "下列动物中怀孕期最长，达二个多月，出生后即已长毛、能行走、能吃草的动物是 。",
         "options": [
           {
             "key": "A",
@@ -929,6 +932,41 @@
             "text": "豚鼠"
           }
         ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-21T10:20:12.575Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中怀孕期最长，达二个多月，出生后即已长毛、能行走、能吃草的动物是 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.96
+        },
+        "type": "single"
+      },
+      {
+        "num": 26,
+        "type": "single",
+        "stem": "对小鼠适应性的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "不耐饥饿和缺水"
+          },
+          {
+            "key": "B",
+            "text": "不耐冷热，过冷过热均会造成死亡"
+          },
+          {
+            "key": "C",
+            "text": "不耐强光和噪声"
+          },
+          {
+            "key": "D",
+            "text": "对环境适应性强"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -936,7 +974,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:20:08.944Z"
+        "seenAt": "2026-12-21T10:20:13.322Z"
       }
     ],
     "startQuestion": 1,
