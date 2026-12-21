@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:20:53.182Z",
+  "exportedAt": "2026-12-21T10:20:59.590Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:20:51.583Z",
-    "lastSeenAt": "2026-12-21T10:20:51.597Z",
+    "lastActiveAt": "2026-12-21T10:20:57.956Z",
+    "lastSeenAt": "2026-12-21T10:20:57.973Z",
     "questions": [
       {
         "answer": [
@@ -1098,9 +1098,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 191,
+        "confidence": 0.88,
         "num": 30,
-        "type": "single",
-        "stem": "表现为季节性发情，排卵排出的卵母细胞不成熟的动物是 （ ）。",
         "options": [
           {
             "key": "A",
@@ -1119,6 +1122,41 @@
             "text": "猫"
           }
         ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-21T10:20:57.218Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "表现为季节性发情，排卵排出的卵母细胞不成熟的动物是 （ ）。",
+        "support": {
+          "A": 0.15,
+          "B": 0.88,
+          "C": 0.08,
+          "D": 0.3
+        },
+        "type": "single"
+      },
+      {
+        "num": 31,
+        "type": "single",
+        "stem": "在药物安全性评价试验中，大鼠不能用于( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "亚急性毒性试验"
+          },
+          {
+            "key": "B",
+            "text": "慢性毒性试验"
+          },
+          {
+            "key": "C",
+            "text": "催吐药试验"
+          },
+          {
+            "key": "D",
+            "text": "致畸试验"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1126,7 +1164,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:20:51.597Z"
+        "seenAt": "2026-12-21T10:20:57.973Z"
       }
     ],
     "startQuestion": 1,
