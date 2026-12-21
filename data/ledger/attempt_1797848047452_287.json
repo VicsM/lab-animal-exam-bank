@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:24.699Z",
+  "exportedAt": "2026-12-21T10:21:29.991Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:23.104Z",
-    "lastSeenAt": "2026-12-21T10:21:23.121Z",
+    "lastActiveAt": "2026-12-21T10:21:28.375Z",
+    "lastSeenAt": "2026-12-21T10:21:28.389Z",
     "questions": [
       {
         "answer": [
@@ -1288,9 +1288,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 315,
+        "confidence": 1,
         "num": 35,
-        "type": "single",
-        "stem": "根据耳孔法，用打孔机在耳朵打孔后，必须用消毒过的 （ ） 抹在打孔局部，以免伤口愈合过程中将耳孔闭合",
         "options": [
           {
             "key": "A",
@@ -1309,6 +1312,45 @@
             "text": "酒精"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-21T10:21:27.644Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "根据耳孔法，用打孔机在耳朵打孔后，必须用消毒过的 （ ） 抹在打孔局部，以免伤口愈合过程中将耳孔闭合",
+        "support": {
+          "A": 1,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.05,
+          "E": 0,
+          "F": 0,
+          "G": 0,
+          "H": 0
+        },
+        "type": "single"
+      },
+      {
+        "num": 36,
+        "type": "single",
+        "stem": "与体热的发散有关的环境因素是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "风速"
+          },
+          {
+            "key": "B",
+            "text": "氨浓度"
+          },
+          {
+            "key": "C",
+            "text": "饲养密度"
+          },
+          {
+            "key": "D",
+            "text": "粉尘"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1316,7 +1358,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:23.121Z"
+        "seenAt": "2026-12-21T10:21:28.389Z"
       }
     ],
     "startQuestion": 1,
