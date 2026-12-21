@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T14:25:44.543Z",
+  "updatedAt": "2026-12-21T14:27:02.365Z",
   "questions": [
     {
       "id": "q001",
@@ -10976,6 +10976,38 @@
       "explanation": "正确。大鼠（及小鼠）缺乏呕吐反射，解剖和神经肌肉结构不支持呕吐，因此不能作为呕吐实验模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T14:19:01.361Z"
+    },
+    {
+      "id": "q399",
+      "number": 399,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "对动物的散热率有显著影响的环境因素是 （ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "噪音"
+        },
+        {
+          "key": "B",
+          "text": "温度"
+        },
+        {
+          "key": "C",
+          "text": "湿度"
+        },
+        {
+          "key": "D",
+          "text": "光照"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 温度",
+      "explanation": "温度影响温差散热，湿度影响蒸发散热，光照（辐射）影响辐射热交换；噪音对散热率无显著影响。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T14:27:02.365Z"
     }
   ]
 }
