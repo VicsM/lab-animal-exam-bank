@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T05:40:36.789Z",
+  "updatedAt": "2026-12-21T09:40:58.418Z",
   "questions": [
     {
       "id": "q001",
@@ -2252,9 +2252,11 @@
         }
       ],
       "answer": [
-        "A"
+        "B"
       ],
-      "answerText": "A. 正确"
+      "answerText": "B. 错误",
+      "explanation": "课程原文所列为小鼠：噪声可致哺乳母鼠神经紊乱并食仔；题干改成大鼠，且“常常”缺乏课程依据，故判错误。",
+      "verifiedAt": "2026-12-21T09:40:58.418Z"
     },
     {
       "id": "q083",
