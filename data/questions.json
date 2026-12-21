@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T04:24:56.212Z",
+  "updatedAt": "2026-12-21T05:02:08.553Z",
   "questions": [
     {
       "id": "q001",
@@ -10300,6 +10300,38 @@
       "explanation": "小型猪汗腺不发达，皮下脂肪较厚，体温调节能力有限；幼猪和成年猪均不耐热，需防暑降温。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T04:24:56.212Z"
+    },
+    {
+      "id": "q377",
+      "number": 377,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "按国标(GB14922-2022)实验动物分普通级动物、______、无菌动物。",
+      "options": [
+        {
+          "key": "A",
+          "text": "无特定病原体级动物"
+        },
+        {
+          "key": "B",
+          "text": "清洁级动物"
+        },
+        {
+          "key": "C",
+          "text": "洁净级动物"
+        },
+        {
+          "key": "D",
+          "text": "悉生动物"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 无特定病原体级动物",
+      "explanation": "GB 14922-2022将实验动物微生物学等级分为普通级、无特定病原体级（SPF）和无菌级，取消了清洁级。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T05:02:08.553Z"
     }
   ]
 }
