@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T13:31:25.504Z",
+  "updatedAt": "2026-12-21T13:35:59.866Z",
   "questions": [
     {
       "id": "q001",
@@ -10896,6 +10896,30 @@
       "explanation": "大鼠常用于神经系统、抗炎及心血管系统药物评价；大鼠无呕吐反射，不用于抗呕吐药筛选。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T13:31:25.504Z"
+    },
+    {
+      "id": "q396",
+      "number": 396,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "家兔体温变化十分灵敏，最容易产生发热反应，但发热过程不典型、易波动。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "家兔体温变化灵敏、易产生发热反应，且发热过程比较典型、稳定，并非不典型、易波动，故该说法错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T13:35:59.866Z"
     }
   ]
 }
