@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:29.551Z",
+  "exportedAt": "2026-12-21T10:25:34.170Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:26.476Z",
-    "lastSeenAt": "2026-12-21T10:25:26.491Z",
+    "lastActiveAt": "2026-12-21T10:25:29.897Z",
+    "lastSeenAt": "2026-12-21T10:25:29.913Z",
     "questions": [
       {
         "answer": [
@@ -2586,9 +2586,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 287,
+        "confidence": 0.98,
         "num": 71,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:25:29.161Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.98
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 72,
+        "type": "judgment",
+        "stem": "夏天天气炎热，小鼠可用出汗来调节体温。",
         "options": [
           {
             "key": "A",
@@ -2606,7 +2634,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:26.491Z"
+        "seenAt": "2026-12-21T10:25:29.913Z"
       }
     ],
     "startQuestion": 1,
