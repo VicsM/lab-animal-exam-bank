@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:14:41.222Z",
+  "exportedAt": "2026-12-21T10:14:47.485Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:14:39.617Z",
-    "lastSeenAt": "2026-12-21T10:14:39.630Z",
+    "lastActiveAt": "2026-12-21T10:14:45.887Z",
+    "lastSeenAt": "2026-12-21T10:14:45.900Z",
     "questions": [
       {
         "answer": [
@@ -244,9 +244,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 268,
+        "confidence": 0.88,
         "num": 7,
-        "type": "single",
-        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
         "options": [
           {
             "key": "A",
@@ -265,6 +268,41 @@
             "text": "重组"
           }
         ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-21T10:14:45.156Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "引自美国Jacson实验室的C57BL/6.J小鼠，在中科院上海实验动物中心繁殖了10年，这群小鼠是美国Jacson实验室的C57BL/6J鼠的（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.88,
+          "C": 0.15,
+          "D": 0.03
+        },
+        "type": "single"
+      },
+      {
+        "num": 8,
+        "type": "single",
+        "stem": "实验动物质量控制是指 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "控制实验动物携带的微生物"
+          },
+          {
+            "key": "B",
+            "text": "控制其遗传组成"
+          },
+          {
+            "key": "C",
+            "text": "控制其营养和环境"
+          },
+          {
+            "key": "D",
+            "text": "以上都是"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -272,7 +310,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:14:39.630Z"
+        "seenAt": "2026-12-21T10:14:45.900Z"
       }
     ],
     "startQuestion": 1,
