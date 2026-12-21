@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:22:30.143Z",
+  "exportedAt": "2026-12-21T10:22:36.450Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:22:28.335Z",
-    "lastSeenAt": "2026-12-21T10:22:28.350Z",
+    "lastActiveAt": "2026-12-21T10:22:34.809Z",
+    "lastSeenAt": "2026-12-21T10:22:34.825Z",
     "questions": [
       {
         "answer": [
@@ -1752,9 +1752,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 170,
+        "confidence": 0.9,
         "num": 47,
-        "type": "multiple",
-        "stem": "实验动物病原体分为哪几大类 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -1773,6 +1778,41 @@
             "text": "微生物"
           }
         ],
+        "rawConfidence": 0.9,
+        "recordedAt": "2026-12-21T10:22:34.075Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物病原体分为哪几大类 ( ) 。",
+        "support": {
+          "A": 0.92,
+          "B": 0.92,
+          "C": 0.9,
+          "D": 0.25
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 48,
+        "type": "multiple",
+        "stem": "遗传修饰动物包括( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "转基因动物"
+          },
+          {
+            "key": "B",
+            "text": "基因定位突变动物"
+          },
+          {
+            "key": "C",
+            "text": "诱变突变动物"
+          },
+          {
+            "key": "D",
+            "text": "克隆动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1780,7 +1820,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:22:28.350Z"
+        "seenAt": "2026-12-21T10:22:34.825Z"
       }
     ],
     "startQuestion": 1,
