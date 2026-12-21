@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:14:12.867Z",
+  "exportedAt": "2026-12-21T10:14:19.118Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,13 +12,15 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:14:10.016Z",
-    "lastSeenAt": "2026-12-21T10:14:10.028Z",
+    "lastActiveAt": "2026-12-21T10:14:17.477Z",
+    "lastSeenAt": "2026-12-21T10:14:17.489Z",
     "questions": [
       {
-        "answer": [],
-        "bankNumber": null,
-        "confidence": null,
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 4,
+        "confidence": 0.95,
         "num": 1,
         "options": [
           {
@@ -38,13 +40,49 @@
             "text": "包括ABC"
           }
         ],
-        "rawConfidence": null,
-        "seenAt": "2026-12-21T10:14:07.487Z",
-        "selectedOk": false,
-        "source": "",
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:14:16.747Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "实验动物质量控制是指 （ ） 。",
-        "support": null,
+        "support": {
+          "A": 0.5,
+          "B": 0.5,
+          "C": 0.5,
+          "D": 0.95
+        },
         "type": "single"
+      },
+      {
+        "num": 2,
+        "type": "single",
+        "stem": "实验动物是指对其（ ）实行控制的动物",
+        "options": [
+          {
+            "key": "A",
+            "text": "运动"
+          },
+          {
+            "key": "B",
+            "text": "生长"
+          },
+          {
+            "key": "C",
+            "text": "活动"
+          },
+          {
+            "key": "D",
+            "text": "微生物和寄生虫"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-21T10:14:17.489Z"
       }
     ],
     "startQuestion": 1,
