@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T16:46:28.088Z",
+  "updatedAt": "2026-12-21T16:49:07.647Z",
   "questions": [
     {
       "id": "q001",
@@ -6029,13 +6029,14 @@
       ],
       "answer": [
         "A",
+        "B",
         "C"
       ],
-      "answerText": "A. 青霉素；C. 红霉素",
-      "explanation": "课件原文列对青霉素、四环素、红霉素等特别敏感；选项中的青霉素(A)、红霉素(C)正确，链霉素(B)、庆大霉素(D)不在该列举。",
+      "answerText": "A. 青霉素；B. 链霉素；C. 红霉素",
+      "explanation": "豚鼠对青霉素、链霉素、红霉素等抗生素特别敏感，用药后可致肠道菌群失调、急性肠炎甚至死亡；庆大霉素通常不列入该典型敏感药物。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:55:40.470Z",
-      "verifiedAt": "2026-12-21T11:36:15.488Z",
+      "verifiedAt": "2026-12-21T16:49:07.647Z",
       "explanationReview": "2026-12-21逐题核对后修订"
     },
     {
