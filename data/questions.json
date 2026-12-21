@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T05:08:11.742Z",
+  "updatedAt": "2026-12-21T05:09:22.708Z",
   "questions": [
     {
       "id": "q001",
@@ -10401,6 +10401,30 @@
       "explanation": "豚鼠耳科学应用广，可用于中耳、内耳疾病及噪声性聋模型；鼓泡发达、耳蜗位置浅，便于手术操作和内耳微循环观察。D主要符合家兔特点。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T05:07:44.977Z"
+    },
+    {
+      "id": "q380",
+      "number": 380,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "地鼠性成熟早，妊娠期长，性周期准确，繁殖传代快，便于进行生殖生理的研究。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "地鼠妊娠期短而非长，其余性成熟早、繁殖传代快等较符合，故陈述错误。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T05:09:22.708Z"
     }
   ]
 }
