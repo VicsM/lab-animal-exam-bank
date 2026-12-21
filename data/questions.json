@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T11:29:59.297Z",
+  "updatedAt": "2026-12-21T11:32:49.498Z",
   "questions": [
     {
       "id": "q001",
@@ -10738,6 +10738,38 @@
       "explanation": "小鼠为夜行性，夜间比白天活跃，故A、B错误；其多在白天安静睡眠，而非夜间固定营巢睡眠，C错误；喜群居且雄性好斗，D正确。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T10:23:51.436Z"
+    },
+    {
+      "id": "q391",
+      "number": 391,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "能形成气溶胶，不仅刺激动物机体产生不良反应，也是各种病原微生物的载体，人类变态反应的变应元的环境因素是 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "风速"
+        },
+        {
+          "key": "B",
+          "text": "氨浓度"
+        },
+        {
+          "key": "C",
+          "text": "饲养密度"
+        },
+        {
+          "key": "D",
+          "text": "粉尘"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 粉尘",
+      "explanation": "粉尘可形成气溶胶，刺激动物机体，并作为病原微生物载体和人类变态反应变应原，属于环境因素。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T11:32:49.498Z"
     }
   ]
 }
