@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:16:11.969Z",
+  "exportedAt": "2026-12-21T10:16:16.105Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:16:10.178Z",
-    "lastSeenAt": "2026-12-21T10:16:10.191Z",
+    "lastActiveAt": "2026-12-21T10:16:14.348Z",
+    "lastSeenAt": "2026-12-21T10:16:14.360Z",
     "questions": [
       {
         "answer": [
@@ -728,9 +728,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 25,
+        "confidence": 0.99,
         "num": 20,
-        "type": "single",
-        "stem": "具有极敏感的神经系统，头盖骨和脑的形状固定，用于脑室灌流研究药物作用的部位，它是神经生理研究的绝好实验动物，这个动物是 （ ）。",
         "options": [
           {
             "key": "A",
@@ -749,6 +752,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-21T10:16:13.611Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "具有极敏感的神经系统，头盖骨和脑的形状固定，用于脑室灌流研究药物作用的部位，它是神经生理研究的绝好实验动物，这个动物是 （ ）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.99,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 21,
+        "type": "single",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "面部尖突，嘴脸前部有19根触须"
+          },
+          {
+            "key": "B",
+            "text": "耳耸立呈半圆形，小白鼠眼睛大而鲜红"
+          },
+          {
+            "key": "C",
+            "text": "尾长约与体长相等，尾部覆有短毛和环状角质鳞片"
+          },
+          {
+            "key": "D",
+            "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -756,7 +794,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:16:10.191Z"
+        "seenAt": "2026-12-21T10:16:14.360Z"
       }
     ],
     "startQuestion": 1,
