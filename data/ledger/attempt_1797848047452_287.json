@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:24:27.944Z",
+  "exportedAt": "2026-12-21T10:24:33.781Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:24:25.569Z",
-    "lastSeenAt": "2026-12-21T10:24:25.587Z",
+    "lastActiveAt": "2026-12-21T10:24:31.983Z",
+    "lastSeenAt": "2026-12-21T10:24:31.999Z",
     "questions": [
       {
         "answer": [
@@ -2227,9 +2227,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "bankNumber": 176,
+        "confidence": 0.88,
         "num": 59,
-        "type": "multiple",
-        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
         "options": [
           {
             "key": "A",
@@ -2248,6 +2252,41 @@
             "text": "操作"
           }
         ],
+        "rawConfidence": 0.88,
+        "recordedAt": "2026-12-21T10:24:31.245Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
+        "support": {
+          "A": 0.15,
+          "B": 0.3,
+          "C": 0.88,
+          "D": 0.88
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 60,
+        "type": "multiple",
+        "stem": "国家科学技术委员会颁布的《实验动物管理条例》规定，从事实验动物工作的人员对实验动物必须爱护，不得____。",
+        "options": [
+          {
+            "key": "A",
+            "text": "丢弃"
+          },
+          {
+            "key": "B",
+            "text": "戏弄"
+          },
+          {
+            "key": "C",
+            "text": "虐待"
+          },
+          {
+            "key": "D",
+            "text": "以上都错"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2255,7 +2294,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:24:25.587Z"
+        "seenAt": "2026-12-21T10:24:31.999Z"
       }
     ],
     "startQuestion": 1,
