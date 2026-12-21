@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:55.475Z",
+  "exportedAt": "2026-12-21T10:25:59.601Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:52.846Z",
-    "lastSeenAt": "2026-12-21T10:25:52.862Z",
+    "lastActiveAt": "2026-12-21T10:25:57.043Z",
+    "lastSeenAt": "2026-12-21T10:25:57.060Z",
     "questions": [
       {
         "answer": [
@@ -2782,9 +2782,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 70,
+        "confidence": 0.78,
         "num": 78,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-21T10:25:56.304Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "成年大鼠的胃容量为4 -7 mL。（ ）",
+        "support": {
+          "A": 0.78,
+          "B": 0.2
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 79,
+        "type": "judgment",
+        "stem": "家兔可应用于发热及热原实验、皮肤刺激试验、制作动脉粥样硬化症模型、急性实验、计划生育研究等。（ ）",
         "options": [
           {
             "key": "A",
@@ -2802,7 +2830,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:52.862Z"
+        "seenAt": "2026-12-21T10:25:57.060Z"
       }
     ],
     "startQuestion": 1,
