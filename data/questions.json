@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T14:16:36.989Z",
+  "updatedAt": "2026-12-21T14:19:01.361Z",
   "questions": [
     {
       "id": "q001",
@@ -10952,6 +10952,30 @@
       "explanation": "鼠痘病毒对自然宿主小鼠致病力强，常引起暴发流行，甚至毁灭整个鼠群。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T14:15:28.382Z"
+    },
+    {
+      "id": "q398",
+      "number": 398,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "大鼠无呕吐反射。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "正确。大鼠（及小鼠）缺乏呕吐反射，解剖和神经肌肉结构不支持呕吐，因此不能作为呕吐实验模型。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T14:19:01.361Z"
     }
   ]
 }
