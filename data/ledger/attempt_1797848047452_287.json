@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:05.595Z",
+  "exportedAt": "2026-12-21T10:21:10.965Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:03.787Z",
-    "lastSeenAt": "2026-12-21T10:21:03.801Z",
+    "lastActiveAt": "2026-12-21T10:21:09.355Z",
+    "lastSeenAt": "2026-12-21T10:21:09.368Z",
     "questions": [
       {
         "answer": [
@@ -1174,9 +1174,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 295,
+        "confidence": 1,
         "num": 32,
-        "type": "single",
-        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
         "options": [
           {
             "key": "A",
@@ -1195,6 +1198,41 @@
             "text": "惊厥"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-21T10:21:08.620Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
+        "support": {
+          "A": 1,
+          "B": 0.1,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 33,
+        "type": "single",
+        "stem": "动物自发性肿瘤多发生于（ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "近交系动物"
+          },
+          {
+            "key": "B",
+            "text": "封闭群动物"
+          },
+          {
+            "key": "C",
+            "text": "系统杂交动物"
+          },
+          {
+            "key": "D",
+            "text": "遗传非限定动物"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1202,7 +1240,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:03.801Z"
+        "seenAt": "2026-12-21T10:21:09.368Z"
       }
     ],
     "startQuestion": 1,
