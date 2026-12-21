@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T04:20:25.513Z",
+  "updatedAt": "2026-12-21T04:20:36.440Z",
   "questions": [
     {
       "id": "q001",
@@ -10212,6 +10212,38 @@
       "explanation": "阴道分泌物涂片常用于观察阴道角化上皮细胞，以了解雌激素水平及阴道上皮增生、角化情况。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T04:20:25.513Z"
+    },
+    {
+      "id": "q374",
+      "number": 374,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "对自然宿主有一定的致病性，可引起疾病流行，影响动物的健康，并对研究工作产生严重干扰的病原体是（）",
+      "options": [
+        {
+          "key": "A",
+          "text": "狂犬病病毒"
+        },
+        {
+          "key": "B",
+          "text": "兔出血症病毒"
+        },
+        {
+          "key": "C",
+          "text": "小鼠肝炎病毒"
+        },
+        {
+          "key": "D",
+          "text": "鸡白血病病毒"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 小鼠肝炎病毒",
+      "explanation": "小鼠肝炎病毒可感染实验小鼠，对自然宿主有一定致病性，能引起流行并严重干扰研究工作。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T04:20:36.440Z"
     }
   ]
 }
