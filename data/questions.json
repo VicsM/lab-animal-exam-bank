@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T04:20:46.645Z",
+  "updatedAt": "2026-12-21T04:24:56.212Z",
   "questions": [
     {
       "id": "q001",
@@ -10276,6 +10276,30 @@
       "explanation": "氨浓度过高会刺激呼吸器官黏膜，引起咳嗽、黏膜发炎，严重时导致肺水肿和肺炎；氨也是动物室臭气的主要来源。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T04:20:46.645Z"
+    },
+    {
+      "id": "q376",
+      "number": 376,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "小型猪汗腺发达，幼猪和成年猪都耐热。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "小型猪汗腺不发达，皮下脂肪较厚，体温调节能力有限；幼猪和成年猪均不耐热，需防暑降温。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T04:24:56.212Z"
     }
   ]
 }
