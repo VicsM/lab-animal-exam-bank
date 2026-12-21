@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:20:41.711Z",
+  "exportedAt": "2026-12-21T10:20:46.973Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:20:40.080Z",
-    "lastSeenAt": "2026-12-21T10:20:40.092Z",
+    "lastActiveAt": "2026-12-21T10:20:45.367Z",
+    "lastSeenAt": "2026-12-21T10:20:45.380Z",
     "questions": [
       {
         "answer": [
@@ -1022,9 +1022,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 100,
+        "confidence": 0.98,
         "num": 28,
-        "type": "single",
-        "stem": "进行热原试验，首选的实验动物为 ( ) 。",
         "options": [
           {
             "key": "A",
@@ -1043,6 +1046,41 @@
             "text": "猪"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:20:44.630Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "进行热原试验，首选的实验动物为 ( ) 。",
+        "support": {
+          "A": 0.1,
+          "B": 0.98,
+          "C": 0.05,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 29,
+        "type": "single",
+        "stem": "下列动物中体内缺乏葡萄糖内酯氧化酶，自身不能合成维生素C，必须从饲料中补充的动物是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1050,7 +1088,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:20:40.092Z"
+        "seenAt": "2026-12-21T10:20:45.380Z"
       }
     ],
     "startQuestion": 1,
