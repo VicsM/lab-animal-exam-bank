@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:16:07.766Z",
+  "exportedAt": "2026-12-21T10:16:11.969Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:16:06.157Z",
-    "lastSeenAt": "2026-12-21T10:16:06.172Z",
+    "lastActiveAt": "2026-12-21T10:16:10.178Z",
+    "lastSeenAt": "2026-12-21T10:16:10.191Z",
     "questions": [
       {
         "answer": [
@@ -690,9 +690,47 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 104,
+        "confidence": 0.98,
         "num": 19,
-        "type": "single",
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:16:09.442Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "一种在心血管外科、脑外科、断肢再植、器官和组织移植等实验外科上广泛使用的动物是 （ ） 。",
+        "support": {
+          "A": 0.2,
+          "B": 0.98,
+          "C": 0.1,
+          "D": 0.25
+        },
+        "type": "single"
+      },
+      {
+        "num": 20,
+        "type": "single",
+        "stem": "具有极敏感的神经系统，头盖骨和脑的形状固定，用于脑室灌流研究药物作用的部位，它是神经生理研究的绝好实验动物，这个动物是 （ ）。",
         "options": [
           {
             "key": "A",
@@ -718,7 +756,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:16:06.172Z"
+        "seenAt": "2026-12-21T10:16:10.191Z"
       }
     ],
     "startQuestion": 1,
