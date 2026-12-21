@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:24:14.729Z",
+  "exportedAt": "2026-12-21T10:24:21.117Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:24:12.923Z",
-    "lastSeenAt": "2026-12-21T10:24:12.939Z",
+    "lastActiveAt": "2026-12-21T10:24:19.334Z",
+    "lastSeenAt": "2026-12-21T10:24:19.351Z",
     "questions": [
       {
         "answer": [
@@ -2145,9 +2145,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 132,
+        "confidence": 0.72,
         "num": 57,
-        "type": "multiple",
-        "stem": "实验动物常用的给药方法有 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2166,6 +2172,41 @@
             "text": "滴鼻"
           }
         ],
+        "rawConfidence": 0.72,
+        "recordedAt": "2026-12-21T10:24:18.598Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验动物常用的给药方法有 （ ） 。",
+        "support": {
+          "A": 0.8,
+          "B": 0.95,
+          "C": 0.95,
+          "D": 0.72
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 58,
+        "type": "multiple",
+        "stem": "实验猴安乐死时应该尽量 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "减少痛苦"
+          },
+          {
+            "key": "B",
+            "text": "避免惊恐"
+          },
+          {
+            "key": "C",
+            "text": "避免挣扎"
+          },
+          {
+            "key": "D",
+            "text": "缩短致死时间"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2173,7 +2214,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:24:12.939Z"
+        "seenAt": "2026-12-21T10:24:19.351Z"
       }
     ],
     "startQuestion": 1,
