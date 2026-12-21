@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:26:19.505Z",
+  "exportedAt": "2026-12-21T10:26:24.271Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:26:16.421Z",
-    "lastSeenAt": "2026-12-21T10:26:16.436Z",
+    "lastActiveAt": "2026-12-21T10:26:20.459Z",
+    "lastSeenAt": "2026-12-21T10:26:20.476Z",
     "questions": [
       {
         "answer": [
@@ -2894,9 +2894,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 152,
+        "confidence": 0.95,
         "num": 82,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:26:19.721Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "樟树刨花有一定的刺鼻气味、无粉尘、不可食，很适合做小鼠的垫料。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 83,
+        "type": "judgment",
+        "stem": "保定实验动物时，应遵循“温和保定，善良抚慰，减少痛苦和应激反应”原则。",
         "options": [
           {
             "key": "A",
@@ -2914,7 +2942,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:26:16.436Z"
+        "seenAt": "2026-12-21T10:26:20.476Z"
       }
     ],
     "startQuestion": 1,
