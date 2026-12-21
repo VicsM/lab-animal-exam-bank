@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:23:59.398Z",
+  "exportedAt": "2026-12-21T10:24:05.769Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:23:57.778Z",
-    "lastSeenAt": "2026-12-21T10:23:57.794Z",
+    "lastActiveAt": "2026-12-21T10:24:04.146Z",
+    "lastSeenAt": "2026-12-21T10:24:04.160Z",
     "questions": [
       {
         "answer": [
@@ -2064,9 +2064,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 239,
+        "confidence": 0.65,
         "num": 55,
-        "type": "multiple",
-        "stem": "家兔可用于（ ） 等实验。",
         "options": [
           {
             "key": "A",
@@ -2085,6 +2091,41 @@
             "text": "急性实验"
           }
         ],
+        "rawConfidence": 0.65,
+        "recordedAt": "2026-12-21T10:24:03.411Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "家兔可用于（ ） 等实验。",
+        "support": {
+          "A": 0.78,
+          "B": 0.94,
+          "C": 0.82,
+          "D": 0.65
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 56,
+        "type": "multiple",
+        "stem": "诱发性疾病动物模型的特点有 （ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "制作容易"
+          },
+          {
+            "key": "B",
+            "text": "可遗传"
+          },
+          {
+            "key": "C",
+            "text": "随时可大量使用"
+          },
+          {
+            "key": "D",
+            "text": "疾病范围广泛"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2092,7 +2133,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:23:57.794Z"
+        "seenAt": "2026-12-21T10:24:04.160Z"
       }
     ],
     "startQuestion": 1,
