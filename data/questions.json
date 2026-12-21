@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T15:03:25.309Z",
+  "updatedAt": "2026-12-21T15:06:43.367Z",
   "questions": [
     {
       "id": "q001",
@@ -5087,12 +5087,11 @@
         }
       ],
       "answer": [
-        "A",
         "B",
         "C"
       ],
-      "answerText": "A. 丢弃；B. 戏弄；C. 虐待",
-      "explanation": "条例规定必须爱护，不得戏弄或虐待；“丢弃”作为用户确认的边界项与前两项同选。",
+      "answerText": "B. 戏弄；C. 虐待",
+      "explanation": "《实验动物管理条例》规定：从事实验动物工作的人员对实验动物必须爱护，不得戏弄或虐待。因此选 B、C。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:17:09.567Z"
     },
