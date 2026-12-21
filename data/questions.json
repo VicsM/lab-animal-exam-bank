@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T04:20:05.934Z",
+  "updatedAt": "2026-12-21T04:20:25.513Z",
   "questions": [
     {
       "id": "q001",
@@ -10180,6 +10180,38 @@
       "explanation": "病毒属于生物性诱发因素；机械损伤、噪声、气压均属于物理性诱发因素。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T04:20:05.934Z"
+    },
+    {
+      "id": "q373",
+      "number": 373,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "阴道分泌液的采集适于观察阴道 （ ） 上皮细胞。",
+      "options": [
+        {
+          "key": "A",
+          "text": "分叶核"
+        },
+        {
+          "key": "B",
+          "text": "巨核"
+        },
+        {
+          "key": "C",
+          "text": "多核"
+        },
+        {
+          "key": "D",
+          "text": "角化"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 角化",
+      "explanation": "阴道分泌物涂片常用于观察阴道角化上皮细胞，以了解雌激素水平及阴道上皮增生、角化情况。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T04:20:25.513Z"
     }
   ]
 }
