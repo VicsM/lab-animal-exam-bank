@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "实验动物学题库（考试页浮窗）",
   "short_name": "实验动物学题库",
-  "version": "0.4.26",
+  "version": "0.4.27",
   "description": "实验动物学题库发布版：题库与课程文本从 GitHub 源头加载；支持自备 DeepSeek / OpenAI API Key，自动答题（不自动回答/自动回答/自动回答并自动下一题）、三级依据与独立复核。",
   "host_permissions": [
     "https://lac1.jnu.edu.cn/*",
