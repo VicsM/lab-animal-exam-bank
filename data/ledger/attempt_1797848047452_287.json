@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:02.509Z",
+  "exportedAt": "2026-12-21T10:25:08.153Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:00.888Z",
-    "lastSeenAt": "2026-12-21T10:25:00.904Z",
+    "lastActiveAt": "2026-12-21T10:25:06.531Z",
+    "lastSeenAt": "2026-12-21T10:25:06.547Z",
     "questions": [
       {
         "answer": [
@@ -2418,9 +2418,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 67,
+        "confidence": 0.95,
         "num": 65,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:25:05.794Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "封闭群动物群体的遗传特性因基因频率改变而无法保持相对稳定。（ ）",
+        "support": {
+          "A": 0.05,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 66,
+        "type": "judgment",
+        "stem": "BALB／c小鼠、ICR小鼠的基础群饲养在同一间房间内，由于饲养人员的管理失误导致BALB／c 小鼠的遗传改变，称之为遗传漂变。（ ）",
         "options": [
           {
             "key": "A",
@@ -2438,7 +2466,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:00.904Z"
+        "seenAt": "2026-12-21T10:25:06.547Z"
       }
     ],
     "startQuestion": 1,
