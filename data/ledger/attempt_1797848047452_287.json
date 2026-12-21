@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:15:12.321Z",
+  "exportedAt": "2026-12-21T10:15:22.504Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:15:10.703Z",
-    "lastSeenAt": "2026-12-21T10:15:10.715Z",
+    "lastActiveAt": "2026-12-21T10:15:20.912Z",
+    "lastSeenAt": "2026-12-21T10:15:20.924Z",
     "questions": [
       {
         "answer": [
@@ -429,9 +429,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 377,
+        "confidence": 0.98,
         "num": 12,
-        "type": "single",
-        "stem": "按国标(GB14922-2022)实验动物分普通级动物、______、无菌动物。",
         "options": [
           {
             "key": "A",
@@ -450,6 +453,41 @@
             "text": "悉生动物"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:15:20.177Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "按国标(GB14922-2022)实验动物分普通级动物、______、无菌动物。",
+        "support": {
+          "A": 0.98,
+          "B": 0.2,
+          "C": 0.05,
+          "D": 0.3
+        },
+        "type": "single"
+      },
+      {
+        "num": 13,
+        "type": "single",
+        "stem": "下列关于小鼠生殖生理描述错误的是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "生长周期短、成熟晚"
+          },
+          {
+            "key": "B",
+            "text": "性活动保持1年，繁殖力强"
+          },
+          {
+            "key": "C",
+            "text": "性周期（动情周期）4 -5 d"
+          },
+          {
+            "key": "D",
+            "text": "有产后24 h内发情的特点"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -457,7 +495,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:15:10.715Z"
+        "seenAt": "2026-12-21T10:15:20.924Z"
       }
     ],
     "startQuestion": 1,
