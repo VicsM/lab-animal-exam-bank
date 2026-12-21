@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:14:31.858Z",
+  "exportedAt": "2026-12-21T10:14:36.403Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:14:30.227Z",
-    "lastSeenAt": "2026-12-21T10:14:30.240Z",
+    "lastActiveAt": "2026-12-21T10:14:34.786Z",
+    "lastSeenAt": "2026-12-21T10:14:34.799Z",
     "questions": [
       {
         "answer": [
@@ -168,9 +168,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 11,
+        "confidence": 0.95,
         "num": 5,
-        "type": "single",
-        "stem": "沙门氏菌可由被污染的饲料经消化道传播，这种传播是（ ）。",
         "options": [
           {
             "key": "A",
@@ -189,6 +192,41 @@
             "text": "间接接触生物性媒介传播"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:14:34.053Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "沙门氏菌可由被污染的饲料经消化道传播，这种传播是（ ）。",
+        "support": {
+          "A": 0.1,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.15
+        },
+        "type": "single"
+      },
+      {
+        "num": 6,
+        "type": "single",
+        "stem": "动物进入屏障环境设施须经( ) 途径传入。",
+        "options": [
+          {
+            "key": "A",
+            "text": "走廊"
+          },
+          {
+            "key": "B",
+            "text": "传递窗"
+          },
+          {
+            "key": "C",
+            "text": "风淋室"
+          },
+          {
+            "key": "D",
+            "text": "双门高压灭菌器"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -196,7 +234,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:14:30.240Z"
+        "seenAt": "2026-12-21T10:14:34.799Z"
       }
     ],
     "startQuestion": 1,
