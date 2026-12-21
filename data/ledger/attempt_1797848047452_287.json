@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:22:04.364Z",
+  "exportedAt": "2026-12-21T10:22:09.160Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:22:02.723Z",
-    "lastSeenAt": "2026-12-21T10:22:02.739Z",
+    "lastActiveAt": "2026-12-21T10:22:07.535Z",
+    "lastSeenAt": "2026-12-21T10:22:07.550Z",
     "questions": [
       {
         "answer": [
@@ -1558,9 +1558,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 167,
+        "confidence": 1,
         "num": 42,
-        "type": "single",
-        "stem": "动物实验中的安全防护包括防火、防毒、防触电、防辐射、防外伤等，还包括防动物的咬伤、防动物传染，特别要预防来自动物的（）",
         "options": [
           {
             "key": "A",
@@ -1579,6 +1582,41 @@
             "text": "惊吓"
           }
         ],
+        "rawConfidence": 1,
+        "recordedAt": "2026-12-21T10:22:06.798Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物实验中的安全防护包括防火、防毒、防触电、防辐射、防外伤等，还包括防动物的咬伤、防动物传染，特别要预防来自动物的（）",
+        "support": {
+          "A": 0.15,
+          "B": 0.1,
+          "C": 1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 43,
+        "type": "single",
+        "stem": "实验动物“3R”原则中的“替代原则”，要求尽可能采用低等实验动物或非实验动物，以替代____实验动物进行实验",
+        "options": [
+          {
+            "key": "A",
+            "text": "非"
+          },
+          {
+            "key": "B",
+            "text": "低等"
+          },
+          {
+            "key": "C",
+            "text": "中等"
+          },
+          {
+            "key": "D",
+            "text": "高等"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1586,7 +1624,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:22:02.739Z"
+        "seenAt": "2026-12-21T10:22:07.550Z"
       }
     ],
     "startQuestion": 1,
