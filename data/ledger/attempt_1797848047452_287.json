@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:22:36.450Z",
+  "exportedAt": "2026-12-21T10:22:48.180Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:22:34.809Z",
-    "lastSeenAt": "2026-12-21T10:22:34.825Z",
+    "lastActiveAt": "2026-12-21T10:22:46.546Z",
+    "lastSeenAt": "2026-12-21T10:22:46.561Z",
     "questions": [
       {
         "answer": [
@@ -1792,9 +1792,13 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B"
+        ],
+        "bankNumber": 203,
+        "confidence": 0.93,
         "num": 48,
-        "type": "multiple",
-        "stem": "遗传修饰动物包括( ) 。",
         "options": [
           {
             "key": "A",
@@ -1813,6 +1817,41 @@
             "text": "克隆动物"
           }
         ],
+        "rawConfidence": 0.93,
+        "recordedAt": "2026-12-21T10:22:45.811Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "遗传修饰动物包括( ) 。",
+        "support": {
+          "A": 0.96,
+          "B": 0.93,
+          "C": 0.35,
+          "D": 0.25
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 49,
+        "type": "multiple",
+        "stem": "小型猪出生时的发育程度与入类相似，出生后的生长发育也与新生儿类似，是儿科研究的良好模型，常用于新生儿 （） 等的研究。",
+        "options": [
+          {
+            "key": "A",
+            "text": "缺铁性贫血"
+          },
+          {
+            "key": "B",
+            "text": "先天性心脏病"
+          },
+          {
+            "key": "C",
+            "text": "先天性卟啉症"
+          },
+          {
+            "key": "D",
+            "text": "蛋白和氨基酸代谢"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1820,7 +1859,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:22:34.825Z"
+        "seenAt": "2026-12-21T10:22:46.561Z"
       }
     ],
     "startQuestion": 1,
