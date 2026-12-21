@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:40.857Z",
+  "exportedAt": "2026-12-21T10:21:46.024Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:39.234Z",
-    "lastSeenAt": "2026-12-21T10:21:39.248Z",
+    "lastActiveAt": "2026-12-21T10:21:44.393Z",
+    "lastSeenAt": "2026-12-21T10:21:44.407Z",
     "questions": [
       {
         "answer": [
@@ -1406,9 +1406,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 38,
+        "confidence": 0.95,
         "num": 38,
-        "type": "single",
-        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
         "options": [
           {
             "key": "A",
@@ -1427,6 +1430,41 @@
             "text": "不得同时进行大型和小型动物实验 \""
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:21:43.659Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "按照《广东省实验动物管理条例》规定，同一间实验室内（ ）。",
+        "support": {
+          "A": 0.05,
+          "B": 0.1,
+          "C": 0.95,
+          "D": 0.2
+        },
+        "type": "single"
+      },
+      {
+        "num": 39,
+        "type": "single",
+        "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "鼠脱脚病病毒"
+          },
+          {
+            "key": "B",
+            "text": "兔出血症病毒"
+          },
+          {
+            "key": "C",
+            "text": "小鼠肝炎病毒"
+          },
+          {
+            "key": "D",
+            "text": "流行性出血热病毒"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1434,7 +1472,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:39.248Z"
+        "seenAt": "2026-12-21T10:21:44.407Z"
       }
     ],
     "startQuestion": 1,
