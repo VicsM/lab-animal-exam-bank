@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:20.478Z",
+  "exportedAt": "2026-12-21T10:25:24.853Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:18.364Z",
-    "lastSeenAt": "2026-12-21T10:25:18.380Z",
+    "lastActiveAt": "2026-12-21T10:25:22.205Z",
+    "lastSeenAt": "2026-12-21T10:25:22.222Z",
     "questions": [
       {
         "answer": [
@@ -2530,9 +2530,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 210,
+        "confidence": 0.95,
         "num": 69,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:25:21.466Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "近交系动物发生遗传变化的主要原因是环境发生了变化。（ ）",
+        "support": {
+          "A": 0.1,
+          "B": 0.95
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 70,
+        "type": "judgment",
+        "stem": "鼠心电图中没有S-T段。（ ）",
         "options": [
           {
             "key": "A",
@@ -2550,7 +2578,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:18.380Z"
+        "seenAt": "2026-12-21T10:25:22.222Z"
       }
     ],
     "startQuestion": 1,
