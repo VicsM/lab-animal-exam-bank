@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:16.245Z",
+  "exportedAt": "2026-12-21T10:25:20.478Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:13.930Z",
-    "lastSeenAt": "2026-12-21T10:25:13.947Z",
+    "lastActiveAt": "2026-12-21T10:25:18.364Z",
+    "lastSeenAt": "2026-12-21T10:25:18.380Z",
     "questions": [
       {
         "answer": [
@@ -2502,9 +2502,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 138,
+        "confidence": 0.78,
         "num": 68,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.78,
+        "recordedAt": "2026-12-21T10:25:17.629Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "实验动物最有效的近交方式是亲子和全同胞兄妹交配。（ ）",
+        "support": {
+          "A": 0.78,
+          "B": 0.22
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 69,
+        "type": "judgment",
+        "stem": "近交系动物发生遗传变化的主要原因是环境发生了变化。（ ）",
         "options": [
           {
             "key": "A",
@@ -2522,7 +2550,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:13.947Z"
+        "seenAt": "2026-12-21T10:25:18.380Z"
       }
     ],
     "startQuestion": 1,
