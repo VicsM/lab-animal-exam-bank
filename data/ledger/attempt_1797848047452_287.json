@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:20:59.590Z",
+  "exportedAt": "2026-12-21T10:21:05.595Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:20:57.956Z",
-    "lastSeenAt": "2026-12-21T10:20:57.973Z",
+    "lastActiveAt": "2026-12-21T10:21:03.787Z",
+    "lastSeenAt": "2026-12-21T10:21:03.801Z",
     "questions": [
       {
         "answer": [
@@ -1136,9 +1136,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 344,
+        "confidence": 0.95,
         "num": 31,
-        "type": "single",
-        "stem": "在药物安全性评价试验中，大鼠不能用于( ) 。",
         "options": [
           {
             "key": "A",
@@ -1157,6 +1160,41 @@
             "text": "致畸试验"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:21:03.053Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "在药物安全性评价试验中，大鼠不能用于( ) 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.95,
+          "D": 0.1
+        },
+        "type": "single"
+      },
+      {
+        "num": 32,
+        "type": "single",
+        "stem": "家兔对射线敏感，照射后常发生特有的 （ ） 反应或死亡。",
+        "options": [
+          {
+            "key": "A",
+            "text": "休克样"
+          },
+          {
+            "key": "B",
+            "text": "发热"
+          },
+          {
+            "key": "C",
+            "text": "抽搐"
+          },
+          {
+            "key": "D",
+            "text": "惊厥"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1164,7 +1202,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:20:57.973Z"
+        "seenAt": "2026-12-21T10:21:03.801Z"
       }
     ],
     "startQuestion": 1,
