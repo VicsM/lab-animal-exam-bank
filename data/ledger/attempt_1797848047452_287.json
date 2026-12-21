@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:46.024Z",
+  "exportedAt": "2026-12-21T10:21:53.063Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:44.393Z",
-    "lastSeenAt": "2026-12-21T10:21:44.407Z",
+    "lastActiveAt": "2026-12-21T10:21:51.431Z",
+    "lastSeenAt": "2026-12-21T10:21:51.445Z",
     "questions": [
       {
         "answer": [
@@ -1444,9 +1444,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 299,
+        "confidence": 0.95,
         "num": 39,
-        "type": "single",
-        "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
         "options": [
           {
             "key": "A",
@@ -1465,6 +1468,41 @@
             "text": "流行性出血热病毒"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:21:50.697Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "对自然宿主致病弱，但可引起人的致死性感染的病毒（ ）。",
+        "support": {
+          "A": 0.2,
+          "B": 0.1,
+          "C": 0.1,
+          "D": 0.95
+        },
+        "type": "single"
+      },
+      {
+        "num": 40,
+        "type": "single",
+        "stem": "对自然宿主无明显的致病性，但可传染给人引起致死性感染的病原体是（ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "结核分枝杆菌"
+          },
+          {
+            "key": "B",
+            "text": "多杀性巳氏杆菌"
+          },
+          {
+            "key": "C",
+            "text": "鼠支原体"
+          },
+          {
+            "key": "D",
+            "text": "流行性出血热病毒"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1472,7 +1510,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:44.407Z"
+        "seenAt": "2026-12-21T10:21:51.445Z"
       }
     ],
     "startQuestion": 1,
