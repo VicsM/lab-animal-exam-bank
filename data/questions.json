@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T10:14:50.002Z",
+  "updatedAt": "2026-12-21T10:14:57.896Z",
   "questions": [
     {
       "id": "q001",
@@ -10572,6 +10572,40 @@
       "explanation": "实验动物质量控制包括微生物、遗传、营养和环境等多方面，故以上都是。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T10:14:50.002Z"
+    },
+    {
+      "id": "q386",
+      "number": 386,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "大鼠常用于（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "神经系统药物的评价"
+        },
+        {
+          "key": "B",
+          "text": "抗呕吐药的筛选和评价"
+        },
+        {
+          "key": "C",
+          "text": "抗炎药物的筛选和评价"
+        },
+        {
+          "key": "D",
+          "text": "心血管系统药物的评价"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 神经系统药物的评价；C. 抗炎药物的筛选和评价；D. 心血管系统药物的评价",
+      "explanation": "大鼠常用于神经系统、抗炎及心血管药物的筛选评价；大鼠不能呕吐，不宜用于抗呕吐药评价。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T10:14:57.896Z"
     }
   ]
 }
