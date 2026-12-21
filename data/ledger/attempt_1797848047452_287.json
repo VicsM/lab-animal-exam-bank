@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:20:14.915Z",
+  "exportedAt": "2026-12-21T10:20:36.285Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:20:13.310Z",
-    "lastSeenAt": "2026-12-21T10:20:13.322Z",
+    "lastActiveAt": "2026-12-21T10:20:34.673Z",
+    "lastSeenAt": "2026-12-21T10:20:34.688Z",
     "questions": [
       {
         "answer": [
@@ -946,9 +946,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "B"
+        ],
+        "bankNumber": 94,
+        "confidence": 0.82,
         "num": 26,
-        "type": "single",
-        "stem": "对小鼠适应性的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -967,6 +970,41 @@
             "text": "对环境适应性强"
           }
         ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-21T10:20:33.942Z",
+        "selectedOk": true,
+        "source": "independent",
+        "stem": "对小鼠适应性的描述错误的是 （ ） 。",
+        "support": {
+          "A": 0.12,
+          "B": 0.82,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 27,
+        "type": "single",
+        "stem": "下列动物中具有冬眠习性，9℃以下即会出现冬眠的动物是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "地鼠"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -974,7 +1012,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:20:13.322Z"
+        "seenAt": "2026-12-21T10:20:34.688Z"
       }
     ],
     "startQuestion": 1,
