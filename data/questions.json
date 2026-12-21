@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T10:13:42.490Z",
+  "updatedAt": "2026-12-21T10:14:50.002Z",
   "questions": [
     {
       "id": "q001",
@@ -10540,6 +10540,38 @@
       "explanation": "该温度是标准规定的实验动物饲育室环境温度控制范围，并非小鼠最适温度或温度中性区。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T10:13:42.490Z"
+    },
+    {
+      "id": "q385",
+      "number": 385,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "实验动物质量控制是指 ( ) 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "控制实验动物携带的微生物"
+        },
+        {
+          "key": "B",
+          "text": "控制其遗传组成"
+        },
+        {
+          "key": "C",
+          "text": "控制其营养和环境"
+        },
+        {
+          "key": "D",
+          "text": "以上都是"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "answerText": "D. 以上都是",
+      "explanation": "实验动物质量控制包括微生物、遗传、营养和环境等多方面，故以上都是。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T10:14:50.002Z"
     }
   ]
 }
