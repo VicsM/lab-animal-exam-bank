@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T15:30:17.858Z",
+  "updatedAt": "2026-12-21T16:46:28.088Z",
   "questions": [
     {
       "id": "q001",
@@ -11024,6 +11024,38 @@
       "explanation": "原题答案：C（湿度）。湿度影响动物体表蒸发散热，从而显著影响散热率；温度、光照等也参与热交换，但该题标准答案为湿度。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T14:27:02.365Z"
+    },
+    {
+      "id": "q400",
+      "number": 400,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "抓取豚鼠时，一般不能抓 （ ），否则易造成肝破裂而引起死亡。",
+      "options": [
+        {
+          "key": "A",
+          "text": "胸廓部"
+        },
+        {
+          "key": "B",
+          "text": "腰腹部"
+        },
+        {
+          "key": "C",
+          "text": "后臀部"
+        },
+        {
+          "key": "D",
+          "text": "腿部"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 腰腹部",
+      "explanation": "豚鼠抓取时不能抓腰腹部，因该处易受压损伤肝脏，导致肝破裂而死亡。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T16:46:28.088Z"
     }
   ]
 }
