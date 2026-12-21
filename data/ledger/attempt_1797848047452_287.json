@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:20:36.285Z",
+  "exportedAt": "2026-12-21T10:20:41.711Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:20:34.673Z",
-    "lastSeenAt": "2026-12-21T10:20:34.688Z",
+    "lastActiveAt": "2026-12-21T10:20:40.080Z",
+    "lastSeenAt": "2026-12-21T10:20:40.092Z",
     "questions": [
       {
         "answer": [
@@ -984,9 +984,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": 231,
+        "confidence": 0.95,
         "num": 27,
-        "type": "single",
-        "stem": "下列动物中具有冬眠习性，9℃以下即会出现冬眠的动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1005,6 +1008,41 @@
             "text": "地鼠"
           }
         ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:20:39.348Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中具有冬眠习性，9℃以下即会出现冬眠的动物是 （ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.05,
+          "D": 0.95
+        },
+        "type": "single"
+      },
+      {
+        "num": 28,
+        "type": "single",
+        "stem": "进行热原试验，首选的实验动物为 ( ) 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "豚鼠"
+          },
+          {
+            "key": "B",
+            "text": "家兔"
+          },
+          {
+            "key": "C",
+            "text": "犬"
+          },
+          {
+            "key": "D",
+            "text": "猪"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1012,7 +1050,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:20:34.688Z"
+        "seenAt": "2026-12-21T10:20:40.092Z"
       }
     ],
     "startQuestion": 1,
