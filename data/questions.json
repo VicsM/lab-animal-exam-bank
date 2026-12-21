@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T05:09:37.694Z",
+  "updatedAt": "2026-12-21T05:10:02.164Z",
   "questions": [
     {
       "id": "q001",
@@ -10449,6 +10449,30 @@
       "explanation": "大鼠缺乏呕吐反射，不能呕吐，这是其解剖生理特点之一。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T05:09:37.694Z"
+    },
+    {
+      "id": "q382",
+      "number": 382,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "大鼠肝脏分成六叶，再生能力强，适宜做肝部分切除研究（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "answerText": "A. 正确",
+      "explanation": "大鼠肝脏分叶明确（常称六叶），再生能力强，是肝部分切除及肝再生研究的常用动物模型。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T05:10:02.164Z"
     }
   ]
 }
