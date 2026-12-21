@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:24.853Z",
+  "exportedAt": "2026-12-21T10:25:29.551Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:22.205Z",
-    "lastSeenAt": "2026-12-21T10:25:22.222Z",
+    "lastActiveAt": "2026-12-21T10:25:26.476Z",
+    "lastSeenAt": "2026-12-21T10:25:26.491Z",
     "questions": [
       {
         "answer": [
@@ -2558,9 +2558,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 346,
+        "confidence": 0.98,
         "num": 70,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:25:25.737Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "鼠心电图中没有S-T段。（ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.02
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 71,
+        "type": "judgment",
+        "stem": "中国地鼠染色体大，数量多，易于相互鉴别，为研究染色体畸变和复制机制的极好动物模型。（ ）",
         "options": [
           {
             "key": "A",
@@ -2578,7 +2606,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:22.222Z"
+        "seenAt": "2026-12-21T10:25:26.491Z"
       }
     ],
     "startQuestion": 1,
