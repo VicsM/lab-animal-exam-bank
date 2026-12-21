@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T10:20:03.033Z",
+  "updatedAt": "2026-12-21T10:20:27.710Z",
   "questions": [
     {
       "id": "q001",
@@ -2606,11 +2606,13 @@
         }
       ],
       "answer": [
-        "D"
+        "B"
       ],
-      "answerText": "D. 对环境适应性强",
+      "answerText": "B. 不耐冷热，过冷过热均会造成死亡",
       "session": 2,
-      "sourceExam": 85
+      "sourceExam": 85,
+      "explanation": "课程原文支持小鼠胃容量小、不耐饥饿及对外环境适应性强；小鼠通常较耐寒而不耐高温，B称其不耐冷、过冷即死亡不准确。",
+      "verifiedAt": "2026-12-21T10:20:27.710Z"
     },
     {
       "id": "q095",
