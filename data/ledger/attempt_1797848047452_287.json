@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:25:46.483Z",
+  "exportedAt": "2026-12-21T10:25:51.477Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:25:45.689Z",
-    "lastSeenAt": "2026-12-21T10:25:45.705Z",
+    "lastActiveAt": "2026-12-21T10:25:49.408Z",
+    "lastSeenAt": "2026-12-21T10:25:49.423Z",
     "questions": [
       {
         "answer": [
@@ -2726,9 +2726,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 149,
+        "confidence": 0.96,
         "num": 76,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.96,
+        "recordedAt": "2026-12-21T10:25:48.671Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "大鼠皮肤缺少汗腺，汗腺仅分布于爪垫上，主要通过尾巴散热。（ ）",
+        "support": {
+          "A": 0.96,
+          "B": 0.04
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 77,
+        "type": "judgment",
+        "stem": "大鼠不易呕吐，因此不能做催吐实验（ ）",
         "options": [
           {
             "key": "A",
@@ -2746,7 +2774,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:25:45.705Z"
+        "seenAt": "2026-12-21T10:25:49.423Z"
       }
     ],
     "startQuestion": 1,
