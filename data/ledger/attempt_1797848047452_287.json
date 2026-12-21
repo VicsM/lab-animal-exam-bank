@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:26:15.086Z",
+  "exportedAt": "2026-12-21T10:26:19.505Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:26:13.233Z",
-    "lastSeenAt": "2026-12-21T10:26:13.251Z",
+    "lastActiveAt": "2026-12-21T10:26:16.421Z",
+    "lastSeenAt": "2026-12-21T10:26:16.436Z",
     "questions": [
       {
         "answer": [
@@ -2866,9 +2866,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 292,
+        "confidence": 0.95,
         "num": 81,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.95,
+        "recordedAt": "2026-12-21T10:26:15.682Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "动物麻醉的目的是消除手术疼痛，便于操作，保证安全，为手术创造良好条件。（ ）",
+        "support": {
+          "A": 0.95,
+          "B": 0.05
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 82,
+        "type": "judgment",
+        "stem": "樟树刨花有一定的刺鼻气味、无粉尘、不可食，很适合做小鼠的垫料。（ ）",
         "options": [
           {
             "key": "A",
@@ -2886,7 +2914,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:26:13.251Z"
+        "seenAt": "2026-12-21T10:26:16.436Z"
       }
     ],
     "startQuestion": 1,
