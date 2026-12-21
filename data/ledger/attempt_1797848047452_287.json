@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:26:04.605Z",
+  "exportedAt": "2026-12-21T10:26:15.086Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:26:01.056Z",
-    "lastSeenAt": "2026-12-21T10:26:01.072Z",
+    "lastActiveAt": "2026-12-21T10:26:13.233Z",
+    "lastSeenAt": "2026-12-21T10:26:13.251Z",
     "questions": [
       {
         "answer": [
@@ -2838,9 +2838,37 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 328,
+        "confidence": 0.98,
         "num": 80,
-        "type": "judgment",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:26:12.498Z",
+        "selectedOk": true,
+        "source": "bank",
         "stem": "SCID小鼠是T淋巴细胞、B淋巴细胞联合免疫缺陷动物。（ ）",
+        "support": {
+          "A": 0.98,
+          "B": 0.02
+        },
+        "type": "judgment"
+      },
+      {
+        "num": 81,
+        "type": "judgment",
+        "stem": "动物麻醉的目的是消除手术疼痛，便于操作，保证安全，为手术创造良好条件。（ ）",
         "options": [
           {
             "key": "A",
@@ -2858,7 +2886,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:26:01.072Z"
+        "seenAt": "2026-12-21T10:26:13.251Z"
       }
     ],
     "startQuestion": 1,
