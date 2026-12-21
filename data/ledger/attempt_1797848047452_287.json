@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:20:46.973Z",
+  "exportedAt": "2026-12-21T10:20:53.182Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:20:45.367Z",
-    "lastSeenAt": "2026-12-21T10:20:45.380Z",
+    "lastActiveAt": "2026-12-21T10:20:51.583Z",
+    "lastSeenAt": "2026-12-21T10:20:51.597Z",
     "questions": [
       {
         "answer": [
@@ -1060,9 +1060,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "C"
+        ],
+        "bankNumber": 107,
+        "confidence": 0.99,
         "num": 29,
-        "type": "single",
-        "stem": "下列动物中体内缺乏葡萄糖内酯氧化酶，自身不能合成维生素C，必须从饲料中补充的动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -1081,6 +1084,41 @@
             "text": "地鼠"
           }
         ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-21T10:20:50.852Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "下列动物中体内缺乏葡萄糖内酯氧化酶，自身不能合成维生素C，必须从饲料中补充的动物是 （ ） 。",
+        "support": {
+          "A": 0.05,
+          "B": 0.05,
+          "C": 0.99,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 30,
+        "type": "single",
+        "stem": "表现为季节性发情，排卵排出的卵母细胞不成熟的动物是 （ ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "兔"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "豚鼠"
+          },
+          {
+            "key": "D",
+            "text": "猫"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1088,7 +1126,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:20:45.380Z"
+        "seenAt": "2026-12-21T10:20:51.597Z"
       }
     ],
     "startQuestion": 1,
