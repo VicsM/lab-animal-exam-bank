@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:24:33.781Z",
+  "exportedAt": "2026-12-21T10:24:38.348Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:24:31.983Z",
-    "lastSeenAt": "2026-12-21T10:24:31.999Z",
+    "lastActiveAt": "2026-12-21T10:24:36.357Z",
+    "lastSeenAt": "2026-12-21T10:24:36.371Z",
     "questions": [
       {
         "answer": [
@@ -2266,9 +2266,14 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "bankNumber": 177,
+        "confidence": 0.25,
         "num": 60,
-        "type": "multiple",
-        "stem": "国家科学技术委员会颁布的《实验动物管理条例》规定，从事实验动物工作的人员对实验动物必须爱护，不得____。",
         "options": [
           {
             "key": "A",
@@ -2287,6 +2292,33 @@
             "text": "以上都错"
           }
         ],
+        "rawConfidence": 0.25,
+        "recordedAt": "2026-12-21T10:24:35.623Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "国家科学技术委员会颁布的《实验动物管理条例》规定，从事实验动物工作的人员对实验动物必须爱护，不得____。",
+        "support": {
+          "A": 0.25,
+          "B": 0.98,
+          "C": 0.98,
+          "D": 0.05
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 61,
+        "type": "judgment",
+        "stem": "在科学研究中，往往不能直接用人做实验，实验动物是人类最好的“替身”。",
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2294,7 +2326,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:24:31.999Z"
+        "seenAt": "2026-12-21T10:24:36.371Z"
       }
     ],
     "startQuestion": 1,
