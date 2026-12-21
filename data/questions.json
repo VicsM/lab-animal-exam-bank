@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T09:45:00.608Z",
+  "updatedAt": "2026-12-21T10:07:48.667Z",
   "questions": [
     {
       "id": "q001",
@@ -10474,6 +10474,40 @@
       "explanation": "大鼠肝脏分叶明确（常称六叶），再生能力强，是肝部分切除及肝再生研究的常用动物模型。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T05:10:02.164Z"
+    },
+    {
+      "id": "q383",
+      "number": 383,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "诱发性疾病动物模型的特点有 （ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "制作容易"
+        },
+        {
+          "key": "B",
+          "text": "可遗传"
+        },
+        {
+          "key": "C",
+          "text": "随时可大量使用"
+        },
+        {
+          "key": "D",
+          "text": "疾病范围广泛"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 制作容易；C. 随时可大量使用；D. 疾病范围广泛",
+      "explanation": "诱发性模型通过人工致病因素制作，方法较易、可重复并随时大量复制，且能诱导多种疾病；一般不具遗传性。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T10:07:48.667Z"
     }
   ]
 }
