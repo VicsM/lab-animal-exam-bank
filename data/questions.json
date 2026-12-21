@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T05:02:08.553Z",
+  "updatedAt": "2026-12-21T05:05:15.896Z",
   "questions": [
     {
       "id": "q001",
@@ -10332,6 +10332,38 @@
       "explanation": "GB 14922-2022将实验动物微生物学等级分为普通级、无特定病原体级（SPF）和无菌级，取消了清洁级。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T05:02:08.553Z"
+    },
+    {
+      "id": "q378",
+      "number": 378,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "动物饲养室中的空气含有大量的粉尘，它们悬浮在空气中，这种浮游的粉尘微粒与空气的组合称之为（ ） ，能引起人的变态反应和导致疾病的传播。",
+      "options": [
+        {
+          "key": "A",
+          "text": "气流"
+        },
+        {
+          "key": "B",
+          "text": "气溶胶"
+        },
+        {
+          "key": "C",
+          "text": "乱流"
+        },
+        {
+          "key": "D",
+          "text": "层流"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 气溶胶",
+      "explanation": "悬浮在空气中的粉尘微粒与空气组成的分散体系称为气溶胶，可传播疾病并引起变态反应。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T05:05:15.896Z"
     }
   ]
 }
