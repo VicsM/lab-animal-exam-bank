@@ -62,10 +62,10 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
   function render(){
     const raw=qinput.value.trim().toLowerCase();
     let tokens=raw.split(/\s+/).filter(Boolean);
-    if(tokens.length===1){const m=tokens[0].match(/^(?:第)?(\d{1,3})(?:题)?$/);if(m)tokens=[' '+parseInt(m[1],10)+' '];}
+    if(tokens.length===1){const m=tokens[0].match(/^\s*(?:第\s*)?(\d{1,3})\s*(?:题)?\s*$/);if(m)tokens=[' '+parseInt(m[1],10)+' '];}
     let items=all.filter(function(it){return (type==='all'||it.type===type);});
     if(raw){
-      const m=raw.match(/^(?:第)?(\d{1,3})(?:题)?$/);
+      const m=raw.match(/^\s*(?:第\s*)?(\d{1,3})\s*(?:题)?\s*$/);
       if(m){const num=parseInt(m[1],10);items=items.filter(function(it){return it.number===num;});}
       else items=items.filter(function(it){return match(it,tokens);});
     }
@@ -85,7 +85,7 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
     const ans=it.answerText||((it.answer||[]).join(''));
     numres.innerHTML='第 '+it.number+' 题答案：<b class="numans">'+esc(ans)+'</b>';
     type='all'; document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',x.getAttribute('data-type')==='all');});
-    qinput.value='第 '+it.number+' 题'; render();
+    qinput.value='第'+it.number+'题'; render();
     const el=document.getElementById('q'+it.number); if(el)el.scrollIntoView({block:'start'});
   }
   numq.addEventListener('input',numLookup);
