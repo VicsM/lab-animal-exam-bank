@@ -82,12 +82,13 @@ a{color:var(--brand)}.topbar{background:#fff;border-bottom:1px solid var(--line)
     if(!n){numres.innerHTML='<span class="nummiss">请输入题号</span>';return;}
     const it=all.find(function(x){return x.number===n;});
     if(!it){numres.innerHTML='<span class="nummiss">没有第 '+n+' 题（共 '+all.length+' 题）</span>';return;}
-    const ans=it.answerText||((it.answer||[]).join(''));
-    numres.innerHTML='第 '+it.number+' 题答案：<b class="numans">'+esc(ans)+'</b>';
-    type='all'; document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('active',x.getAttribute('data-type')==='all');});
-    qinput.value='第'+it.number+'题'; render();
-    const el=document.getElementById('q'+it.number); if(el)el.scrollIntoView({block:'start'});
+    window.postMessage({type:'exam-bank-lookup', number:it.number, item:it}, '*');
+    numres.innerHTML='已发给插件，看右下角「答题详情」答案窗。';
   }
+  window.addEventListener('message',function(ev){
+    if(ev.source!==window||!ev.data||ev.data.type!=='exam-bank-lookup-done')return;
+    numres.innerHTML='✅ 插件已给出第 '+ev.data.number+' 题答案 → 右下角「答题详情」';
+  });
   numq.addEventListener('input',numLookup);
   numBtn.addEventListener('click',numLookup);
   render();
