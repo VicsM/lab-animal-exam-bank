@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T14:31:10.915Z",
+  "updatedAt": "2026-12-21T15:03:25.309Z",
   "questions": [
     {
       "id": "q001",
@@ -11003,10 +11003,10 @@
         }
       ],
       "answer": [
-        "B"
+        "C"
       ],
-      "answerText": "B. 温度",
-      "explanation": "温度影响温差散热，湿度影响蒸发散热，光照（辐射）影响辐射热交换；噪音对散热率无显著影响。",
+      "answerText": "C. 湿度",
+      "explanation": "原题答案：C（湿度）。湿度影响动物体表蒸发散热，从而显著影响散热率；温度、光照等也参与热交换，但该题标准答案为湿度。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T14:27:02.365Z"
     }
