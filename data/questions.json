@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-21T10:07:48.667Z",
+  "updatedAt": "2026-12-21T10:13:42.490Z",
   "questions": [
     {
       "id": "q001",
@@ -10508,6 +10508,38 @@
       "explanation": "诱发性模型通过人工致病因素制作，方法较易、可重复并随时大量复制，且能诱导多种疾病；一般不具遗传性。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T10:07:48.667Z"
+    },
+    {
+      "id": "q384",
+      "number": 384,
+      "type": "single",
+      "typeLabel": "单选题",
+      "stem": "国家标准中实验小鼠饲养房的温度是20-2℃，这个温度指的是小鼠的（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "最适温度"
+        },
+        {
+          "key": "B",
+          "text": "高、低临界温度"
+        },
+        {
+          "key": "C",
+          "text": "实验动物饲育室的温度范围"
+        },
+        {
+          "key": "D",
+          "text": "温度中性区"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "answerText": "C. 实验动物饲育室的温度范围",
+      "explanation": "该温度是标准规定的实验动物饲育室环境温度控制范围，并非小鼠最适温度或温度中性区。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-21T10:13:42.490Z"
     }
   ]
 }
