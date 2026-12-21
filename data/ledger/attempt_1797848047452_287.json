@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:19:49.251Z",
+  "exportedAt": "2026-12-21T10:19:53.818Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:19:46.911Z",
-    "lastSeenAt": "2026-12-21T10:19:46.924Z",
+    "lastActiveAt": "2026-12-21T10:19:52.191Z",
+    "lastSeenAt": "2026-12-21T10:19:52.203Z",
     "questions": [
       {
         "answer": [
@@ -799,9 +799,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 196,
+        "confidence": 0.98,
         "num": 22,
-        "type": "single",
-        "stem": "继人类之后第二个完成基因组测序工程的哺乳类动物是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -820,6 +823,41 @@
             "text": "猴"
           }
         ],
+        "rawConfidence": 0.98,
+        "recordedAt": "2026-12-21T10:19:51.454Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "继人类之后第二个完成基因组测序工程的哺乳类动物是 （ ） 。",
+        "support": {
+          "A": 0.98,
+          "B": 0.05,
+          "C": 0.03,
+          "D": 0.02
+        },
+        "type": "single"
+      },
+      {
+        "num": 23,
+        "type": "single",
+        "stem": "大鼠对( )极为敏感，长期的慢性刺激会引起大鼠肺炎和进行性肺组织坏死.",
+        "options": [
+          {
+            "key": "A",
+            "text": "噪声"
+          },
+          {
+            "key": "B",
+            "text": "高于临界的温度"
+          },
+          {
+            "key": "C",
+            "text": "粉尘、氨气"
+          },
+          {
+            "key": "D",
+            "text": "光照强度"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -827,7 +865,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:19:46.924Z"
+        "seenAt": "2026-12-21T10:19:52.203Z"
       }
     ],
     "startQuestion": 1,
