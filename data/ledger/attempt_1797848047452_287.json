@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:26:24.271Z",
+  "exportedAt": "2026-12-21T10:26:27.934Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:26:20.459Z",
-    "lastSeenAt": "2026-12-21T10:26:20.476Z",
+    "lastActiveAt": "2026-12-21T10:26:24.383Z",
+    "lastSeenAt": "2026-12-21T10:26:26.854Z",
     "questions": [
       {
         "answer": [
@@ -2922,9 +2922,12 @@
         "type": "judgment"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 186,
+        "confidence": 0.8,
         "num": 83,
-        "type": "judgment",
-        "stem": "保定实验动物时，应遵循“温和保定，善良抚慰，减少痛苦和应激反应”原则。",
         "options": [
           {
             "key": "A",
@@ -2935,14 +2938,44 @@
             "text": "错误"
           }
         ],
-        "answer": [],
-        "source": "",
-        "bankNumber": null,
-        "support": null,
-        "rawConfidence": null,
-        "confidence": null,
-        "selectedOk": false,
-        "seenAt": "2026-12-21T10:26:20.476Z"
+        "rawConfidence": 0.8,
+        "recordedAt": "2026-12-21T10:26:23.646Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "保定实验动物时，应遵循“温和保定，善良抚慰，减少痛苦和应激反应”原则。",
+        "support": {
+          "A": 0.8,
+          "B": 0.15
+        },
+        "type": "judgment"
+      },
+      {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 84,
+        "confidence": 0.99,
+        "num": 84,
+        "options": [
+          {
+            "key": "A",
+            "text": "正确"
+          },
+          {
+            "key": "B",
+            "text": "错误"
+          }
+        ],
+        "rawConfidence": 0.99,
+        "recordedAt": "2026-12-21T10:26:26.854Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "在不影响实验结果判定情况下应选择“仁慈终点”，避免延长动物承受痛苦的时间。",
+        "support": {
+          "A": 0.99,
+          "B": 0.01
+        },
+        "type": "judgment"
       }
     ],
     "startQuestion": 1,
