@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:24:21.117Z",
+  "exportedAt": "2026-12-21T10:24:27.944Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:24:19.334Z",
-    "lastSeenAt": "2026-12-21T10:24:19.351Z",
+    "lastActiveAt": "2026-12-21T10:24:25.569Z",
+    "lastSeenAt": "2026-12-21T10:24:25.587Z",
     "questions": [
       {
         "answer": [
@@ -2186,9 +2186,15 @@
         "type": "multiple"
       },
       {
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "bankNumber": 57,
+        "confidence": 0.72,
         "num": 58,
-        "type": "multiple",
-        "stem": "实验猴安乐死时应该尽量 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -2207,6 +2213,41 @@
             "text": "缩短致死时间"
           }
         ],
+        "rawConfidence": 0.72,
+        "recordedAt": "2026-12-21T10:24:24.831Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "实验猴安乐死时应该尽量 （ ） 。",
+        "support": {
+          "A": 0.95,
+          "B": 0.88,
+          "C": 0.72,
+          "D": 0.75
+        },
+        "type": "multiple"
+      },
+      {
+        "num": 59,
+        "type": "multiple",
+        "stem": "实验动物“3R”原则中的“优化原则”，要求优化实验____，以减轻动物的痛苦。",
+        "options": [
+          {
+            "key": "A",
+            "text": "项目"
+          },
+          {
+            "key": "B",
+            "text": "计划"
+          },
+          {
+            "key": "C",
+            "text": "设计"
+          },
+          {
+            "key": "D",
+            "text": "操作"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -2214,7 +2255,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:24:19.351Z"
+        "seenAt": "2026-12-21T10:24:25.587Z"
       }
     ],
     "startQuestion": 1,
