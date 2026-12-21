@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:21:10.965Z",
+  "exportedAt": "2026-12-21T10:21:19.272Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:21:09.355Z",
-    "lastSeenAt": "2026-12-21T10:21:09.368Z",
+    "lastActiveAt": "2026-12-21T10:21:17.644Z",
+    "lastSeenAt": "2026-12-21T10:21:17.658Z",
     "questions": [
       {
         "answer": [
@@ -1212,9 +1212,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "A"
+        ],
+        "bankNumber": 232,
+        "confidence": 0.82,
         "num": 33,
-        "type": "single",
-        "stem": "动物自发性肿瘤多发生于（ ） 。",
         "options": [
           {
             "key": "A",
@@ -1233,6 +1236,41 @@
             "text": "遗传非限定动物"
           }
         ],
+        "rawConfidence": 0.82,
+        "recordedAt": "2026-12-21T10:21:16.908Z",
+        "selectedOk": true,
+        "source": "bank",
+        "stem": "动物自发性肿瘤多发生于（ ） 。",
+        "support": {
+          "A": 0.82,
+          "B": 0.22,
+          "C": 0.1,
+          "D": 0.05
+        },
+        "type": "single"
+      },
+      {
+        "num": 34,
+        "type": "single",
+        "stem": "一种动物的心瓣膜能提供给人，供人的心瓣膜修补。这种动物是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "猪"
+          },
+          {
+            "key": "B",
+            "text": "犬"
+          },
+          {
+            "key": "C",
+            "text": "猫"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
         "answer": [],
         "source": "",
         "bankNumber": null,
@@ -1240,7 +1278,7 @@
         "rawConfidence": null,
         "confidence": null,
         "selectedOk": false,
-        "seenAt": "2026-12-21T10:21:09.368Z"
+        "seenAt": "2026-12-21T10:21:17.658Z"
       }
     ],
     "startQuestion": 1,
