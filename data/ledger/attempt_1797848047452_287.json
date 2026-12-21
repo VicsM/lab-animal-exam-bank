@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-21T10:14:09.784Z",
+  "attempt": {
+    "attempt": 3,
+    "events": [
+      {
+        "at": "2026-12-21T10:14:07.452Z",
+        "num": 1,
+        "type": "manual_start"
+      }
+    ],
+    "examId": "85",
+    "id": "attempt_1797848047452_287",
+    "lastActiveAt": "2026-12-21T10:14:07.477Z",
+    "questions": [
+      {
+        "num": 1,
+        "type": "single",
+        "stem": "实验动物质量控制是指 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "控制实验动物携带的微生物"
+          },
+          {
+            "key": "B",
+            "text": "控制其遗传组成"
+          },
+          {
+            "key": "C",
+            "text": "控制其营养和环境"
+          },
+          {
+            "key": "D",
+            "text": "包括ABC"
+          }
+        ],
+        "answer": [],
+        "source": "",
+        "bankNumber": null,
+        "support": null,
+        "rawConfidence": null,
+        "confidence": null,
+        "selectedOk": false,
+        "seenAt": "2026-12-21T10:14:07.487Z"
+      }
+    ],
+    "startQuestion": 1,
+    "startStem": "实验动物质量控制是指 （ ） 。",
+    "startedAt": "2026-12-21T10:14:07.452Z",
+    "status": "in_progress",
+    "url": "https://lac1.jnu.edu.cn/examStart?examId=85",
+    "lastSeenAt": "2026-12-21T10:14:07.487Z"
+  }
+}
