@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-21T10:16:20.174Z",
+  "exportedAt": "2026-12-21T10:19:49.251Z",
   "attempt": {
     "attempt": 3,
     "events": [
@@ -12,8 +12,8 @@
     ],
     "examId": "85",
     "id": "attempt_1797848047452_287",
-    "lastActiveAt": "2026-12-21T10:16:14.348Z",
-    "lastSeenAt": "2026-12-21T10:16:16.819Z",
+    "lastActiveAt": "2026-12-21T10:19:46.911Z",
+    "lastSeenAt": "2026-12-21T10:19:46.924Z",
     "questions": [
       {
         "answer": [
@@ -766,9 +766,12 @@
         "type": "single"
       },
       {
+        "answer": [
+          "D"
+        ],
+        "bankNumber": null,
+        "confidence": null,
         "num": 21,
-        "type": "single",
-        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
         "options": [
           {
             "key": "A",
@@ -787,16 +790,44 @@
             "text": "小鼠在啮齿类实验动物中体形最小，出生时体重仅5 g"
           }
         ],
-        "answer": [
-          "D"
-        ],
+        "rawConfidence": null,
+        "recordedAt": "2026-12-21T10:16:16.819Z",
+        "selectedOk": true,
         "source": "llm",
+        "stem": "下列关于小鼠的描述错误的是 （ ） 。",
+        "support": null,
+        "type": "single"
+      },
+      {
+        "num": 22,
+        "type": "single",
+        "stem": "继人类之后第二个完成基因组测序工程的哺乳类动物是 （ ） 。",
+        "options": [
+          {
+            "key": "A",
+            "text": "小鼠"
+          },
+          {
+            "key": "B",
+            "text": "大鼠"
+          },
+          {
+            "key": "C",
+            "text": "兔"
+          },
+          {
+            "key": "D",
+            "text": "猴"
+          }
+        ],
+        "answer": [],
+        "source": "",
         "bankNumber": null,
         "support": null,
         "rawConfidence": null,
         "confidence": null,
-        "selectedOk": true,
-        "recordedAt": "2026-12-21T10:16:16.819Z"
+        "selectedOk": false,
+        "seenAt": "2026-12-21T10:19:46.924Z"
       }
     ],
     "startQuestion": 1,
