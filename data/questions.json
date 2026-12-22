@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:02:58.392Z",
+  "updatedAt": "2026-12-22T06:04:13.247Z",
   "questions": [
     {
       "id": "q001",
@@ -5407,13 +5407,13 @@
         }
       ],
       "answer": [
-        "B"
+        "C"
       ],
-      "answerText": "B. 亚系",
-      "explanation": "课程原文列举亚系分化的情形，包括分支与其他分支分开繁殖超过100代并发现遗传差异，故该分支为亚系。",
+      "answerText": "C. 支系",
+      "explanation": "课程文本指出，一个分支与其他分支分开繁殖超过100代且发现遗传差异，属于支系；亚系分化多发生于F20—F40。",
       "source": "exam-capture",
       "createdAt": "2026-12-16T17:48:09.601Z",
-      "verifiedAt": "2026-12-22T06:01:25.269Z"
+      "verifiedAt": "2026-12-22T06:04:13.247Z"
     },
     {
       "id": "q190",
