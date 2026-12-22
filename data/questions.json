@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:09:05.634Z",
+  "updatedAt": "2026-12-22T06:09:58.039Z",
   "questions": [
     {
       "id": "q001",
@@ -3451,13 +3451,13 @@
         }
       ],
       "answer": [
-        "A",
-        "B",
-        "C"
+        "A"
       ],
-      "answerText": "A. 组织形态改变；B. 机能反应变化；C. 发生发展规律",
+      "answerText": "A. 组织形态改变",
       "session": 2,
-      "sourceExam": 85
+      "sourceExam": 85,
+      "explanation": "动物实验的定义并列包括观察器官组织形态改变、机能反应变化及发生发展规律，A、B、C均应选；题目标注单选疑有误。",
+      "verifiedAt": "2026-12-22T06:09:58.039Z"
     },
     {
       "id": "q122",
