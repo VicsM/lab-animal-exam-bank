@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:05:35.827Z",
+  "updatedAt": "2026-12-22T06:05:44.602Z",
   "questions": [
     {
       "id": "q001",
@@ -11078,6 +11078,30 @@
       "explanation": "无胸腺裸小鼠主要缺乏成熟T淋巴细胞，B淋巴细胞数量通常正常，只是因缺乏T细胞辅助而免疫功能缺陷，并非同时缺乏T、B淋巴细胞。",
       "source": "exam-capture",
       "createdAt": "2026-12-22T06:02:58.392Z"
+    },
+    {
+      "id": "q402",
+      "number": 402,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "无胸腺裸小鼠缺乏T淋巴细胞、缺乏B淋巴细胞并且免疫功能缺陷，可用于研究T淋巴细胞功能以及细胞免疫在免疫应答反应中的作用。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "无胸腺裸小鼠缺乏成熟T淋巴细胞，但仍有B淋巴细胞，并非缺乏B淋巴细胞；其免疫功能缺陷主要与T细胞缺失有关。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-22T06:05:44.602Z"
     }
   ]
 }
