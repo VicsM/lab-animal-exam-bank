@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:01:25.269Z",
+  "updatedAt": "2026-12-22T06:02:58.392Z",
   "questions": [
     {
       "id": "q001",
@@ -11058,6 +11058,30 @@
       "explanation": "豚鼠抓取时不能抓腰腹部，因该处易受压损伤肝脏，导致肝破裂而死亡。",
       "source": "exam-capture",
       "createdAt": "2026-12-21T16:46:28.088Z"
+    },
+    {
+      "id": "q401",
+      "number": 401,
+      "type": "judgment",
+      "typeLabel": "判断题",
+      "stem": "无胸腺裸小鼠缺乏T淋巴细胞、缺乏B淋巴细胞并且免疫功能缺陷，可用于研究T淋巴细胞功能以及细胞免疫在免疫应答反应中的作用。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "answerText": "B. 错误",
+      "explanation": "无胸腺裸小鼠主要缺乏成熟T淋巴细胞，B淋巴细胞数量通常正常，只是因缺乏T细胞辅助而免疫功能缺陷，并非同时缺乏T、B淋巴细胞。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-22T06:02:58.392Z"
     }
   ]
 }
