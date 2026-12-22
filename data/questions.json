@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:05:44.602Z",
+  "updatedAt": "2026-12-22T06:06:12.056Z",
   "questions": [
     {
       "id": "q001",
@@ -3484,13 +3484,13 @@
         }
       ],
       "answer": [
-        "A",
-        "B",
-        "C"
+        "A"
       ],
-      "answerText": "A. 实验动物；B. 野生动物；C. 家畜（禽）",
+      "answerText": "A. 实验动物",
       "session": 2,
-      "sourceExam": 85
+      "sourceExam": 85,
+      "explanation": "课程文本指出实验用动物是所有用于动物实验的动物，包括实验动物；野生动物、家畜（禽）也可用于实验，动物细胞不属于动物。",
+      "verifiedAt": "2026-12-22T06:06:12.056Z"
     },
     {
       "id": "q123",
