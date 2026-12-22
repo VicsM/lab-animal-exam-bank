@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:13:58.758Z",
+  "updatedAt": "2026-12-22T06:18:53.285Z",
   "questions": [
     {
       "id": "q001",
@@ -7531,13 +7531,15 @@
       "answer": [
         "A",
         "B",
+        "C",
         "D"
       ],
-      "answerText": "A. 胆小怕惊，昼伏夜动；B. 喜群居，喜欢啃咬；D. 寿命短",
-      "explanation": "小鼠一般描述为“适应性差”（强光噪声可致母鼠吃仔）；“适应性强”仅ICR/CD-1等品系特点，不能泛化。故选ABD。",
+      "answerText": "A. 胆小怕惊，昼伏夜动；B. 喜群居，喜欢啃咬；C. 适应性强；D. 寿命短",
+      "explanation": "课程候选原文描述的是猫，不能用于判断小鼠；按可靠常识，小鼠胆小昼伏夜动、群居喜啃咬、适应性强且寿命较短，四项均应选。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:12:38.637Z",
-      "explanationReview": "2026-12-21逐题核对后修订"
+      "explanationReview": "2026-12-21逐题核对后修订",
+      "verifiedAt": "2026-12-22T06:18:53.285Z"
     },
     {
       "id": "q261",
