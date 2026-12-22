@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T02:49:41.367Z",
+  "updatedAt": "2026-12-22T02:55:40.235Z",
   "questions": [
     {
       "id": "q001",
@@ -7682,13 +7682,13 @@
         }
       ],
       "answer": [
-        "A"
+        "B"
       ],
-      "answerText": "A. 正确",
-      "explanation": "权威相关资料明确提到猿类灵长类动物原则上不予处死，实验结束后单独饲养直至自然死亡，与题干一致。",
+      "answerText": "B. 错误",
+      "explanation": "课程文本未支持该绝对化规定；实验动物通常依伦理审查和安乐死规范处理，不能一概不予处死或一律单独饲养至自然死亡。",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:16:43.987Z",
-      "verifiedAt": "2026-12-21T15:17:20.777Z"
+      "verifiedAt": "2026-12-22T02:55:40.235Z"
     },
     {
       "id": "q267",
