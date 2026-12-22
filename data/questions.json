@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:08:24.791Z",
+  "updatedAt": "2026-12-22T06:09:05.634Z",
   "questions": [
     {
       "id": "q001",
@@ -7460,14 +7460,13 @@
       "answer": [
         "A",
         "B",
-        "C",
         "D"
       ],
-      "answerText": "A. 代乳；B. 胚胎移植；C. 冷冻保存；D. 人工喂养",
-      "explanation": "课件列出代乳、胚胎移植、冷冻保存、人工哺乳等均属于形成支系的技术处理，故选ABCD。",
+      "answerText": "A. 代乳；B. 胚胎移植；D. 人工喂养",
+      "explanation": "原文列出的支系形成技术包括卵子（胚胎）移植、卵巢移植、代乳和人工喂养；未列冷冻保存，其不属于形成不同支系的技术处理。\n边界加选：B（78%）",
       "source": "exam-capture",
       "createdAt": "2026-12-18T12:11:43.318Z",
-      "verifiedAt": "2026-12-19T08:25:41.178Z",
+      "verifiedAt": "2026-12-22T06:09:05.633Z",
       "explanationReview": "2026-12-21逐题核对后修订"
     },
     {
