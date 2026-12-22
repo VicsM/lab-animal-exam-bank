@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:20:52.451Z",
+  "updatedAt": "2026-12-22T06:21:56.590Z",
   "questions": [
     {
       "id": "q001",
@@ -7872,12 +7872,13 @@
         }
       ],
       "answer": [
-        "C"
+        "B"
       ],
-      "answerText": "C. 饲养密度",
-      "explanation": "饲养密度过大造成拥挤应激，抑制生长和饲料利用，破坏肠道菌群平衡，降低免疫力，使传染病发生率和死亡率升高、寿命缩短。",
+      "answerText": "B. 氨浓度",
+      "explanation": "高氨浓度会损害动物生长与免疫，导致增重慢、饲料报酬低、肠道菌群异常及传染病增多，符合题干。",
       "source": "exam-capture",
-      "createdAt": "2026-12-18T14:25:32.305Z"
+      "createdAt": "2026-12-18T14:25:32.305Z",
+      "verifiedAt": "2026-12-22T06:21:56.590Z"
     },
     {
       "id": "q276",
