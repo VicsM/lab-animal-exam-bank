@@ -4,7 +4,7 @@
   "description": "两场实验动物学考试题记录（84 + 69 条合并；含第 2 场 84 题 95 分答卷，个人整理，非官方答案）",
   "source": "https://lac1.jnu.edu.cn/examStart?examId=85",
   "recordedAt": "2026-12-15",
-  "updatedAt": "2026-12-22T06:09:58.039Z",
+  "updatedAt": "2026-12-22T06:10:26.340Z",
   "questions": [
     {
       "id": "q001",
@@ -11099,6 +11099,40 @@
       "explanation": "无胸腺裸小鼠缺乏成熟T淋巴细胞，但仍有B淋巴细胞，并非缺乏B淋巴细胞；其免疫功能缺陷主要与T细胞缺失有关。",
       "source": "exam-capture",
       "createdAt": "2026-12-22T06:05:44.602Z"
+    },
+    {
+      "id": "q403",
+      "number": 403,
+      "type": "multiple",
+      "typeLabel": "多选题",
+      "stem": "大鼠常用于（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "神经系统药物的评价"
+        },
+        {
+          "key": "B",
+          "text": "抗呕吐药的筛选和评价"
+        },
+        {
+          "key": "C",
+          "text": "抗炎药物的筛选和评价"
+        },
+        {
+          "key": "D",
+          "text": "心血管系统药物的评价"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerText": "A. 神经系统药物的评价；C. 抗炎药物的筛选和评价；D. 心血管系统药物的评价",
+      "explanation": "大鼠常用于神经系统、抗炎及心血管药物的筛选与评价；大鼠无呕吐反射，不用于抗呕吐药的筛选评价。",
+      "source": "exam-capture",
+      "createdAt": "2026-12-22T06:10:26.340Z"
     }
   ]
 }
